@@ -20,11 +20,36 @@
      feeds, JSON/search indexes and PDFs are never cached. */
 "use strict";
 
-var CACHE = "lfg-v3";  /* swr-unversioned-2026-12-20 */
+var CACHE = "lfg-v4";  /* sw-cache-trim-2026-12-20 */
+var MAX_ENTRIES = 120;  /* sw-cache-trim-2026-12-20 */
 var OFFLINE = "/offline";  /* offline-fallback-2026-12-20 */
 var ASSET_RE = /\.(?:css|js|png|jpe?g|webp|avif|svg|ico|woff2?)$/i;
 var IMMUTABLE_RE = /[.-][0-9a-f]{8}\.[a-z0-9]+$/i;
 var BYPASS_RE = /^\/(?:[a-z]{2}\/)?(?:api|press)\/|\/academy\/dashboard\//;
+
+/* Bound the cache (sw-cache-trim-2026-12-20): every visited
+   page and asset was kept forever, so heavy browsing could
+   grow the cache past the origin quota and the browser would
+   evict everything, offline fallback included. Keep the
+   newest MAX_ENTRIES entries; /offline and the 12 language
+   home pages are never trimmed. */
+function trimCache(cache) {
+  return cache.keys().then(function (keys) {
+    var excess = keys.length - MAX_ENTRIES;
+    if (excess <= 0) return null;
+    var chain = Promise.resolve();
+    keys.forEach(function (key) {
+      if (excess <= 0) return;
+      var path;
+      try { path = new URL(key.url).pathname; } catch (e) { return; }
+      if (path === OFFLINE || path === "/" ||
+          /^\/[a-z]{2}\/$/.test(path)) return;
+      excess -= 1;
+      chain = chain.then(function () { return cache.delete(key); });
+    });
+    return chain;
+  }).catch(function () {});
+}
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
@@ -64,7 +89,9 @@ self.addEventListener("fetch", function (event) {
         if (response.ok && !response.redirected && !url.search) {
           var copy = response.clone();
           caches.open(CACHE).then(function (cache) {
-            return cache.put(request, copy);
+            return cache.put(request, copy).then(function () {
+              return trimCache(cache);
+            });
           }).catch(function () {});
         }
         return response;
@@ -97,7 +124,9 @@ self.addEventListener("fetch", function (event) {
           if (response.ok && !response.redirected) {
             var copy = response.clone();
             caches.open(CACHE).then(function (cache) {
-              return cache.put(request, copy);
+              return cache.put(request, copy).then(function () {
+              return trimCache(cache);
+            });
             }).catch(function () {});
           }
           return response;
