@@ -7,9 +7,11 @@
    - Navigations: network-first, so live content always wins;
      a successful plain page (200, not redirected, no query
      string) is kept as the offline fallback for that URL.
-   - Static assets under /assets/ (hashed CSS/JS, images,
-     fonts): cache-first; hashed names and ?v= versions make
-     stale entries unreachable after an update.
+   - Static assets under /assets/: cache-first ONLY when the
+     name is hashed or carries ?v= (stale entries unreachable
+     after an update); unversioned files (swr-unversioned-2026-12-20,
+     e.g. the canonical founder photo) are stale-while-revalidate
+     so a same-name replacement reaches returning visitors.
    - A page never visited falls back to the precached
      /offline page (all 12 languages) instead of the
      browser error page.
@@ -18,9 +20,10 @@
      feeds, JSON/search indexes and PDFs are never cached. */
 "use strict";
 
-var CACHE = "lfg-v2";
+var CACHE = "lfg-v3";  /* swr-unversioned-2026-12-20 */
 var OFFLINE = "/offline";  /* offline-fallback-2026-12-20 */
 var ASSET_RE = /\.(?:css|js|png|jpe?g|webp|avif|svg|ico|woff2?)$/i;
+var IMMUTABLE_RE = /[.-][0-9a-f]{8}\.[a-z0-9]+$/i;
 var BYPASS_RE = /^\/(?:[a-z]{2}\/)?(?:api|press)\/|\/academy\/dashboard\//;
 
 self.addEventListener("install", function (event) {
@@ -85,10 +88,12 @@ self.addEventListener("fetch", function (event) {
 
   if (url.pathname.indexOf("/assets/") === 0 &&
       ASSET_RE.test(url.pathname)) {
+    var immutable = IMMUTABLE_RE.test(url.pathname) ||
+      url.searchParams.has("v");
     event.respondWith(
       caches.match(request).then(function (cached) {
-        if (cached) return cached;
-        return fetch(request).then(function (response) {
+        if (cached && immutable) return cached;
+        var network = fetch(request).then(function (response) {
           if (response.ok && !response.redirected) {
             var copy = response.clone();
             caches.open(CACHE).then(function (cache) {
@@ -97,6 +102,12 @@ self.addEventListener("fetch", function (event) {
           }
           return response;
         });
+        if (cached) {
+          /* stale-while-revalidate: serve now, refresh behind */
+          event.waitUntil(network.catch(function () {}));
+          return cached;
+        }
+        return network;
       })
     );
   }
