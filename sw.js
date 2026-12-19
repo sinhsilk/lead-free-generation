@@ -7,6 +7,10 @@
    - Navigations: network-first, so live content always wins;
      a successful plain page (200, not redirected, no query
      string) is kept as the offline fallback for that URL.
+     Navigation preload (nav-preload-2026-12-20) starts the
+     network request in parallel with service-worker startup
+     instead of after it; fetch(request) remains the fallback
+     when preload is unavailable.
    - Static assets under /assets/: cache-first ONLY when the
      name is hashed or carries ?v= (stale entries unreachable
      after an update); unversioned files (swr-unversioned-2026-12-20,
@@ -63,13 +67,21 @@ self.addEventListener("install", function (event) {
 
 self.addEventListener("activate", function (event) {
   event.waitUntil(
-    caches.keys().then(function (keys) {
-      return Promise.all(keys.map(function (key) {
-        return key.indexOf("lfg-") === 0 && key !== CACHE
-          ? caches.delete(key)
-          : null;
-      }));
-    }).then(function () { return self.clients.claim(); })
+    Promise.all([
+      caches.keys().then(function (keys) {
+        return Promise.all(keys.map(function (key) {
+          return key.indexOf("lfg-") === 0 && key !== CACHE
+            ? caches.delete(key)
+            : null;
+        }));
+      }),
+      /* nav-preload-2026-12-20: a preload failure must never
+         block activation or clients.claim(). */
+      self.registration && self.registration.navigationPreload
+        ? self.registration.navigationPreload.enable()
+            .catch(function () {})
+        : null
+    ]).then(function () { return self.clients.claim(); })
   );
 });
 
@@ -85,7 +97,15 @@ self.addEventListener("fetch", function (event) {
 
   if (request.mode === "navigate") {
     event.respondWith(
-      fetch(request).then(function (response) {
+      /* nav-preload-2026-12-20: consume the preloaded response
+         when present; preload absent/rejected falls back to a
+         plain fetch, then to the offline chain below. */
+      Promise.resolve(event.preloadResponse)
+        .catch(function () { return null; })
+        .then(function (preload) {
+          return preload || fetch(request);
+        })
+        .then(function (response) {
         if (response.ok && !response.redirected && !url.search) {
           var copy = response.clone();
           caches.open(CACHE).then(function (cache) {
