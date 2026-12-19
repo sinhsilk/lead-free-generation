@@ -169,3 +169,7 @@
 /browserconfig.xml
   X-Robots-Tag: noindex
 
+/sw.js
+  X-Robots-Tag: noindex
+  Service-Worker-Allowed: /
+
