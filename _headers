@@ -173,3 +173,6 @@
   X-Robots-Tag: noindex
   Service-Worker-Allowed: /
 
+/offline*
+  X-Robots-Tag: noindex
+
