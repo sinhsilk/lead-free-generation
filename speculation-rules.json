@@ -12,7 +12,14 @@
           },
           {
             "not": {
-              "href_matches": "/api/*"
+              "href_matches": [
+                "/api/*",
+                "/*/api/*",
+                "/press/*",
+                "/*/press/*",
+                "/academy/dashboard/*",
+                "/*/academy/dashboard/*"
+              ]
             }
           },
           {
