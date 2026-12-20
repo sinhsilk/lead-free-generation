@@ -198,14 +198,43 @@ function htmlRedirect(pathname) {
   // and anything under assets/. A feed/rss/atom stem below a page
   // (/about/feed.json, /about/rss.xml) lands on that page; at root
   // or language level it lands on its real .xml file.
+  // backup-ext-2026-12-21: backup/temp-editor spellings of canonical
+  // paths (/about.bak, /vi/about.old, /academy/catalog.orig, .save,
+  // .tmp, .swp, .bkp, .backup, .dist, .sample, .example, .disabled,
+  // /about~, /about.html.bak, /feed.xml.bak, /sitemap.xml.old,
+  // /robots.txt.bak, /index.bak, /login.bak) all answered 404 live,
+  // and /ABOUT.BAK + /vi-vn/about.bak redirected one step only to
+  // the still-404 backup spelling. No sitemap URL ends in one of
+  // these suffixes (4,625 loc, 0), so strip the suffix onto the
+  // canonical URL in the same single redirect as slash/case/locale/
+  // dup-lang/underscore/hyphen/html/alias canonicalisation: a dotted
+  // base recurses (about.html.bak -> /about/) or lands on the real
+  // file itself (feed.xml.bak -> /feed.xml), directory pages gain
+  // their slash, index/default -> directory, feed/rss/atom -> .xml,
+  // sitemap stems -> /sitemap.xml, root machine bases and wp-login
+  // keep their existing targets. Sensitive root bases keep their
+  // exact rule-102 answers (README.md.bak and .gitignore.bak -> /,
+  // .env.bak -> /.env, package.json.bak -> /package.json).
+  // api/ and press/ paths are never touched.
   const m = pathname.match(
-    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml|gz|bz2)$/);
+    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled)$/)
+    || pathname.match(/^(.*[^/])~$/);
   if (!m) return null;
-  const base = m[1], ext = m[2];
+  const base = m[1], ext = m[2] || "bak";
   const seg = base.split("/").filter(Boolean);
   if (!seg.length || seg.includes("press")) return null;
   const last = seg[seg.length - 1];
   const machineExt = ["json","xml","txt","md","rss","yaml","yml","gz","bz2"].includes(ext);
+  const backupExt = ["bak","old","orig","save","tmp","swp","bkp",
+    "backup","dist","sample","example","disabled"].includes(ext);
+  if (backupExt && last.includes(".")) {
+    const sensitiveBase = { "readme.md": "/", ".gitignore": "/",
+      ".env": "/.env", "package.json": "/package.json",
+      "agents.md": "/AGENTS.md", "memory.md": "/MEMORY.md" };
+    if (seg.length === 1 && sensitiveBase[last.toLowerCase()])
+      return sensitiveBase[last.toLowerCase()];
+    return htmlRedirect(base) || base;
+  }
   if (machineExt) {
     // sitemap-variants-2026-12-21: sub-sitemap spellings from other
     // CMSs (/post-sitemap.xml, /page-sitemap.xml, /wp-sitemap.xml,
@@ -266,7 +295,7 @@ function htmlRedirect(pathname) {
 function fileSlashRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
   const m = pathname.match(
-    /^(.*\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip|gz|bz2))\/+$/);
+    /^(.*(?:\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled)|~))\/+$/);
   if (!m) return null;
   if (m[1].split("/").filter(Boolean).includes("press")) return null;
   return m[1];
