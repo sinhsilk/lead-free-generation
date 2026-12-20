@@ -825,17 +825,33 @@ export async function onRequest(context) {
   // of a sensitive root file is a variant, never the exact spelling.
   const rawPath = (context.request.url.match(/^https?:\/\/[^/]+(\/[^?#]*)?/) || [])[1] || "/";
   const hasDotSegment = rawPath.split("/").some((s) => s === "." || s === "..");
+  // backslash-separator-2026-12-21: backslash-separator spellings
+  // (/about\, /vi\about\, /academy\catalog\, /login\, /press\)
+  // and percent-encoded %5c spellings (/about%5c, /vi%5cabout%5c,
+  // /academy%5ccatalog, /login%5c, /sitemap.xml%5c) all answered
+  // 404 live (POST /about\ answered 405), while spellings carrying
+  // another canonicalisation trigger (/ABOUT\, /vi-vn\about\,
+  // /about\amp\) already redirected correctly because the URL
+  // parser turns raw backslashes into slashes in url.pathname.
+  // Detect the raw backslash in the request path (like dot
+  // segments above), decode %5c to a separator, and redirect once
+  // to the canonical slash path combined with slash/case/locale/
+  // html/alias/query canonicalisation; 301 GET/HEAD, 308 otherwise.
+  // No sitemap URL contains a backslash or % (4,625 loc, 0). A
+  // backslash spelling of a sensitive root file is a variant,
+  // never the exact rule-102 spelling.
+  const hasBackslash = rawPath.includes("\\");
   const decoded = url.pathname.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
-    return /[A-Za-z0-9\-._~\/]/.test(c) ? c : m;
-  });
+    return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
+  }).replace(/\\/g, "/");
   const collapsed = decoded.replace(/\/{2,}/g, "/");
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
   const sensitiveKey = (junkRedirect(lowered) || lowered).replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
-    if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment) {
+    if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment && !hasBackslash) {
       // exact rule-102 spelling: fall through untouched
     } else if (sensitiveKey === "/readme.md" || sensitiveKey === "/.gitignore") {
       url.pathname = "/";
@@ -847,7 +863,7 @@ export async function onRequest(context) {
     }
   } else {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
-    if (canonical !== url.pathname || hasDotSegment) {
+    if (canonical !== url.pathname || hasDotSegment || hasBackslash) {
       url.pathname = canonical;
       const junk = junkRedirect(url.pathname);
       if (junk) url.pathname = junk;
@@ -876,6 +892,11 @@ export async function onRequest(context) {
       if (amped) url.pathname = amped;
       const chained = chainAlias(url);
       if (chained) url.pathname = chained;
+      const lastSeg = url.pathname.split("/").filter(Boolean).pop() || "";
+      if (!url.pathname.endsWith("/") && !lastSeg.includes(".") &&
+          lastSeg !== "404" && lastSeg !== "offline" &&
+          url.pathname !== "/api" && !url.pathname.startsWith("/api/"))
+        url.pathname += "/";
       return secureRedirect(url, status);
     }
   }
