@@ -58,8 +58,22 @@ export async function onRequest(context) {
   // of slashes in the pathname, preserving query; 301 for GET/HEAD,
   // 308 otherwise so the method/body survive. Encoded %2f stays a 404
   // (pathname keeps %2f, never decoded into a separator here).
-  if (url.pathname.includes("//")) {
-    url.pathname = url.pathname.replace(/\/{2,}/g, "/");
+  // lowercase-path-2026-12-20: every canonical URL on the site is
+  // lowercase (sitemap 4,625 loc, 0 uppercase; certificate codes ride
+  // in query/form fields, never the path), yet /ACADEMY/, /VI/,
+  // /FEED.XML all answered 404. Canonicalise case together with the
+  // double-slash collapse above in ONE redirect, preserving query;
+  // 301 for GET/HEAD, 308 otherwise. Percent-encoded paths are left
+  // alone (%2f must stay a 404, never decoded), and the sensitive
+  // root files of rule 102 keep their exact 301/404 answers.
+  const SENSITIVE = ["/readme.md", "/.gitignore", "/.git/config",
+    "/package.json", "/.env", "/agents.md", "/memory.md"];
+  const collapsed = url.pathname.replace(/\/{2,}/g, "/");
+  const lowered = collapsed.includes("%") ||
+      SENSITIVE.includes(collapsed.toLowerCase())
+    ? collapsed : collapsed.toLowerCase();
+  if (lowered !== url.pathname) {
+    url.pathname = lowered;
     const m = context.request.method;
     return Response.redirect(url.toString(),
       (m === "GET" || m === "HEAD") ? 301 : 308);
