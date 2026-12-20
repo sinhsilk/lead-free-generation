@@ -102,6 +102,17 @@ export async function onRequest(context) {
     "/.env": "/.env", "/agents.md": "/AGENTS.md",
     "/memory.md": "/MEMORY.md",
   };
+  // dot-segment-2026-12-20: dot-segment spellings (/./academy/,
+  // /academy/./, /academy/../about/, /academy/., /..) answered 200
+  // with duplicate content live. The URL parser silently resolves
+  // them in url.pathname, so detect "." / ".." segments in the RAW
+  // request path and redirect once to the resolved canonical path
+  // (combined with the slash/case/percent canonicalisation below,
+  // query preserved; 301 GET/HEAD, 308 otherwise). Encoded %2e
+  // segments already 404 and stay untouched. A dot-segment spelling
+  // of a sensitive root file is a variant, never the exact spelling.
+  const rawPath = (context.request.url.match(/^https?:\/\/[^/]+(\/[^?#]*)?/) || [])[1] || "/";
+  const hasDotSegment = rawPath.split("/").some((s) => s === "." || s === "..");
   const decoded = url.pathname.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/]/.test(c) ? c : m;
@@ -111,7 +122,7 @@ export async function onRequest(context) {
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
   if (Object.hasOwn(SENSITIVE, lowered)) {
-    if (url.pathname === SENSITIVE[lowered]) {
+    if (url.pathname === SENSITIVE[lowered] && !hasDotSegment) {
       // exact rule-102 spelling: fall through untouched
     } else if (lowered === "/readme.md" || lowered === "/.gitignore") {
       url.pathname = "/";
@@ -123,7 +134,7 @@ export async function onRequest(context) {
     }
   } else {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
-    if (canonical !== url.pathname) {
+    if (canonical !== url.pathname || hasDotSegment) {
       url.pathname = canonical;
       const chained = aliasRedirect(url);
       if (chained) url.pathname = chained;
