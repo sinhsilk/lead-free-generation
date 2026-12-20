@@ -406,6 +406,16 @@ function ampRedirect(pathname) {
 function chainAlias(url) {
   const chained = aliasRedirect(url);
   if (chained) return chained;
+  // amp-splat-chain-2026-12-21: English news/blog/articles splats
+  // live in _redirects, so a middleware redirect landing on one
+  // (/articles/amp/ -> /articles/, /ARTICLES/ -> /articles/) chained
+  // through _redirects to /updates/. Resolve the splat here too --
+  // chainAlias only runs when this middleware is already
+  // redirecting, so bare /articles/ still falls to _redirects.
+  const seg0 = url.pathname.split("/").filter(Boolean);
+  if (seg0.length && ALIAS_SPLAT.includes(seg0[0]))
+    return "/updates/" + seg0.slice(1).join("/") +
+      (seg0.length > 1 && url.pathname.endsWith("/") ? "/" : "");
   const seg = url.pathname.split("/").filter(Boolean);
   if (seg.length === 1 && ALIAS_MAP[seg[0]]) return "/" + ALIAS_MAP[seg[0]];
   return null;
