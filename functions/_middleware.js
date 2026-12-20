@@ -680,6 +680,48 @@ function stripLegacyQuery(url) {
       changed = true;
     }
   }
+  // query-key-case-2026-12-21: non-canonical spellings of the
+  // site's own kept parameters (UTM_SOURCE/Utm_Medium/Q/CODE/VIA/
+  // AFFILIATE/V/AS/SEND, percent-encoded %75tm_source/utm%5Fsource/
+  // %71) all answered 200 with duplicate content live, path
+  // canonicalisation carried them through (/ABOUT/?UTM_SOURCE=x,
+  // /login/?UTM_SOURCE=x), and duplicates (utm_source=a&
+  // UTM_SOURCE=b, q=a&Q=b) likewise. Own parameters are single-
+  // valued and read by exact lowercase name, utm_* kept lowercase
+  // for attribution, so respell known keys to canonical lowercase
+  // (decoding percent-escapes), keep the first occurrence and
+  // drop later duplicates, preserving values byte-for-byte and
+  // order, in the same single redirect. Unknown parameters,
+  // machine files, api/ and press/ stay untouched.
+  if (url.search !== "") {
+    const own = new Set(["q", "as", "send", "via", "code",
+      "affiliate", "v"]);
+    const seen = new Set();
+    const parts = [];
+    let respelled = false;
+    for (const part of url.search.slice(1).split("&")) {
+      const eq = part.indexOf("=");
+      const rawKey = eq === -1 ? part : part.slice(0, eq);
+      let decoded = rawKey;
+      try { decoded = decodeURIComponent(rawKey.replace(/\+/g, " ")); }
+      catch { /* malformed escape: leave the segment alone */ }
+      const canon = decoded.toLowerCase();
+      if (own.has(canon) || canon.startsWith("utm_")) {
+        if (seen.has(canon)) { respelled = true; continue; }
+        seen.add(canon);
+        if (rawKey !== canon) {
+          parts.push(canon + (eq === -1 ? "" : part.slice(eq)));
+          respelled = true;
+          continue;
+        }
+      }
+      parts.push(part);
+    }
+    if (respelled) {
+      url.search = parts.join("&");
+      changed = true;
+    }
+  }
   for (const key of [...url.searchParams.keys()]) {
     if (!url.searchParams.has(key)) continue;
     if (tracking.has(key.toLowerCase()) || cms.has(key.toLowerCase())) {
