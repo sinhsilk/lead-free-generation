@@ -231,6 +231,41 @@ function dotSuffixRedirect(pathname) {
     out += "/";
   return out;
 }
+// segment-junk-2026-12-21: copy-paste junk on path segments --
+// encoded whitespace at a segment edge (/about%20/, /%20about/,
+// /vi%20/about/, /feed.xml%20, /about%20.php) and semicolon path
+// parameters (/about;jsessionid=abc, /vi/about;foo/) -- all
+// answered 404 live, and /vi-vn/about%20/ + /about%20.php
+// redirected one step only to the still-404 junk spelling. No
+// sitemap URL contains % or ; (4,625 loc, 0/0), so strip the junk
+// from every segment onto the canonical URL in the same single
+// redirect as slash/case/locale/html/alias canonicalisation:
+// directory pages gain their slash, files/404/offline stay bare,
+// index -> its directory. Sensitive root variants keep their
+// rule-102 answers via the junk-stripped sensitive key below.
+// api/ and press/ paths are never touched.
+function junkRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  const clean = (x) => x
+    .replace(/;.*$/, "")
+    .replace(/(?:%20|%09|%0a|%0d)+(?=\.)/gi, "")
+    .replace(/^(?:%20|%09|%0a|%0d)+/i, "")
+    .replace(/(?:%20|%09|%0a|%0d)+$/i, "");
+  const stripped = seg.map(clean).filter(Boolean);
+  if (stripped.join("/") === seg.join("/")) return null;
+  if (stripped.includes("press") || stripped[0] === "api") return null;
+  if (!stripped.length) return "/";
+  let out = "/" + stripped.join("/");
+  // junk was the only % keeping case canonicalisation off
+  // (/ABOUT%20/, /FEED.XML%20): every canonical URL is lowercase.
+  if (!out.includes("%")) out = out.toLowerCase();
+  const last = stripped[stripped.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
 // resolve them here too so /login.html lands in ONE redirect.
@@ -310,7 +345,7 @@ export async function onRequest(context) {
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
-  const sensitiveKey = lowered.replace(/[./]+$/, "");
+  const sensitiveKey = (junkRedirect(lowered) || lowered).replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
     if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment) {
       // exact rule-102 spelling: fall through untouched
@@ -326,6 +361,8 @@ export async function onRequest(context) {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
     if (canonical !== url.pathname || hasDotSegment) {
       url.pathname = canonical;
+      const junk = junkRedirect(url.pathname);
+      if (junk) url.pathname = junk;
       const dotted = dotSuffixRedirect(url.pathname);
       if (dotted) url.pathname = dotted;
       const locale = localeRedirect(url.pathname);
@@ -342,6 +379,8 @@ export async function onRequest(context) {
     }
   }
   let target = url.pathname;
+  const junk = junkRedirect(target);
+  if (junk) target = junk;
   const dotted = dotSuffixRedirect(target);
   if (dotted) target = dotted;
   const locale = localeRedirect(target);
