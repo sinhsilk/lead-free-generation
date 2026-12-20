@@ -52,6 +52,18 @@ export async function onRequest(context) {
     url.protocol = "https:";
     return Response.redirect(url.toString(), 301);
   }
+  // double-slash-2026-12-20: repeated-slash paths (//vi/, /vi//academy/,
+  // //sitemap.xml) answered 200 with duplicate content live instead of
+  // redirecting to the canonical single-slash URL. Collapse every run
+  // of slashes in the pathname, preserving query; 301 for GET/HEAD,
+  // 308 otherwise so the method/body survive. Encoded %2f stays a 404
+  // (pathname keeps %2f, never decoded into a separator here).
+  if (url.pathname.includes("//")) {
+    url.pathname = url.pathname.replace(/\/{2,}/g, "/");
+    const m = context.request.method;
+    return Response.redirect(url.toString(),
+      (m === "GET" || m === "HEAD") ? 301 : 308);
+  }
   const alias = aliasRedirect(url);
   if (alias) {
     url.pathname = alias;
