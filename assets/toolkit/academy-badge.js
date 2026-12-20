@@ -46,8 +46,11 @@
         copy.type = "button";
         copy.textContent = t("copy", "Copy share text");
         copy.addEventListener("click", function () {
-          if (navigator.clipboard) navigator.clipboard.writeText(j.share_text);
-          copy.textContent = t("copied", "Copied");
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(j.share_text).then(function () {
+              copy.textContent = t("copied", "Copied");
+            }, function () {});
+          }
         });
         box.appendChild(h); box.appendChild(who); box.appendChild(prog);
         box.appendChild(meta); box.appendChild(links); box.appendChild(copy);

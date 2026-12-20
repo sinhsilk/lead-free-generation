@@ -6,9 +6,9 @@
   var share = document.getElementById("lfg-academy-share");
   if (share) {
     share.addEventListener("click", function () {
-      var url = location.origin + "/academy/";
-      if (navigator.share) { navigator.share({ title: document.title, url: url }); }
-      else if (navigator.clipboard) { navigator.clipboard.writeText(url); share.textContent = url; }
+      var url = location.origin + location.pathname;
+      if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(url).catch(function () {}); share.textContent = url; }
     });
   }
   var list = document.getElementById("lfg-academy-cards");
