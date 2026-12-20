@@ -63,20 +63,54 @@ export async function onRequest(context) {
   // in query/form fields, never the path), yet /ACADEMY/, /VI/,
   // /FEED.XML all answered 404. Canonicalise case together with the
   // double-slash collapse above in ONE redirect, preserving query;
-  // 301 for GET/HEAD, 308 otherwise. Percent-encoded paths are left
-  // alone (%2f must stay a 404, never decoded), and the sensitive
-  // root files of rule 102 keep their exact 301/404 answers.
-  const SENSITIVE = ["/readme.md", "/.gitignore", "/.git/config",
-    "/package.json", "/.env", "/agents.md", "/memory.md"];
-  const collapsed = url.pathname.replace(/\/{2,}/g, "/");
-  const lowered = collapsed.includes("%") ||
-      SENSITIVE.includes(collapsed.toLowerCase())
-    ? collapsed : collapsed.toLowerCase();
-  if (lowered !== url.pathname) {
-    url.pathname = lowered;
-    const m = context.request.method;
-    return Response.redirect(url.toString(),
-      (m === "GET" || m === "HEAD") ? 301 : 308);
+  // 301 for GET/HEAD, 308 otherwise.
+  // percent-encoded-path-2026-12-20: percent-encoded spellings of
+  // canonical paths answered 200 with duplicate content live
+  // (/%76i/, /academy%2fcatalog/, /sitemap%2exml), and encoded
+  // /%52EADME.md + /%2egitignore served those files 200, bypassing
+  // the rule-102 redirects (only a leading /%2f was 404). No
+  // canonical URL contains % (sitemap 4,625 loc, 0 %), so decode
+  // percent-encoded unreserved characters and slashes, then
+  // collapse slashes and lowercase in the same single redirect
+  // (alias targets resolved here too, no redirect chain). Other
+  // encodings (%20, UTF-8) are left untouched. Sensitive root
+  // files keep their exact rule-102 answers: the exact spellings
+  // fall through, any variant of README/.gitignore redirects to
+  // / like the canonical spelling, any other sensitive variant
+  // redirects to its exact canonical spelling (404 there).
+  const SENSITIVE = {
+    "/readme.md": "/README.md", "/.gitignore": "/.gitignore",
+    "/.git/config": "/.git/config", "/package.json": "/package.json",
+    "/.env": "/.env", "/agents.md": "/AGENTS.md",
+    "/memory.md": "/MEMORY.md",
+  };
+  const decoded = url.pathname.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+    const c = String.fromCharCode(parseInt(h, 16));
+    return /[A-Za-z0-9\-._~\/]/.test(c) ? c : m;
+  });
+  const collapsed = decoded.replace(/\/{2,}/g, "/");
+  const lowered = collapsed.toLowerCase();
+  const m = context.request.method;
+  const status = (m === "GET" || m === "HEAD") ? 301 : 308;
+  if (Object.hasOwn(SENSITIVE, lowered)) {
+    if (url.pathname === SENSITIVE[lowered]) {
+      // exact rule-102 spelling: fall through untouched
+    } else if (lowered === "/readme.md" || lowered === "/.gitignore") {
+      url.pathname = "/";
+      url.search = "";
+      return Response.redirect(url.toString(), status);
+    } else {
+      url.pathname = SENSITIVE[lowered];
+      return Response.redirect(url.toString(), status);
+    }
+  } else {
+    const canonical = collapsed.includes("%") ? collapsed : lowered;
+    if (canonical !== url.pathname) {
+      url.pathname = canonical;
+      const chained = aliasRedirect(url);
+      if (chained) url.pathname = chained;
+      return Response.redirect(url.toString(), status);
+    }
   }
   const alias = aliasRedirect(url);
   if (alias) {
