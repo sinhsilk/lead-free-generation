@@ -170,8 +170,18 @@
   X-Robots-Tag: noindex
 
 /sw.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex
   Service-Worker-Allowed: /
+
+/robots.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/favicon.ico
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
 
 /offline*
   X-Robots-Tag: noindex
