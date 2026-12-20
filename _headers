@@ -158,6 +158,9 @@
 /.well-known/gpc.json
   X-Robots-Tag: noindex
 
+/ads.txt
+  X-Robots-Tag: noindex
+
 /site.webmanifest
   X-Robots-Tag: noindex
 
