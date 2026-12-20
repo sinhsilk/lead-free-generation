@@ -371,6 +371,35 @@ function indexRedirect(pathname) {
     out += "/";
   return out;
 }
+// amp-suffix-2026-12-21: trailing /amp/ spellings of directory
+// pages (/about/amp/, /vi/about/amp/, /academy/catalog/amp/,
+// /amp/ and /vi/amp/ for the homes) answered 404 live, and
+// canonicalisation only moved one step to that 404 (/ABOUT/AMP/,
+// /vi-vn/about/amp/, /about_us/amp/, /about/amp.html). The site
+// has no AMP edition and no sitemap URL contains /amp/ (4,625
+// loc, 0), so strip trailing amp segments (repeated, and mixed
+// with index/default) onto the canonical directory URL in the
+// same single redirect as slash/case/locale/dup-lang/underscore/
+// hyphen/html/index/alias canonicalisation: directory pages gain
+// their slash, files/404/offline stay bare. api/ and press/
+// paths are never touched.
+function ampRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (seg.includes("press") || seg[0] === "api") return null;
+  if (seg[seg.length - 1] !== "amp") return null;
+  let end = seg.length;
+  while (end > 0 && (seg[end - 1] === "amp" || seg[end - 1] === "index" ||
+                     seg[end - 1] === "default"))
+    end--;
+  const rest = seg.slice(0, end);
+  if (!rest.length) return "/";
+  let out = "/" + rest.join("/");
+  const last = rest[rest.length - 1];
+  if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
 // resolve them here too so /login.html lands in ONE redirect.
@@ -488,6 +517,8 @@ export async function onRequest(context) {
       if (hyphened2) url.pathname = hyphened2;
       const indexed = indexRedirect(url.pathname);
       if (indexed) url.pathname = indexed;
+      const amped = ampRedirect(url.pathname);
+      if (amped) url.pathname = amped;
       const chained = chainAlias(url);
       if (chained) url.pathname = chained;
       return secureRedirect(url, status);
@@ -516,6 +547,8 @@ export async function onRequest(context) {
   if (hyphened2) target = hyphened2;
   const indexed = indexRedirect(target);
   if (indexed) target = indexed;
+  const amped = ampRedirect(target);
+  if (amped) target = amped;
   if (target !== url.pathname) {
     url.pathname = target;
     const chained = chainAlias(url);
