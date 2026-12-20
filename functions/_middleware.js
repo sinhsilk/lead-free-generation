@@ -19,6 +19,7 @@ const ALIAS_MAP = {
   "register": "academy/dashboard/", "account": "academy/dashboard/",
   "dashboard": "academy/dashboard/", "courses": "academy/catalog/",
   "feed": "feed.xml", "rss": "feed.xml", "rss.xml": "feed.xml",
+  "atom": "atom.xml",
   "index.xml": "feed.xml", "manifest.json": "site.webmanifest",
   "manifest.webmanifest": "site.webmanifest",
 };
@@ -44,7 +45,9 @@ const MACHINE_ROOT = {
   "browserconfig.xml": "/browserconfig.xml",
   "browserconfig": "/browserconfig.xml",
   "speculation-rules.json": "/speculation-rules.json",
-  "sw.js": "/sw.js", "service-worker.js": "/sw.js",
+  "speculation-rules": "/speculation-rules.json",
+  "sw.js": "/sw.js", "sw": "/sw.js",
+  "service-worker.js": "/sw.js", "service-worker": "/sw.js",
   "favicon.ico": "/favicon.ico", "favicon": "/favicon.ico",
   "sitemap.xml": "/sitemap.xml",
   "security.txt": "/.well-known/security.txt",
@@ -56,7 +59,8 @@ function aliasRedirect(url) {
   let lang = "", rest = seg;
   if (seg.length && ALIAS_LANGS.includes(seg[0])) { lang = seg[0]; rest = seg.slice(1); }
   if (!rest.length) return null;
-  if (lang && rest.length === 1 && MACHINE_ROOT[rest[0]])
+  if (rest.length === 1 && MACHINE_ROOT[rest[0]] &&
+      (lang || url.pathname.endsWith("/")))
     return MACHINE_ROOT[rest[0]];
   if (lang && rest.length === 2 && rest[0] === ".well-known" &&
       (rest[1] === "security.txt" || rest[1] === "gpc.json"))
@@ -71,7 +75,7 @@ function aliasRedirect(url) {
     // English bare forms already redirect via _redirects; the slash
     // forms of feed/manifest aliases do not, so handle those here.
     if (!lang && !url.pathname.endsWith("/")) return null;
-    if (!lang && !["feed","rss","rss.xml","index.xml","manifest.json",
+    if (!lang && !["feed","rss","rss.xml","index.xml","atom","manifest.json",
         "manifest.webmanifest"].includes(rest[0])) return null;
     return prefix + ALIAS_MAP[rest[0]];
   }
@@ -138,6 +142,37 @@ function fileSlashRedirect(pathname) {
   if (!m) return null;
   if (m[1].split("/").filter(Boolean).includes("press")) return null;
   return m[1];
+}
+// dot-suffix-2026-12-20: trailing-dot spellings of canonical paths
+// (/about./, /about., /vi./about/, /sitemap.xml., /vi/feed.xml.,
+// /login.html.) all answered 404 live, and /README.md. redirected
+// only to the lowercase dotted spelling (404 there). No sitemap URL
+// has a segment ending in a dot (4,625 loc, 0), so strip trailing
+// dots from every segment onto the canonical URL in the same single
+// redirect as slash/case/locale/html/alias canonicalisation:
+// directory pages gain their slash, files keep none, index -> its
+// directory, 404/offline stay bare. Sensitive root variants are
+// handled by the SENSITIVE check below, which now ignores trailing
+// dots/slashes. api/ and press/ paths are never touched. The same
+// inventory found the atom feed alias missing (feed/rss existed,
+// /atom/ and /vi/atom/ 404) and English bare root-machine slash
+// forms (/robots/, /humans/, /llms/, /security/ ...) 404 while the
+// slashless and language-prefixed forms already redirected; both
+// gaps close above so dotted spellings land in ONE redirect.
+function dotSuffixRedirect(pathname) {
+  if (pathname.startsWith("/api/")) return null;
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (!seg.some((s) => /[^.]\.+$/.test(s))) return null;
+  const stripped = seg.map((s) => s.replace(/\.+$/, ""));
+  if (stripped.some((s) => !s) || stripped.includes("press") ||
+      stripped[0] === "api") return null;
+  let out = "/" + stripped.join("/");
+  const last = stripped[stripped.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
 }
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
@@ -218,7 +253,7 @@ export async function onRequest(context) {
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
-  const sensitiveKey = lowered.replace(/\/+$/, "");
+  const sensitiveKey = lowered.replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
     if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment) {
       // exact rule-102 spelling: fall through untouched
@@ -234,6 +269,8 @@ export async function onRequest(context) {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
     if (canonical !== url.pathname || hasDotSegment) {
       url.pathname = canonical;
+      const dotted = dotSuffixRedirect(url.pathname);
+      if (dotted) url.pathname = dotted;
       const locale = localeRedirect(url.pathname);
       if (locale) url.pathname = locale;
       const fileSlash = fileSlashRedirect(url.pathname);
@@ -246,6 +283,8 @@ export async function onRequest(context) {
     }
   }
   let target = url.pathname;
+  const dotted = dotSuffixRedirect(target);
+  if (dotted) target = dotted;
   const locale = localeRedirect(target);
   if (locale) target = locale;
   const fileSlash = fileSlashRedirect(target);
