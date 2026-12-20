@@ -548,6 +548,43 @@ function chainAlias(url) {
   return null;
 }
 
+// legacy-query-2026-12-21: legacy rendering-format query spellings
+// of canonical pages (/about/?amp=1, /?amp=1, /vi/about/?output=amp,
+// /about/?print=1, /about/?format=json, /about/?view=print,
+// /about/?tmpl=component) all answered 200 with duplicate content
+// live, and path canonicalisation kept the junk parameter
+// (/ABOUT/?amp=1 -> /about/?amp=1, /about.html?amp=1 likewise).
+// No sitemap URL carries a query string (4,625 loc, 0 with ?) and
+// the site's own parameters are q/as/send/via/code/affiliate/v --
+// none of these names -- so strip the legacy rendering parameters
+// in the same single redirect as slash/case/locale/html/alias
+// canonicalisation, preserving every other parameter. Machine
+// files (dotted last segment), api/ and press/ are never touched.
+function stripLegacyQuery(url) {
+  const seg = url.pathname.split("/").filter(Boolean);
+  if (seg[0] === "api" || seg.includes("press")) return false;
+  const last = seg[seg.length - 1] || "";
+  if (last.includes(".") &&
+      !/\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl)$/.test(last))
+    return false; // real machine files keep their query untouched
+  const legacy = { amp: null, output: ["amp", "1"],
+    print: ["1", "true", "yes"],
+    format: ["json", "html", "amp", "print"],
+    view: ["print"], tmpl: ["component"] };
+  let changed = false;
+  for (const key of [...url.searchParams.keys()]) {
+    if (!url.searchParams.has(key)) continue;
+    const rule = legacy[key.toLowerCase()];
+    if (rule === undefined) continue;
+    if (rule === null ||
+        rule.includes((url.searchParams.get(key) || "").toLowerCase())) {
+      url.searchParams.delete(key);
+      changed = true;
+    }
+  }
+  return changed;
+}
+
 const SECURE_HEADERS = {
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "x-content-type-options": "nosniff",
@@ -563,6 +600,7 @@ export async function onRequest(context) {
   if (url.hostname === "leadfreegeneration.com" || url.hostname === "www.leadfreegeneration.com") {
     url.hostname = "leadfreegeneration.org";
     url.protocol = "https:";
+    stripLegacyQuery(url);
     return secureRedirect(url, 301);
   }
   // double-slash-2026-12-20: repeated-slash paths (//vi/, /vi//academy/,
@@ -654,6 +692,7 @@ export async function onRequest(context) {
       if (hyphened2) url.pathname = hyphened2;
       const indexed = indexRedirect(url.pathname);
       if (indexed) url.pathname = indexed;
+      stripLegacyQuery(url);
       const amped = ampRedirect(url.pathname);
       if (amped) url.pathname = amped;
       const chained = chainAlias(url);
@@ -687,15 +726,27 @@ export async function onRequest(context) {
   const amped = ampRedirect(target);
   if (amped) target = amped;
   if (target !== url.pathname) {
+    stripLegacyQuery(url);
     url.pathname = target;
+    stripLegacyQuery(url);
     const chained = chainAlias(url);
     if (chained) url.pathname = chained;
     return secureRedirect(url, status);
   }
   const alias = aliasRedirect(url);
   if (alias) {
+    stripLegacyQuery(url);
     url.pathname = alias;
     return secureRedirect(url, 301);
+  }
+  if (stripLegacyQuery(url)) {
+    const chained = chainAlias(url);
+    if (chained) url.pathname = chained;
+    const lastSeg = url.pathname.split("/").filter(Boolean).pop() || "";
+    if (!url.pathname.endsWith("/") && !lastSeg.includes(".") &&
+        lastSeg !== "404" && lastSeg !== "offline")
+      url.pathname += "/";
+    return secureRedirect(url, status);
   }
   // api-routing-2026-12-20: the Allow map missed the four
   // pathway/track endpoints, so a wrong method on those real
