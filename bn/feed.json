@@ -16,6 +16,666 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/bn/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "url": "https://leadfreegeneration.org/bn/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "title": "উচ্চ নিঃসরণ হারে সীসা-অ্যাসিড ব্যাটারি কম অ্যাম্পিয়ার-ঘণ্টা দেয় কেন?",
+      "summary": "কারণ লেবেলের অ্যাম্পিয়ার-ঘণ্টা সংখ্যা একটি ধীর, ঘোষিত হারে মাপা হয়, এবং সীসা-অ্যাসিড ব্যাটারি তার সব সঞ্চিত আধান এত দ্রুত দিতে পারে না। বেশি তড়িৎ টানলে ভোল্টেজ আগে পড়ে, কাট-অফ আগে আসে, এবং আপনি আসলে যে অ্যাম্পিয়ার-ঘণ্টা পান তা সঙ্কুচিত হয় — পিউকার্টের সূত্রে বর্ণিত প্রভাব।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "title": "সীসা-অ্যাসিড ব্যাটারির ক্ষমতা পরীক্ষা কীভাবে করা হয়?",
+      "summary": "ক্ষমতা পরীক্ষা ব্যাটারিকে পূর্ণ চার্জ করে, তারপর নিয়ন্ত্রিত স্থির বিদ্যুতে একটি নির্ধারিত শেষ ভোল্টেজ পর্যন্ত ডিসচার্জ করে, কতক্ষণ টেকে তা মাপতে মাপতে। দেওয়া অ্যাম্পিয়ার-ঘণ্টা, সেই হার ও তাপমাত্রায় নির্মাতার রেটিংয়ের সঙ্গে তুলনা করে, ব্যাটারির আসল ক্ষমতা তার রেটিংয়ের শতাংশ হিসেবে দেয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-does-a-conductance-battery-tester-work/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-does-a-conductance-battery-tester-work/",
+      "title": "কনডাক্ট্যান্স ব্যাটারি পরীক্ষক কীভাবে কাজ করে?",
+      "summary": "একটি কনডাক্ট্যান্স পরীক্ষক ব্যাটারির মধ্য দিয়ে একটি ছোট বৈদ্যুতিক সংকেত পাঠায় এবং মাপে এর অভ্যন্তরীণ কাঠামোর মধ্য দিয়ে বিদ্যুৎ কত সহজে যায়। সেই সাড়া থেকে এটি স্টার্ট করার ক্ষমতা অনুমান করে, সাধারণত পরিমাপ করা কোল্ড ক্র্যাঙ্কিং অ্যাম্পস (CCA) এবং আপনি যে রেটিং দেন তার বিপরীতে স্বাস্থ্যের শতাংশ হিসেবে — একটি দ্রুত অনুমান, পূর্ণ ডিসচার্জ নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "title": "ইঞ্জিন স্টার্ট দেওয়ার সময় কত ভোল্টেজ পতন স্বাভাবিক?",
+      "summary": "সুস্থ, চার্জ করা 12 ভোল্ট ব্যাটারি স্টার্টার মোটরের নিচে ঝুলে যায়, কিন্তু প্রায় 21°C-এ স্টার্ট দেওয়ার সময় ব্যাটারির খুঁটিতে প্রায় 9.6 ভোল্ট বা বেশি ধরে রাখা উচিত, প্রায় 12.6 ভোল্ট বিশ্রাম পাঠ থেকে নেমে। চার্জ করা ব্যাটারিতে গভীর ঝুল দুর্বল ব্যাটারি, খারাপ সংযোগ, বা অতিরিক্ত কারেন্ট টানা স্টার্টার মোটরের দিকে ইঙ্গিত করে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "title": "পৃষ্ঠ চার্জ কী এবং ভোল্টেজ পরীক্ষার আগে ব্যাটারি কতক্ষণ বিশ্রামে থাকা উচিত?",
+      "summary": "পৃষ্ঠ চার্জ হলো চার্জ করা বা গাড়ি চালানোর ঠিক পরে প্লেটের পৃষ্ঠে অস্থায়ী, কৃত্রিমভাবে বেশি ভোল্টেজ, ফলে মিটার ব্যাটারিকে ভালো দেখায়। বিশ্বাসযোগ্য বিশ্রাম-ভোল্টেজ পাঠের জন্য সিসা-অ্যাসিড ব্যাটারিকে চার্জ ও লোড ছাড়া অন্তত চার ঘণ্টা, ভালো হয় সারা রাত বা পুরো 24 ঘণ্টা বিশ্রামে রাখুন।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "url": "https://leadfreegeneration.org/bn/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "title": "লেড-অ্যাসিড ব্যাটারি পূর্ণ হওয়ার সঙ্গে সঙ্গে চার্জিং কারেন্ট কেন কমতে থাকে?",
+      "summary": "কারণ লেড-অ্যাসিড ব্যাটারি ডিসচার্জ অবস্থায় সহজে চার্জ গ্রহণ করে কিন্তু প্রায় পূর্ণ হলে কেবল ধীরে ধীরে। চার্জার তার ভোল্টেজ সীমায় পৌঁছালেই সেই ভোল্টেজ ধরে রাখে এবং কারেন্টকে নিজে থেকে কমতে দেয় — এই কমে যাওয়া ব্যাটারির সম্পৃক্ত হওয়া, চার্জারের ব্যর্থতা নয়, এবং এই ধাপ ছোট করলে ব্যাটারি কম চার্জ থেকে যায়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "title": "ফ্লাডেড, AGM ও জেল ব্যাটারির জন্য সৌর চার্জ কন্ট্রোলার কীভাবে সেট করবেন?",
+      "summary": "সাধারণ প্রিসেট নয়, ব্যাটারি নির্মাতার সংখ্যা থেকে শুরু করুন: সিস্টেম ভোল্টেজ সেট করুন, তারপর আপনার নির্দিষ্ট ব্যাটারির ধরনের জন্য অ্যাবজরপশন ও ফ্লোট ভোল্টেজ, ইকুয়ালাইজেশন কেবল সেই ফ্লাডেড ব্যাটারির জন্য চালু করুন যেগুলো তা অনুমোদন করে, এবং তাপমাত্রা ক্ষতিপূরণ চালু করুন। ভুল ব্যাটারি-ধরনের প্রোফাইলে ফেলে রাখা কন্ট্রোলার প্রতি রৌদ্রোজ্জ্বল দিনে নীরবে ব্যাংকটিকে কম বা বেশি চার্জ করতে পারে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "title": "24-ভোল্ট লেড-অ্যাসিড ব্যাটারি ব্যাংক কীভাবে চার্জ করবেন?",
+      "summary": "ব্যাটারি প্রস্তুতকারকের ভোল্টেজে সেট করা 24-ভোল্ট চার্জার বা নিয়ন্ত্রক দিয়ে একটিমাত্র 24-ভোল্ট ব্যাংক হিসেবে চার্জ করুন — 25 °C-এ সাধারণত প্রায় 28.8 থেকে 29.4 ভোল্ট শোষণ ও প্রায় 27.0 ভোল্ট ফ্লোট — প্রতিটি 12-ভোল্ট ব্যাটারি জায়গায় আলাদা চার্জ করে নয়। প্রতিটি ব্যাটারির ভোল্টেজও পরীক্ষা করুন, কারণ ব্যাংক সামগ্রিকভাবে ঠিক দেখালেও এক অর্ধেক সরে যেতে পারে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-short-trips-kill-a-car-battery/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-short-trips-kill-a-car-battery/",
+      "title": "ছোট যাত্রা কি গাড়ির ব্যাটারি মেরে ফেলতে পারে?",
+      "summary": "হ্যাঁ — এক যাত্রায় নয়, কিন্তু বারবার ছোট যাত্রা ব্যাটারিকে কম চার্জে রেখে ধীরে ধীরে গাড়ির ব্যাটারি মেরে ফেলতে পারে। প্রতিটি স্টার্ট শক্তি নেয়, আর সংক্ষিপ্ত ধীর যাত্রা প্রায়ই সবটা ফেরত দেয় না, তাই ব্যাটারি আংশিক খালি অবস্থায় থাকে এবং আগেভাগে সালফেট হয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "title": "জাম্প স্টার্টের পর গাড়ির ব্যাটারি আবার চার্জ করতে কতক্ষণ চালানো উচিত?",
+      "summary": "ভারী বৈদ্যুতিক লোড বন্ধ রেখে টানা 20 থেকে 30 মিনিট চালান যাতে নির্ভরযোগ্যভাবে আবার স্টার্ট করার মতো চার্জ ফেরে — কিন্তু সেটি পুনরুদ্ধার চালনা, পূর্ণ রিচার্জ নয়, যার জন্য সাধারণত প্লাগ-ইন চার্জার লাগে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "url": "https://leadfreegeneration.org/bn/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "title": "চার্জ দেওয়ার আগে কি গাড়ির ব্যাটারি খুলে ফেলা উচিত?",
+      "summary": "সবসময় নয়: অনেক আধুনিক স্মার্ট চার্জার গাড়িতে সংযুক্ত ব্যাটারি চার্জ করার জন্যই তৈরি, কিন্তু কিছু যানবাহন ও চার্জারের ম্যানুয়াল আগে নেগেটিভ কেবল খুলতে বলে — এবং ম্যানুয়াল মিল না হলে যানবাহনের ম্যানুয়ালই জেতে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "url": "https://leadfreegeneration.org/bn/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "title": "স্মার্ট চার্জার কেন সম্পূর্ণ শেষ ব্যাটারি চার্জ করে না?",
+      "summary": "কারণ চার্জার ব্যাটারি দেখতে পায় না। স্মার্ট চার্জারের চালু হতে ব্যাটারি থেকে ন্যূনতম ভোল্টেজ লাগে — প্রায়ই প্রায় 1 V — তাই সেই সীমার নিচে শেষ ব্যাটারি চার্জারের কাছে এমন দেখায় যেন কিছুই লাগানো নেই।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "title": "লিথিয়াম ব্যাটারি চার্জার দিয়ে কি সিসা-অ্যাসিড ব্যাটারি চার্জ করা যায়?",
+      "summary": "না — শুধু লিথিয়াম ব্যাটারির জন্য তৈরি চার্জার দিয়ে নয়। ব্যতিক্রম হলো সঠিক সিসা-অ্যাসিড মোডসহ বহু-রসায়ন চার্জার: সেই মোড বেছে নিলে এটি সিসা-অ্যাসিড চার্জার হিসেবে চার্জ করে, লিথিয়াম চার্জার হিসেবে নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "title": "সীসা-অ্যাসিড ব্যাটারি কত অ্যাম্পিয়ারে চার্জ করা উচিত?",
+      "summary": "ব্যাটারির ধারণক্ষমতা দিয়ে নির্ধারিত কারেন্টে চার্জ করুন, চার্জারের সর্বোচ্চ দিয়ে নয়: ব্যবহারিক নিয়ম হিসেবে flooded ও gel ব্যাটারির জন্য অ্যাম্পিয়ার-ঘণ্টা ধারণক্ষমতার প্রায় 10 থেকে 13%, আর AGM-এর জন্য প্রায় 20% পর্যন্ত, ব্যাটারি নির্মাতা অন্যথা না বললে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "title": "সীসা-অ্যাসিড ব্যাটারিতে স্মার্ট চার্জার কীভাবে ব্যবহার করবেন?",
+      "summary": "স্মার্ট চার্জার আপনার জন্য ভোল্টেজ নিয়ন্ত্রণ করে, কিন্তু প্রোগ্রাম আপনাকেই বেছে নিতে হয়: ব্যাটারির ধরন ও ভোল্টেজ যাচাই করুন, চার্জার প্লাগ-খোলা অবস্থায় সংযোগ করুন, মিলিয়ে flooded, AGM বা gel মোড বেছে নিন, তারপর চক্রটি বাধা ছাড়া শেষ হতে দিন।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "title": "বুনো মাশরুম কি মাটি ও রাস্তার ধার থেকে সীসা জমাতে পারে?",
+      "summary": "হ্যাঁ। বুনো মাশরুম যে মাটি ও ভিত্তিতে জন্মে সেখান থেকে উপাদান শোষণ করে, এবং কিছু প্রজাতি লক্ষণীয়ভাবে সীসা জমায় — বিশেষ করে ব্যস্ত রাস্তার পাশে, শহরে ও দূষিত জমিতে। কোথায় তুলছেন তা কী তুলছেন তার মতোই গুরুত্বপূর্ণ: যানবাহন ও শিল্প থেকে দূরে পরিষ্কার জায়গা বেছে নিন, এবং রাস্তার ধারের মাশরুমকে পেছনে রেখে যাওয়ার খাবার মনে করুন।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "title": "শিকারের মাংস খাওয়া কি গোলাবারুদ থেকে সীসার সংস্পর্শে আনতে পারে?",
+      "summary": "হ্যাঁ। সীসার গোলাবারুদ দিয়ে প্রাণী শিকার করা হলে মাংসে ছোট সীসার টুকরো থেকে যেতে পারে, বেশিরভাগ দেখা বা অনুভব করার পক্ষে খুব ছোট, এবং সেই মাংস খাওয়া মানুষ তার সঙ্গে সীসা গিলতে পারে। ছোট শিশু, গর্ভবতী নারী এবং প্রায়ই শিকারের মাংস খাওয়া পরিবারের ঝুঁকি সর্বোচ্চ; সীসামুক্ত গোলাবারুদ ব্যবহার এই পথ সম্পূর্ণ দূর করে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "title": "ক্যালসিয়াম ও প্রসবপূর্ব সম্পূরকে কি সীসা থাকতে পারে?",
+      "summary": "হ্যাঁ। কিছু ক্যালসিয়াম ও প্রসবপূর্ব সম্পূরকে বারবার সামান্য সীসা পাওয়া গেছে, বিশেষ করে হাড়ের গুঁড়ো, ডলোমাইট ও ঝিনুকের খোসার মতো প্রাকৃতিক খনিজ উৎস থেকে তৈরি পণ্যে। পরিমাণ পণ্য অনুযায়ী অনেক বদলায়, তাই উত্তর হলো পরীক্ষিত পণ্য বেছে নেওয়া ও চিকিৎসকের সঙ্গে কথা বলা, গর্ভাবস্থার প্রয়োজনীয় সম্পূরক বন্ধ করা নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-baby-formula/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-baby-formula/",
+      "title": "শিশুর ফর্মুলা দুধে কি সীসা আছে?",
+      "summary": "হ্যাঁ, সামান্য পরিমাণ থাকতে পারে, তবে যুক্তরাষ্ট্রে সাম্প্রতিক পরীক্ষায় বেশিরভাগ নমুনায় মাত্রা শনাক্ত হয়নি বা খুব কম পাওয়া গেছে। গুঁড়ো ফর্মুলা খাওয়া শিশুর ক্ষেত্রে, তা তৈরি করতে ব্যবহৃত পানি গুঁড়োর নিজের মতোই বা তার চেয়ে বেশি গুরুত্বপূর্ণ হতে পারে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-fruit-juice/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-fruit-juice/",
+      "title": "ফলের রসে কি সীসা আছে?",
+      "summary": "আছে — ফলের রসে মাটি, পানি ও প্রক্রিয়াকরণ সরঞ্জাম থেকে আসা অল্প সীসা থাকতে পারে, তাই নিয়ন্ত্রকেরা এর জন্য পদক্ষেপের মাত্রা ঠিক করেন; পরিমাণ সাধারণত কম, কিন্তু ছোট শিশুরা প্রায়ই রস খায় বলে মাত্রা ঘনিষ্ঠভাবে নজরে রাখা হয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "title": "পুনর্ব্যবহৃত অ্যালুমিনিয়ামের রান্নার পাত্র কি খাবারে সীসা ছাড়তে পারে?",
+      "summary": "পারে — পুনর্ব্যবহৃত অ্যালুমিনিয়াম ভাঙারি থেকে ঢালাই করা কিছু হাঁড়িতে দূষক হিসেবে সীসা থাকে এবং রান্নার সময় তা খাবারে ছাড়তে পারে, বিশেষ করে টক খাবারে; ঝুঁকি নির্ভর করে হাঁড়ি যে ধাতু দিয়ে তৈরি তার ওপর, অ্যালুমিনিয়ামের ওপর নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "url": "https://leadfreegeneration.org/bn/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "title": "ক্রিসমাস লাইট ও বৈদ্যুতিক তারে কেন সীসার সতর্কতা থাকে?",
+      "summary": "কারণ কিছু তার, কেবল ও কর্ডের নমনীয় PVC আবরণ সীসার যৌগ দিয়ে তৈরি যা টেকসই হতে সাহায্য করে, এবং সেই আবরণ ধরলে হাতে সীসা থাকতে পারে। সতর্কতা প্রধানত ধরার পর হাত ধোয়ার ও তার ছোট শিশুদের মুখের বাইরে রাখার নির্দেশ — লাইট ফেলে দিতে হবে এমন বক্তব্য নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "title": "রঙিন কাচ ও বাড়িতে সোল্ডারিং কি শিশুদের সীসার সংস্পর্শে আনতে পারে?",
+      "summary": "হ্যাঁ — সাধারণত দেয়ালে তৈরি প্যানেলের মাধ্যমে নয়, বরং কাজের জায়গায় সীসার প্রোফাইল, সীসার সোল্ডার, ধুলো ও কাটা টুকরোর মাধ্যমে, এবং হাত, পোশাক ও জুতার মাধ্যমে যা সেই ধুলো শিশুদের খেলা ও খাওয়ার জায়গায় নিয়ে যায়। শখটি একটি আবদ্ধ জায়গায় রাখুন, শিশুদের বাইরে রাখুন, এবং তাদের সংস্পর্শের আগে ধুয়ে পোশাক বদলান।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "url": "https://leadfreegeneration.org/bn/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "title": "পুরনো খেলনা ও ভিনটেজ রঙ করা আসবাব কি শিশুদের জন্য নিরাপদ?",
+      "summary": "স্বয়ংক্রিয়ভাবে নয়। পুরনো খেলনা ও ভিনটেজ রঙ করা আসবাবে আধুনিক সীমার আগের সিসা রঙ বা ধাতব অংশে সিসা থাকতে পারে, তাই প্রদর্শনীর জিনিস হিসেবে দেখুন, খেলনা নয়, যদি না প্রত্যয়িত পরীক্ষাগার পরীক্ষা অন্য দেখায়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "title": "শিশুদের ফেস পেইন্ট ও পোশাকের মেকআপে কি সিসা আছে?",
+      "summary": "হ্যাঁ, ফেস পেইন্ট ও পোশাকের মেকআপে খনিজ রঙ ও রঞ্জকে অপদ্রব্য হিসেবে অল্প সিসা থাকতে পারে, এমনকি সিসা উদ্দিষ্ট উপাদান না হলেও। লেবেলযুক্ত, ত্বকের জন্য তৈরি পণ্য বেছে নিন, মুখ ও চোখ থেকে দূরে রাখুন এবং একই দিনে ধুয়ে ফেলুন।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "title": "রঙ পেনসিল, চক ও শিশুদের শিল্পসামগ্রীতে কি সীসা আছে?",
+      "summary": "থাকতে পারে, প্রধানত লেবেলহীন, আমদানি করা বা পুরনো পণ্যে: বিপজ্জনক সীসাযুক্ত রঙ পেনসিল ও রঙিন চক জব্দ ও প্রত্যাহার করা হয়েছে, অন্যদিকে আধুনিক নিয়মে বিক্রিত শিশুদের শিল্পসামগ্রীকে কঠোর সীসার সীমা মানতে হয় এবং বিষবিজ্ঞানী পর্যালোচিত লেবেল বহন করতে হয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "title": "সীসা অপসারণে প্রত্যয়িত পানির ফিল্টার কীভাবে বেছে নেবেন?",
+      "summary": "আকার, দাম বা স্বাদ নয়, প্রত্যয়ন দাবি দেখে বেছে নিন: নির্দিষ্ট মডেলটির NSF/ANSI 53 সীসা হ্রাস প্রত্যয়ন থাকতে হবে, আদর্শভাবে NSF/ANSI 42 প্রথম শ্রেণির কণা হ্রাসসহ, এবং কার্টিজ বদলের খরচ ও মনে রাখার সামর্থ্য আপনার থাকতে হবে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "title": "সীসা সার্ভিস লাইনের আংশিক প্রতিস্থাপন জলের সীসা আরও খারাপ করতে পারে কি?",
+      "summary": "হ্যাঁ — কিছু সময়ের জন্য পারে। সীসা সার্ভিস লাইনের শুধু অংশ প্রতিস্থাপন বাকি পাইপের ভেতরের আস্তরণ বিঘ্নিত করে ও সপ্তাহ থেকে মাস পানীয় জলে সীসা কণা ছাড়তে পারে, তাই সম্পূর্ণ প্রতিস্থাপন, ধোয়া ও প্রত্যয়িত ফিল্টার গুরুত্বপূর্ণ।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "title": "শিশুদের বাগানের পাইপ থেকে পান করা কি নিরাপদ?",
+      "summary": "সাধারণ বাগানের পাইপ পানীয় জলের কল নয়, তাই শিশুদের অভ্যাস হিসেবে তা থেকে পান করা উচিত নয়। পাইপে ঢোকা জল রান্নাঘরের কলের একই সরবরাহ হতে পারে, কিন্তু পাইপের উপাদান ও ধাতব সংযোগ সীসা যোগ করতে পারে, বিশেষত রোদে উষ্ণ হয়ে থাকা জলে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "title": "ছাদের ট্যাংকের বৃষ্টির পানি সীসা থেকে নিরাপদ কি?",
+      "summary": "স্বয়ংক্রিয়ভাবে নয় — বৃষ্টি নিজে নরম ও সামান্য অম্লীয়, এবং ট্যাংকে যাওয়ার পথে ছাদ, নালা, পাইপ ও সংরক্ষণের উপাদান ধুয়ে যায় যার প্রতিটি সীসা যোগ করতে পারে, তাই কেউ পান করার আগে ট্যাংকের পানি পরীক্ষা করা উচিত।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/should-private-well-water-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/should-private-well-water-be-tested-for-lead/",
+      "title": "ব্যক্তিগত কূপের পানিতে সীসা পরীক্ষা করা উচিত কি?",
+      "summary": "হ্যাঁ — ব্যক্তিগত কূপ অন্তত একবার সীসার জন্য পরীক্ষা করা উচিত, এবং পাইপ, পাম্প বা পরিবারের সদস্য বদলালে আবার, কারণ কোনো পানি সরবরাহ সংস্থা আপনার হয়ে পরীক্ষা করে না এবং কূপের পানিতে সীসা সাধারণত ব্যবস্থা থেকেই আসে, মাটি থেকে নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "url": "https://leadfreegeneration.org/bn/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "title": "দরজায় জুতা খুললে কি ভেতরের সীসার ধুলো কমে?",
+      "summary": "হ্যাঁ। সীসা বহনকারী মাটি ও ধুলো জুতার তলায় বাড়িতে বহন হয়, এবং বাইরের জুতা দরজায় রাখা — প্রবেশের ভেতরে ও বাইরে ধোয়া যায় এমন পাপোশসহ — সেই পথ কাটে। এটি ভেতরে তৈরি সীসার ধুলো, যেমন পুরনো রং থেকে, সরায় না, তাই এটি ভেজা পরিষ্কার ও হাত ধোয়ার পাশে একটি অভ্যাস হিসেবে কাজ করে, তাদের বদলে নয়।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "title": "ড্রিপ লাইন কী এবং কেন সেখানকার মাটিতে প্রায়ই সীসা বেশি থাকে?",
+      "summary": "ড্রিপ লাইন হলো ছাদের কিনারার নিচে মাটির সরু ফালি, যেখানে বৃষ্টি চাল থেকে ভিত্তির পাশে টপকে পড়ে। পুরনো রং করা ভবনের চারপাশে এটি প্রায়ই উঠানের সবচেয়ে সীসা-দূষিত মাটি, কারণ কয়েক দশকের আবহাওয়া-ক্ষতিগ্রস্ত বাইরের রং পড়েছে, ধুয়ে গেছে এবং সেই এক ফালিতে জমেছে।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/bn/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "url": "https://leadfreegeneration.org/bn/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "title": "খাবার লাগানোর আগে উঁচু বেডের মাটি ও কম্পোস্টে সিসা কীভাবে যাচাই করবেন?",

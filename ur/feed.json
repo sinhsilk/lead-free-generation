@@ -16,6 +16,666 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/ur/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "title": "زیادہ ڈسچارج شرح پر سیسہ-تیزاب بیٹری کم ایمپیئر-گھنٹے کیوں دیتی ہے؟",
+      "summary": "کیونکہ لیبل پر ایمپیئر-گھنٹے کا عدد ایک سست، اعلان شدہ شرح پر ناپا جاتا ہے، اور سیسہ-تیزاب بیٹری اپنا سارا ذخیرہ شدہ چارج اتنی تیزی سے نہیں دے سکتی۔ کرنٹ زور سے کھینچیں تو وولٹیج پہلے گرتا ہے، کٹ-آف پہلے آتا ہے، اور آپ کو اصل میں ملنے والے ایمپیئر-گھنٹے سکڑ جاتے ہیں — پیوکرٹ کے قانون میں بیان کردہ اثر۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "title": "سیسہ-تیزاب بیٹری کا صلاحیت ٹیسٹ کیسے کیا جاتا ہے؟",
+      "summary": "صلاحیت ٹیسٹ بیٹری کو مکمل چارج کرتا ہے، پھر قابو شدہ مستقل کرنٹ پر ایک مقررہ آخری وولٹیج تک ڈسچارج کرتا ہے، یہ ناپتے ہوئے کہ وہ کتنی دیر ٹکتی ہے۔ دیے گئے ایمپیئر-گھنٹے، اس شرح اور درجہ حرارت پر سازندہ کی ریٹنگ سے موازنہ کرکے، بیٹری کی اصل صلاحیت اس کی ریٹنگ کے فیصد کے طور پر دیتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-a-conductance-battery-tester-work/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-a-conductance-battery-tester-work/",
+      "title": "کنڈکٹنس بیٹری ٹیسٹر کیسے کام کرتا ہے؟",
+      "summary": "کنڈکٹنس ٹیسٹر بیٹری کے ذریعے ایک چھوٹا برقی سگنل بھیجتا ہے اور ناپتا ہے کہ اس کی اندرونی ساخت سے کرنٹ کتنی آسانی سے گزرتا ہے۔ اس ردعمل سے یہ اسٹارٹ کرنے کی صلاحیت کا اندازہ لگاتا ہے، عام طور پر ناپے گئے کولڈ کرینکنگ ایمپس (CCA) اور آپ کے درج کردہ ریٹنگ کے مقابلے میں صحت کے فیصد کے طور پر — ایک تیز اندازہ، مکمل ڈسچارج نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "title": "انجن اسٹارٹ کرتے وقت کتنی وولٹیج گراوٹ معمول ہے؟",
+      "summary": "صحت مند، چارج شدہ 12 وولٹ بیٹری اسٹارٹر موٹر کے نیچے جھکتی ہے، مگر تقریباً 21 ڈگری سینٹی گریڈ پر اسٹارٹ کرتے وقت بیٹری کھمبوں پر تقریباً 9.6 وولٹ یا زیادہ برقرار رکھنی چاہیے، تقریباً 12.6 وولٹ آرام ریڈنگ سے گر کر۔ چارج شدہ بیٹری پر گہرا جھکاؤ کمزور بیٹری، خراب جوڑ، یا حد سے زیادہ کرنٹ کھینچتے اسٹارٹر موٹر کی طرف اشارہ کرتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "title": "سطحی چارج کیا ہے اور وولٹیج ٹیسٹ سے پہلے بیٹری کو کتنی دیر آرام کرنا چاہیے؟",
+      "summary": "سطحی چارج چارج کرنے یا گاڑی چلانے کے فوراً بعد پلیٹوں کی سطح پر عارضی، مصنوعی طور پر بلند وولٹیج ہے، جس سے میٹر بیٹری کو بہتر دکھاتا ہے۔ قابلِ اعتماد آرام وولٹیج ریڈنگ کے لیے سیسہ تیزاب بیٹری کو بغیر چارج اور بغیر لوڈ کم از کم چار گھنٹے، بہتر ہے رات بھر یا پورے 24 گھنٹے آرام کرنے دیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "title": "لیڈ-ایسڈ بیٹری بھرنے کے ساتھ چارجنگ کرنٹ کیوں گھٹتا جاتا ہے؟",
+      "summary": "کیونکہ لیڈ-ایسڈ بیٹری ڈسچارج ہونے پر آسانی سے چارج قبول کرتی ہے لیکن تقریباً بھرنے پر صرف آہستہ آہستہ۔ چارجر اپنی وولٹیج حد پر پہنچتے ہی وہ وولٹیج برقرار رکھتا ہے اور کرنٹ کو خود گھٹنے دیتا ہے — یہ گھٹنا بیٹری کا سیر ہونا ہے، چارجر کی ناکامی نہیں، اور اس مرحلے کو چھوٹا کرنے سے بیٹری کم چارج رہ جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "title": "فلڈڈ، AGM اور جیل بیٹریوں کے لیے سولر چارج کنٹرولر کیسے سیٹ کریں؟",
+      "summary": "عمومی پری سیٹ سے نہیں، بیٹری بنانے والے کے اعداد سے شروع کریں: سسٹم وولٹیج سیٹ کریں، پھر اپنی بالکل بیٹری قسم کے لیے ایبزارپشن اور فلوٹ وولٹیج، ایکولائزیشن صرف ان فلڈڈ بیٹریوں کے لیے آن کریں جو اس کی اجازت دیتی ہیں، اور درجہ حرارت معاوضہ فعال کریں۔ غلط بیٹری قسم کے پروفائل پر چھوڑا گیا کنٹرولر ہر دھوپ والے دن خاموشی سے بینک کو کم یا زیادہ چارج کر سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "title": "24 وولٹ لیڈ ایسڈ بیٹری بینک کیسے چارج کریں؟",
+      "summary": "بیٹری سازندہ کے وولٹیج پر سیٹ 24 وولٹ چارجر یا کنٹرولر سے ایک ہی 24 وولٹ بینک کے طور پر چارج کریں — 25 °C پر عام طور پر تقریباً 28.8 سے 29.4 وولٹ جذب اور تقریباً 27.0 وولٹ فلوٹ — ہر 12 وولٹ بیٹری کو جگہ پر الگ چارج کرکے نہیں۔ ہر بیٹری کا وولٹیج بھی جانچیں، کیونکہ بینک مجموعی درست دکھتے ہوئے بھی ایک آدھا حصہ بھٹک سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-short-trips-kill-a-car-battery/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-short-trips-kill-a-car-battery/",
+      "title": "کیا مختصر سفر گاڑی کی بیٹری مار سکتے ہیں؟",
+      "summary": "ہاں — ایک سفر میں نہیں، لیکن بار بار مختصر سفر بیٹری کو کم چارج رکھ کر آہستہ آہستہ گاڑی کی بیٹری مار سکتے ہیں۔ ہر اسٹارٹ توانائی لیتا ہے، اور مختصر سست سفر اکثر سب واپس نہیں دیتا، اس لیے بیٹری جزوی خالی رہتی ہے اور جلد سلفیٹ ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "title": "جمپ اسٹارٹ کے بعد کار کی بیٹری ری چارج کرنے کے لیے کتنی دیر چلانا چاہیے؟",
+      "summary": "بھاری برقی لوڈ بند رکھ کر مسلسل 20 سے 30 منٹ چلائیں تاکہ قابل اعتماد دوبارہ اسٹارٹ لائق چارج لوٹے — لیکن وہ بحالی ڈرائیو ہے، مکمل ری چارج نہیں، جس کے لیے عام طور پر پلگ ان چارجر چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "url": "https://leadfreegeneration.org/ur/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "title": "کیا چارج کرنے سے پہلے کار کی بیٹری منقطع کرنی چاہیے؟",
+      "summary": "ہمیشہ نہیں: بہت سے جدید سمارٹ چارجر کار میں جڑی بیٹری چارج کرنے کے لیے بنے ہیں، لیکن کچھ گاڑی اور چارجر کے دستور پہلے منفی کیبل اتارنے کو کہتے ہیں — اور جب دستور متفق نہ ہوں تو گاڑی کا دستور جیتتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "title": "اسمارٹ چارجر مکمل ختم بیٹری کیوں چارج نہیں کرتا؟",
+      "summary": "کیونکہ چارجر بیٹری دیکھ نہیں سکتا۔ اسمارٹ چارجر کو چلنے سے پہلے بیٹری سے کم از کم وولٹیج چاہیے — اکثر تقریباً 1 V — اس لیے اس حد سے نیچے ختم بیٹری چارجر کو ایسی لگتی ہے جیسے کچھ جڑا ہی نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "title": "کیا لیتھیم بیٹری چارجر سے سیسہ تیزاب بیٹری چارج کی جا سکتی ہے؟",
+      "summary": "نہیں — صرف لیتھیم بیٹریوں کے لیے بنے چارجر سے نہیں۔ استثنا درست سیسہ تیزاب موڈ والا کثیر کیمیائی چارجر ہے: وہ موڈ منتخب کریں تو یہ سیسہ تیزاب چارجر کے طور پر چارج کرتا ہے، لیتھیم چارجر کے طور پر نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "title": "سیسہ-تیزاب بیٹری کتنے ایمپیئر پر چارج کرنی چاہیے؟",
+      "summary": "بیٹری کی گنجائش سے طے کرنٹ پر چارج کریں، چارجر کی زیادہ سے زیادہ حد سے نہیں: عملی اصول کے طور پر flooded اور gel بیٹریوں کے لیے ایمپیئر-گھنٹہ گنجائش کا تقریباً 10 سے 13%، اور AGM کے لیے تقریباً 20% تک، جب تک بیٹری ساز کچھ اور نہ کہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "title": "سیسہ-تیزاب بیٹری پر اسمارٹ چارجر کیسے استعمال کریں؟",
+      "summary": "اسمارٹ چارجر آپ کے لیے وولٹیج کنٹرول کرتا ہے، مگر پروگرام آپ ہی کو چننا ہوتا ہے: بیٹری کی قسم اور وولٹیج جانچیں، چارجر پلگ سے الگ رکھ کر جوڑیں، میل کھاتا flooded، AGM یا gel موڈ چنیں، پھر سائیکل کو بغیر روکے مکمل ہونے دیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "title": "کیا جنگلی مشروم مٹی اور سڑک کناروں سے سیسہ جمع کر سکتے ہیں؟",
+      "summary": "ہاں۔ جنگلی مشروم جس مٹی اور بنیاد میں اگتے ہیں وہاں سے عناصر جذب کرتے ہیں، اور کچھ اقسام سیسہ قابل ذکر طور پر جمع کرتی ہیں — خاص کر مصروف سڑکوں کے پاس، شہروں میں اور آلودہ زمین پر۔ کہاں چنتے ہیں یہ اتنا ہی اہم ہے جتنا کیا چنتے ہیں: ٹریفک اور صنعت سے دور صاف جگہیں چنیں، اور سڑک کنارے کے مشروم کو پیچھے چھوڑنے والا کھانا سمجھیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "title": "کیا شکار کا گوشت کھانا آپ کو گولہ بارود سے سیسے کے سامنے لا سکتا ہے؟",
+      "summary": "ہاں۔ جب جانور کو سیسے کے گولہ بارود سے مارا جاتا ہے تو گوشت میں سیسے کے چھوٹے ٹکڑے رہ سکتے ہیں، زیادہ تر دیکھنے یا محسوس کرنے کے لیے بہت چھوٹے، اور وہ گوشت کھانے والے اس کے ساتھ سیسہ نگل سکتے ہیں۔ چھوٹے بچوں، حاملہ خواتین اور اکثر شکار کھانے والے خاندانوں کے لیے خطرہ سب سے زیادہ ہے؛ سیسے سے پاک گولہ بارود استعمال کرنا یہ راستہ مکمل طور پر ختم کر دیتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "title": "کیا کیلشیم اور قبل از پیدائش سپلیمنٹس میں سیسہ ہو سکتا ہے؟",
+      "summary": "جی ہاں۔ کچھ کیلشیم اور قبل از پیدائش سپلیمنٹس میں بار بار معمولی سیسہ پایا گیا ہے، خاص کر ہڈی پاؤڈر، ڈولومائٹ اور سیپ کے خول جیسے قدرتی معدنی ذرائع سے بنی مصنوعات میں۔ مقدار مصنوعات کے مطابق بہت بدلتی ہے، اس لیے جواب جانچی گئی مصنوعات چننا اور معالج سے بات کرنا ہے، حمل کو درکار سپلیمنٹ بند کرنا نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-baby-formula/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-baby-formula/",
+      "title": "کیا بچوں کے فارمولا دودھ میں سیسہ ہوتا ہے؟",
+      "summary": "جی ہاں، معمولی مقدار ہو سکتی ہے، لیکن ریاستہائے متحدہ میں حالیہ جانچ میں زیادہ تر نمونوں میں مقدار معلوم نہ ہونے والی یا بہت کم پائی گئی۔ پاؤڈر فارمولا پینے والے بچے کے لیے، اسے بنانے میں استعمال ہونے والا پانی پاؤڈر جتنا یا اس سے زیادہ اہم ہو سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-fruit-juice/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-fruit-juice/",
+      "title": "کیا پھلوں کے رس میں سیسہ ہوتا ہے؟",
+      "summary": "جی ہاں — پھلوں کے رس میں مٹی، پانی اور پروسیسنگ آلات سے آیا تھوڑا سیسہ ہو سکتا ہے، اس لیے ضابطہ کار اس کے لیے کارروائی کی سطحیں مقرر کرتے ہیں؛ مقدار عام طور پر کم ہوتی ہے، لیکن چھوٹے بچے اکثر رس پیتے ہیں اس لیے سطحوں پر قریب سے نظر رکھی جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "title": "کیا ری سائیکل شدہ ایلومینیم کے برتن کھانے میں سیسہ چھوڑ سکتے ہیں؟",
+      "summary": "جی ہاں — ری سائیکل شدہ ایلومینیم کباڑ سے ڈھلے کچھ برتنوں میں آلودگی کے طور پر سیسہ ہوتا ہے اور پکاتے وقت وہ اسے کھانے میں چھوڑ سکتے ہیں، خاص طور پر کھٹی پکوانوں میں؛ خطرہ اس دھات پر منحصر ہے جس سے برتن بنا ہے، خود ایلومینیم پر نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "title": "کرسمس لائٹس اور بجلی کے تاروں پر سیسے کی تنبیہ کیوں ہوتی ہے؟",
+      "summary": "کیونکہ کچھ تاروں، کیبلوں اور کورڈ کی لچکدار PVC پرت سیسے کے مرکبات سے بنی ہوتی ہے جو اسے پائیدار رکھنے میں مدد کرتے ہیں، اور اس پرت کو پکڑنے سے ہاتھوں پر سیسہ رہ سکتا ہے۔ تنبیہ بنیادی طور پر پکڑنے کے بعد ہاتھ دھونے اور تار چھوٹے بچوں کے منہ سے باہر رکھنے کی ہدایت ہے — یہ بیان نہیں کہ لائٹس پھینک دینی چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "title": "کیا رنگین شیشہ اور گھر پر سولڈرنگ بچوں کو سیسے کے سامنے لا سکتے ہیں؟",
+      "summary": "ہاں — عام طور پر دیوار پر تیار پینل سے نہیں، بلکہ کام کی جگہ میں سیسے کے پروفائل، سیسے کے سولڈر، دھول اور کٹے ٹکڑوں سے، اور ہاتھوں، کپڑوں اور جوتوں سے جو وہ دھول بچوں کے کھیلنے اور کھانے کی جگہ لے جاتے ہیں۔ شوق کو ایک محدود جگہ رکھیں، بچوں کو باہر رکھیں، اور ان سے رابطے سے پہلے دھوئیں اور کپڑے بدلیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "title": "کیا قدیم کھلونے اور ونٹیج رنگا فرنیچر بچوں کے لیے محفوظ ہیں؟",
+      "summary": "خودکار طور پر نہیں۔ قدیم کھلونوں اور ونٹیج رنگے فرنیچر میں جدید حدود سے پہلے کا سیسہ رنگ یا دھاتی حصوں میں سیسہ ہو سکتا ہے، اس لیے نمائشی چیز سمجھیں، کھلونا نہیں، جب تک تصدیق شدہ لیبارٹری ٹیسٹ دوسرا نہ دکھائے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "title": "کیا بچوں کے چہرے کے رنگ اور ملبوساتی میک اپ میں سیسہ ہوتا ہے؟",
+      "summary": "ہاں، چہرے کے رنگ اور ملبوساتی میک اپ میں معدنی رنگوں اور رنگدار مادوں میں نجاست کے طور پر تھوڑا سیسہ ہو سکتا ہے، حتیٰ کہ سیسہ مطلوبہ جزو نہ ہو۔ لیبل والے، جلد کے لیے بنے مصنوعات چنیں، منہ اور آنکھوں سے دور رکھیں، اور اسی دن دھو دیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "title": "کیا موم رنگ، چاک اور بچوں کے فن سامان میں سیسہ ہوتا ہے؟",
+      "summary": "ہو سکتا ہے، بنیادی طور پر بغیر لیبل والی، درآمد شدہ یا پرانی مصنوعات میں: خطرناک سیسہ رکھنے والے موم رنگ اور رنگین چاک ضبط و واپس لیے گئے ہیں، جبکہ جدید قواعد کے تحت بکنے والے بچوں کے فن سامان کو سخت سیسہ حدیں ماننی ہوتی ہیں اور ماہر زہر کے جائزہ لیا لیبل رکھنا ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "title": "سیسہ ہٹانے کے لیے تصدیق شدہ پانی کا فلٹر کیسے منتخب کریں؟",
+      "summary": "شکل، قیمت یا ذائقے سے نہیں، تصدیق کے دعوے سے منتخب کریں: عین اسی ماڈل کو NSF/ANSI 53 سیسہ کمی کی تصدیق ہونی چاہیے، مثالی طور پر NSF/ANSI 42 درجہ اول ذرات کمی کے ساتھ، اور آپ کارٹریج بدلنے کا خرچ اٹھا سکیں اور یاد رکھ سکیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "title": "کیا سیسے کی سروس لائن کی جزوی تبدیلی پانی کا سیسہ بدتر کر سکتی ہے؟",
+      "summary": "ہاں — کچھ وقت کے لیے کر سکتی ہے۔ سیسے کی سروس لائن کا صرف حصہ بدلنا بچے پائپ کے اندر کی تہہ بگاڑتا ہے اور ہفتوں سے مہینوں پینے کے پانی میں سیسے کے ذرات چھوڑ سکتا ہے، اس لیے مکمل تبدیلی، دھونا اور مصدقہ فلٹر اہم ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "title": "کیا بچوں کا باغ کی نلی سے پینا محفوظ ہے؟",
+      "summary": "عام باغ کی نلی پینے کے پانی کا نل نہیں، اس لیے بچوں کو عادت کے طور پر اس سے نہیں پینا چاہیے۔ نلی میں جانے والا پانی باورچی خانے کے نل کی ہی فراہمی ہو سکتا ہے، لیکن نلی کا مادہ اور اس کے دھاتی جوڑ سیسہ شامل کر سکتے ہیں، خاص طور پر دھوپ میں گرم رکے پانی میں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "title": "کیا چھت ٹینک کا بارش پانی سیسے سے محفوظ ہے؟",
+      "summary": "خود بخود نہیں — بارش خود نرم اور ہلکی تیزابی ہے، اور ٹینک کے راستے میں چھت، نالیاں، پائپ اور ذخیرہ مواد دھوتی ہے جن میں ہر ایک سیسا شامل کر سکتا ہے، اس لیے کسی کے پینے سے پہلے ٹینک پانی کی جانچ ہونی چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/should-private-well-water-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/should-private-well-water-be-tested-for-lead/",
+      "title": "کیا نجی کنویں کے پانی میں سیسے کی جانچ ہونی چاہیے؟",
+      "summary": "ہاں — نجی کنویں کی سیسے کے لیے کم از کم ایک بار جانچ ہونی چاہیے، اور پائپ، پمپ یا گھر کے افراد بدلنے پر دوبارہ، کیونکہ کوئی پانی فراہم کرنے والا ادارہ آپ کے لیے جانچ نہیں کرتا اور کنویں کے پانی میں سیسا عام طور پر نظام سے ہی آتا ہے، زمین سے نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "url": "https://leadfreegeneration.org/ur/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "title": "کیا دروازے پر جوتے اتارنے سے اندر سیسے کی گرد کم ہوتی ہے؟",
+      "summary": "ہاں۔ سیسہ لے جانے والی مٹی اور گرد جوتوں کے تلوں پر گھروں میں لائی جاتی ہے، اور بیرونی جوتے دروازے پر چھوڑنا — داخلے کے اندر اور باہر دھلنے والے پائیدانوں کے ساتھ — وہ راستہ کاٹتا ہے۔ یہ اندر بنی سیسے کی گرد، مثال کے طور پر پرانے رنگ سے، نہیں ہٹاتا، اس لیے گیلے صفائی اور ہاتھ دھونے کے ساتھ ایک عادت کے طور پر کام کرتا ہے، ان کے بدلے نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "title": "ڈرپ لائن کیا ہے اور وہاں کی مٹی میں اکثر سیسہ زیادہ کیوں ہوتا ہے؟",
+      "summary": "ڈرپ لائن چھت کے کنارے کے نیچے مٹی کی تنگ پٹی ہے، جہاں بارش چھجے سے بنیاد کے پاس ٹپکتی ہے۔ پرانی رنگ شدہ عمارت کے گرد یہ اکثر صحن کی سب سے سیسہ آلود مٹی ہوتی ہے، کیونکہ دہائیوں کا موسم زدہ بیرونی رنگ گرا، دھلا اور اسی ایک پٹی میں جمع ہوا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/ur/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "url": "https://leadfreegeneration.org/ur/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "title": "خوراک بونے سے پہلے اونچی کیاری مٹی اور کھاد میں سیسہ کیسے جانچیں؟",

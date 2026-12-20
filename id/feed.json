@@ -16,6 +16,666 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/id/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "url": "https://leadfreegeneration.org/id/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "title": "Mengapa baterai timbal-asam memberikan ampere-jam lebih sedikit pada laju pengosongan tinggi?",
+      "summary": "Karena angka ampere-jam pada label diukur pada satu laju lambat yang dinyatakan, dan baterai timbal-asam tidak dapat menyerahkan seluruh muatan tersimpannya secepat itu. Tarik arus lebih keras dan tegangan jatuh lebih cepat, batas potong tiba lebih awal, dan ampere-jam yang benar-benar Anda dapat menyusut — efek yang dijelaskan hukum Peukert.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "title": "Bagaimana uji kapasitas baterai timbal-asam dilakukan?",
+      "summary": "Uji kapasitas mengisi baterai hingga penuh, lalu mengosongkannya pada arus tetap yang terkendali hingga tegangan akhir yang ditetapkan sambil menghitung berapa lama baterai bertahan. Ampere-jam yang diberikan, dibandingkan dengan rating pabrikan pada laju dan suhu itu, memberikan kapasitas sebenarnya baterai sebagai persentase ratingnya.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-a-conductance-battery-tester-work/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-a-conductance-battery-tester-work/",
+      "title": "Bagaimana cara kerja alat uji baterai konduktansi?",
+      "summary": "Alat uji konduktansi mengirimkan sinyal listrik kecil melalui baterai dan mengukur seberapa mudah arus melewati struktur internalnya. Dari respons itu, alat memperkirakan kemampuan starter, biasanya sebagai CCA terukur dan persentase kesehatan terhadap rating yang Anda masukkan — perkiraan cepat, bukan pengosongan penuh.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "url": "https://leadfreegeneration.org/id/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "title": "Berapa penurunan tegangan yang normal saat menstarter mesin?",
+      "summary": "Baterai 12 volt yang sehat dan terisi akan melorot di bawah motor starter, tetapi harus menahan sekitar 9,6 volt atau lebih di tiang baterai saat menstarter pada sekitar 21 °C, turun dari pembacaan istirahat dekat 12,6 volt. Peluruhan lebih dalam pada baterai terisi menunjuk ke baterai lemah, sambungan buruk, atau motor starter yang menarik arus terlalu besar.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "title": "Apa itu muatan permukaan dan berapa lama baterai harus beristirahat sebelum uji tegangan?",
+      "summary": "Muatan permukaan adalah tegangan sementara yang tinggi secara artifisial di permukaan pelat segera setelah pengisian atau berkendara, sehingga alat ukur membuat baterai tampak lebih baik. Untuk pembacaan tegangan istirahat yang dapat dipercaya, biarkan baterai timbal-asam tanpa pengisian dan tanpa beban setidaknya empat jam, lebih baik semalaman atau 24 jam penuh.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "url": "https://leadfreegeneration.org/id/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "title": "Mengapa arus pengisian menurun saat baterai timbal-asam terisi penuh?",
+      "summary": "Karena baterai timbal-asam menerima muatan dengan mudah saat kosong tetapi hanya perlahan saat hampir penuh. Begitu pengisi daya mencapai batas tegangannya, ia menahan tegangan itu dan membiarkan arus turun sendiri — penurunan itu adalah baterai yang jenuh, bukan pengisi daya yang gagal, dan memotong tahap ini membuat baterai terisi kurang.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "title": "Bagaimana cara mengatur pengendali pengisian daya surya untuk baterai basah, AGM, dan gel?",
+      "summary": "Mulailah dari angka pabrikan baterai, bukan dari profil umum: atur tegangan sistem, lalu tegangan absorpsi dan float untuk jenis baterai Anda yang tepat, aktifkan ekualisasi hanya untuk baterai basah yang mengizinkannya, dan aktifkan kompensasi suhu. Pengendali yang dibiarkan pada profil jenis baterai yang salah dapat diam-diam mengisi kurang atau berlebih seluruh bank setiap hari yang cerah.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "title": "Bagaimana mengisi bank aki timbal-asam 24 volt?",
+      "summary": "Isi sebagai satu bank 24 volt dengan pengisi atau pengontrol 24 volt yang diatur ke tegangan pabrikan aki — biasanya sekitar 28,8 sampai 29,4 volt penyerapan dan sekitar 27,0 volt float pada 25 °C — bukan mengisi setiap aki 12 volt terpisah di tempatnya. Periksa juga tegangan setiap aki, karena bank dapat tampak benar secara keseluruhan sementara satu paruh menyimpang.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-short-trips-kill-a-car-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/can-short-trips-kill-a-car-battery/",
+      "title": "Bisakah perjalanan pendek membunuh aki mobil?",
+      "summary": "Bisa — bukan dalam satu perjalanan, tetapi perjalanan pendek yang berulang dapat perlahan membunuh aki mobil karena membuatnya kurang terisi. Setiap starter mengambil energi, dan perjalanan singkat yang lambat sering tidak mengembalikannya semua, sehingga aki hidup dalam keadaan sebagian kosong dan tersulfatasi lebih awal.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "url": "https://leadfreegeneration.org/id/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "title": "Berapa lama harus mengemudi untuk mengisi ulang aki mobil setelah jumper?",
+      "summary": "Mengemudilah terus-menerus 20 sampai 30 menit untuk mengembalikan cukup muatan agar dapat menyala lagi dengan andal, dengan beban listrik berat dimatikan — tetapi itu perjalanan pemulihan, bukan pengisian penuh, yang biasanya membutuhkan pengisi daya colok.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "url": "https://leadfreegeneration.org/id/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "title": "Haruskah Anda melepas aki mobil sebelum mengisinya?",
+      "summary": "Tidak selalu: banyak pengisi daya pintar modern dibuat untuk mengisi aki yang masih terhubung di mobil, tetapi beberapa buku manual kendaraan dan pengisi daya menyuruh melepas kabel negatif dulu — dan bila manual berbeda, manual kendaraan yang menang.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "title": "Mengapa pengisi daya pintar tidak mau mengisi aki yang kosong sama sekali?",
+      "summary": "Karena pengisi daya tidak dapat melihat aki. Pengisi daya pintar membutuhkan tegangan minimum dari aki sebelum menyala — sering sekitar 1 V — sehingga aki yang kosong di bawah ambang itu tampak, bagi pengisi daya, seperti tidak ada apa pun tersambung.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "url": "https://leadfreegeneration.org/id/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "title": "Bisakah aki timbal-asam diisi dengan pengisi daya baterai litium?",
+      "summary": "Tidak — tidak dengan pengisi daya yang hanya dibuat untuk baterai litium. Pengecualiannya adalah pengisi daya multikimia dengan mode timbal-asam yang tepat: pilih mode itu, dan ia mengisi sebagai pengisi daya timbal-asam, bukan pengisi daya litium.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "url": "https://leadfreegeneration.org/id/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "title": "Berapa ampere sebaiknya mengisi aki timbal-asam?",
+      "summary": "Isi daya dengan arus yang ditentukan kapasitas aki, bukan maksimum pengisi daya: sebagai aturan praktis, sekitar 10 hingga 13% kapasitas ampere-jam untuk aki flooded dan gel, dan hingga sekitar 20% untuk AGM, kecuali produsen aki menentukan lain.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "title": "Bagaimana cara menggunakan pengisi daya pintar pada aki timbal-asam?",
+      "summary": "Pengisi daya pintar mengatur tegangan untuk Anda, tetapi programnya tetap Anda yang memilih: periksa jenis dan tegangan aki, sambungkan saat pengisi daya belum dicolokkan, pilih mode flooded, AGM, atau gel yang sesuai, lalu biarkan siklus selesai tanpa disela.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "url": "https://leadfreegeneration.org/id/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "title": "Bisakah jamur liar mengakumulasi timbal dari tanah dan tepi jalan?",
+      "summary": "Bisa. Jamur liar menyerap unsur dari tanah dan substrat tempat mereka tumbuh, dan beberapa spesies mengakumulasi timbal secara nyata — terutama di samping jalan sibuk, di kota, dan di tanah terkontaminasi. Tempat Anda memetik sama pentingnya dengan apa yang Anda petik: pilih lokasi bersih jauh dari lalu lintas dan industri, dan anggap jamur tepi jalan sebagai makanan yang ditinggalkan.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "url": "https://leadfreegeneration.org/id/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "title": "Bisakah makan daging buruan membuat Anda terpapar timbal dari amunisi?",
+      "summary": "Bisa. Ketika hewan ditembak dengan amunisi timbal, serpihan timbal kecil dapat tertinggal di daging, sebagian besar terlalu kecil untuk dilihat atau dirasakan, dan orang yang makan daging itu dapat menelan timbal bersamanya. Risiko tertinggi pada anak kecil, perempuan hamil, dan keluarga yang sering makan daging buruan; menggunakan amunisi bebas timbal menghilangkan jalur ini sepenuhnya.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "title": "Bisakah suplemen kalsium dan prenatal mengandung timbal?",
+      "summary": "Ya. Timbal renik berulang kali ditemukan dalam beberapa suplemen kalsium dan prenatal, terutama produk dari sumber mineral alami seperti tepung tulang, dolomit, dan cangkang tiram. Jumlahnya sangat bervariasi menurut produk, jadi jawabannya adalah memilih produk yang teruji dan berbicara dengan tenaga kesehatan, bukan menghentikan suplemen yang dibutuhkan kehamilan.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-baby-formula/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-baby-formula/",
+      "title": "Apakah ada timbal dalam susu formula bayi?",
+      "summary": "Ya, jumlah renik dapat ada, tetapi pengujian terbaru di Amerika Serikat menemukan kadar yang tidak terdeteksi atau sangat rendah pada sebagian besar sampel. Bagi bayi yang diberi susu formula bubuk, air yang dipakai untuk menyeduhnya dapat sama penting, atau lebih penting, daripada bubuknya sendiri.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-fruit-juice/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-fruit-juice/",
+      "title": "Adakah timbal dalam jus buah?",
+      "summary": "Ada — jus buah dapat mengandung sejumlah kecil timbal dari tanah, air, dan peralatan pengolahan, dan karena itulah regulator menetapkan kadar tindakan untuknya; jumlahnya biasanya rendah, tetapi karena anak kecil sering minum jus, kadarnya diawasi ketat.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "url": "https://leadfreegeneration.org/id/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "title": "Bisakah peralatan masak aluminium daur ulang melepaskan timbal ke makanan?",
+      "summary": "Bisa — sebagian panci yang dicetak dari aluminium bekas daur ulang mengandung timbal sebagai cemaran dan dapat melepaskannya ke makanan saat memasak, terutama masakan asam; risikonya bergantung pada logam pembuat panci, bukan aluminium itu sendiri.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "url": "https://leadfreegeneration.org/id/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "title": "Mengapa lampu Natal dan kabel listrik membawa peringatan timbal?",
+      "summary": "Karena lapisan PVC fleksibel pada beberapa kawat, kabel dan tali dibuat dengan senyawa timbal yang membantunya awet, dan memegang lapisan itu dapat meninggalkan timbal di tangan. Peringatan terutama instruksi mencuci tangan setelah memegang dan menjauhkan kabel dari mulut anak kecil — bukan pernyataan lampu harus dibuang.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "title": "Bisakah kaca patri dan menyolder di rumah membuat anak terpapar timbal?",
+      "summary": "Bisa — biasanya bukan melalui panel jadi di dinding, melainkan melalui profil timbal, solder timbal, debu dan potongan sisa di area kerja, serta melalui tangan, pakaian dan sepatu yang membawa debu itu ke tempat anak bermain dan makan. Simpan hobi di satu tempat tertampung, jauhkan anak, dan cuci serta ganti pakaian sebelum kontak dengan mereka.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "url": "https://leadfreegeneration.org/id/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "title": "Apakah mainan antik dan furnitur bercat vintage aman untuk anak?",
+      "summary": "Tidak otomatis. Mainan antik dan furnitur bercat vintage mungkin membawa cat timbal atau timbal dalam bagian logam dari sebelum batas modern, jadi perlakukan sebagai pajangan, bukan mainan, kecuali tes laboratorium bersertifikat menunjukkan lain.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "title": "Apakah ada timbal dalam cat wajah dan riasan kostum untuk anak?",
+      "summary": "Ya, cat wajah dan riasan kostum dapat mengandung sedikit timbal sebagai pengotor dalam pigmen mineral dan pewarna, bahkan ketika timbal bukan bahan yang dimaksudkan. Pilih produk berlabel yang dibuat untuk kulit, jauhkan dari mulut dan mata, dan cuci pada hari yang sama.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "title": "Apakah ada timbal dalam krayon, kapur, dan perlengkapan seni anak?",
+      "summary": "Bisa ada, terutama pada produk tanpa label, impor, atau lama: krayon dan kapur berwarna mengandung timbal berbahaya pernah disita dan ditarik, sedangkan perlengkapan seni anak yang dijual menurut aturan modern harus memenuhi batas timbal ketat dan membawa label yang ditinjau ahli toksikologi.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "title": "Bagaimana memilih filter air yang tersertifikasi menghilangkan timbal?",
+      "summary": "Pilih berdasarkan klaim sertifikasi, bukan bentuk, harga, atau rasa: model persisnya harus tersertifikasi NSF/ANSI 53 untuk pengurangan timbal, idealnya dengan NSF/ANSI 42 pengurangan partikel Kelas I, dan Anda harus mampu membayar serta mengingat penggantian kartridnya.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "url": "https://leadfreegeneration.org/id/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "title": "Bisakah penggantian sebagian saluran layanan timbal membuat timbal air lebih buruk?",
+      "summary": "Ya — untuk sementara, bisa. Mengganti hanya sebagian saluran layanan timbal mengganggu kerak di dalam pipa yang tersisa dan dapat melepas partikel timbal ke air minum selama berminggu-minggu hingga berbulan-bulan, karena itu penggantian penuh, pembilasan dan filter bersertifikat penting.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "url": "https://leadfreegeneration.org/id/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "title": "Apakah aman bagi anak minum dari selang taman?",
+      "summary": "Selang taman biasa bukan keran air minum, jadi anak tidak boleh minum darinya sebagai kebiasaan. Air yang masuk selang mungkin pasokan yang sama dengan keran dapur, tetapi bahan selang dan sambungan logamnya dapat menambah timbal, terutama ke air yang menggenang hangat di bawah matahari.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "title": "Apakah air hujan dari tangki atap aman dari timbal?",
+      "summary": "Tidak otomatis — hujan bersifat lunak dan sedikit asam, dan dalam perjalanan ke tangki ia membasuh atap, talang, pipa, dan bahan penyimpanan yang masing-masing dapat menambah timbal, jadi air tangki harus diuji sebelum ada yang meminumnya.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/should-private-well-water-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/should-private-well-water-be-tested-for-lead/",
+      "title": "Haruskah air sumur pribadi diuji timbalnya?",
+      "summary": "Ya — sumur pribadi harus diuji timbalnya setidaknya sekali, dan lagi ketika pipa, pompa, atau penghuni rumah berubah, karena tidak ada perusahaan air yang memeriksanya untuk Anda dan timbal dalam air sumur biasanya berasal dari sistem itu sendiri, bukan dari tanah.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "url": "https://leadfreegeneration.org/id/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "title": "Apakah melepas sepatu di pintu mengurangi debu timbal di dalam rumah?",
+      "summary": "Ya. Tanah dan debu yang membawa timbal terbawa masuk rumah pada sol sepatu, dan meninggalkan sepatu luar di pintu — dengan keset yang bisa dicuci di dalam dan luar pintu masuk — memutus jalur itu. Itu tidak mengangkat debu timbal yang dibuat di dalam rumah, misalnya oleh cat lama, jadi ia bekerja sebagai satu kebiasaan di samping pembersihan basah dan cuci tangan, bukan menggantikannya.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "title": "Apa itu garis tetesan dan mengapa tanah di sana sering tinggi timbal?",
+      "summary": "Garis tetesan adalah jalur tanah sempit di bawah tepi atap, tempat hujan menetes dari atap teritisan di samping fondasi. Di sekitar bangunan tua yang dicat, itu sering menjadi tanah paling terkontaminasi timbal di halaman, karena puluhan tahun cat eksterior yang melapuk telah jatuh, tercuci, dan mengendap di jalur tunggal itu.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/id/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "url": "https://leadfreegeneration.org/id/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "title": "Bagaimana memeriksa tanah bedengan tinggi dan kompos untuk timbal sebelum menanam makanan?",

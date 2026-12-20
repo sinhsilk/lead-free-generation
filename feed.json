@@ -16,6 +16,666 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "title": "Why does a lead-acid battery give fewer amp-hours at high discharge rates?",
+      "summary": "Because the amp-hour figure on the label is measured at one slow, stated rate, and a lead-acid battery cannot deliver all of its stored charge that fast. Draw current harder and voltage falls sooner, the cut-off arrives earlier, and the amp-hours you actually get shrink — an effect described by Peukert's law.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "url": "https://leadfreegeneration.org/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "title": "How is a lead-acid battery capacity test done?",
+      "summary": "A capacity test fully charges the battery, then discharges it at a controlled, constant current to a set end voltage while timing how long it lasts. The amp-hours delivered, compared with the manufacturer's rating at that rate and temperature, give the battery's real capacity as a percentage of its rating.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-a-conductance-battery-tester-work/",
+      "url": "https://leadfreegeneration.org/updates/how-does-a-conductance-battery-tester-work/",
+      "title": "How does a conductance battery tester work?",
+      "summary": "A conductance tester sends a small electrical signal through the battery and measures how easily current passes through its internal structure. From that response it estimates cranking ability, usually as measured cold cranking amps (CCA) and a health percentage against the rating you enter — a fast estimate, not a full discharge.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "url": "https://leadfreegeneration.org/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "title": "What voltage drop is normal when cranking an engine?",
+      "summary": "A healthy, charged 12-volt battery sags under the starter motor but should hold roughly 9.6 volts or more at the battery posts while cranking at about 21°C, dropping from a rested reading near 12.6 volts. A deeper sag on a charged battery points to a weak battery, a bad connection, or a starter drawing too much current.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "url": "https://leadfreegeneration.org/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "title": "What is surface charge and how long should a battery rest before a voltage test?",
+      "summary": "Surface charge is a temporary, artificially high voltage at the plate surfaces just after charging or driving, so the meter flatters the battery. For a trustworthy resting-voltage reading, let a lead-acid battery rest with no charging and no load for at least four hours, and preferably overnight or a full 24 hours.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "url": "https://leadfreegeneration.org/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "title": "Why does charging current taper off as a lead-acid battery fills up?",
+      "summary": "Because a lead-acid battery accepts charge readily when discharged but only slowly when nearly full. Once the charger reaches its voltage limit it holds that voltage and lets the current fall on its own — the taper is the battery saturating, not the charger failing, and cutting this stage short leaves the battery undercharged.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "title": "How do you set a solar charge controller for flooded, AGM and gel batteries?",
+      "summary": "Start from the battery manufacturer's figures, not from a generic preset: set the system voltage, then the absorption and float voltages for your exact battery type, switch equalization on only for flooded batteries that allow it, and enable temperature compensation. A controller left on the wrong battery-type profile can quietly undercharge or overcharge the bank every sunny day.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "title": "How do you charge a 24-volt lead-acid battery bank?",
+      "summary": "Charge it as one 24-volt bank with a 24-volt charger or controller set to the battery maker's voltages — typically around 28.8 to 29.4 volts absorption and about 27.0 volts float at 25 °C — not by charging each 12-volt battery separately in place. Check each battery's voltage as well, because a bank can look correct overall while one half is drifting.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-short-trips-kill-a-car-battery/",
+      "url": "https://leadfreegeneration.org/updates/can-short-trips-kill-a-car-battery/",
+      "title": "Can short trips kill a car battery?",
+      "summary": "Yes — not in one trip, but repeated short trips can slowly kill a car battery by leaving it undercharged. Each start takes energy out, and a brief, slow drive often does not put all of it back, so the battery spends its life partly discharged and sulfates early.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "url": "https://leadfreegeneration.org/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "title": "How long should you drive to recharge a car battery after a jump start?",
+      "summary": "Drive continuously for 20 to 30 minutes to put back enough charge to restart reliably, with heavy electrical loads off — but that is a recovery drive, not a full recharge, which usually needs a plug-in charger.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "url": "https://leadfreegeneration.org/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "title": "Should you disconnect a car battery before charging it?",
+      "summary": "Not always: many modern smart chargers are made to charge a battery still connected in the car, but some vehicle and charger manuals tell you to disconnect the negative cable first — and when the manuals disagree, the vehicle manual wins.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "url": "https://leadfreegeneration.org/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "title": "Why won't a smart charger charge a completely flat battery?",
+      "summary": "Because the charger cannot see the battery. Smart chargers need a minimum voltage from the battery before they will switch on — often about 1 V — so a battery flattened below that threshold looks, to the charger, like nothing is connected at all.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "url": "https://leadfreegeneration.org/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "title": "Can you charge a lead-acid battery with a lithium battery charger?",
+      "summary": "No — not with a charger made only for lithium batteries. The exception is a multi-chemistry charger that has a proper lead-acid mode: select that mode, and it is then charging as a lead-acid charger, not as a lithium charger.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "url": "https://leadfreegeneration.org/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "title": "How many amps should you charge a lead-acid battery at?",
+      "summary": "Charge at a current set by the battery's capacity, not by the charger's maximum: as a working rule, about 10 to 13% of the amp-hour capacity for flooded and gel batteries and up to about 20% for AGM, unless the battery maker specifies otherwise.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "title": "How do you use a smart charger on a lead-acid battery?",
+      "summary": "A smart charger does the voltage control for you, but you still choose the programme: check the battery type and voltage, connect with the charger unplugged, select the flooded, AGM or gel mode that matches, then let the cycle finish without interrupting it.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "url": "https://leadfreegeneration.org/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "title": "Can wild mushrooms accumulate lead from soil and roadsides?",
+      "summary": "Yes. Wild mushrooms take up elements from the soil and substrate they grow in, and some species accumulate lead noticeably — especially beside busy roads, in towns and on contaminated ground. Where you pick matters as much as what you pick: choose clean sites away from traffic and industry, and treat roadside mushrooms as food to leave behind.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "url": "https://leadfreegeneration.org/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "title": "Can eating game meat expose you to lead from ammunition?",
+      "summary": "Yes. When an animal is shot with lead ammunition, tiny lead fragments can stay in the meat, most of them too small to see or feel, and people who eat that meat can take in lead with it. The risk is highest for young children, pregnant women and families who eat game often; using lead-free ammunition removes this route entirely.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "url": "https://leadfreegeneration.org/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "title": "Can calcium and prenatal supplements contain lead?",
+      "summary": "Yes. Trace lead has repeatedly been found in some calcium and prenatal supplements, especially products made from natural mineral sources such as bone meal, dolomite and oyster shell. Amounts vary widely by product, so the answer is to choose tested products and talk to a clinician, not to stop supplements a pregnancy needs.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-baby-formula/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-baby-formula/",
+      "title": "Is there lead in baby formula?",
+      "summary": "Yes, trace amounts can be present, but recent United States testing found levels that were undetectable or very low in most samples. For a baby fed powdered formula, the water used to mix it can matter as much as, or more than, the powder itself.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-fruit-juice/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-fruit-juice/",
+      "title": "Is there lead in fruit juice?",
+      "summary": "Yes — fruit juice can contain small amounts of lead picked up from soil, water and processing equipment, which is why regulators set action levels for it; the amounts are usually low, but because young children drink juice often, the levels are watched closely.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "url": "https://leadfreegeneration.org/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "title": "Can recycled aluminium cookware leach lead into food?",
+      "summary": "Yes — some pots cast from recycled scrap aluminium contain lead as a contaminant and can release it into food during cooking, especially with acidic dishes; the risk depends on the metal the pot was made from, not on aluminium itself.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "url": "https://leadfreegeneration.org/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "title": "Why do Christmas lights and electrical cords carry lead warnings?",
+      "summary": "Because the flexible PVC coating on some wires, cables and cords is made with lead compounds that help it stay durable, and handling that coating can leave lead on hands. The warning is mainly an instruction to wash hands after handling and to keep cords out of young children's mouths — not a statement that the lights must be thrown away.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "title": "Can stained glass and home soldering expose children to lead?",
+      "summary": "Yes — not usually through the finished panel on the wall, but through lead came, lead solder, dust and offcuts in the work area, and through hands, clothes and shoes that carry that dust to where children play and eat. Keep the craft in one contained place, keep children out of it, and wash and change before contact with them.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "url": "https://leadfreegeneration.org/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "title": "Are antique toys and vintage painted furniture safe for children?",
+      "summary": "Not automatically. Antique toys and vintage painted furniture may carry lead paint or lead in metal parts from before modern limits, so treat them as display pieces, not playthings, unless a certified laboratory test shows otherwise.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "title": "Is there lead in face paint and costume makeup for children?",
+      "summary": "Yes, face paint and costume makeup can contain small amounts of lead as an impurity in mineral pigments and colour additives, even when lead is not an intended ingredient. Choose labelled products made for skin, keep them away from the mouth and eyes, and wash them off the same day.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "title": "Is there lead in crayons, chalk and children's art supplies?",
+      "summary": "It can be, mainly in unlabelled, imported or old products: crayons and coloured chalk containing hazardous lead have been seized and recalled, while children's art materials sold under modern rules must meet strict lead limits and carry a toxicologist-reviewed label.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "title": "How do you choose a water filter certified to remove lead?",
+      "summary": "Choose by the certification claim, not by shape, price or taste: the exact model should be certified to NSF/ANSI 53 for lead reduction, ideally with NSF/ANSI 42 Class I particulate reduction, and you must be able to afford and remember its cartridge changes.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "url": "https://leadfreegeneration.org/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "title": "Can partial lead service line replacement make water lead worse?",
+      "summary": "Yes — for a time, it can. Replacing only part of a lead service line disturbs the scale inside the pipe that remains and can release lead particles into drinking water for weeks to months, which is why full replacement, flushing and a certified filter matter.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "url": "https://leadfreegeneration.org/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "title": "Is it safe for children to drink from a garden hose?",
+      "summary": "An ordinary garden hose is not a drinking-water tap, so children should not drink from one as a habit. The water entering the hose may be the same supply as the kitchen tap, but the hose material and its metal fittings can add lead, especially to water that has sat warm in the sun.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "url": "https://leadfreegeneration.org/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "title": "Is rainwater from a roof tank safe from lead?",
+      "summary": "Not automatically — rain itself is soft and slightly acidic, and on its way to the tank it washes over roofing, gutters, pipes and storage materials that can each add lead, so roof-tank water should be tested before anyone drinks it.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/should-private-well-water-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/updates/should-private-well-water-be-tested-for-lead/",
+      "title": "Should private well water be tested for lead?",
+      "summary": "Yes — a private well should be tested for lead at least once, and again when plumbing, the pump or the household changes, because no water utility is checking it for you and lead in well water usually comes from the system itself, not from the ground.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "url": "https://leadfreegeneration.org/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "title": "Does taking shoes off at the door reduce lead dust indoors?",
+      "summary": "Yes. Soil and dust carrying lead are tracked into homes on shoe soles, and leaving outdoor shoes at the door — with washable mats inside and outside the entry — cuts that route. It does not remove lead dust made indoors, for example by old paint, so it works as one habit alongside wet cleaning and handwashing, not instead of them.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "title": "What is the drip line and why is soil there often high in lead?",
+      "summary": "The drip line is the narrow strip of ground under the edge of a roof, where rain drips off the eaves beside the foundation. Around an older painted building it is often the most lead-contaminated soil in the yard, because decades of weathering exterior paint have fallen, washed and settled in that one strip.",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "url": "https://leadfreegeneration.org/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "title": "How do you check raised-bed soil and compost for lead before planting food?",

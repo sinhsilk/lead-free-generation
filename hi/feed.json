@@ -16,6 +16,666 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/hi/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/",
+      "title": "उच्च डिस्चार्ज दर पर सीसा-अम्ल बैटरी कम एम्पियर-घंटे क्यों देती है?",
+      "summary": "क्योंकि लेबल पर एम्पियर-घंटे का आंकड़ा एक धीमी, घोषित दर पर मापा जाता है, और सीसा-अम्ल बैटरी अपना सारा संचित आवेश इतनी तेज़ी से नहीं दे सकती। धारा ज़ोर से खींचें तो वोल्टेज पहले गिरता है, कट-ऑफ़ पहले आता है, और आपको वास्तव में मिलने वाले एम्पियर-घंटे सिकुड़ जाते हैं — प्यूकेर्ट के नियम में वर्णित प्रभाव।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-is-a-lead-acid-battery-capacity-test-done/",
+      "title": "सीसा-अम्ल बैटरी का क्षमता परीक्षण कैसे किया जाता है?",
+      "summary": "क्षमता परीक्षण बैटरी को पूर्ण चार्ज करता है, फिर नियंत्रित स्थिर विद्युत पर एक निर्धारित अंतिम वोल्टेज तक डिस्चार्ज करता है, यह मापते हुए कि वह कितनी देर टिकती है। दिए गए एम्पियर-घंटे, उस दर और तापमान पर निर्माता की रेटिंग से तुलना करके, बैटरी की असली क्षमता उसकी रेटिंग के प्रतिशत के रूप में देते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-a-conductance-battery-tester-work/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-a-conductance-battery-tester-work/",
+      "title": "कंडक्टेंस बैटरी परीक्षक कैसे काम करता है?",
+      "summary": "कंडक्टेंस परीक्षक बैटरी के माध्यम से एक छोटा विद्युत संकेत भेजता है और मापता है कि उसकी आंतरिक संरचना से विद्युत कितनी आसानी से गुजरता है। उस प्रतिक्रिया से यह स्टार्ट करने की क्षमता का अनुमान लगाता है, आमतौर पर मापे गए कोल्ड क्रैंकिंग एम्प्स (CCA) और आपके द्वारा दर्ज की गई रेटिंग के विरुद्ध स्वास्थ्य प्रतिशत के रूप में — एक तेज़ अनुमान, पूर्ण डिस्चार्ज नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-voltage-drop-is-normal-when-cranking-an-engine/",
+      "title": "इंजन स्टार्ट करते समय कितनी वोल्टेज गिरावट सामान्य है?",
+      "summary": "स्वस्थ, चार्ज की हुई 12 वोल्ट बैटरी स्टार्टर मोटर के नीचे झुकती है, पर लगभग 21°C पर स्टार्ट करते समय बैटरी खंभों पर लगभग 9.6 वोल्ट या अधिक बनाए रखनी चाहिए, लगभग 12.6 वोल्ट आराम पाठ से गिरकर। चार्ज की हुई बैटरी पर गहरा झुकाव कमज़ोर बैटरी, खराब जोड़, या अत्यधिक धारा खींचते स्टार्टर मोटर की ओर इशारा करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/",
+      "title": "सतह आवेश क्या है और वोल्टेज परीक्षण से पहले बैटरी को कितनी देर आराम करना चाहिए?",
+      "summary": "सतह आवेश चार्ज करने या गाड़ी चलाने के ठीक बाद प्लेटों की सतह पर अस्थायी, कृत्रिम रूप से ऊँचा वोल्टेज है, जिससे मीटर बैटरी को बेहतर दिखाता है। विश्वसनीय आराम-वोल्टेज पाठ के लिए सीसा-अम्ल बैटरी को बिना चार्ज और बिना भार कम से कम चार घंटे, बेहतर हो रात भर या पूरे 24 घंटे आराम करने दें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/",
+      "title": "लेड-एसिड बैटरी भरने के साथ चार्जिंग करंट क्यों घटता जाता है?",
+      "summary": "क्योंकि लेड-एसिड बैटरी डिस्चार्ज होने पर आसानी से चार्ज स्वीकार करती है लेकिन लगभग भरने पर केवल धीरे-धीरे। चार्जर अपनी वोल्टेज सीमा पर पहुँचते ही वह वोल्टेज बनाए रखता है और करंट को अपने आप घटने देता है — यह घटना बैटरी का संतृप्त होना है, चार्जर का विफल होना नहीं, और इस चरण को छोटा करने से बैटरी कम चार्ज रह जाती है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/",
+      "title": "फ्लडेड, AGM और जेल बैटरियों के लिए सोलर चार्ज कंट्रोलर कैसे सेट करें?",
+      "summary": "सामान्य प्रीसेट से नहीं, बैटरी निर्माता के आंकड़ों से शुरू करें: सिस्टम वोल्टेज सेट करें, फिर अपने ठीक बैटरी प्रकार के लिए एब्ज़ॉर्प्शन और फ्लोट वोल्टेज, इक्वलाइज़ेशन केवल उन फ्लडेड बैटरियों के लिए चालू करें जो इसकी अनुमति देती हैं, और तापमान क्षतिपूर्ति चालू करें। गलत बैटरी-प्रकार प्रोफ़ाइल पर छोड़ा गया कंट्रोलर हर धूप वाले दिन चुपचाप बैंक को कम या ज़्यादा चार्ज कर सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/",
+      "title": "24-वोल्ट लेड-एसिड बैटरी बैंक कैसे चार्ज करें?",
+      "summary": "बैटरी निर्माता के वोल्टेज पर सेट 24-वोल्ट चार्जर या नियंत्रक से एक ही 24-वोल्ट बैंक के रूप में चार्ज करें — 25 °C पर आमतौर पर लगभग 28.8 से 29.4 वोल्ट अवशोषण और लगभग 27.0 वोल्ट फ्लोट — प्रत्येक 12-वोल्ट बैटरी को जगह पर अलग चार्ज करके नहीं। प्रत्येक बैटरी का वोल्टेज भी जाँचें, क्योंकि बैंक समग्र सही दिखते हुए भी एक आधा भाग भटक सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-short-trips-kill-a-car-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-short-trips-kill-a-car-battery/",
+      "title": "क्या छोटी यात्राएँ कार की बैटरी मार सकती हैं?",
+      "summary": "हाँ — एक यात्रा में नहीं, लेकिन बार-बार छोटी यात्राएँ बैटरी को कम चार्ज रखकर धीरे-धीरे कार की बैटरी मार सकती हैं। हर स्टार्ट ऊर्जा लेता है, और संक्षिप्त धीमी यात्रा अक्सर सब वापस नहीं देती, इसलिए बैटरी आंशिक खाली रहती है और जल्दी सल्फेट होती है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/",
+      "title": "जंप स्टार्ट के बाद कार की बैटरी रिचार्ज करने के लिए कितनी देर चलाना चाहिए?",
+      "summary": "भारी विद्युत लोड बंद रखकर लगातार 20 से 30 मिनट चलाएँ ताकि विश्वसनीय रूप से फिर स्टार्ट करने लायक चार्ज लौटे — लेकिन वह पुनर्प्राप्ति ड्राइव है, पूर्ण रिचार्ज नहीं, जिसके लिए आमतौर पर प्लग-इन चार्जर चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "url": "https://leadfreegeneration.org/hi/updates/should-you-disconnect-a-car-battery-before-charging-it/",
+      "title": "क्या चार्ज करने से पहले कार की बैटरी डिस्कनेक्ट करनी चाहिए?",
+      "summary": "हमेशा नहीं: कई आधुनिक स्मार्ट चार्जर कार में जुड़ी बैटरी को चार्ज करने के लिए बने हैं, लेकिन कुछ वाहन और चार्जर मैनुअल पहले नेगेटिव केबल हटाने को कहते हैं — और जब मैनुअल असहमत हों, वाहन का मैनुअल जीतता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/",
+      "title": "स्मार्ट चार्जर पूरी तरह खत्म बैटरी क्यों चार्ज नहीं करता?",
+      "summary": "क्योंकि चार्जर बैटरी देख नहीं सकता। स्मार्ट चार्जर को चालू होने से पहले बैटरी से न्यूनतम वोल्टेज चाहिए — अक्सर लगभग 1 V — इसलिए उस सीमा से नीचे खत्म बैटरी चार्जर को ऐसी लगती है जैसे कुछ जुड़ा ही नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/",
+      "title": "क्या लिथियम बैटरी चार्जर से सीसा-अम्ल बैटरी चार्ज की जा सकती है?",
+      "summary": "नहीं — केवल लिथियम बैटरियों के लिए बने चार्जर से नहीं। अपवाद है सही सीसा-अम्ल मोड वाला बहु-रसायन चार्जर: वह मोड चुनें, तो वह सीसा-अम्ल चार्जर के रूप में चार्ज करता है, लिथियम चार्जर के रूप में नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/",
+      "title": "लेड-एसिड बैटरी कितने एम्पियर पर चार्ज करनी चाहिए?",
+      "summary": "बैटरी की क्षमता से तय करंट पर चार्ज करें, चार्जर के अधिकतम से नहीं: व्यावहारिक नियम के रूप में flooded और gel बैटरी के लिए एम्पियर-घंटा क्षमता का लगभग 10 से 13%, और AGM के लिए लगभग 20% तक, जब तक बैटरी निर्माता कुछ और न कहे।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/",
+      "title": "लेड-एसिड बैटरी पर स्मार्ट चार्जर कैसे इस्तेमाल करें?",
+      "summary": "स्मार्ट चार्जर आपके लिए वोल्टेज नियंत्रित करता है, लेकिन प्रोग्राम आपको ही चुनना होता है: बैटरी का प्रकार और वोल्टेज जाँचें, चार्जर बिना प्लग लगाए जोड़ें, मेल खाता flooded, AGM या gel मोड चुनें, फिर चक्र को बिना रोके पूरा होने दें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/",
+      "title": "क्या जंगली मशरूम मिट्टी और सड़क किनारों से सीसा जमा कर सकते हैं?",
+      "summary": "हाँ। जंगली मशरूम जिस मिट्टी और आधार में उगते हैं वहाँ से तत्व अवशोषित करते हैं, और कुछ प्रजातियाँ सीसा उल्लेखनीय रूप से जमा करती हैं — खासकर व्यस्त सड़कों के पास, शहरों में और दूषित ज़मीन पर। कहाँ चुनते हैं यह उतना ही मायने रखता है जितना क्या चुनते हैं: यातायात और उद्योग से दूर साफ जगहें चुनें, और सड़क किनारे के मशरूम को पीछे छोड़ने वाला भोजन मानें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/",
+      "title": "क्या शिकार का मांस खाना आपको गोला-बारूद से सीसे के संपर्क में ला सकता है?",
+      "summary": "हाँ। जब जानवर को सीसे के गोला-बारूद से मारा जाता है, तो मांस में सीसे के छोटे टुकड़े रह सकते हैं, अधिकांश देखने या महसूस करने के लिए बहुत छोटे, और वह मांस खाने वाले लोग उसके साथ सीसा निगल सकते हैं। छोटे बच्चों, गर्भवती महिलाओं और अक्सर शिकार खाने वाले परिवारों के लिए जोखिम सबसे अधिक है; सीसा-मुक्त गोला-बारूद का उपयोग इस मार्ग को पूरी तरह हटा देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-calcium-and-prenatal-supplements-contain-lead/",
+      "title": "क्या कैल्शियम और प्रसवपूर्व पूरकों में सीसा हो सकता है?",
+      "summary": "हाँ। कुछ कैल्शियम और प्रसवपूर्व पूरकों में बार-बार सूक्ष्म सीसा पाया गया है, विशेषकर हड्डी पाउडर, डोलोमाइट और सीप के खोल जैसे प्राकृतिक खनिज स्रोतों से बने उत्पादों में। मात्रा उत्पाद अनुसार बहुत बदलती है, इसलिए उत्तर परखे उत्पाद चुनना और चिकित्सक से बात करना है, गर्भावस्था को चाहिए पूरक बंद करना नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-baby-formula/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-baby-formula/",
+      "title": "क्या शिशु फॉर्मूला में सीसा होता है?",
+      "summary": "हाँ, सूक्ष्म मात्रा हो सकती है, लेकिन संयुक्त राज्य अमेरिका में हाल के परीक्षणों में अधिकांश नमूनों में मात्रा पता नहीं चली या बहुत कम पाई गई। पाउडर फॉर्मूला पीने वाले शिशु के लिए, उसे बनाने में इस्तेमाल पानी पाउडर जितना या उससे अधिक महत्वपूर्ण हो सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-fruit-juice/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-fruit-juice/",
+      "title": "क्या फलों के रस में सीसा होता है?",
+      "summary": "हाँ — फलों के रस में मिट्टी, पानी और प्रसंस्करण उपकरणों से आया थोड़ा सीसा हो सकता है, इसलिए नियामक इसके लिए कार्रवाई स्तर तय करते हैं; मात्रा आमतौर पर कम होती है, लेकिन छोटे बच्चे अक्सर रस पीते हैं इसलिए स्तरों पर करीब से नज़र रखी जाती है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-recycled-aluminium-cookware-leach-lead-into-food/",
+      "title": "क्या पुनर्चक्रित एल्युमिनियम के बर्तन भोजन में सीसा छोड़ सकते हैं?",
+      "summary": "हाँ — पुनर्चक्रित एल्युमिनियम कबाड़ से ढले कुछ बर्तनों में संदूषक के रूप में सीसा होता है और पकाते समय वे उसे भोजन में छोड़ सकते हैं, विशेषकर अम्लीय व्यंजनों में; जोखिम उस धातु पर निर्भर करता है जिससे बर्तन बना है, एल्युमिनियम पर नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/",
+      "title": "क्रिसमस लाइट और बिजली के तारों पर सीसे की चेतावनी क्यों होती है?",
+      "summary": "क्योंकि कुछ तारों, केबलों और कॉर्ड की लचीली PVC परत सीसे के यौगिकों से बनी होती है जो उसे टिकाऊ रखने में मदद करते हैं, और उस परत को पकड़ने से हाथों पर सीसा रह सकता है। चेतावनी मुख्यतः पकड़ने के बाद हाथ धोने और तार छोटे बच्चों के मुंह से बाहर रखने का निर्देश है — यह बयान नहीं कि लाइट फेंक देनी चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/",
+      "title": "क्या रंगीन कांच और घर पर सोल्डरिंग बच्चों को सीसे के संपर्क में ला सकते हैं?",
+      "summary": "हाँ — आमतौर पर दीवार पर तैयार पैनल से नहीं, बल्कि कार्य क्षेत्र में सीसे की प्रोफ़ाइल, सीसे के सोल्डर, धूल और कटे टुकड़ों से, और हाथों, कपड़ों और जूतों से जो वह धूल बच्चों के खेलने और खाने की जगह ले जाते हैं। शौक को एक सीमित जगह रखें, बच्चों को बाहर रखें, और उनसे संपर्क से पहले धोएं और कपड़े बदलें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/",
+      "title": "क्या प्राचीन खिलौने और विंटेज रंगे फर्नीचर बच्चों के लिए सुरक्षित हैं?",
+      "summary": "स्वचालित रूप से नहीं। प्राचीन खिलौनों और विंटेज रंगे फर्नीचर में आधुनिक सीमाओं से पहले का सीसा पेंट या धातु भागों में सीसा हो सकता है, इसलिए प्रदर्शन वस्तु मानें, खिलौना नहीं, जब तक प्रमाणित प्रयोगशाला परीक्षण अन्य न दिखाए।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/",
+      "title": "क्या बच्चों के फेस पेंट और पोशाक मेकअप में सीसा होता है?",
+      "summary": "हाँ, फेस पेंट और पोशाक मेकअप में खनिज वर्णकों और रंगों में अशुद्धि के रूप में थोड़ा सीसा हो सकता है, भले ही सीसा इच्छित घटक न हो। लेबल वाले, त्वचा के लिए बने उत्पाद चुनें, मुंह और आंखों से दूर रखें, और उसी दिन धो दें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/",
+      "title": "क्या मोम रंग, चॉक और बच्चों की कला सामग्री में सीसा होता है?",
+      "summary": "हो सकता है, मुख्यतः बिना लेबल वाले, आयातित या पुराने उत्पादों में: खतरनाक सीसा युक्त मोम रंग और रंगीन चॉक जब्त व वापस लिए गए हैं, जबकि आधुनिक नियमों के तहत बिकने वाली बच्चों की कला सामग्री को कठोर सीसा सीमाएँ माननी होती हैं और विषविज्ञानी द्वारा समीक्षित लेबल धारण करना होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/",
+      "title": "सीसा हटाने के लिए प्रमाणित जल फ़िल्टर कैसे चुनें?",
+      "summary": "आकार, कीमत या स्वाद से नहीं, प्रमाणन दावे से चुनें: ठीक उसी मॉडल को NSF/ANSI 53 सीसा कमी प्रमाणन होना चाहिए, आदर्श रूप से NSF/ANSI 42 श्रेणी I कण कमी के साथ, और आप कार्ट्रिज बदलने का खर्च उठा सकें व याद रख सकें।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/",
+      "title": "क्या सीसा सर्विस लाइन का आंशिक प्रतिस्थापन पानी का सीसा बदतर कर सकता है?",
+      "summary": "हां — कुछ समय के लिए कर सकता है। सीसा सर्विस लाइन का केवल हिस्सा बदलना बचे पाइप के अंदर की परत बिगाड़ता है और हफ्तों से महीनों पीने के पानी में सीसा कण छोड़ सकता है, इसलिए पूर्ण प्रतिस्थापन, धोना और प्रमाणित फ़िल्टर महत्वपूर्ण हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/",
+      "title": "क्या बच्चों का बगीचे की नली से पीना सुरक्षित है?",
+      "summary": "साधारण बगीचे की नली पीने के पानी का नल नहीं है, इसलिए बच्चों को आदत के रूप में उससे नहीं पीना चाहिए। नली में जाने वाला पानी रसोई के नल की ही आपूर्ति हो सकता है, लेकिन नली की सामग्री और उसके धातु जोड़ सीसा जोड़ सकते हैं, खासकर धूप में गर्म रुके पानी में।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-rainwater-from-a-roof-tank-safe-from-lead/",
+      "title": "क्या छत टैंक का वर्षा जल सीसे से सुरक्षित है?",
+      "summary": "स्वतः नहीं — वर्षा स्वयं नरम और हल्की अम्लीय है, और टैंक के रास्ते में छत, नालियाँ, पाइप और भंडारण सामग्री धोती है जिनमें हर एक सीसा जोड़ सकता है, इसलिए किसी के पीने से पहले टैंक पानी की जाँच होनी चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/should-private-well-water-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/should-private-well-water-be-tested-for-lead/",
+      "title": "क्या निजी कुएँ के पानी में सीसे की जाँच होनी चाहिए?",
+      "summary": "हाँ — निजी कुएँ की सीसे के लिए कम से कम एक बार जाँच होनी चाहिए, और पाइप, पंप या परिवार के सदस्य बदलने पर फिर, क्योंकि कोई जल आपूर्ति संस्था आपके लिए जाँच नहीं करती और कुएँ के पानी में सीसा आमतौर पर व्यवस्था से ही आता है, ज़मीन से नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "url": "https://leadfreegeneration.org/hi/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/",
+      "title": "क्या दरवाज़े पर जूते उतारने से अंदर सीसे की धूल कम होती है?",
+      "summary": "हाँ। सीसा ले जाने वाली मिट्टी और धूल जूतों के तलों पर घरों में लाई जाती है, और बाहरी जूते दरवाज़े पर छोड़ना — प्रवेश के अंदर और बाहर धोने योग्य पायदानों के साथ — वह रास्ता काटता है। यह अंदर बनी सीसे की धूल, उदाहरण के लिए पुराने रंग से, नहीं हटाता, इसलिए यह गीली सफाई और हाथ धोने के साथ एक आदत के रूप में काम करता है, उनके बदले नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/",
+      "title": "ड्रिप लाइन क्या है और वहाँ की मिट्टी में अक्सर सीसा अधिक क्यों होता है?",
+      "summary": "ड्रिप लाइन छत के किनारे के नीचे मिट्टी की संकरी पट्टी है, जहाँ बारिश छज्जे से नींव के पास टपकती है। पुरानी रंगी इमारत के आसपास यह अक्सर आँगन की सबसे सीसा-दूषित मिट्टी होती है, क्योंकि दशकों का मौसम-क्षतिग्रस्त बाहरी रंग गिरा, धुला और उसी एक पट्टी में जमा हुआ है।",
+      "image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "banner_image": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "date_modified": "2026-12-20T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/hi/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "url": "https://leadfreegeneration.org/hi/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/",
       "title": "भोजन बोने से पहले ऊँची क्यारी मिट्टी और खाद में सीसा कैसे जाँचें?",

@@ -12,6 +12,369 @@
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
   <entry>
+    <title>لماذا تعطي بطارية الرصاص الحمضية أمبير-ساعة أقل عند معدلات التفريغ العالية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>لأن رقم الأمبير-ساعة على الملصق يُقاس عند معدل بطيء واحد مُعلن، وبطارية الرصاص الحمضية لا تستطيع تسليم كل شحنتها المخزنة بهذه السرعة. اسحب تيارًا أقوى فينخفض الجهد أبكر، ويصل القطع أبكر، وينكمش الأمبير-ساعة الذي تحصل عليه فعلًا — وهو أثر يصفه قانون بيوكرت.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يُجرى اختبار سعة بطارية رصاص حمضية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-is-a-lead-acid-battery-capacity-test-done/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-is-a-lead-acid-battery-capacity-test-done/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>يشحن اختبار السعة البطارية بالكامل، ثم يفرّغها بتيار ثابت مضبوط حتى جهد نهائي محدد مع توقيت مدة صمودها. والأمبير-ساعة المقدَّمة، مقارنةً بقيمة الشركة المصنّعة الاسمية عند ذلك المعدل وتلك الحرارة، تعطي سعة البطارية الحقيقية كنسبة مئوية من قيمتها الاسمية.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يعمل جهاز اختبار البطارية بالتوصيلية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-a-conductance-battery-tester-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-a-conductance-battery-tester-work/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>يرسل جهاز اختبار التوصيلية إشارة كهربائية صغيرة عبر البطارية ويقيس مدى سهولة مرور التيار عبر بنيتها الداخلية. ومن تلك الاستجابة يقدّر قدرة التشغيل، عادةً على شكل أمبير تشغيل بارد (CCA) مقاس ونسبة مئوية للصحة مقارنةً بالقيمة الاسمية التي تدخلها — تقدير سريع، لا تفريغ كامل.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما انخفاض الجهد الطبيعي عند تشغيل محرك؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-voltage-drop-is-normal-when-cranking-an-engine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>بطارية 12 فولت سليمة ومشحونة تهبط تحت محرك التشغيل، لكن يجب أن تحافظ على نحو 9.6 فولت أو أكثر عند أعمدة البطارية أثناء التشغيل عند نحو 21 درجة مئوية، منخفضة من قراءة راحة قرب 12.6 فولت. والهبوط الأعمق على بطارية مشحونة يشير إلى بطارية ضعيفة أو توصيل سيئ أو محرك تشغيل يسحب تيارًا زائدًا.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما الشحنة السطحية وكم يجب أن ترتاح البطارية قبل اختبار الجهد؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>الشحنة السطحية جهد مؤقت مرتفع اصطناعيًا على سطح الألواح بعد الشحن أو القيادة مباشرة، فيجامل جهاز القياس البطارية. ولقراءة موثوقة لجهد الراحة، اترك بطارية الرصاص الحمضية بلا شحن وبلا حمل أربع ساعات على الأقل، ويفضل طوال الليل أو 24 ساعة كاملة.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا يتناقص تيار الشحن كلما امتلأت بطارية الرصاص-حمض؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>لأن بطارية الرصاص-حمض تقبل الشحنة بسهولة وهي مفرّغة، لكن ببطء فقط وهي شبه ممتلئة. فمتى بلغ الشاحن حد جهده أبقى ذلك الجهد وترك التيار ينخفض من تلقاء نفسه — فالتناقص هو تشبّع البطارية لا تعطل الشاحن، وقطع هذه المرحلة يترك البطارية ناقصة الشحن.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تضبط وحدة تحكم الشحن الشمسية لبطاريات السائلة وAGM والجل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>ابدأ من أرقام مصنّع البطارية لا من ملف إعداد عام: اضبط جهد النظام، ثم جهود الامتصاص والتعويم لنوع بطاريتك بالضبط، ولا تفعّل المعادلة إلا لبطاريات سائلة تسمح بها، وفعّل تعويض درجة الحرارة. وحدة التحكم المتروكة على ملف نوع البطارية الخاطئ قد تشحن مجموعة البطاريات بأقل أو أكثر من اللازم بصمت في كل يوم مشمس.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تشحن مجموعة بطاريات رصاص حمضية 24 فولت؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>اشحنها كمجموعة 24 فولت واحدة بشاحن أو متحكم 24 فولت مضبوط على جهود صانع البطارية — عادة نحو 28.8 إلى 29.4 فولت امتصاص ونحو 27.0 فولت تعويم عند 25 °C — لا بشحن كل بطارية 12 فولت منفصلة في مكانها. افحص أيضًا جهد كل بطارية، لأن مجموعة قد تبدو صحيحة إجمالًا بينما نصفها ينحرف.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن للرحلات القصيرة أن تقتل بطارية السيارة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-short-trips-kill-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-short-trips-kill-a-car-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — ليس في رحلة واحدة، لكن الرحلات القصيرة المتكررة يمكن أن تقتل بطارية السيارة ببطء بتركها ناقصة الشحن. كل تشغيل يأخذ طاقة، ورحلة قصيرة بطيئة غالبًا لا تعيدها كلها، فتعيش البطارية مفرغة جزئيًا وتتكبرت مبكرًا.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كم يجب أن تقود لإعادة شحن بطارية السيارة بعد تشغيلها بكابلات؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>قد باستمرار 20 إلى 30 دقيقة لإعادة شحنة كافية لإعادة التشغيل بموثوقية، مع إطفاء الأحمال الكهربائية الثقيلة — لكن تلك قيادة استرداد، لا إعادة شحن كاملة، التي تحتاج عادة شاحنًا موصولًا بالكهرباء.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يجب فصل بطارية السيارة قبل شحنها؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/should-you-disconnect-a-car-battery-before-charging-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/should-you-disconnect-a-car-battery-before-charging-it/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>ليس دائمًا: كثير من الشواحن الذكية الحديثة مصممة لشحن بطارية ما تزال موصولة في السيارة، لكن بعض أدلة المركبة والشاحن تطلب فصل الكابل السالب أولًا — وعند اختلاف الأدلة، يغلب دليل المركبة.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا لا يشحن الشاحن الذكي بطارية فارغة تمامًا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>لأن الشاحن لا يستطيع رؤية البطارية. الشواحن الذكية تحتاج جهدًا أدنى من البطارية قبل أن تعمل — غالبًا نحو 1 فولت — فتبدو بطارية فرغت تحت ذلك الحد، للشاحن، كأن لا شيء موصول أصلًا.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن شحن بطارية الرصاص الحمضية بشاحن بطارية ليثيوم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>لا — ليس بشاحن صُنع لبطاريات الليثيوم فقط. الاستثناء هو شاحن متعدد الكيمياء له وضع صحيح لبطاريات الرصاص الحمضية: اختر ذلك الوضع، فيشحن بوصفه شاحن رصاص حمضي لا شاحن ليثيوم.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>بكم أمبير يجب شحن بطارية رصاص-حمض؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>اشحن بتيار تحدده سعة البطارية لا الحد الأقصى للشاحن: كقاعدة عملية، نحو 10 إلى 13% من سعة الأمبير-ساعة لبطاريات flooded وgel، وحتى نحو 20% لـAGM، ما لم يحدد صانع البطارية غير ذلك.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تستخدم شاحنًا ذكيًا على بطارية رصاص-حمض؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>يتحكم الشاحن الذكي في الجهد نيابة عنك، لكنك أنت من يختار البرنامج: تحقق من نوع البطارية وجهدها، وصّل والشاحن غير موصول بالكهرباء، واختر وضع flooded أو AGM أو gel المطابق، ثم دع الدورة تنتهي دون مقاطعة.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يراكم الفطر البري الرصاص من التربة وجوانب الطرق؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم. يمتص الفطر البري عناصر من التربة والركيزة التي ينمو فيها، وبعض الأنواع تراكم الرصاص بشكل ملحوظ — خاصة بجانب الطرق المزدحمة وفي المدن وعلى الأرض الملوثة. أين تقطف مهم بقدر ما تقطف: اختر مواقع نظيفة بعيدا عن المرور والصناعة، واعتبر فطر جانب الطريق غذاء يُترك خلفك.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يعرّضك أكل لحم الطرائد للرصاص من الذخيرة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم. عندما يُصاد حيوان بذخيرة رصاصية، يمكن أن تبقى شظايا رصاص صغيرة في اللحم، معظمها أصغر من أن تُرى أو تُحس، ومن يأكل ذلك اللحم يمكن أن يبتلع الرصاص معه. الخطر أعلى على الأطفال الصغار والحوامل والعائلات التي تأكل الطرائد كثيرا؛ واستخدام ذخيرة خالية من الرصاص يزيل هذا الطريق تماما.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن تحتوي مكملات الكالسيوم وما قبل الولادة على الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-calcium-and-prenatal-supplements-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-calcium-and-prenatal-supplements-contain-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم. وُجد رصاص ضئيل مرارًا في بعض مكملات الكالسيوم وما قبل الولادة، خاصة المنتجات المصنوعة من مصادر معدنية طبيعية مثل مسحوق العظم والدولوميت وصدف المحار. وتتفاوت الكميات كثيرًا بحسب المنتج، لذا فالإجابة هي اختيار منتجات مفحوصة والتحدث إلى طبيب، لا إيقاف مكملات يحتاجها الحمل.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد رصاص في حليب الأطفال الصناعي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-baby-formula/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-baby-formula/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم، قد توجد كميات ضئيلة، لكن الفحوص الحديثة في الولايات المتحدة وجدت مستويات غير قابلة للكشف أو منخفضة جدًا في معظم العينات. وبالنسبة لطفل يُغذى بالحليب الصناعي المسحوق، قد يكون الماء المستعمل في تحضيره مهمًا بقدر المسحوق نفسه أو أكثر.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد رصاص في عصير الفاكهة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-fruit-juice/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-fruit-juice/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — يمكن أن يحتوي عصير الفاكهة على كميات صغيرة من الرصاص من التربة والماء ومعدات المعالجة، ولذلك تضع الجهات التنظيمية مستويات إجراء له؛ الكميات منخفضة عادة، لكن لأن الأطفال الصغار يشربون العصير كثيرًا، تُراقب المستويات عن كثب.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لأواني الألومنيوم المعاد تدويره أن تسرّب الرصاص إلى الطعام؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-recycled-aluminium-cookware-leach-lead-into-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — بعض القدور المصبوبة من خردة ألومنيوم معاد تدويرها تحتوي على الرصاص كملوّث ويمكن أن تطلقه في الطعام أثناء الطهي، خاصة مع الأطباق الحمضية؛ والخطر يعتمد على المعدن الذي صُنع منه القدر، لا على الألومنيوم نفسه.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تحمل أضواء عيد الميلاد والأسلاك الكهربائية تحذيرات رصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>لأن طلاء PVC المرن على بعض الأسلاك والكابلات والحبال مصنوع بمركبات رصاص تساعد على دوامه، وإمساك ذلك الطلاء قد يترك رصاصًا على اليدين. التحذير أساسًا تعليمات لغسل اليدين بعد الإمساك وإبقاء الأسلاك خارج أفواه الأطفال الصغار — لا بيان بأن الأضواء يجب رميها.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن للزجاج الملون واللحام المنزلي تعريض الأطفال للرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — عادة ليس عبر اللوحة المنتهية على الجدار، بل عبر شريط الرصاص ولحام الرصاص والغبار والقصاصات في منطقة العمل، وعبر اليدين والملابس والأحذية التي تحمل ذلك الغبار إلى حيث يلعب الأطفال ويأكلون. أبقِ الهواية في مكان واحد محتوى، وأبقِ الأطفال خارجًا، واغتسل وغيّر ملابسك قبل ملامستهم.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل الألعاب العتيقة والأثاث المطلي القديم آمنة للأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>ليست آمنة تلقائيا. قد تحمل الألعاب العتيقة والأثاث المطلي القديم طلاء رصاصيا أو رصاصا في أجزاء معدنية من قبل الحدود الحديثة، فعاملها قطع عرض، لا ألعابا، ما لم يظهر اختبار مختبر معتمد غير ذلك.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد رصاص في طلاء الوجه ومكياج الأزياء للأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم، قد يحتوي طلاء الوجه ومكياج الأزياء على كميات صغيرة من الرصاص كشائبة في الأصباغ المعدنية والملونات، حتى عندما لا يكون الرصاص مكونا مقصودا. اختر منتجات موسومة مصنوعة للجلد، وأبعدها عن الفم والعينين، واغسلها في اليوم نفسه.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد رصاص في أقلام الشمع والطباشير ولوازم فن الأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>قد يوجد، أساسًا في المنتجات بلا ملصق أو المستوردة أو القديمة: فقد صودرت واستُرجعت أقلام شمع وطباشير ملونة تحتوي على رصاص خطير، بينما يجب أن تستوفي لوازم فن الأطفال المباعة وفق قواعد حديثة حدود رصاص صارمة وتحمل ملصقًا راجعه أخصائي سموم.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تختار مرشح ماء معتمدًا لإزالة الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>اختر بحسب ادعاء الاعتماد، لا بحسب الشكل أو السعر أو الطعم: يجب أن يكون الطراز نفسه معتمدًا وفق NSF/ANSI 53 لتقليل الرصاص، ويفضل مع NSF/ANSI 42 لتقليل الجسيمات من الفئة الأولى، ويجب أن تقدر على دفع ثمن تبديل الخراطيش وتذكره.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يجعل الاستبدال الجزئي لخط خدمة رصاصي رصاص الماء أسوأ؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — لفترة، يمكنه. استبدال جزء فقط من خط خدمة رصاصي يزعج الترسبات داخل الأنبوب المتبقي ويمكن أن يطلق جزيئات رصاص في مياه الشرب لأسابيع إلى أشهر، لذلك يهم الاستبدال الكامل والشطف ومرشح معتمد.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل من الآمن أن يشرب الأطفال من خرطوم الحديقة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>خرطوم الحديقة العادي ليس صنبور مياه شرب، لذلك لا ينبغي أن يشرب الأطفال منه كعادة. قد تكون المياه الداخلة إلى الخرطوم من الإمداد نفسه مثل صنبور المطبخ، لكن مادة الخرطوم ووصلاته المعدنية يمكن أن تضيف الرصاص، خاصة إلى المياه التي بقيت دافئة في الشمس.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل ماء المطر من خزان السطح آمن من الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-rainwater-from-a-roof-tank-safe-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>ليس تلقائيًا — المطر نفسه يسر وقليل الحموضة، وفي طريقه إلى الخزان يغسل مواد السطح والمزاريب والأنابيب والتخزين التي يمكن لكل منها إضافة رصاص، لذا يجب فحص ماء الخزان قبل أن يشربه أحد.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يجب فحص ماء البئر الخاصة بحثًا عن الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/should-private-well-water-be-tested-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/should-private-well-water-be-tested-for-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم — يجب فحص البئر الخاصة بحثًا عن الرصاص مرة واحدة على الأقل، ومرة أخرى عند تغيّر السباكة أو المضخة أو أفراد الأسرة، لأنه لا توجد شركة مياه تفحصها نيابة عنك، والرصاص في ماء البئر يأتي عادة من النظام نفسه لا من الأرض.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل خلع الأحذية عند الباب يقلل غبار الرصاص في الداخل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>نعم. تُحمل التربة والغبار المحملان بالرصاص إلى المنازل على نعال الأحذية، وترك أحذية الخارج عند الباب — مع سجادات قابلة للغسل داخل المدخل وخارجه — يقطع ذلك الطريق. لا يزيل غبار الرصاص المصنوع في الداخل، مثلًا من طلاء قديم، لذا يعمل عادة واحدة إلى جانب التنظيف الرطب وغسل اليدين، لا بدلًا منهما.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو خط التنقيط ولماذا تكون التربة هناك مرتفعة الرصاص غالبًا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>خط التنقيط هو شريط التربة الضيق تحت حافة السقف، حيث يقطر المطر من الأفاريز بجانب الأساس. حول مبنى قديم مطلي يكون غالبًا التربة الأكثر تلوثًا بالرصاص في الفناء، لأن عقودًا من الطلاء الخارجي المتقادم سقطت وغُسلت واستقرت في ذلك الشريط الواحد.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
     <title>كيف تتحقق من تربة الأحواض المرتفعة والسماد بحثا عن الرصاص قبل زراعة الغذاء؟</title>
     <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />

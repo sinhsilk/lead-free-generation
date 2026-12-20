@@ -17,6 +17,369 @@
   </image>
   <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>为什么铅酸电池在高放电率下给出的安时更少？</title>
+    <link>https://leadfreegeneration.org/zh/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</link>
+    <description>因为标签上的安时数字是在一个缓慢、注明的倍率下测得的，而铅酸电池无法那么快地交出全部储存电量。电流拉得越强，电压越早下降，截止越早到来，你实际得到的安时就越少——这正是 Peukert 定律所描述的效应。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>铅酸蓄电池容量测试是如何进行的？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-is-a-lead-acid-battery-capacity-test-done/</link>
+    <description>容量测试先将蓄电池充满电，然后以受控的恒定电流将其放电至设定的终止电压，同时计时它能持续多久。所提供的安时与制造商在该放电率和温度下的额定值相比较，得出蓄电池的真实容量占其额定值的百分比。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-is-a-lead-acid-battery-capacity-test-done/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>电导式蓄电池测试仪是如何工作的？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-does-a-conductance-battery-tester-work/</link>
+    <description>电导测试仪向蓄电池发送一个小电信号，测量电流通过其内部结构的难易程度。根据这一响应，它估算启动能力，通常表示为测得的冷启动电流（CCA）和相对于您输入的额定值的健康百分比——这是一种快速估算，而不是一次完整的放电。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-does-a-conductance-battery-tester-work/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>启动发动机时多大的电压降是正常的？</title>
+    <link>https://leadfreegeneration.org/zh/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</link>
+    <description>一块健康、已充电的12伏电池在启动机下会下陷，但约21°C启动时应在电池极柱保持约9.6伏或更高，从接近12.6伏的静置读数下降。已充电电池下陷更深，指向电池弱、连接不良，或启动机电流过大。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>什么是表面电荷，电池在电压测试前应静置多久？</title>
+    <link>https://leadfreegeneration.org/zh/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</link>
+    <description>表面电荷是充电或行驶后极板表面暂时人为偏高的电压，会让仪表把电池显得更好。要得到可信的静置电压读数，应让铅酸电池在不充电、无负载状态下静置至少四小时，最好过夜或满24小时。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>为什么铅酸电池越充满，充电电流越逐渐减小？</title>
+    <link>https://leadfreegeneration.org/zh/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</link>
+    <description>因为铅酸电池放电时容易接受电荷，接近充满时却只能缓慢接受。充电器一旦达到电压上限，就保持该电压，让电流自行下降——这种减小是电池在饱和，而不是充电器出故障，截短这一阶段会让电池充电不足。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>如何为富液式、AGM 和凝胶电池设置太阳能充电控制器？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</link>
+    <description>应从电池制造商的数据出发，而不是通用预设：先设置系统电压，再按你的确切电池类型设置吸收电压和浮充电压，仅对允许均衡的富液式电池开启均衡，并启用温度补偿。控制器若停留在错误的电池类型配置上，可能在每个晴天悄悄让电池组充电不足或过充。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>如何给24伏铅酸电池组充电？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</link>
+    <description>把它作为一个24伏电池组，用按电池制造商电压设置的24伏充电器或控制器充电——25 °C时通常吸收电压约28.8至29.4伏、浮充约27.0伏——而不是在原位分别给每个12伏电池充电。还要检查每个电池的电压，因为电池组整体可能看起来正确，而其中一半正在漂移。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>短途行驶会毁掉汽车电池吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-short-trips-kill-a-car-battery/</link>
+    <description>会——不是一次短途，而是反复短途会因充电不足慢慢毁掉汽车电池。每次启动都取走电量，而一次短暂缓慢的行程常常不能全部补回，于是电池长期处于部分放电状态，提前硫酸盐化。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-short-trips-kill-a-car-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>搭电启动后应开多久给汽车蓄电池充电？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</link>
+    <description>连续驾驶20到30分钟，关掉重电气负载，以恢复足够电量可靠地再次启动——但那是恢复性驾驶，不是充满电，充满通常需要插电充电器。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>充电前应该断开汽车蓄电池吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/should-you-disconnect-a-car-battery-before-charging-it/</link>
+    <description>不一定：许多现代智能充电器就是为给仍连接在车上的蓄电池充电而设计的，但有些车辆和充电器手册要求先断开负极电缆——当手册不一致时，以车辆手册为准。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/should-you-disconnect-a-car-battery-before-charging-it/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>为什么智能充电器不给完全没电的电池充电？</title>
+    <link>https://leadfreegeneration.org/zh/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</link>
+    <description>因为充电器看不见电池。智能充电器需要电池提供最低电压才开机——常约1 V——所以低于该阈值放空的电池，在充电器看来像什么都没接。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>能用锂电池充电器给铅酸电池充电吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</link>
+    <description>不能——不能用只为锂电池制造的充电器。例外是带有正规铅酸模式的多化学充电器：选择该模式时，它就是按铅酸充电器工作，而不是锂充电器。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>铅酸电池应该用多少安培充电？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</link>
+    <description>充电电流由电池容量决定，而不是充电器的最大值：作为实用规则，flooded（富液式）和 gel（胶体）电池约为安时容量的 10% 至 13%，AGM 最高约 20%，除非电池制造商另有规定。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>如何用智能充电器给铅酸电池充电？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</link>
+    <description>智能充电器替你控制电压，但程序仍由你选择：先确认电池类型和电压，在充电器未插电时连接，选择与之匹配的 flooded（富液式）、AGM 或 gel（胶体）模式，然后让整个周期不受打扰地完成。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>野生蘑菇会从土壤和路边积累铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</link>
+    <description>会。野生蘑菇从生长的土壤和基质中吸收元素，一些物种明显积累铅——尤其在繁忙道路旁、城市里和污染土地上。你在哪里采与采什么同样重要：选择远离交通和工业的干净地点，把路边蘑菇当作应留下的食物。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>吃野味会让你接触到弹药中的铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</link>
+    <description>会。当动物被铅弹药射杀时，微小的铅碎片可能留在肉里，大多数小到看不见也感觉不到，吃这种肉的人可能随之摄入铅。幼儿、孕妇和经常吃野味的家庭风险最高；使用无铅弹药可完全消除这一途径。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>钙补充剂和孕期补充剂会含有铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-calcium-and-prenatal-supplements-contain-lead/</link>
+    <description>会。一些钙补充剂和孕期补充剂中反复发现痕量铅，尤其是用骨粉、白云石和牡蛎壳等天然矿物来源制成的产品。含量因产品差异很大，因此答案是选择经过检测的产品并与临床医生交谈，而不是停止孕期需要的补充剂。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-calcium-and-prenatal-supplements-contain-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>婴儿配方奶粉里有铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-there-lead-in-baby-formula/</link>
+    <description>有，可能存在痕量铅，但美国近期的检测发现，大多数样品中铅未检出或含量很低。对于喝配方奶粉的婴儿，冲调所用的水可能与奶粉本身同样重要，甚至更重要。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-there-lead-in-baby-formula/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>果汁中有铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-there-lead-in-fruit-juice/</link>
+    <description>有——果汁可含有来自土壤、水和加工设备的小量铅，因此监管机构为其设定行动水平；含量通常较低，但由于幼儿经常喝果汁，其水平受到密切监测。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-there-lead-in-fruit-juice/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>再生铝炊具会把铅释放到食物中吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</link>
+    <description>会——一些用再生铝废料铸造的锅含有作为污染物的铅，烹饪时可将其释放到食物中，酸性菜肴尤其如此；风险取决于锅所用的金属，而不是铝本身。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>为什么圣诞灯和电线带有铅警告？</title>
+    <link>https://leadfreegeneration.org/zh/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</link>
+    <description>因为一些电线、电缆和电源线的柔性 PVC 涂层用铅化合物制成以帮助耐用，拿取该涂层可能在手上留下铅。警告主要是拿取后洗手、让电线远离幼儿嘴巴的指示——不是说灯必须扔掉。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>彩色玻璃和家庭焊接会使儿童接触铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</link>
+    <description>会——通常不是通过墙上完成的玻璃板，而是通过工作区的铅条、含铅焊料、灰尘和边角料，以及把灰尘带到儿童玩耍和进食之处的手、衣服和鞋子。把爱好限制在一个可控地点，让儿童远离，接触儿童前洗手并换衣。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>古董玩具和复古涂漆家具对儿童安全吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</link>
+    <description>不自动安全。古董玩具和复古涂漆家具可能带有现代限值之前的铅漆或金属部件中的铅，因此应作展示品而非玩具，除非认证实验室检测显示其他结果。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>儿童面部彩绘和服装化妆品含铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</link>
+    <description>含。面部彩绘和服装化妆品可能含有少量铅，作为矿物颜料和着色剂中的杂质，即使铅不是有意添加的成分。请选择有标签、为皮肤设计的产品，远离嘴和眼睛，并在当天洗掉。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>蜡笔、粉笔和儿童美术用品中有铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</link>
+    <description>可能有，主要在无标签、进口或旧产品中：含危险铅的蜡笔和彩色粉笔曾被查获和召回，而按现代规则销售的儿童美术用品必须满足严格的铅限值，并带经毒理学家审查的标签。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>如何选择经认证可去除铅的净水器？</title>
+    <link>https://leadfreegeneration.org/zh/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</link>
+    <description>按认证声明选择，而不是按形状、价格或口感：确切型号应获得 NSF/ANSI 53 减少铅认证，最好同时有 NSF/ANSI 42 一级颗粒物减少认证，而且你必须负担得起并记得更换滤芯。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>部分更换铅服务管线会使水中铅更糟吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</link>
+    <description>会——在一段时间内会。只更换铅服务管线的一部分会扰动剩余管道内壁水垢，并可能在数周至数月内将铅颗粒释放到饮用水中，因此完整更换、冲洗和经认证过滤器很重要。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>儿童从花园水管喝水安全吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</link>
+    <description>普通花园水管不是饮用水龙头，所以儿童不应养成从中喝水的习惯。进入水管的水可能与厨房龙头是同一供水，但水管材料及其金属接头可能添加铅，尤其是添加到在阳光下变温滞留的水中。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>屋顶水箱的雨水在铅方面安全吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</link>
+    <description>并非自动安全——雨水本身是软水且微酸，在进入水箱的路上冲刷屋顶、排水槽、管道和储存材料，每一处都可能增加铅，因此水箱水在任何人饮用前都应检测。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>私人井水应该检测铅吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/should-private-well-water-be-tested-for-lead/</link>
+    <description>应该——私人水井至少应检测一次铅，管道、水泵或家庭成员变化时再检测，因为没有供水公司替你检查，而且井水中的铅通常来自系统本身，而不是地下。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/should-private-well-water-be-tested-for-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>在门口脱鞋能减少室内铅尘吗？</title>
+    <link>https://leadfreegeneration.org/zh/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</link>
+    <description>能。带铅的土壤和灰尘会附在鞋底带入家中，把户外鞋留在门口——入口内外都放可洗地垫——能切断这条途径。它不能清除室内产生的铅尘，例如旧油漆产生的，因此它作为与湿式清洁和洗手并行的一个习惯起作用，而不是替代它们。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>什么是滴水线，为什么那里的土壤含铅量往往很高？</title>
+    <link>https://leadfreegeneration.org/zh/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</link>
+    <description>滴水线是屋顶边缘下方的一条狭窄土壤带，雨水从屋檐滴落到地基旁。在一栋刷过油漆的老建筑周围，它往往是院子里含铅最高的土壤，因为几十年来风化的外墙油漆已掉落、冲刷并沉积在这一条带上。</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
     <title>种植食物前如何检查高架苗床土壤和堆肥中的铅？</title>
     <link>https://leadfreegeneration.org/zh/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/</link>
     <description>种植前，分别检测苗床下的地面和你填入的材料。高架苗床只有在填料干净、且对下方铅水平足够深时才保护食物——因此对每个区域采样，送实验室测总铅，并按 EPA 园艺指南以 mg/kg 读取结果。</description>

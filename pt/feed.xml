@@ -17,6 +17,369 @@
   </image>
   <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Por que uma bateria de chumbo-ácido fornece menos ampères-hora em taxas altas de descarga?</title>
+    <link>https://leadfreegeneration.org/pt/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</link>
+    <description>Porque o valor de ampères-hora do rótulo é medido em uma taxa lenta e declarada, e uma bateria de chumbo-ácido não consegue entregar toda a carga armazenada tão rápido. Ao exigir mais corrente, a tensão cai mais cedo, o corte chega mais cedo e os ampères-hora reais diminuem — efeito descrito pela lei de Peukert.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como é feito um teste de capacidade de bateria de chumbo-ácido?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-is-a-lead-acid-battery-capacity-test-done/</link>
+    <description>Um teste de capacidade carrega totalmente a bateria e depois a descarrega a uma corrente constante e controlada até uma tensão final definida, cronometrando quanto tempo ela dura. Os ampères-hora fornecidos, comparados com a classificação do fabricante naquela taxa e temperatura, dão a capacidade real da bateria como percentual de sua classificação.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-is-a-lead-acid-battery-capacity-test-done/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como funciona um testador de bateria por condutância?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-does-a-conductance-battery-tester-work/</link>
+    <description>Um testador de condutância envia um pequeno sinal elétrico pela bateria e mede com que facilidade a corrente passa por sua estrutura interna. A partir dessa resposta, ele estima a capacidade de partida, normalmente como CCA medido e um percentual de saúde em relação à classificação inserida — uma estimativa rápida, não uma descarga completa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-does-a-conductance-battery-tester-work/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Qual queda de tensão é normal ao dar partida em um motor?</title>
+    <link>https://leadfreegeneration.org/pt/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</link>
+    <description>Uma bateria de 12 volts saudável e carregada afunda sob o motor de partida, mas deve manter cerca de 9,6 volts ou mais nos polos enquanto dá partida a cerca de 21 °C, caindo de uma leitura em repouso próxima de 12,6 volts. Um afundamento maior em bateria carregada aponta para bateria fraca, má conexão ou motor de partida consumindo corrente demais.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>O que é carga superficial e quanto tempo uma bateria deve repousar antes de um teste de tensão?</title>
+    <link>https://leadfreegeneration.org/pt/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</link>
+    <description>A carga superficial é uma tensão temporária e artificialmente alta na superfície das placas logo após carregar ou dirigir, fazendo o medidor favorecer a bateria. Para uma leitura confiável em repouso, deixe uma bateria de chumbo-ácido sem carga nem consumo por pelo menos quatro horas, de preferência durante a noite ou por 24 horas completas.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Por que a corrente de carga diminui à medida que uma bateria de chumbo-ácido se enche?</title>
+    <link>https://leadfreegeneration.org/pt/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</link>
+    <description>Porque uma bateria de chumbo-ácido aceita carga prontamente quando está descarregada, mas apenas lentamente quando está quase cheia. Quando o carregador atinge o seu limite de tensão, ele mantém essa tensão e deixa a corrente cair por si só — a diminuição é a bateria saturando, não o carregador falhando, e encurtar esse estágio deixa a bateria carregada de menos.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como configurar um controlador de carga solar para baterias inundadas, AGM e de gel?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</link>
+    <description>Comece pelos números do fabricante da bateria, não por um perfil genérico: ajuste a tensão do sistema, depois as tensões de absorção e flutuação para o seu tipo exato de bateria, ative a equalização apenas em baterias inundadas que a permitam e ative a compensação de temperatura. Um controlador deixado no perfil errado pode carregar o banco de menos ou de mais, em silêncio, a cada dia de sol.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como carregar um banco de baterias de chumbo-ácido de 24 volts?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</link>
+    <description>Carregue-o como um único banco de 24 volts com um carregador ou controlador de 24 volts ajustado às voltagens do fabricante da bateria — normalmente cerca de 28,8 a 29,4 volts de absorção e cerca de 27,0 volts de flutuação a 25 °C —, não carregando cada bateria de 12 volts separadamente no lugar. Verifique também a voltagem de cada bateria, porque um banco pode parecer correto no conjunto enquanto uma metade se desvia.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Trajetos curtos podem matar a bateria de um carro?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-short-trips-kill-a-car-battery/</link>
+    <description>Sim — não em um único trajeto, mas trajetos curtos repetidos podem matar aos poucos a bateria de um carro ao deixá-la mal carregada. Cada partida retira energia, e uma viagem breve e lenta muitas vezes não repõe tudo, então a bateria vive parcialmente descarregada e sulfata cedo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-short-trips-kill-a-car-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Por quanto tempo dirigir para recarregar a bateria após uma partida com cabos?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</link>
+    <description>Dirija continuamente de 20 a 30 minutos para recuperar carga suficiente para partir de novo com confiabilidade, com as cargas elétricas pesadas desligadas — mas isso é uma condução de recuperação, não uma recarga completa, que geralmente precisa de um carregador de tomada.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Você deve desconectar a bateria do carro antes de carregá-la?</title>
+    <link>https://leadfreegeneration.org/pt/updates/should-you-disconnect-a-car-battery-before-charging-it/</link>
+    <description>Nem sempre: muitos carregadores inteligentes modernos são feitos para carregar a bateria ainda conectada no carro, mas alguns manuais do veículo e do carregador mandam desconectar primeiro o cabo negativo — e quando os manuais discordam, o do veículo vence.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/should-you-disconnect-a-car-battery-before-charging-it/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Por que um carregador inteligente não carrega uma bateria totalmente descarregada?</title>
+    <link>https://leadfreegeneration.org/pt/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</link>
+    <description>Porque o carregador não consegue ver a bateria. Carregadores inteligentes precisam de uma tensão mínima da bateria para ligar — muitas vezes cerca de 1 V —, então uma bateria abaixo desse limiar parece, para o carregador, como se nada estivesse conectado.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>É possível carregar uma bateria de chumbo-ácido com um carregador de bateria de lítio?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</link>
+    <description>Não — não com um carregador feito apenas para baterias de lítio. A exceção é um carregador multiquímica com um modo adequado para chumbo-ácido: ao selecionar esse modo, ele carrega como carregador de chumbo-ácido, não como carregador de lítio.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Com quantos ampères carregar uma bateria de chumbo-ácido?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</link>
+    <description>Carregue com uma corrente definida pela capacidade da bateria, não pelo máximo do carregador: como regra prática, cerca de 10 a 13% da capacidade em ampères-hora para baterias flooded e gel, e até cerca de 20% para AGM, salvo se o fabricante especificar outra coisa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como usar um carregador inteligente em uma bateria de chumbo-ácido?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</link>
+    <description>Um carregador inteligente controla a tensão por você, mas o programa é você quem escolhe: verifique o tipo e a tensão da bateria, conecte com o carregador fora da tomada, selecione o modo flooded, AGM ou gel correspondente e deixe o ciclo terminar sem interrupção.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Cogumelos silvestres podem acumular chumbo do solo e das beiras de estrada?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</link>
+    <description>Sim. Cogumelos silvestres absorvem elementos do solo e do substrato onde crescem, e algumas espécies acumulam chumbo de forma perceptível — sobretudo ao lado de estradas movimentadas, em cidades e em terrenos contaminados. Onde você colhe importa tanto quanto o que colhe: escolha locais limpos longe de tráfego e indústria, e trate cogumelos de beira de estrada como alimento para deixar para trás.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comer carne de caça pode expor você ao chumbo da munição?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</link>
+    <description>Sim. Quando um animal é abatido com munição de chumbo, pequenos fragmentos de chumbo podem ficar na carne, a maioria pequenos demais para ver ou sentir, e quem come essa carne pode ingerir chumbo com ela. O risco é maior para crianças pequenas, mulheres grávidas e famílias que comem caça com frequência; usar munição sem chumbo elimina completamente essa via.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Suplementos de cálcio e pré-natais podem conter chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-calcium-and-prenatal-supplements-contain-lead/</link>
+    <description>Sim. Repetidamente foi encontrado chumbo traço em alguns suplementos de cálcio e pré-natais, especialmente produtos feitos de fontes minerais naturais como farinha de osso, dolomita e concha de ostra. As quantidades variam muito por produto, então a resposta é escolher produtos testados e falar com um profissional de saúde, não parar suplementos de que uma gravidez precisa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-calcium-and-prenatal-supplements-contain-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Há chumbo na fórmula infantil?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-there-lead-in-baby-formula/</link>
+    <description>Sim, pode haver quantidades traço, mas testes recentes nos Estados Unidos encontraram níveis não detectáveis ou muito baixos na maioria das amostras. Para um bebê alimentado com fórmula em pó, a água usada no preparo pode importar tanto quanto, ou mais que, o próprio pó.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-there-lead-in-baby-formula/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Há chumbo no suco de frutas?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-there-lead-in-fruit-juice/</link>
+    <description>Sim — o suco de frutas pode conter pequenas quantidades de chumbo vindas do solo, da água e dos equipamentos de processamento, e é por isso que os reguladores definem níveis de ação para ele; as quantidades costumam ser baixas, mas, como crianças pequenas bebem suco com frequência, os níveis são acompanhados de perto.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-there-lead-in-fruit-juice/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Panelas de alumínio reciclado podem liberar chumbo na comida?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</link>
+    <description>Sim — algumas panelas fundidas a partir de sucata de alumínio reciclado contêm chumbo como contaminante e podem liberá-lo na comida durante o cozimento, especialmente em pratos ácidos; o risco depende do metal de que a panela é feita, não do alumínio em si.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Por que luzes de Natal e cabos elétricos trazem avisos de chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</link>
+    <description>Porque o revestimento flexível de PVC de alguns fios, cabos e cordões é feito com compostos de chumbo que ajudam a durar, e manusear esse revestimento pode deixar chumbo nas mãos. O aviso é sobretudo uma instrução para lavar as mãos após manusear e manter cabos fora da boca de crianças pequenas — não uma declaração de que as luzes devem ser jogadas fora.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Vitrais e soldagem em casa podem expor crianças ao chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</link>
+    <description>Sim — normalmente não pelo painel acabado na parede, mas pelo perfil de chumbo, pela solda com chumbo, pela poeira e pelos recortes na área de trabalho, e por mãos, roupas e calçados que levam essa poeira para onde as crianças brincam e comem. Mantenha o hobby em um só lugar contido, mantenha as crianças fora e lave-se e troque-se antes de ter contato com elas.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Brinquedos antigos e móveis pintados vintage são seguros para crianças?</title>
+    <link>https://leadfreegeneration.org/pt/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</link>
+    <description>Não automaticamente. Brinquedos antigos e móveis pintados vintage podem ter tinta com chumbo ou chumbo em peças metálicas de antes dos limites modernos, então trate como peças de exposição, não brinquedos, salvo se teste de laboratório certificado mostrar outra coisa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Há chumbo em tinta facial e maquiagem de fantasia para crianças?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</link>
+    <description>Sim, tinta facial e maquiagem de fantasia podem conter pequenas quantidades de chumbo como impureza em pigmentos minerais e corantes, mesmo quando o chumbo não é ingrediente intencional. Escolha produtos rotulados feitos para a pele, mantenha longe da boca e dos olhos e lave no mesmo dia.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Há chumbo em giz de cera, giz e materiais de arte infantis?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</link>
+    <description>Pode haver, sobretudo em produtos sem rótulo, importados ou antigos: giz de cera e giz colorido com chumbo perigoso já foram apreendidos e recolhidos, enquanto materiais de arte infantis vendidos sob regras modernas devem cumprir limites rigorosos de chumbo e trazer rótulo revisado por toxicologista.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Como escolher um filtro de água certificado para remover chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</link>
+    <description>Escolha pela declaração de certificação, não pelo formato, preço ou sabor: o modelo exato deve ser certificado pela NSF/ANSI 53 para redução de chumbo, idealmente com NSF/ANSI 42 de redução de partículas Classe I, e você deve conseguir pagar e lembrar as trocas de cartucho.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>A substituição parcial de um ramal de chumbo pode piorar o chumbo na água?</title>
+    <link>https://leadfreegeneration.org/pt/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</link>
+    <description>Sim — por um tempo, pode. Substituir apenas parte de um ramal de chumbo perturba a incrustação dentro do tubo que fica e pode liberar partículas de chumbo na água potável por semanas ou meses, por isso importam a substituição completa, a purga e um filtro certificado.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>É seguro crianças beberem de uma mangueira de jardim?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</link>
+    <description>Uma mangueira de jardim comum não é uma torneira de água potável, então crianças não devem beber dela por hábito. A água que entra na mangueira pode ser o mesmo abastecimento da torneira da cozinha, mas o material da mangueira e suas conexões metálicas podem adicionar chumbo, sobretudo à água que ficou morna ao sol.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>A água da chuva de uma caixa de captação do telhado é segura quanto ao chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</link>
+    <description>Não automaticamente — a chuva é mole e levemente ácida e, a caminho da caixa, lava telhado, calhas, canos e materiais de armazenamento que podem acrescentar chumbo, portanto a água da caixa deve ser testada antes de alguém bebê-la.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>A água de um poço particular deve ser testada para chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/should-private-well-water-be-tested-for-lead/</link>
+    <description>Sim — um poço particular deve ser testado para chumbo pelo menos uma vez, e de novo quando a tubulação, a bomba ou os moradores mudarem, porque nenhuma concessionária de água faz esse controle por você e o chumbo na água de poço costuma vir do próprio sistema, não do solo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/should-private-well-water-be-tested-for-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Tirar os sapatos na porta reduz a poeira de chumbo dentro de casa?</title>
+    <link>https://leadfreegeneration.org/pt/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</link>
+    <description>Sim. Solo e poeira com chumbo entram em casa nas solas dos sapatos, e deixar os sapatos de rua na porta — com tapetes laváveis dentro e fora da entrada — corta essa via. Isso não remove a poeira de chumbo criada dentro de casa, por exemplo por tinta antiga, então funciona como um hábito junto à limpeza úmida e à lavagem das mãos, não no lugar delas.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>O que é a linha de gotejamento e por que o solo ali costuma ter muito chumbo?</title>
+    <link>https://leadfreegeneration.org/pt/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</link>
+    <description>A linha de gotejamento é a faixa estreita de solo sob a borda do telhado, onde a chuva goteja do beiral junto à fundação. Ao redor de um prédio antigo pintado, costuma ser o solo com mais chumbo do quintal, porque décadas de tinta externa deteriorada caíram, foram lavadas e se assentaram nessa única faixa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamento infantil por chumbo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/pt/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
     <title>Como verificar solo de canteiros elevados e composto em busca de chumbo antes de plantar alimentos?</title>
     <link>https://leadfreegeneration.org/pt/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/</link>
     <description>Teste separadamente o solo sob o canteiro e o material com que o enche, antes de plantar. Um canteiro elevado só protege alimentos se o enchimento estiver limpo e for fundo o bastante para o nível de chumbo abaixo — amostre cada zona, envie a laboratório para chumbo total e leia o resultado em mg/kg segundo a orientação de jardinagem da EPA.</description>

@@ -17,6 +17,369 @@
   </image>
   <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>¿Por qué una batería de plomo-ácido da menos amperios-hora a tasas altas de descarga?</title>
+    <link>https://leadfreegeneration.org/es/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</link>
+    <description>Porque la cifra de amperios-hora de la etiqueta se mide a una tasa lenta y declarada, y una batería de plomo-ácido no puede entregar toda su carga almacenada tan rápido. Al exigir más corriente, la tensión cae antes, el corte llega antes y los amperios-hora reales se reducen: un efecto descrito por la ley de Peukert.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo se hace una prueba de capacidad de una batería de plomo-ácido?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-is-a-lead-acid-battery-capacity-test-done/</link>
+    <description>Una prueba de capacidad carga la batería por completo y luego la descarga a una corriente constante y controlada hasta un voltaje final fijado, cronometrando cuánto dura. Los amperios-hora entregados, comparados con la capacidad nominal del fabricante a ese régimen y temperatura, dan la capacidad real de la batería como porcentaje de su capacidad nominal.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-is-a-lead-acid-battery-capacity-test-done/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo funciona un comprobador de baterías por conductancia?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-does-a-conductance-battery-tester-work/</link>
+    <description>Un comprobador de conductancia envía una pequeña señal eléctrica a través de la batería y mide con qué facilidad pasa la corriente por su estructura interna. A partir de esa respuesta estima la capacidad de arranque, normalmente como CCA medidos y un porcentaje de salud frente a la capacidad nominal que se introduce: una estimación rápida, no una descarga completa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-does-a-conductance-battery-tester-work/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Qué caída de voltaje es normal al arrancar un motor?</title>
+    <link>https://leadfreegeneration.org/es/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</link>
+    <description>Una batería de 12 voltios sana y cargada se hunde bajo el motor de arranque, pero debería mantener unos 9,6 voltios o más en los bornes mientras arranca a unos 21 °C, bajando desde una lectura en reposo cercana a 12,6 voltios. Un hundimiento mayor en una batería cargada apunta a una batería débil, una mala conexión o un motor de arranque que consume demasiada corriente.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Qué es la carga superficial y cuánto debe reposar una batería antes de una prueba de voltaje?</title>
+    <link>https://leadfreegeneration.org/es/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</link>
+    <description>La carga superficial es un voltaje temporal y artificialmente alto en la superficie de las placas justo después de cargar o conducir, por lo que el medidor favorece a la batería. Para una lectura confiable en reposo, deje una batería de plomo-ácido sin carga ni consumo durante al menos cuatro horas, preferiblemente toda la noche o 24 horas completas.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Por qué disminuye la corriente de carga a medida que se llena una batería de plomo-ácido?</title>
+    <link>https://leadfreegeneration.org/es/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</link>
+    <description>Porque una batería de plomo-ácido acepta carga con facilidad cuando está descargada, pero solo lentamente cuando está casi llena. Cuando el cargador alcanza su límite de voltaje, mantiene ese voltaje y deja que la corriente caiga por sí sola: la disminución es la batería saturándose, no el cargador fallando, y acortar esta etapa deja la batería cargada de menos.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo se configura un controlador de carga solar para baterías inundadas, AGM y de gel?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</link>
+    <description>Empiece por las cifras del fabricante de la batería, no por un perfil genérico: ajuste el voltaje del sistema, luego los voltajes de absorción y flotación para su tipo exacto de batería, active la ecualización solo en baterías inundadas que la permitan y active la compensación de temperatura. Un controlador dejado con el perfil equivocado puede cargar de menos o de más el banco en silencio cada día soleado.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo se carga un banco de baterías de plomo-ácido de 24 voltios?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</link>
+    <description>Cárguelo como un solo banco de 24 voltios con un cargador o controlador de 24 voltios ajustado a los voltajes del fabricante de la batería —normalmente unos 28,8 a 29,4 voltios de absorción y unos 27,0 voltios de flotación a 25 °C—, no cargando cada batería de 12 voltios por separado en su sitio. Compruebe también el voltaje de cada batería, porque un banco puede parecer correcto en conjunto mientras una mitad se desvía.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Pueden los trayectos cortos matar la batería de un coche?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-short-trips-kill-a-car-battery/</link>
+    <description>Sí: no en un solo trayecto, pero los trayectos cortos repetidos pueden matar poco a poco la batería de un coche al dejarla mal cargada. Cada arranque extrae energía, y un viaje breve y lento a menudo no la repone toda, así que la batería vive parcialmente descargada y se sulfata antes de tiempo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-short-trips-kill-a-car-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cuánto tiempo debe conducir para recargar la batería tras un arranque con cables?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</link>
+    <description>Conduzca de forma continua de 20 a 30 minutos para recuperar carga suficiente para arrancar de nuevo con fiabilidad, con las cargas eléctricas pesadas apagadas — pero eso es una conducción de recuperación, no una recarga completa, que suele necesitar un cargador enchufable.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Debe desconectar la batería del coche antes de cargarla?</title>
+    <link>https://leadfreegeneration.org/es/updates/should-you-disconnect-a-car-battery-before-charging-it/</link>
+    <description>No siempre: muchos cargadores inteligentes modernos están hechos para cargar una batería aún conectada en el coche, pero algunos manuales del vehículo y del cargador indican desconectar primero el cable negativo — y cuando los manuales no coinciden, manda el del vehículo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/should-you-disconnect-a-car-battery-before-charging-it/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Por qué un cargador inteligente no carga una batería totalmente descargada?</title>
+    <link>https://leadfreegeneration.org/es/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</link>
+    <description>Porque el cargador no puede ver la batería. Los cargadores inteligentes necesitan una tensión mínima de la batería para encenderse —a menudo alrededor de 1 V—, así que una batería por debajo de ese umbral parece, para el cargador, como si no hubiera nada conectado.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Se puede cargar una batería de plomo-ácido con un cargador de baterías de litio?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</link>
+    <description>No, no con un cargador hecho solo para baterías de litio. La excepción es un cargador multiquímica con un modo adecuado para plomo-ácido: al seleccionar ese modo, carga como cargador de plomo-ácido, no como cargador de litio.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿A cuántos amperios se debe cargar una batería de plomo-ácido?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</link>
+    <description>Cargue con una corriente fijada por la capacidad de la batería, no por el máximo del cargador: como regla práctica, alrededor del 10 al 13 % de la capacidad en amperios-hora para baterías flooded y de gel, y hasta cerca del 20 % para AGM, salvo que el fabricante indique otra cosa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo se usa un cargador inteligente en una batería de plomo-ácido?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</link>
+    <description>Un cargador inteligente controla el voltaje por usted, pero el programa lo elige usted: compruebe el tipo y el voltaje de la batería, conéctelo desenchufado, seleccione el modo flooded, AGM o gel que corresponda y deje que el ciclo termine sin interrumpirlo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Los hongos silvestres pueden acumular plomo del suelo y de los bordes de carretera?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</link>
+    <description>Sí. Los hongos silvestres absorben elementos del suelo y del sustrato en que crecen, y algunas especies acumulan plomo de forma notable, sobre todo junto a carreteras concurridas, en ciudades y en terrenos contaminados. Dónde recoge importa tanto como qué recoge: elija lugares limpios lejos del tráfico y la industria, y considere los hongos de borde de carretera como alimento que dejar atrás.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Comer carne de caza puede exponerle al plomo de la munición?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</link>
+    <description>Sí. Cuando un animal es abatido con munición de plomo, pequeños fragmentos de plomo pueden quedar en la carne, la mayoría demasiado pequeños para verlos o sentirlos, y quien come esa carne puede ingerir plomo con ella. El riesgo es mayor para niños pequeños, mujeres embarazadas y familias que comen caza a menudo; usar munición sin plomo elimina por completo esta vía.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Pueden los suplementos de calcio y prenatales contener plomo?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-calcium-and-prenatal-supplements-contain-lead/</link>
+    <description>Sí. Repetidamente se ha hallado plomo traza en algunos suplementos de calcio y prenatales, especialmente productos hechos de fuentes minerales naturales como harina de hueso, dolomita y concha de ostra. Las cantidades varían mucho por producto, así que la respuesta es elegir productos analizados y hablar con un profesional sanitario, no dejar suplementos que un embarazo necesita.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-calcium-and-prenatal-supplements-contain-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Hay plomo en la fórmula infantil?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-there-lead-in-baby-formula/</link>
+    <description>Sí, puede haber cantidades traza, pero las pruebas recientes en Estados Unidos hallaron niveles no detectables o muy bajos en la mayoría de las muestras. Para un bebé alimentado con fórmula en polvo, el agua usada para prepararla puede importar tanto o más que el propio polvo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-there-lead-in-baby-formula/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Hay plomo en el jugo de frutas?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-there-lead-in-fruit-juice/</link>
+    <description>Sí: el jugo de frutas puede contener pequeñas cantidades de plomo procedentes del suelo, el agua y los equipos de procesamiento, por lo que los reguladores fijan niveles de acción para él; las cantidades suelen ser bajas, pero como los niños pequeños beben jugo a menudo, los niveles se vigilan de cerca.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-there-lead-in-fruit-juice/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Pueden los utensilios de aluminio reciclado liberar plomo en la comida?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</link>
+    <description>Sí: algunas ollas fundidas con chatarra de aluminio reciclado contienen plomo como contaminante y pueden liberarlo en la comida al cocinar, sobre todo con platos ácidos; el riesgo depende del metal del que está hecha la olla, no del aluminio en sí.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Por qué las luces de Navidad y los cables eléctricos llevan advertencias de plomo?</title>
+    <link>https://leadfreegeneration.org/es/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</link>
+    <description>Porque el revestimiento flexible de PVC de algunos hilos, cables y cordones se hace con compuestos de plomo que ayudan a que sea duradero, y manipular ese revestimiento puede dejar plomo en las manos. La advertencia es sobre todo una instrucción de lavarse las manos tras manipular y mantener los cables fuera de la boca de niños pequeños, no una declaración de que las luces deban tirarse.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Pueden las vidrieras y la soldadura en casa exponer a los niños al plomo?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</link>
+    <description>Sí: normalmente no por el panel terminado en la pared, sino por el perfil de plomo, la soldadura con plomo, el polvo y los recortes del área de trabajo, y por manos, ropa y calzado que llevan ese polvo a donde los niños juegan y comen. Mantenga la afición en un solo lugar contenido, mantenga a los niños fuera y lávese y cámbiese antes de contactar con ellos.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Son seguros para niños los juguetes antiguos y los muebles pintados vintage?</title>
+    <link>https://leadfreegeneration.org/es/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</link>
+    <description>No automáticamente. Los juguetes antiguos y muebles pintados vintage pueden llevar pintura con plomo o plomo en piezas metálicas de antes de los límites modernos, así que trátelos como piezas de exhibición, no juguetes, salvo que una prueba de laboratorio certificado indique otra cosa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Hay plomo en la pintura facial y el maquillaje de disfraces para niños?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</link>
+    <description>Sí, la pintura facial y el maquillaje de disfraces pueden contener pequeñas cantidades de plomo como impureza en pigmentos minerales y colorantes, aunque el plomo no sea un ingrediente buscado. Elija productos etiquetados hechos para la piel, manténgalos lejos de la boca y los ojos, y lávelos el mismo día.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Hay plomo en crayones, tizas y materiales de arte infantiles?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</link>
+    <description>Puede haberlo, sobre todo en productos sin etiqueta, importados o viejos: se han incautado y retirado crayones y tizas de colores con plomo peligroso, mientras que los materiales de arte infantiles vendidos bajo reglas modernas deben cumplir límites estrictos de plomo y llevar una etiqueta revisada por un toxicólogo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Cómo se elige un filtro de agua certificado para eliminar el plomo?</title>
+    <link>https://leadfreegeneration.org/es/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</link>
+    <description>Elija por la declaración de certificación, no por la forma, el precio o el sabor: el modelo exacto debe estar certificado según NSF/ANSI 53 para reducir el plomo, idealmente con NSF/ANSI 42 de reducción de partículas Clase I, y usted debe poder pagar y recordar los cambios de cartucho.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Puede el reemplazo parcial de una línea de servicio de plomo empeorar el plomo en el agua?</title>
+    <link>https://leadfreegeneration.org/es/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</link>
+    <description>Sí: por un tiempo, puede. Reemplazar solo parte de una línea de servicio de plomo perturba la incrustación dentro de la tubería que queda y puede liberar partículas de plomo en el agua potable durante semanas o meses, por lo que importan el reemplazo completo, la purga y un filtro certificado.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Es seguro que los niños beban de una manguera de jardín?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</link>
+    <description>Una manguera de jardín común no es un grifo de agua potable, así que los niños no deberían beber de ella por costumbre. El agua que entra en la manguera puede ser el mismo suministro que el grifo de la cocina, pero el material de la manguera y sus accesorios metálicos pueden añadir plomo, sobre todo al agua que ha permanecido tibia al sol.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Es segura frente al plomo el agua de lluvia de un tanque de tejado?</title>
+    <link>https://leadfreegeneration.org/es/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</link>
+    <description>No automáticamente: la lluvia es blanda y ligeramente ácida, y en su camino al tanque lava tejado, canalones, tuberías y materiales de almacenamiento que pueden añadir plomo, así que el agua del tanque debe analizarse antes de que alguien la beba.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Debe analizarse el plomo en el agua de un pozo privado?</title>
+    <link>https://leadfreegeneration.org/es/updates/should-private-well-water-be-tested-for-lead/</link>
+    <description>Sí: un pozo privado debe analizarse en busca de plomo al menos una vez, y de nuevo cuando cambien las tuberías, la bomba o las personas del hogar, porque ninguna empresa de agua lo controla por usted y el plomo en el agua de pozo suele venir del propio sistema, no del suelo.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/should-private-well-water-be-tested-for-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Quitarse los zapatos en la puerta reduce el polvo de plomo en interiores?</title>
+    <link>https://leadfreegeneration.org/es/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</link>
+    <description>Sí. El suelo y el polvo con plomo entran en casa en las suelas, y dejar los zapatos de exterior en la puerta —con felpudos lavables dentro y fuera de la entrada— corta esa vía. No elimina el polvo de plomo creado en interiores, por ejemplo por pintura antigua, así que funciona como un hábito junto a la limpieza húmeda y el lavado de manos, no en su lugar.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>¿Qué es la línea de goteo y por qué el suelo allí suele tener mucho plomo?</title>
+    <link>https://leadfreegeneration.org/es/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</link>
+    <description>La línea de goteo es la franja estrecha de suelo bajo el borde del tejado, donde la lluvia gotea desde el alero junto a los cimientos. Alrededor de un edificio antiguo pintado suele ser el suelo con más plomo del patio, porque décadas de pintura exterior deteriorada han caído, se han lavado y se han asentado en esa única franja.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
     <title>¿Cómo comprobar el suelo de bancales elevados y el compost en busca de plomo antes de plantar alimentos?</title>
     <link>https://leadfreegeneration.org/es/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/</link>
     <description>Analice por separado el suelo bajo el bancal y el material con que lo rellena, antes de plantar. Un bancal elevado solo protege los alimentos si el relleno está limpio y es bastante profundo para el nivel de plomo de debajo: muestre cada zona, envíela a un laboratorio para plomo total y lea el resultado en mg/kg según la guía de jardinería de la EPA.</description>

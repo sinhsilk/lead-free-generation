@@ -12,6 +12,369 @@
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
   <entry>
+    <title>Почему свинцово-кислотная батарея даёт меньше ампер-часов при высоких скоростях разряда?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Потому что цифра ампер-часов на этикетке измерена при одной медленной, заявленной скорости, а свинцово-кислотная батарея не может отдать весь запасённый заряд так быстро. Тяните ток сильнее — напряжение падает раньше, отсечка приходит раньше, и ампер-часы, которые вы реально получаете, сокращаются: эффект, описываемый законом Пейкерта.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как проводится тест ёмкости свинцово-кислотного аккумулятора?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-is-a-lead-acid-battery-capacity-test-done/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-is-a-lead-acid-battery-capacity-test-done/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Тест ёмкости полностью заряжает аккумулятор, затем разряжает его контролируемым постоянным током до установленного конечного напряжения, засекая, как долго он держится. Отданные ампер-часы, сравнённые с номиналом производителя при этой скорости и температуре, дают реальную ёмкость аккумулятора в процентах от его номинала.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как работает тестер аккумуляторов по проводимости?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-does-a-conductance-battery-tester-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-does-a-conductance-battery-tester-work/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Тестер проводимости посылает через аккумулятор небольшой электрический сигнал и измеряет, насколько легко ток проходит через его внутреннюю структуру. По этому отклику он оценивает пусковую способность, обычно как измеренные амперы холодного пуска (CCA) и процент здоровья относительно введённого вами номинала — быстрая оценка, а не полный разряд.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какое падение напряжения нормально при запуске двигателя?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-voltage-drop-is-normal-when-cranking-an-engine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Здоровая заряженная батарея на 12 вольт проседает под стартером, но при запуске около 21 °C должна держать примерно 9,6 вольта или больше на штырях батареи, снижаясь от показания покоя около 12,6 вольта. Более глубокая просадка на заряженной батарее указывает на слабую батарею, плохое соединение или стартер, тянущий слишком большой ток.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое поверхностный заряд и сколько батарея должна отдыхать перед проверкой напряжения?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Поверхностный заряд — это временное, искусственно высокое напряжение на поверхности пластин сразу после зарядки или езды, из-за которого измеритель льстит батарее. Для надёжного показания напряжения покоя дайте свинцово-кислотной батарее отдохнуть без зарядки и без нагрузки не менее четырёх часов, лучше ночь или полные 24 часа.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему зарядный ток спадает по мере заполнения свинцово-кислотной батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Потому что свинцово-кислотная батарея охотно принимает заряд, когда разряжена, но лишь медленно, когда почти полна. Как только зарядное устройство достигает предела напряжения, оно удерживает это напряжение и позволяет току падать самому — спад это насыщение батареи, а не отказ зарядного устройства, и сокращение этого этапа оставляет батарею недозаряженной.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как настроить солнечный контроллер заряда для заливаемых, AGM и гелевых батарей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Начинайте с цифр производителя батареи, а не с общего предустановленного профиля: задайте напряжение системы, затем напряжения абсорбции и буферного режима для вашего точного типа батареи, включайте выравнивание только для заливаемых батарей, которые его допускают, и включите температурную компенсацию. Контроллер, оставленный на неверном профиле типа батареи, может молча недозаряжать или перезаряжать банк каждый солнечный день.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как заряжать банк свинцово-кислотных аккумуляторов на 24 вольта?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Заряжайте его как один банк на 24 вольта зарядным устройством или контроллером на 24 вольта, настроенным на напряжения производителя аккумулятора — обычно около 28,8–29,4 вольта поглощения и около 27,0 вольта поддержания при 25 °C, — а не заряжая каждый 12-вольтовый аккумулятор отдельно на месте. Проверяйте также напряжение каждого аккумулятора, потому что банк может выглядеть правильным в целом, пока одна половина уходит.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли короткие поездки убить автомобильный аккумулятор?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-short-trips-kill-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-short-trips-kill-a-car-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — не за одну поездку, но повторяющиеся короткие поездки могут медленно убить автомобильный аккумулятор, оставляя его недозаряженным. Каждый запуск забирает энергию, а короткая медленная поездка часто не возвращает её всю, поэтому аккумулятор живёт частично разряженным и рано сульфатируется.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Сколько нужно ехать, чтобы перезарядить автомобильный аккумулятор после запуска от внешнего источника?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Езжайте непрерывно 20–30 минут, выключив тяжёлые электрические нагрузки, чтобы вернуть достаточно заряда для надёжного повторного запуска, — но это восстановительная поездка, а не полная перезарядка, для которой обычно нужно сетевое зарядное устройство.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Нужно ли отключать автомобильный аккумулятор перед зарядкой?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/should-you-disconnect-a-car-battery-before-charging-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/should-you-disconnect-a-car-battery-before-charging-it/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Не всегда: многие современные умные зарядные устройства рассчитаны на зарядку аккумулятора, всё ещё подключённого в автомобиле, но некоторые руководства автомобиля и зарядного устройства велят сначала снять отрицательный кабель — а когда руководства расходятся, побеждает руководство автомобиля.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему умное зарядное устройство не заряжает полностью разряженную батарею?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Потому что зарядное устройство не может видеть батарею. Умным зарядным устройствам нужно минимальное напряжение от батареи, прежде чем включиться, — часто около 1 В, — поэтому батарея, разряженная ниже этого порога, выглядит для устройства так, будто ничего не подключено.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли заряжать свинцово-кислотную батарею зарядным устройством для литиевой батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Нет — не зарядным устройством, сделанным только для литиевых батарей. Исключение — мультихимическое зарядное устройство с правильным режимом для свинцово-кислотных батарей: выберите этот режим, и оно заряжает как свинцово-кислотное, а не как литиевое.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Сколькими амперами заряжать свинцово-кислотную батарею?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Заряжайте током, который определяет ёмкость батареи, а не максимум зарядного устройства: как практическое правило, около 10–13 % ёмкости в ампер-часах для батарей flooded и gel и до примерно 20 % для AGM, если производитель батареи не указал иначе.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как пользоваться умным зарядным устройством для свинцово-кислотной батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Умное зарядное устройство контролирует напряжение за вас, но программу выбираете вы: проверьте тип и напряжение батареи, подключайте при отключённом от сети зарядном устройстве, выберите соответствующий режим flooded, AGM или gel и дайте циклу завершиться без прерывания.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли дикие грибы накапливать свинец из почвы и обочин дорог?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да. Дикие грибы поглощают элементы из почвы и субстрата, в котором растут, а некоторые виды заметно накапливают свинец — особенно рядом с оживлёнными дорогами, в городах и на загрязнённой земле. Где вы собираете, важно так же, как что вы собираете: выбирайте чистые места вдали от движения и промышленности и считайте грибы с обочин пищей, которую следует оставить.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли употребление мяса дичи подвергнуть вас свинцу из боеприпасов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да. Когда животное добыто свинцовыми боеприпасами, в мясе могут остаться мелкие фрагменты свинца, большинство слишком малы, чтобы их увидеть или почувствовать, и те, кто ест такое мясо, могут проглотить свинец вместе с ним. Риск выше всего для маленьких детей, беременных женщин и семей, часто едящих дичь; использование бессвинцовых боеприпасов полностью убирает этот путь.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли добавки кальция и пренатальные добавки содержать свинец?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-calcium-and-prenatal-supplements-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-calcium-and-prenatal-supplements-contain-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да. Следовый свинец неоднократно находили в некоторых добавках кальция и пренатальных добавках, особенно в продуктах из природных минеральных источников, таких как костная мука, доломит и раковины устриц. Количества сильно различаются по продуктам, поэтому ответ — выбирать проверенные продукты и говорить с врачом, а не прекращать добавки, нужные беременности.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в детской молочной смеси?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-baby-formula/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-baby-formula/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да, следовые количества могут присутствовать, но недавние проверки в Соединённых Штатах выявили необнаруживаемые или очень низкие уровни в большинстве образцов. Для ребёнка на сухой смеси вода для её приготовления может значить столько же или больше, чем сам порошок.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец во фруктовом соке?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-fruit-juice/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-fruit-juice/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — фруктовый сок может содержать небольшие количества свинца из почвы, воды и перерабатывающего оборудования, поэтому регуляторы устанавливают для него уровни действий; количества обычно низкие, но поскольку маленькие дети часто пьют сок, за уровнями следят внимательно.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли посуда из переработанного алюминия выделять свинец в пищу?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-recycled-aluminium-cookware-leach-lead-into-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — некоторые кастрюли, отлитые из переработанного алюминиевого лома, содержат свинец как загрязнитель и могут выделять его в пищу при готовке, особенно в кислые блюда; риск зависит от металла, из которого сделана кастрюля, а не от самого алюминия.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему рождественские огни и электрические шнуры несут предупреждения о свинце?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Потому что гибкое ПВХ-покрытие некоторых проводов, кабелей и шнуров сделано с соединениями свинца, помогающими ему быть долговечным, а держание этого покрытия может оставить свинец на руках. Предупреждение главным образом — указание мыть руки после держания и держать шнуры вне ртов маленьких детей, а не заявление, что огни нужно выбросить.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли витражи и домашняя пайка подвергать детей воздействию свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — обычно не через готовую панель на стене, а через свинцовый профиль, свинцовый припой, пыль и обрезки в рабочей зоне, а также через руки, одежду и обувь, переносящие эту пыль туда, где дети играют и едят. Держите хобби в одном ограниченном месте, держите детей вне его, мойтесь и переодевайтесь перед контактом с ними.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Безопасны ли для детей антикварные игрушки и винтажная окрашенная мебель?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Не автоматически. Антикварные игрушки и винтажная окрашенная мебель могут нести свинцовую краску или свинец в металлических частях времён до современных ограничений, поэтому относитесь к ним как к экспонатам, не игрушкам, если сертифицированный лабораторный тест не покажет иное.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в гриме и карнавальной косметике для детей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да, грим и карнавальная косметика могут содержать небольшие количества свинца как примесь в минеральных пигментах и красителях, даже когда свинец не является намеренным ингредиентом. Выбирайте маркированные продукты для кожи, держите их вдали от рта и глаз и смывайте в тот же день.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в восковых мелках, мелу и детских художественных принадлежностях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Может быть, главным образом в продуктах без этикетки, импортных или старых: восковые мелки и цветной мел с опасным свинцом изымались и отзывались, а детские художественные принадлежности, продаваемые по современным правилам, должны соблюдать строгие пределы свинца и нести этикетку, проверенную токсикологом.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как выбрать фильтр для воды, сертифицированный для удаления свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Выбирайте по заявлению сертификации, а не по форме, цене или вкусу: именно эта модель должна быть сертифицирована по NSF/ANSI 53 для снижения свинца, в идеале с NSF/ANSI 42 снижения частиц класса I, и вы должны быть в состоянии оплачивать и помнить о замене картриджей.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли частичная замена свинцового ввода ухудшить свинец в воде?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — на время может. Замена только части свинцового ввода тревожит накипь внутри оставшейся трубы и может выпускать частицы свинца в питьевую воду на недели и месяцы, поэтому важны полная замена, промывка и сертифицированный фильтр.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Безопасно ли детям пить из садового шланга?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Обычный садовый шланг — не кран питьевой воды, поэтому детям не следует пить из него по привычке. Вода, входящая в шланг, может быть из того же снабжения, что и кухонный кран, но материал шланга и его металлические соединения могут добавлять свинец, особенно в воду, стоявшую тёплой на солнце.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Безопасна ли дождевая вода из крышного бака в отношении свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-rainwater-from-a-roof-tank-safe-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Не автоматически — дождь сам по себе мягкий и слегка кислый, а по пути в бак он смывает крышу, желоба, трубы и материалы хранения, каждый из которых может добавить свинец, поэтому воду бака следует проверить, прежде чем кто-либо её выпьет.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Следует ли проверять воду частного колодца на свинец?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/should-private-well-water-be-tested-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/should-private-well-water-be-tested-for-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да — частный колодец следует проверить на свинец хотя бы один раз и снова при смене труб, насоса или жильцов, потому что никакая водоснабжающая организация не проверяет его за вас, а свинец в колодезной воде обычно поступает из самой системы, а не из земли.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Снижает ли снятие обуви у двери свинцовую пыль в помещении?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Да. Почва и пыль, несущие свинец, приносятся в дома на подошвах обуви, и оставление уличной обуви у двери — с моющимися ковриками внутри и снаружи входа — перерезает этот путь. Это не удаляет свинцовую пыль, созданную в помещении, например старой краской, поэтому работает как одна привычка рядом с влажной уборкой и мытьём рук, а не вместо них.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое капельная линия и почему почва там часто содержит много свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>Капельная линия — это узкая полоса почвы под краем крыши, где дождь капает с карниза рядом с фундаментом. Вокруг старого окрашенного здания это часто самая загрязнённая свинцом почва во дворе, потому что десятилетия выветривающейся наружной краски падали, смывались и оседали в этой одной полосе.</summary>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
     <title>Как проверить почву приподнятых грядок и компост на свинец перед посадкой пищи?</title>
     <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />

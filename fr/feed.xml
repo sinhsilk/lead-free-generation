@@ -17,6 +17,369 @@
   </image>
   <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Pourquoi une batterie au plomb-acide donne-t-elle moins d&#x27;ampères-heures à des taux de décharge élevés ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</link>
+    <description>Parce que le chiffre d&#x27;ampères-heures sur l&#x27;étiquette est mesuré à un taux lent et déclaré, et qu&#x27;une batterie au plomb-acide ne peut pas livrer toute sa charge stockée aussi vite. Exigez plus de courant et la tension chute plus tôt, le seuil de coupure arrive plus tôt, et les ampères-heures réels diminuent — un effet décrit par la loi de Peukert.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment se fait un test de capacité d&#x27;une batterie plomb-acide ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-is-a-lead-acid-battery-capacity-test-done/</link>
+    <description>Un test de capacité charge entièrement la batterie, puis la décharge à un courant constant et contrôlé jusqu&#x27;à une tension finale fixée, en chronométrant combien de temps elle tient. Les ampères-heures fournis, comparés à la valeur nominale du fabricant à ce régime et à cette température, donnent la capacité réelle de la batterie en pourcentage de sa valeur nominale.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-is-a-lead-acid-battery-capacity-test-done/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment fonctionne un testeur de batterie par conductance ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-does-a-conductance-battery-tester-work/</link>
+    <description>Un testeur de conductance envoie un petit signal électrique à travers la batterie et mesure la facilité avec laquelle le courant traverse sa structure interne. À partir de cette réponse, il estime la capacité de démarrage, généralement en CCA mesurés et en pourcentage de santé par rapport à la valeur nominale que vous saisissez — une estimation rapide, pas une décharge complète.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-does-a-conductance-battery-tester-work/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Quelle chute de tension est normale au démarrage d&#x27;un moteur ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</link>
+    <description>Une batterie de 12 volts saine et chargée s&#x27;affaisse sous le démarreur, mais doit tenir environ 9,6 volts ou plus aux bornes pendant le démarrage à environ 21 °C, en descendant d&#x27;une lecture au repos proche de 12,6 volts. Un affaissement plus profond sur une batterie chargée pointe vers une batterie faible, une mauvaise connexion ou un démarreur qui tire trop de courant.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Qu&#x27;est-ce que la charge de surface et combien de temps une batterie doit-elle reposer avant un test de tension ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</link>
+    <description>La charge de surface est une tension temporaire et artificiellement élevée à la surface des plaques juste après la charge ou la conduite, de sorte que le mesureur flatte la batterie. Pour une lecture fiable au repos, laissez une batterie au plomb-acide sans charge ni consommation pendant au moins quatre heures, de préférence toute la nuit ou 24 heures complètes.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Pourquoi le courant de charge diminue-t-il à mesure qu&#x27;une batterie au plomb-acide se remplit ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</link>
+    <description>Parce qu&#x27;une batterie au plomb-acide accepte volontiers la charge quand elle est déchargée, mais seulement lentement quand elle est presque pleine. Dès que le chargeur atteint sa limite de tension, il maintient cette tension et laisse le courant baisser de lui-même — cette diminution, c&#x27;est la batterie qui sature, pas le chargeur qui faiblit, et écourter cette phase laisse la batterie sous-chargée.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment régler un régulateur de charge solaire pour les batteries ouvertes, AGM et gel ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</link>
+    <description>Partez des chiffres du fabricant de la batterie, pas d&#x27;un profil générique : réglez la tension du système, puis les tensions d&#x27;absorption et de maintien pour votre type exact de batterie, n&#x27;activez l&#x27;égalisation que pour les batteries ouvertes qui l&#x27;autorisent et activez la compensation de température. Un régulateur laissé sur le mauvais profil peut silencieusement sous-charger ou surcharger le parc chaque jour ensoleillé.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment charger un parc de batteries au plomb-acide de 24 volts ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</link>
+    <description>Chargez-le comme un seul parc de 24 volts avec un chargeur ou contrôleur 24 volts réglé aux tensions du fabricant de batterie — habituellement environ 28,8 à 29,4 volts d&#x27;absorption et environ 27,0 volts de maintien à 25 °C —, et non en chargeant chaque batterie 12 volts séparément sur place. Vérifiez aussi la tension de chaque batterie, car un parc peut sembler correct dans l&#x27;ensemble pendant qu&#x27;une moitié dérive.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les trajets courts peuvent-ils tuer la batterie d&#x27;une voiture ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-short-trips-kill-a-car-battery/</link>
+    <description>Oui — pas en un seul trajet, mais des trajets courts répétés peuvent tuer lentement la batterie d&#x27;une voiture en la laissant mal chargée. Chaque démarrage retire de l&#x27;énergie, et un voyage bref et lent ne la remplace souvent pas entièrement, si bien que la batterie vit partiellement déchargée et se sulfate tôt.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-short-trips-kill-a-car-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Combien de temps conduire pour recharger la batterie après un démarrage avec câbles ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</link>
+    <description>Conduisez en continu 20 à 30 minutes pour remettre assez de charge pour redémarrer de façon fiable, charges électriques lourdes éteintes — mais c&#x27;est un trajet de récupération, pas une recharge complète, qui demande en général un chargeur sur secteur.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Faut-il débrancher la batterie d&#x27;une voiture avant de la charger ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/should-you-disconnect-a-car-battery-before-charging-it/</link>
+    <description>Pas toujours : de nombreux chargeurs intelligents modernes sont conçus pour charger une batterie encore branchée dans la voiture, mais certains manuels du véhicule et du chargeur demandent de débrancher d&#x27;abord le câble négatif — et quand les manuels divergent, celui du véhicule prime.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/should-you-disconnect-a-car-battery-before-charging-it/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Pourquoi un chargeur intelligent ne charge-t-il pas une batterie complètement déchargée ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</link>
+    <description>Parce que le chargeur ne peut pas voir la batterie. Les chargeurs intelligents exigent une tension minimale de la batterie pour s&#x27;allumer — souvent environ 1 V —, donc une batterie sous ce seuil semble, pour le chargeur, comme si rien n&#x27;était branché.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Peut-on charger une batterie au plomb-acide avec un chargeur de batterie au lithium ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</link>
+    <description>Non — pas avec un chargeur conçu uniquement pour les batteries au lithium. L&#x27;exception est un chargeur multichimie doté d&#x27;un mode plomb-acide approprié : en sélectionnant ce mode, il charge comme un chargeur plomb-acide, et non comme un chargeur lithium.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>À combien d&#x27;ampères charger une batterie au plomb-acide ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</link>
+    <description>Chargez avec un courant fixé par la capacité de la batterie, non par le maximum du chargeur : en règle pratique, environ 10 à 13 % de la capacité en ampères-heures pour les batteries flooded et gel, et jusqu&#x27;à environ 20 % pour les AGM, sauf indication contraire du fabricant.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment utiliser un chargeur intelligent sur une batterie au plomb-acide ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</link>
+    <description>Un chargeur intelligent contrôle la tension à votre place, mais c&#x27;est vous qui choisissez le programme : vérifiez le type et la tension de la batterie, branchez à chargeur débranché, sélectionnez le mode flooded, AGM ou gel correspondant, puis laissez le cycle se terminer sans l&#x27;interrompre.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les champignons sauvages peuvent-ils accumuler le plomb du sol et des bords de route ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</link>
+    <description>Oui. Les champignons sauvages absorbent des éléments du sol et du substrat où ils poussent, et certaines espèces accumulent le plomb de façon notable — surtout près des routes fréquentées, en ville et sur les terrains contaminés. L&#x27;endroit où vous cueillez compte autant que ce que vous cueillez : choisissez des sites propres loin du trafic et de l&#x27;industrie, et considérez les champignons de bord de route comme un aliment à laisser derrière.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Manger de la viande de gibier peut-il vous exposer au plomb des munitions ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</link>
+    <description>Oui. Quand un animal est abattu avec des munitions au plomb, de minuscules fragments de plomb peuvent rester dans la viande, la plupart trop petits pour être vus ou sentis, et ceux qui mangent cette viande peuvent ingérer du plomb avec elle. Le risque est le plus élevé pour les jeunes enfants, les femmes enceintes et les familles qui mangent souvent du gibier ; utiliser des munitions sans plomb supprime entièrement cette voie.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les compléments de calcium et prénataux peuvent-ils contenir du plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-calcium-and-prenatal-supplements-contain-lead/</link>
+    <description>Oui. Des traces de plomb ont été trouvées à plusieurs reprises dans certains compléments de calcium et prénataux, en particulier les produits issus de sources minérales naturelles comme la poudre d&#x27;os, la dolomite et la coquille d&#x27;huître. Les quantités varient beaucoup selon le produit : la réponse est donc de choisir des produits testés et d&#x27;en parler à un professionnel de santé, et non d&#x27;arrêter des compléments dont une grossesse a besoin.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-calcium-and-prenatal-supplements-contain-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Y a-t-il du plomb dans le lait infantile ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-there-lead-in-baby-formula/</link>
+    <description>Oui, des traces peuvent être présentes, mais des analyses récentes aux États-Unis ont trouvé des niveaux indétectables ou très faibles dans la plupart des échantillons. Pour un bébé nourri au lait en poudre, l&#x27;eau utilisée pour le préparer peut compter autant, voire plus, que la poudre elle-même.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-there-lead-in-baby-formula/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Y a-t-il du plomb dans le jus de fruits ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-there-lead-in-fruit-juice/</link>
+    <description>Oui — le jus de fruits peut contenir de petites quantités de plomb venues du sol, de l&#x27;eau et des équipements de transformation, et c&#x27;est pourquoi les régulateurs fixent des niveaux d&#x27;action pour lui ; les quantités sont habituellement faibles, mais comme les jeunes enfants boivent souvent du jus, les niveaux sont surveillés de près.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-there-lead-in-fruit-juice/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les ustensiles en aluminium recyclé peuvent-ils libérer du plomb dans les aliments ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</link>
+    <description>Oui — certaines marmites fondues à partir d&#x27;aluminium de récupération recyclé contiennent du plomb comme contaminant et peuvent le libérer dans les aliments pendant la cuisson, surtout avec des plats acides ; le risque dépend du métal dont la marmite est faite, pas de l&#x27;aluminium lui-même.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Pourquoi les lumières de Noël et les cordons électriques portent-ils des avertissements sur le plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</link>
+    <description>Parce que le revêtement flexible en PVC de certains fils, câbles et cordons est fabriqué avec des composés de plomb qui aident à le rendre durable, et manipuler ce revêtement peut laisser du plomb sur les mains. L&#x27;avertissement est surtout une instruction de se laver les mains après manipulation et de garder les cordons hors de la bouche des jeunes enfants — pas une déclaration que les lumières doivent être jetées.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les vitraux et la soudure à domicile peuvent-ils exposer les enfants au plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</link>
+    <description>Oui — généralement pas par le panneau fini au mur, mais par le profilé de plomb, la soudure au plomb, la poussière et les chutes dans la zone de travail, et par les mains, vêtements et chaussures qui portent cette poussière là où les enfants jouent et mangent. Gardez le loisir dans un seul lieu contenu, gardez les enfants dehors, lavez-vous et changez-vous avant tout contact avec eux.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Les jouets anciens et meubles peints vintage sont-ils sûrs pour les enfants ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</link>
+    <description>Pas automatiquement. Les jouets anciens et meubles peints vintage peuvent porter une peinture au plomb ou du plomb dans des pièces métalliques d&#x27;avant les limites modernes, traitez-les donc comme pièces d&#x27;exposition, pas jouets, sauf si un test de laboratoire certifié indique autre chose.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Y a-t-il du plomb dans le maquillage de fête et de déguisement pour enfants ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</link>
+    <description>Oui, le maquillage de fête et de déguisement peut contenir de petites quantités de plomb comme impureté dans les pigments minéraux et les colorants, même lorsque le plomb n&#x27;est pas un ingrédient recherché. Choisissez des produits étiquetés faits pour la peau, tenez-les loin de la bouche et des yeux, et lavez-les le jour même.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Y a-t-il du plomb dans les crayons de cire, les craies et les fournitures d&#x27;art pour enfants ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</link>
+    <description>Il peut y en avoir, surtout dans les produits sans étiquette, importés ou anciens : des crayons de cire et craies de couleur contenant du plomb dangereux ont été saisis et rappelés, tandis que les fournitures d&#x27;art pour enfants vendues sous les règles modernes doivent respecter des limites strictes de plomb et porter une étiquette relue par un toxicologue.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Comment choisir un filtre à eau certifié pour éliminer le plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</link>
+    <description>Choisissez selon la déclaration de certification, non selon la forme, le prix ou le goût : le modèle exact doit être certifié NSF/ANSI 53 pour la réduction du plomb, idéalement avec NSF/ANSI 42 de réduction des particules Classe I, et vous devez pouvoir payer et penser aux changements de cartouche.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Le remplacement partiel d&#x27;un branchement en plomb peut-il aggraver le plomb dans l&#x27;eau ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</link>
+    <description>Oui — pour un temps, il le peut. Remplacer seulement une partie d&#x27;un branchement en plomb perturbe le tartre à l&#x27;intérieur du tuyau restant et peut libérer des particules de plomb dans l&#x27;eau potable pendant des semaines ou des mois, d&#x27;où l&#x27;importance du remplacement complet, de la purge et d&#x27;un filtre certifié.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Est-il sûr pour les enfants de boire à un tuyau d&#x27;arrosage ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</link>
+    <description>Un tuyau d&#x27;arrosage ordinaire n&#x27;est pas un robinet d&#x27;eau potable, les enfants ne devraient donc pas y boire par habitude. L&#x27;eau qui entre dans le tuyau peut venir du même réseau que le robinet de la cuisine, mais le matériau du tuyau et ses raccords métalliques peuvent ajouter du plomb, surtout à l&#x27;eau restée tiède au soleil.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>L&#x27;eau de pluie d&#x27;un réservoir de toit est-elle sûre face au plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</link>
+    <description>Pas automatiquement — la pluie est douce et légèrement acide et, sur le chemin du réservoir, elle lave toiture, gouttières, tuyaux et matériaux de stockage qui peuvent chacun ajouter du plomb : l&#x27;eau du réservoir doit donc être testée avant que quiconque la boive.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Faut-il tester le plomb dans l&#x27;eau d&#x27;un puits privé ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/should-private-well-water-be-tested-for-lead/</link>
+    <description>Oui — un puits privé doit être testé pour le plomb au moins une fois, et de nouveau lorsque la plomberie, la pompe ou les occupants changent, car aucun service d&#x27;eau ne le contrôle pour vous et le plomb dans l&#x27;eau de puits vient en général du système lui-même, pas du sol.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/should-private-well-water-be-tested-for-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Enlever ses chaussures à la porte réduit-il la poussière de plomb à l&#x27;intérieur ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</link>
+    <description>Oui. Le sol et la poussière chargés de plomb entrent dans les maisons sur les semelles, et laisser les chaussures d&#x27;extérieur à la porte — avec des paillassons lavables dedans et dehors — coupe cette voie. Cela n&#x27;enlève pas la poussière de plomb créée à l&#x27;intérieur, par exemple par une vieille peinture, donc cela fonctionne comme une habitude à côté du nettoyage humide et du lavage des mains, pas à leur place.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Qu&#x27;est-ce que la ligne d&#x27;égouttement et pourquoi le sol y est-il souvent riche en plomb ?</title>
+    <link>https://leadfreegeneration.org/fr/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</link>
+    <description>La ligne d&#x27;égouttement est l&#x27;étroite bande de sol sous le bord du toit, où la pluie goutte depuis l&#x27;avant-toit le long des fondations. Autour d&#x27;un bâtiment ancien peint, c&#x27;est souvent le sol le plus chargé en plomb du jardin, car des décennies de peinture extérieure altérée sont tombées, ont été lavées et se sont déposées dans cette seule bande.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Intoxication infantile au plomb</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/fr/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
     <title>Comment vérifier le sol des carrés surélevés et le compost à la recherche de plomb avant de planter des aliments ?</title>
     <link>https://leadfreegeneration.org/fr/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/</link>
     <description>Analysez séparément le sol sous le carré et le matériau dont vous le remplissez, avant de planter. Un carré surélevé ne protège les aliments que si le remplissage est propre et assez profond pour le niveau de plomb en dessous : échantillonnez chaque zone, envoyez-la à un laboratoire pour le plomb total et lisez le résultat en mg/kg selon les conseils de jardinage de l&#x27;EPA.</description>

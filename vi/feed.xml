@@ -17,6 +17,369 @@
   </image>
   <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
   <item>
+    <title>Vì sao ắc quy chì-axit cho ít amp-giờ hơn khi xả dòng lớn?</title>
+    <link>https://leadfreegeneration.org/vi/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</link>
+    <description>Vì con số amp-giờ trên nhãn được đo ở một tốc độ xả chậm, đã nêu rõ, và ắc quy chì-axit không thể cấp toàn bộ điện lượng đã trữ nhanh như vậy. Kéo dòng mạnh hơn thì điện áp tụt sớm hơn, ngưỡng cắt đến sớm hơn, và amp-giờ thực nhận được co lại — hiệu ứng được mô tả bởi định luật Peukert.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Kiểm tra dung lượng bình chì-axit được thực hiện như thế nào?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-is-a-lead-acid-battery-capacity-test-done/</link>
+    <description>Kiểm tra dung lượng sạc đầy bình, rồi xả nó ở dòng điện không đổi có kiểm soát xuống một điện áp cuối đặt trước trong khi bấm giờ nó duy trì được bao lâu. Số ampe-giờ cung cấp được, so với định mức của nhà sản xuất ở tốc độ và nhiệt độ đó, cho dung lượng thật của bình dưới dạng phần trăm của định mức.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-is-a-lead-acid-battery-capacity-test-done/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Máy kiểm tra bình ắc quy bằng độ dẫn điện hoạt động như thế nào?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-does-a-conductance-battery-tester-work/</link>
+    <description>Máy kiểm tra độ dẫn điện gửi một tín hiệu điện nhỏ qua bình và đo mức độ dễ dàng dòng điện đi qua cấu trúc bên trong của nó. Từ phản hồi đó, máy ước tính khả năng khởi động, thường dưới dạng CCA đo được và phần trăm sức khỏe so với định mức bạn nhập vào — một ước tính nhanh, không phải một lần xả đầy đủ.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-does-a-conductance-battery-tester-work/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Sụt áp bao nhiêu là bình thường khi đề máy?</title>
+    <link>https://leadfreegeneration.org/vi/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</link>
+    <description>Bình 12 vôn khỏe, đã sạc, sẽ chùng xuống dưới mô-tơ đề nhưng nên giữ khoảng 9,6 vôn trở lên ở cọc bình khi đề máy ở khoảng 21°C, giảm từ số đo nghỉ gần 12,6 vôn. Chùng sâu hơn trên bình đã sạc chỉ tới bình yếu, tiếp xúc kém, hoặc mô-tơ đề rút dòng quá mức.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/what-voltage-drop-is-normal-when-cranking-an-engine/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Điện tích bề mặt là gì và bình ắc quy nên nghỉ bao lâu trước khi kiểm tra điện áp?</title>
+    <link>https://leadfreegeneration.org/vi/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</link>
+    <description>Điện tích bề mặt là điện áp cao tạm thời, cao giả tạo ở bề mặt bản cực ngay sau khi sạc hoặc lái xe, khiến đồng hồ đo làm bình trông tốt hơn thực tế. Để số đo điện áp nghỉ đáng tin, hãy để bình chì-axit nghỉ, không sạc và không tải, ít nhất bốn giờ, tốt nhất qua đêm hoặc đủ 24 giờ.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Vì sao dòng sạc giảm dần khi ắc quy chì-axit đầy lên?</title>
+    <link>https://leadfreegeneration.org/vi/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</link>
+    <description>Vì ắc quy chì-axit tiếp nhận điện tích dễ dàng khi đang xả nhưng chỉ chậm chạp khi gần đầy. Khi bộ sạc chạm giới hạn điện áp, nó giữ nguyên điện áp đó và để dòng điện tự giảm — sự giảm dần ấy là ắc quy đang bão hòa, không phải bộ sạc hỏng, và cắt ngắn giai đoạn này sẽ để ắc quy sạc thiếu.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/why-does-charging-current-taper-off-as-a-lead-acid-battery-fills-up/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Cách cài đặt bộ điều khiển sạc năng lượng mặt trời cho ắc quy nước, AGM và gel như thế nào?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</link>
+    <description>Hãy bắt đầu từ thông số của nhà sản xuất ắc quy, không phải từ một cấu hình có sẵn chung chung: cài điện áp hệ thống, rồi điện áp hấp thụ và điện áp duy trì cho đúng loại ắc quy của bạn, chỉ bật cân bằng khi ắc quy nước cho phép, và bật bù nhiệt độ. Bộ điều khiển để sai cấu hình loại ắc quy có thể âm thầm sạc thiếu hoặc sạc quá mức cả dàn ắc quy vào mỗi ngày nắng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-do-you-set-a-solar-charge-controller-for-flooded-agm-and-gel-batteries/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Sạc dàn ắc quy chì-axit 24 volt như thế nào?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</link>
+    <description>Sạc cả dàn như một ắc quy 24 volt bằng bộ sạc hoặc bộ điều khiển 24 volt đặt theo điện áp của nhà sản xuất ắc quy — thường khoảng 28,8 đến 29,4 volt ở giai đoạn hấp thụ và khoảng 27,0 volt ở giai đoạn duy trì tại 25 °C — chứ không sạc riêng từng ắc quy 12 volt ngay tại chỗ. Cũng kiểm tra điện áp từng ắc quy, vì cả dàn có thể trông đúng trong khi một nửa đang lệch.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Chạy quãng ngắn có làm chết ắc quy ô tô không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-short-trips-kill-a-car-battery/</link>
+    <description>Có — không phải trong một chuyến, nhưng chạy quãng ngắn liên tục có thể từ từ làm chết ắc quy ô tô vì khiến ắc quy luôn thiếu điện. Mỗi lần khởi động lấy điện ra, và một chuyến đi ngắn, chậm thường không nạp lại hết, nên ắc quy sống trong tình trạng xả một phần và bị sunfat hóa sớm.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-short-trips-kill-a-car-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Sau khi câu bình, nên lái bao lâu để sạc lại ắc quy ô tô?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</link>
+    <description>Lái liên tục 20 đến 30 phút để nạp đủ điện khởi động lại đáng tin cậy, tắt các tải điện nặng — nhưng đó là chuyến lái phục hồi, không phải sạc đầy, việc thường cần bộ sạc cắm điện.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-long-should-you-drive-to-recharge-a-car-battery-after-a-jump-start/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Có nên tháo cọc ắc quy ô tô trước khi sạc không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/should-you-disconnect-a-car-battery-before-charging-it/</link>
+    <description>Không phải lúc nào cũng cần: nhiều bộ sạc thông minh hiện đại được thiết kế để sạc ắc quy còn gắn trên xe, nhưng một số sổ tay xe và bộ sạc yêu cầu tháo cáp âm trước — và khi các sổ tay mâu thuẫn, sổ tay của xe thắng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/should-you-disconnect-a-car-battery-before-charging-it/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Vì sao bộ sạc thông minh không sạc bình cạn hẳn?</title>
+    <link>https://leadfreegeneration.org/vi/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</link>
+    <description>Vì bộ sạc không nhìn thấy bình. Bộ sạc thông minh cần điện áp tối thiểu từ bình mới bật — thường khoảng 1 V — nên bình cạn dưới ngưỡng đó, với bộ sạc, trông như không có gì nối vào cả.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/why-wont-a-smart-charger-charge-a-completely-flat-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Có thể sạc bình ắc quy chì-axit bằng bộ sạc pin lithium không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</link>
+    <description>Không — không dùng bộ sạc chỉ dành cho pin lithium. Ngoại lệ là bộ sạc đa hóa chất có chế độ chì-axit đúng chuẩn: chọn chế độ đó thì nó sạc như bộ sạc chì-axit, không còn là sạc lithium.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-you-charge-a-lead-acid-battery-with-a-lithium-battery-charger/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Nên sạc ắc quy chì-axit ở bao nhiêu ampe?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</link>
+    <description>Sạc ở dòng điện do dung lượng ắc quy quyết định, không phải do mức tối đa của bộ sạc: theo quy tắc thực hành, khoảng 10 đến 13% dung lượng amp-giờ cho ắc quy flooded và gel, và tới khoảng 20% cho AGM, trừ khi nhà sản xuất ắc quy quy định khác.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-many-amps-should-you-charge-a-lead-acid-battery-at/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Dùng bộ sạc thông minh cho ắc quy chì-axit như thế nào?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</link>
+    <description>Bộ sạc thông minh tự điều khiển điện áp giúp bạn, nhưng bạn vẫn là người chọn chương trình: kiểm tra loại và điện áp ắc quy, nối dây khi bộ sạc chưa cắm điện, chọn chế độ flooded, AGM hoặc gel khớp với ắc quy, rồi để chu trình chạy hết mà không ngắt giữa chừng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-do-you-use-a-smart-charger-on-a-lead-acid-battery/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Nấm dại có thể tích lũy chì từ đất và ven đường không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</link>
+    <description>Có. Nấm dại hấp thu các nguyên tố từ đất và giá thể nơi chúng mọc, và một số loài tích lũy chì rõ rệt — đặc biệt bên đường đông xe, trong đô thị và trên đất nhiễm bẩn. Nơi hái quan trọng như thứ bạn hái: chọn điểm sạch xa giao thông và công nghiệp, và coi nấm ven đường là thực phẩm nên để lại.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-wild-mushrooms-accumulate-lead-from-soil-and-roadsides/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Ăn thịt thú săn có thể khiến bạn phơi nhiễm chì từ đạn không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</link>
+    <description>Có. Khi con vật bị bắn bằng đạn chì, các mảnh chì nhỏ có thể ở lại trong thịt, phần lớn quá nhỏ để nhìn thấy hay cảm nhận, và người ăn thịt đó có thể nạp chì theo. Nguy cơ cao nhất ở trẻ nhỏ, phụ nữ mang thai và các gia đình ăn thịt thú săn thường xuyên; dùng đạn không chì loại bỏ hoàn toàn đường phơi nhiễm này.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-eating-game-meat-expose-you-to-lead-from-ammunition/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Thực phẩm bổ sung canxi và vitamin tiền sản có thể chứa chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-calcium-and-prenatal-supplements-contain-lead/</link>
+    <description>Có. Chì lượng vết đã nhiều lần được phát hiện trong một số sản phẩm bổ sung canxi và tiền sản, đặc biệt sản phẩm làm từ nguồn khoáng tự nhiên như bột xương, dolomit và vỏ hàu. Lượng thay đổi lớn theo sản phẩm, nên câu trả lời là chọn sản phẩm đã được kiểm nghiệm và trao đổi với bác sĩ, không phải ngừng các chất bổ sung mà thai kỳ cần.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-calcium-and-prenatal-supplements-contain-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Sữa công thức cho trẻ sơ sinh có chứa chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-there-lead-in-baby-formula/</link>
+    <description>Có, có thể có lượng vết, nhưng kiểm nghiệm gần đây tại Hoa Kỳ cho thấy hầu hết mẫu không phát hiện được hoặc ở mức rất thấp. Với trẻ uống sữa công thức dạng bột, nước dùng để pha có thể quan trọng ngang hoặc hơn chính bột sữa.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-there-lead-in-baby-formula/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Có chì trong nước ép trái cây không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-there-lead-in-fruit-juice/</link>
+    <description>Có — nước ép trái cây có thể chứa lượng nhỏ chì từ đất, nước và thiết bị chế biến, đó là lý do cơ quan quản lý đặt mức hành động cho nó; lượng thường thấp, nhưng vì trẻ nhỏ uống nước ép thường xuyên nên các mức này được theo dõi sát.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-there-lead-in-fruit-juice/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Nồi nhôm tái chế có thể thôi chì vào thức ăn không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</link>
+    <description>Có — một số nồi đúc từ nhôm phế liệu tái chế chứa chì như chất nhiễm bẩn và có thể giải phóng chì vào thức ăn khi nấu, đặc biệt với món chua; nguy cơ phụ thuộc vào kim loại làm nồi, không phải bản thân nhôm.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-recycled-aluminium-cookware-leach-lead-into-food/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Vì sao đèn Giáng sinh và dây điện có cảnh báo chì?</title>
+    <link>https://leadfreegeneration.org/vi/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</link>
+    <description>Vì lớp phủ PVC dẻo trên một số dây điện, cáp và dây nối được làm bằng hợp chất chì giúp nó bền, và cầm lớp phủ đó có thể để lại chì trên tay. Cảnh báo chủ yếu là hướng dẫn rửa tay sau khi cầm và giữ dây ngoài miệng trẻ nhỏ — không phải tuyên bố đèn phải vứt đi.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/why-do-christmas-lights-and-electrical-cords-carry-lead-warnings/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Kính màu và hàn tại nhà có thể khiến trẻ phơi nhiễm chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</link>
+    <description>Có — thường không phải qua tấm kính hoàn thiện treo trên tường, mà qua thanh chì, thiếc hàn chì, bụi và mẩu thừa ở khu vực làm việc, và qua tay, quần áo, giày mang bụi đó tới nơi trẻ chơi và ăn. Giữ nghề thủ công trong một chỗ chứa gọn, giữ trẻ ngoài khu vực đó, rửa và thay đồ trước khi tiếp xúc với trẻ.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-stained-glass-and-home-soldering-expose-children-to-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Đồ chơi cổ và nội thất sơn vintage có an toàn cho trẻ em không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</link>
+    <description>Không tự động an toàn. Đồ chơi cổ và nội thất sơn vintage có thể mang sơn chì hoặc chì trong bộ phận kim loại từ trước giới hạn hiện đại, nên đối xử như đồ trưng bày, không phải đồ chơi, trừ khi phòng thí nghiệm chứng nhận kiểm tra cho thấy khác.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/are-antique-toys-and-vintage-painted-furniture-safe-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Sơn mặt và đồ hóa trang cho trẻ em có chứa chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</link>
+    <description>Có, sơn mặt và đồ hóa trang có thể chứa lượng nhỏ chì dưới dạng tạp chất trong bột màu khoáng và phụ gia màu, ngay cả khi chì không phải thành phần chủ ý. Hãy chọn sản phẩm có nhãn, làm cho da, tránh miệng và mắt, và rửa sạch trong cùng ngày.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-there-lead-in-face-paint-and-costume-makeup-for-children/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Có chì trong bút sáp màu, phấn và đồ mỹ thuật trẻ em không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</link>
+    <description>Có thể có, chủ yếu ở sản phẩm không nhãn, nhập khẩu hoặc cũ: bút sáp màu và phấn màu chứa chì nguy hại đã bị tịch thu và thu hồi, trong khi đồ mỹ thuật trẻ em bán theo quy định hiện đại phải đáp ứng giới hạn chì nghiêm ngặt và mang nhãn đã được chuyên gia độc chất rà soát.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-there-lead-in-crayons-chalk-and-childrens-art-supplies/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Làm thế nào để chọn máy lọc nước được chứng nhận loại bỏ chì?</title>
+    <link>https://leadfreegeneration.org/vi/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</link>
+    <description>Hãy chọn theo tuyên bố chứng nhận, không theo hình dáng, giá hay vị nước: đúng mẫu máy đó phải được chứng nhận NSF/ANSI 53 về giảm chì, lý tưởng kèm NSF/ANSI 42 giảm hạt Class I, và bạn phải đủ khả năng chi trả cùng nhớ thay lõi đúng hạn.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/how-do-you-choose-a-water-filter-certified-to-remove-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Thay một phần đường ống cấp nước bằng chì có thể làm chì trong nước tệ hơn không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</link>
+    <description>Có — trong một thời gian, nó có thể. Thay chỉ một phần đường ống cấp nước bằng chì làm xáo trộn cặn bên trong ống còn lại và có thể thải hạt chì vào nước uống trong nhiều tuần đến nhiều tháng, vì vậy thay toàn bộ, xả nước và bộ lọc được chứng nhận quan trọng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/can-partial-lead-service-line-replacement-make-water-lead-worse/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Trẻ em uống nước từ ống tưới vườn có an toàn không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</link>
+    <description>Ống tưới vườn thông thường không phải vòi nước uống, vì vậy trẻ không nên uống từ ống như thói quen. Nước vào ống có thể cùng nguồn với vòi bếp, nhưng vật liệu ống và khớp kim loại của nó có thể thêm chì, nhất là vào nước đã đọng ấm dưới nắng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-it-safe-for-children-to-drink-from-a-garden-hose/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Nước mưa từ bể hứng mái có an toàn về chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</link>
+    <description>Không tự nhiên an toàn — nước mưa vốn mềm và hơi axit, trên đường vào bể nó rửa qua vật liệu mái, máng, ống và bể chứa, mỗi thứ đều có thể thêm chì, nên nước bể mái cần xét nghiệm trước khi ai uống.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/is-rainwater-from-a-roof-tank-safe-from-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Nước giếng khoan riêng có nên xét nghiệm chì không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/should-private-well-water-be-tested-for-lead/</link>
+    <description>Có — giếng riêng nên được xét nghiệm chì ít nhất một lần, và xét nghiệm lại khi đường ống, máy bơm hoặc thành viên hộ gia đình thay đổi, vì không có đơn vị cấp nước nào kiểm tra thay bạn và chì trong nước giếng thường đến từ chính hệ thống, không phải từ lòng đất.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/should-private-well-water-be-tested-for-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Cởi giày ở cửa có giảm bụi chì trong nhà không?</title>
+    <link>https://leadfreegeneration.org/vi/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</link>
+    <description>Có. Đất và bụi mang chì được mang vào nhà trên đế giày, và để giày ngoài trời ở cửa — với thảm giặt được trong và ngoài lối vào — cắt đường đó. Nó không loại bỏ bụi chì tạo ra trong nhà, ví dụ từ sơn cũ, nên nó hoạt động như một thói quen cùng với lau ướt và rửa tay, không phải thay thế chúng.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/does-taking-shoes-off-at-the-door-reduce-lead-dust-indoors/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
+    <title>Đường giọt nước là gì và vì sao đất ở đó thường cao chì?</title>
+    <link>https://leadfreegeneration.org/vi/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</link>
+    <description>Đường giọt nước là dải đất hẹp dưới mép mái nhà, nơi mưa nhỏ giọt từ mái hiên xuống cạnh móng. Quanh một tòa nhà sơn cũ, đó thường là đất nhiễm chì nặng nhất trong sân, vì hàng thập kỷ sơn ngoại thất phong hóa đã rơi, rửa trôi và lắng đọng vào đúng dải đất đó.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-20T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/what-is-the-drip-line-and-why-is-soil-there-often-high-in-lead/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" length="80529" type="image/png" />
+  </item>
+  <item>
     <title>Kiểm tra đất luống cao và phân ủ tìm chì trước khi trồng thực phẩm như thế nào?</title>
     <link>https://leadfreegeneration.org/vi/updates/how-do-you-check-raised-bed-soil-and-compost-for-lead-before-planting-food/</link>
     <description>Kiểm tra mặt đất dưới luống và vật liệu bạn lấp vào, riêng biệt, trước khi trồng. Luống cao chỉ bảo vệ thực phẩm nếu vật liệu lấp sạch và đủ sâu so với mức chì bên dưới — vì vậy lấy mẫu từng khu, gửi phòng thí nghiệm tìm chì tổng, và đọc kết quả mg/kg theo hướng dẫn làm vườn EPA.</description>
