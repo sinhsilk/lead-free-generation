@@ -216,8 +216,26 @@ function htmlRedirect(pathname) {
   // exact rule-102 answers (README.md.bak and .gitignore.bak -> /,
   // .env.bak -> /.env, package.json.bak -> /package.json).
   // api/ and press/ paths are never touched.
+  // script-ext-2026-12-21: remaining script/template-engine
+  // spellings of canonical paths (.py, .rb, .do, .action, .jspx,
+  // .xhtml, .erb, .ejs, .hbs, .twig, .liquid, .cshtml, .vbhtml,
+  // .njk, .mustache, .handlebars, .groovy, .lua; /vi/about.py,
+  // /index.py, /login.py, /feed.py, /sitemap.py, /robots.py,
+  // /about.py/) all answered 404 live, and /ABOUT.PY +
+  // /vi-vn/about.py redirected one step only to the still-404
+  // script spelling. No sitemap URL ends in one of these
+  // extensions (4,625 loc, 0), so strip the suffix onto the
+  // canonical URL in the same single redirect as slash/case/
+  // locale/dup-lang/underscore/hyphen/html/alias canonicalisation,
+  // exactly like the legacy-ext family above: directory pages
+  // gain their slash, index/default -> directory, feed/rss/atom
+  // -> .xml, sitemap stems -> /sitemap.xml, root machine bases
+  // and wp-login keep their existing targets. Binary/archive/
+  // data extensions (.exe, .zip, .csv...) are deliberately NOT
+  // in this family: they can name real downloads. api/ and
+  // press/ paths are never touched.
   const m = pathname.match(
-    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled)$/)
+    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled|py|rb|do|action|jspx|xhtml|erb|ejs|hbs|twig|liquid|cshtml|vbhtml|njk|mustache|handlebars|groovy|lua)$/)
     || pathname.match(/^(.*[^/])~$/);
   if (!m) return null;
   const base = m[1], ext = m[2] || "bak";
@@ -295,7 +313,7 @@ function htmlRedirect(pathname) {
 function fileSlashRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
   const m = pathname.match(
-    /^(.*(?:\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled)|~))\/+$/);
+    /^(.*(?:\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip|gz|bz2|bak|old|orig|save|tmp|swp|bkp|backup|dist|sample|example|disabled|py|rb|do|action|jspx|xhtml|erb|ejs|hbs|twig|liquid|cshtml|vbhtml|njk|mustache|handlebars|groovy|lua)|~))\/+$/);
   if (!m) return null;
   if (m[1].split("/").filter(Boolean).includes("press")) return null;
   return m[1];
