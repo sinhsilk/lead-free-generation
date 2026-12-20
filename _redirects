@@ -15,6 +15,18 @@
 /assets/donor-pack.pdf /assets/donor-pack-2026.pdf 301
 /assets/donor-pack.vi.pdf /assets/donor-pack-2026.vi.pdf 301
 /security.txt /.well-known/security.txt 301
+/robots /robots.txt 301
+/humans /humans.txt 301
+/llms /llms.txt 301
+/atom /atom.xml 301
+/opensearch /opensearch.xml 301
+/manifest /site.webmanifest 301
+/browserconfig /browserconfig.xml 301
+/favicon /favicon.ico 301
+/ads /ads.txt 301
+/app-ads /app-ads.txt 301
+/security /.well-known/security.txt 301
+/gpc /.well-known/gpc.json 301
 /news /updates/ 301
 /news/ /updates/ 301
 /news/* /updates/:splat 301
@@ -65,3 +77,6 @@ https://www.leadfreegeneration.org/* https://leadfreegeneration.org/:splat 301
 /:lang/index.xml /:lang/feed.xml 301
 /:lang/manifest.json /:lang/site.webmanifest 301
 /:lang/manifest.webmanifest /:lang/site.webmanifest 301
+/:lang/atom /:lang/atom.xml 301
+/:lang/opensearch /:lang/opensearch.xml 301
+/:lang/manifest /:lang/site.webmanifest 301
