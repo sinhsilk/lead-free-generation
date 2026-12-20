@@ -731,7 +731,30 @@ export async function onRequest(context) {
                    "x-robots-tag": "noindex",
                    ...SECURE_HEADERS } });
   }
-  const res = await context.next();
+  let res = await context.next();
+  // api-response-headers-2026-12-21: Pages _headers does not apply
+  // to Functions responses, so every real API answer (17 endpoints,
+  // JSON and the contact 303) went out without the security headers
+  // the rest of the site carries -- only the middleware-made 404/405
+  // and redirects had them. Wrap known-endpoint responses once here:
+  // HSTS/nosniff/referrer from SECURE_HEADERS, frame/CORP/CSP denial
+  // for a JSON surface, charset on bare application/json, and
+  // no-store where the handler set no Cache-Control. Handler headers
+  // (Set-Cookie, Location, Allow) pass through untouched.
+  if (apiPath in API_ALLOW) {
+    const headers = new Headers(res.headers);
+    for (const [k, v] of Object.entries(SECURE_HEADERS)) headers.set(k, v);
+    headers.set("x-frame-options", "DENY");
+    headers.set("cross-origin-resource-policy", "same-origin");
+    headers.set("content-security-policy",
+      "default-src 'none'; frame-ancestors 'none'; sandbox");
+    if ((headers.get("content-type") || "") === "application/json")
+      headers.set("content-type", "application/json; charset=utf-8");
+    if (!headers.has("cache-control"))
+      headers.set("cache-control", "no-store");
+    res = new Response(res.body, { status: res.status,
+      statusText: res.statusText, headers });
+  }
   // allow-405-2026-12-20: every 405 live lacked the Allow header
   // RFC 9110 requires (13 API endpoints + static pages, OPTIONS/PUT).
   // Method map mirrors the onRequestGet/onRequestPost exports in
