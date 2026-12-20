@@ -648,7 +648,38 @@ function stripLegacyQuery(url) {
     "sessionid", "lang", "locale", "p", "page", "s", "cat",
     "tag", "author", "m", "post_type", "feed", "preview",
     "withoutcomments", "replytocom", "amp_action"]);
+  // malformed-query-2026-12-21: empty/malformed query spellings
+  // of canonical pages (/about/?, /about/?&, /about/?=x,
+  // /about/?utm_source=x&&utm_medium=y, /about/?&utm_source=x,
+  // /about/?utm_source=x;utm_medium=y) all answered 200 with
+  // duplicate content live, and path canonicalisation carried
+  // the junk through (/ABOUT/?& -> /about/?&). No sitemap URL
+  // carries a query string and no own parameter (q/as/send/via/
+  // code/affiliate/v, utm_*) is ever empty-keyed or separator-
+  // padded, so drop empty segments and empty keys, treat a
+  // semicolon before key= as the legacy separator it is, and
+  // clear a bare trailing ? -- in the same single redirect as
+  // the families below, preserving every real parameter in
+  // order. Machine files, api/ and press/ stay untouched via
+  // the guard above; a flag (?q) and empty value (?q=) are real
+  // parameters and stay.
   let changed = false;
+  const rawQuery = url.search.slice(1);
+  if (rawQuery === "" && url.href.split("#")[0].endsWith("?")) {
+    url.search = "";
+    changed = true;
+  } else if (rawQuery !== "") {
+    const cleaned = rawQuery
+      .replace(/;(?=[A-Za-z_][A-Za-z0-9_.-]*=)/g, "&")
+      .split("&")
+      .map((part) => part.replace(/^;+|;+$/g, ""))
+      .filter((part) => part !== "" && !part.startsWith("="))
+      .join("&");
+    if (cleaned !== rawQuery) {
+      url.search = cleaned;
+      changed = true;
+    }
+  }
   for (const key of [...url.searchParams.keys()]) {
     if (!url.searchParams.has(key)) continue;
     if (tracking.has(key.toLowerCase()) || cms.has(key.toLowerCase())) {
