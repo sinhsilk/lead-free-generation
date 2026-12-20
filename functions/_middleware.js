@@ -105,6 +105,42 @@ function localeRedirect(pathname) {
   return m[1] === "en" ? rest : "/" + m[1] + rest;
 }
 
+// dup-lang-2026-12-21: duplicated or mismatched language prefixes
+// (/vi/vi/about/, /vi/vi/, /ar/ar/academy/catalog/, /vi/en/about/,
+// /vi/fr/about/, /vi/vi/vi/about/) all answered 404 live, and
+// /en/en/about/ + /vi-vn/vi/about/ + /VI/VI/ABOUT/ redirected one
+// step only to the still-404 doubled spelling. No sitemap URL
+// starts with two language segments (4,625 loc, 0), so collapse a
+// leading run of language codes onto one prefix in the same single
+// redirect as slash/case/locale/html/alias canonicalisation: the
+// first non-English code wins (English is the root), directory
+// pages gain their slash, index -> its directory, 404/offline and
+// real files stay bare. api/ and press/ paths are never touched
+// (/vi/press/ is a real page).
+const DUP_LANGS = ["en", ...ALIAS_LANGS];
+function dupLangRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  const asLang = (s) => {
+    if (DUP_LANGS.includes(s)) return s;
+    const m = s.match(/^(en|vi|zh|ar|ur|fr|es|pt|ru|hi|bn|id)[-_](?:[a-z]{2}|hans|hant)$/);
+    return m ? m[1] : null;
+  };
+  let run = 0;
+  while (run < seg.length && asLang(seg[run])) run++;
+  if (run < 2) return null;
+  const rest = seg.slice(run);
+  if (rest.includes("press") || rest[0] === "api") return null;
+  const lang = seg.slice(0, run).map(asLang).find((s) => s !== "en") || "";
+  const prefix = lang ? "/" + lang : "";
+  if (!rest.length) return prefix + "/";
+  let out = prefix + "/" + rest.join("/");
+  const last = rest[rest.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
+
 // html-suffix-2026-12-20: .html/.htm spellings of directory pages
 // (/about.html, /vi/about.html, /academy/catalog.html, /about.htm)
 // all answered 404 live, while /index.html and /404.html already
@@ -294,6 +330,8 @@ export async function onRequest(context) {
       if (dotted) url.pathname = dotted;
       const locale = localeRedirect(url.pathname);
       if (locale) url.pathname = locale;
+      const dupLang = dupLangRedirect(url.pathname);
+      if (dupLang) url.pathname = dupLang;
       const fileSlash = fileSlashRedirect(url.pathname);
       if (fileSlash) url.pathname = fileSlash;
       const html = htmlRedirect(url.pathname);
@@ -308,6 +346,8 @@ export async function onRequest(context) {
   if (dotted) target = dotted;
   const locale = localeRedirect(target);
   if (locale) target = locale;
+  const dupLang = dupLangRedirect(target);
+  if (dupLang) target = dupLang;
   const fileSlash = fileSlashRedirect(target);
   if (fileSlash) target = fileSlash;
   const html = htmlRedirect(target);
