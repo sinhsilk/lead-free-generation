@@ -21,6 +21,7 @@ const ALIAS_MAP = {
   "feed": "feed.xml", "rss": "feed.xml", "rss.xml": "feed.xml",
   "atom": "atom.xml",
   "index.xml": "feed.xml", "manifest.json": "site.webmanifest",
+  "search-index": "search/", // machine-ext-suffix-2026-12-21
   "manifest.webmanifest": "site.webmanifest",
 };
 const ALIAS_SPLAT = ["news", "blog", "articles"];
@@ -90,7 +91,7 @@ function aliasRedirect(url) {
     // English bare forms already redirect via _redirects; the slash
     // forms of feed/manifest aliases do not, so handle those here.
     if (!lang && !url.pathname.endsWith("/")) return null;
-    if (!lang && !["feed","rss","rss.xml","index.xml","atom","manifest.json",
+    if (!lang && !["feed","rss","rss.xml","index.xml","atom","manifest.json","search-index",
         "manifest.webmanifest"].includes(rest[0])) return null;
     return prefix + ALIAS_MAP[rest[0]];
   }
@@ -181,13 +182,49 @@ function dupLangRedirect(pathname) {
 // api/ and press/ paths are never touched.
 function htmlRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
+  // machine-ext-suffix-2026-12-21: machine-extension spellings of
+  // directory pages (/about.json, /about.xml, /about.txt, /about.md,
+  // /about.rss, /about.yaml, /vi/about.json, /academy/catalog.json,
+  // /login.json, /home.json, /index.json) all answered 404 live, and
+  // canonicalisation only moved one step to that 404 (/ABOUT.JSON,
+  // /vi-vn/about.json, /about.json/). No sitemap URL ends in one of
+  // these extensions (4,625 loc, 0), so strip the suffix onto the
+  // canonical URL in the same single redirect. Real machine files
+  // are never touched: feed.json/feed.xml/atom.xml/opensearch.xml/
+  // sitemap.xml/robots.txt/humans.txt/llms.txt/ads.txt/app-ads.txt/
+  // security.txt/browserconfig.xml/speculation-rules.json/gpc.json
+  // at root, language prefix or .well-known, manifest.json/rss.xml/
+  // index.xml (alias family), dotted stems (search-index.vi.json),
+  // and anything under assets/. A feed/rss/atom stem below a page
+  // (/about/feed.json, /about/rss.xml) lands on that page; at root
+  // or language level it lands on its real .xml file.
   const m = pathname.match(
-    /^(.*)\.(?:html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl)$/);
+    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml)$/);
   if (!m) return null;
-  const base = m[1];
+  const base = m[1], ext = m[2];
   const seg = base.split("/").filter(Boolean);
   if (!seg.length || seg.includes("press")) return null;
   const last = seg[seg.length - 1];
+  const machineExt = ["json","xml","txt","md","rss","yaml","yml"].includes(ext);
+  if (machineExt) {
+    if (last.includes(".") || seg[0] === "assets") return null;
+    if (seg.length === 1 &&
+        ["readme","agents","memory","package"].includes(last.toLowerCase()))
+      return null; // rule-102 sensitive root files keep exact answers
+    const rootish = seg.length === 1 ||
+      (seg.length === 2 && ALIAS_LANGS.includes(seg[0])) ||
+      (seg.length === 2 && seg[0] === ".well-known");
+    const realFile = { "feed.json": 1, "feed.xml": 1, "atom.xml": 1,
+      "opensearch.xml": 1, "sitemap.xml": 1, "robots.txt": 1,
+      "humans.txt": 1, "llms.txt": 1, "ads.txt": 1, "app-ads.txt": 1,
+      "security.txt": 1, "browserconfig.xml": 1,
+      "speculation-rules.json": 1, "gpc.json": 1, "manifest.json": 1,
+      "rss.xml": 1, "index.xml": 1 };
+    if (rootish && realFile[last + "." + ext]) return null;
+    if (last.replace(/_/g, "-") === "sitemap-index") return "/sitemap.xml";
+    if ((last === "feed" || last === "rss" || last === "atom") && !rootish)
+      return "/" + seg.slice(0, -1).join("/") + "/";
+  }
   if (last === "index" || last === "default")
     return base.slice(0, -last.length) || "/";
   if (last === "404" || last === "offline") return base;
@@ -398,12 +435,45 @@ function ampRedirect(pathname) {
   // loc, 0), so strip trailing print/embed segments (repeated, and
   // mixed with amp/index/default) in this same single redirect.
   const SUFFIX = ["amp", "print", "embed"];
-  if (!SUFFIX.includes(seg[seg.length - 1])) return null;
-  let end = seg.length;
-  while (end > 0 && (SUFFIX.includes(seg[end - 1]) ||
-                     seg[end - 1] === "index" || seg[end - 1] === "default"))
-    end--;
+  // feed-page-suffix-2026-12-21: trailing per-page feed and
+  // pagination spellings (/about/feed/, /vi/about/feed/,
+  // /about/rss/, /about/atom/, /updates/page/1/, /page/1/,
+  // /vi/page/1/, /about/page/, /page/) answered 404 live, and
+  // /articles/page/1/ chained through _redirects to that 404.
+  // The site has no per-page feed and no pagination, and no
+  // sitemap URL contains /feed/, /rss/, /atom/ or /page/ (4,625
+  // loc, 0), so strip those trailing segments (page plus its
+  // number, repeated, mixed with amp/print/embed/index/default)
+  // in this same single redirect. A feed/rss/atom segment that
+  // IS the page (root or language level: /feed/, /vi/rss/) keeps
+  // landing on its real .xml file, never on the home page.
+  const FEEDSEG = ["feed", "rss", "atom"];
+  const isPageNum = (e) => e >= 2 && /^\d+$/.test(seg[e - 1]) &&
+    seg[e - 2] === "page";
+  if (!SUFFIX.includes(seg[seg.length - 1]) &&
+      !FEEDSEG.includes(seg[seg.length - 1]) &&
+      seg[seg.length - 1] !== "page" && !isPageNum(seg.length))
+    return null;
+  let end = seg.length, feedSeg = null;
+  while (end > 0) {
+    if (isPageNum(end)) { end -= 2; continue; }
+    const t = seg[end - 1];
+    if (SUFFIX.includes(t) || t === "index" || t === "default" ||
+        t === "page") { end--; continue; }
+    if (FEEDSEG.includes(t)) {
+      const before = seg.slice(0, end - 1);
+      if (!before.length ||
+          (before.length === 1 && ALIAS_LANGS.includes(before[0]))) {
+        feedSeg = t; end--; continue;
+      }
+      end--; continue;
+    }
+    break;
+  }
   const rest = seg.slice(0, end);
+  if (feedSeg && (!rest.length ||
+      (rest.length === 1 && ALIAS_LANGS.includes(rest[0]))))
+    return (rest.length ? "/" + rest[0] : "") + "/" + feedSeg + ".xml";
   if (!rest.length) return "/";
   let out = "/" + rest.join("/");
   const last = rest[rest.length - 1];
