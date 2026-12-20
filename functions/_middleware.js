@@ -340,6 +340,37 @@ function hyphenRedirect(pathname) {
     out += "/";
   return out;
 }
+// index-default-2026-12-21: trailing index/default spellings of
+// directory pages (/about/index/, /vi/about/default/,
+// /academy/catalog/index/, /about/index/index/) were handled only
+// by Pages' own 308 for index -- chaining when the directory is an
+// alias or needs canonicalisation (/login/index/ -> /login/ ->
+// dashboard, /feed/index/ -> /feed/ -> feed.xml, /home/index/ ->
+// /home/ -> /, /ABOUT/INDEX/ and /vi-vn/about/index/ one step to
+// the still-chaining spelling) -- while /X/default/ answered 404
+// live outside the root/language home. No sitemap URL contains
+// /index/ or /default/ (4,625 loc, 0), so strip trailing
+// index/default segments (repeated included) onto the canonical
+// directory URL in the same single redirect as slash/case/locale/
+// dup-lang/underscore/hyphen/html/alias canonicalisation:
+// directory pages gain their slash, files/404/offline stay bare.
+// api/ and press/ paths are never touched.
+function indexRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (seg.includes("press") || seg[0] === "api") return null;
+  let end = seg.length;
+  while (end > 0 && (seg[end - 1] === "index" || seg[end - 1] === "default"))
+    end--;
+  if (end === seg.length) return null;
+  const rest = seg.slice(0, end);
+  if (!rest.length) return "/";
+  let out = "/" + rest.join("/");
+  const last = rest[rest.length - 1];
+  if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
 // resolve them here too so /login.html lands in ONE redirect.
@@ -455,6 +486,8 @@ export async function onRequest(context) {
       if (underscored2) url.pathname = underscored2;
       const hyphened2 = hyphenRedirect(url.pathname);
       if (hyphened2) url.pathname = hyphened2;
+      const indexed = indexRedirect(url.pathname);
+      if (indexed) url.pathname = indexed;
       const chained = chainAlias(url);
       if (chained) url.pathname = chained;
       return secureRedirect(url, status);
@@ -481,6 +514,8 @@ export async function onRequest(context) {
   if (underscored2) target = underscored2;
   const hyphened2 = hyphenRedirect(target);
   if (hyphened2) target = hyphened2;
+  const indexed = indexRedirect(target);
+  if (indexed) target = indexed;
   if (target !== url.pathname) {
     url.pathname = target;
     const chained = chainAlias(url);
