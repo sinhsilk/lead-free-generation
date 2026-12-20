@@ -1030,12 +1030,57 @@ export async function onRequest(context) {
         /%25(?![0-9a-f]{2})/i.test(unwrapped))
       unwrapped = url.pathname;
   }
-  const decoded = unwrapped.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+  // overlong-utf8-2026-12-21: overlong UTF-8 percent spellings
+  // of ASCII characters -- two-byte (/about%c0%af, /%c0%afabout/,
+  // /vi%c0%afabout/, /about%c0%9c, /feed%c0%aexml, /%c1%a1bout/,
+  // /%c1%b6i/about/, /get%c0%adinvolved/, /get%c1%9finvolved/,
+  // /get%c0%a0involved/, /login%c0%af, /academy%c0%afcatalog/,
+  // /about%c0%aehtml), three-byte (/about%e0%80%af,
+  // /feed%e0%80%aexml, /%e0%81%a1bout/) and four-byte
+  // (/about%f0%80%80%af, /%f0%80%81%a1bout/) -- all answered 404
+  // live, and spellings carrying another trigger moved one step
+  // only to the still-404 overlong spelling (/vi-vn/%c1%a1bout/,
+  // /about%c0%af?UTM_SOURCE=x). No sitemap URL contains %
+  // (4,625 loc, 0), so fold each overlong sequence back to the
+  // single percent-encoding of the same ASCII byte and let the
+  // existing slash/case/locale/html/alias/query/junk/punct steps
+  // finish in the same single redirect; dot segments the fold
+  // creates are resolved below like the double-encoded ones. A
+  // spelling that would clean into press/ or api/, or already
+  // sits under them, stays untouched, as does one whose fold
+  // creates a literal %25 (/about%c0%a52f -> /about%252f/ would
+  // only chain to the double-encoded redirect). Sensitive root variants
+  // keep their rule-102 answers via the sensitive key below
+  // (/readme%c0%aemd -> /, /package%c0%aejson -> /package.json).
+  let overlong = unwrapped.replace(
+    /%(?:c[01]%[89ab][0-9a-f]|e0%8[01]%[89ab][0-9a-f]|f0%80%8[01]%[89ab][0-9a-f])/gi,
+    (m) => {
+      const b = m.split("%").filter(Boolean).map((h) => parseInt(h, 16));
+      const cp = b.length === 2
+        ? ((b[0] & 0x1f) << 6) | (b[1] & 0x3f)
+        : b.length === 3
+          ? ((b[0] & 0x0f) << 12) | ((b[1] & 0x3f) << 6) | (b[2] & 0x3f)
+          : ((b[0] & 0x07) << 18) | ((b[1] & 0x3f) << 12) |
+            ((b[2] & 0x3f) << 6) | (b[3] & 0x3f);
+      return cp < 0x80 ? "%" + cp.toString(16).padStart(2, "0") : m;
+    });
+  if (overlong !== unwrapped) {
+    const probeSeg = overlong.replace(/%(?:2f|5c)/gi, "/")
+      .replace(/%([0-9a-f]{2})/gi, (m, h) =>
+        String.fromCharCode(parseInt(h, 16))).toLowerCase()
+      .split("/").filter(Boolean);
+    const rawSeg = url.pathname.split("/").filter(Boolean);
+    if (probeSeg.includes("press") || probeSeg[0] === "api" ||
+        rawSeg.includes("press") || rawSeg[0] === "api" ||
+        (/%25/i.test(overlong) && !/%25/i.test(unwrapped)))
+      overlong = unwrapped;
+  }
+  const decoded = overlong.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
   }).replace(/\\/g, "/");
   const collapsed0 = decoded.replace(/\/{2,}/g, "/");
-  const collapsed = unwrapped === url.pathname ? collapsed0 :
+  const collapsed = overlong === url.pathname ? collapsed0 :
     "/" + collapsed0.split("/").reduce((acc, s) => {
       if (s === "..") acc.pop();
       else if (s && s !== ".") acc.push(s);
