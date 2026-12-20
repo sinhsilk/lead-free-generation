@@ -66,6 +66,21 @@ function aliasRedirect(url) {
       (rest[1] === "security.txt" || rest[1] === "gpc.json"))
     return "/.well-known/" + rest[1];
   const prefix = lang ? "/" + lang + "/" : "/";
+  // home-alias-2026-12-21: guessed home-page spellings (/home/,
+  // /homepage/, /main/, /default/, /start/, /landing/, /frontpage/,
+  // /front-page/, /home-page/, /welcome/, /index/ and the localised
+  // /vi/trang-chu/, /es/inicio/, /fr/accueil/, /id/beranda/) all
+  // answered 404 live in every language, and /HOME/ + /home.html +
+  // /vi-vn/home/ redirected one step only to the still-404 alias.
+  // No sitemap URL is one of these names (4,625 loc, 0), so send
+  // the whole family to its language home in the same single
+  // redirect as slash/case/locale/html canonicalisation.
+  const homeRest = !lang && rest[0] === "en" ? rest.slice(1) : rest;
+  if (homeRest.length === 1 && ["home", "homepage", "home-page", "main",
+      "default", "start", "landing", "frontpage", "front-page",
+      "welcome", "index", "trang-chu", "inicio", "accueil",
+      "beranda"].includes(homeRest[0]))
+    return prefix;
   if (ALIAS_SPLAT.includes(rest[0])) {
     if (!lang) return null; // English splat already in _redirects
     return prefix + "updates/" + rest.slice(1).join("/") +
