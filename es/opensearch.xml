@@ -4,6 +4,7 @@
   <Description>Buscar en el sitio — Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños</Description>
   <LongName>Lead-Free Generation Organization</LongName>
   <Url type="text/html" template="https://leadfreegeneration.org/es/search/?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://leadfreegeneration.org/es/opensearch.xml"/>
   <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>es</Language>

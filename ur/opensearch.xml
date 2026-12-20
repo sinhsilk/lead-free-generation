@@ -4,6 +4,7 @@
   <Description>سائٹ تلاش کریں — Lead-Free Generation Organization — بچوں کے خون سے سیسہ دور رکھنا</Description>
   <LongName>Lead-Free Generation Organization</LongName>
   <Url type="text/html" template="https://leadfreegeneration.org/ur/search/?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://leadfreegeneration.org/ur/opensearch.xml"/>
   <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>ur</Language>
