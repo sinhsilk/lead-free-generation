@@ -114,16 +114,37 @@ function localeRedirect(pathname) {
 // index -> its directory, 404/offline -> bare (Pages serves them
 // slashless), anything else -> directory slash. api/ and press/
 // paths are never touched.
+// legacy-ext-2026-12-20: legacy server-extension spellings of
+// canonical paths (/about.php, /vi/about.php, /about.asp, .aspx,
+// .jsp, .shtml, .cfm, .cgi, .pl, /index.php, /login.aspx,
+// /feed.php, /sitemap.php, /robots.php, /about.php/) all answered
+// 404 live, and /ABOUT.PHP / /vi-vn/about.php redirected one step
+// only to the still-404 legacy spelling. No sitemap URL ends in a
+// legacy extension (4,625 loc, 0), so strip the suffix onto the
+// canonical URL in the same single redirect as slash/case/locale/
+// html/alias canonicalisation: directory pages gain their slash,
+// index/default -> its directory, 404/offline stay bare, feed/rss/
+// atom bases land on their real .xml file (language prefix kept),
+// root-only machine bases (sitemap/robots/humans/llms/security...)
+// land on the canonical root file, wp-login joins the login alias.
+// api/ and press/ paths are never touched.
 function htmlRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
-  const m = pathname.match(/^(.*)\.(?:html|htm)$/);
+  const m = pathname.match(
+    /^(.*)\.(?:html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl)$/);
   if (!m) return null;
   const base = m[1];
   const seg = base.split("/").filter(Boolean);
   if (!seg.length || seg.includes("press")) return null;
   const last = seg[seg.length - 1];
-  if (last === "index") return base.slice(0, -5) || "/";
+  if (last === "index" || last === "default")
+    return base.slice(0, -last.length) || "/";
   if (last === "404" || last === "offline") return base;
+  if (last === "feed" || last === "rss") return base + ".xml";
+  if (last === "atom") return base + ".xml";
+  if (last === "sitemap") return "/sitemap.xml";
+  if (MACHINE_ROOT[last]) return MACHINE_ROOT[last];
+  if (last === "wp-login") return "/academy/dashboard/";
   return base + "/";
 }
 // file-slash-2026-12-20: trailing-slash spellings of real files
@@ -138,7 +159,7 @@ function htmlRedirect(pathname) {
 function fileSlashRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
   const m = pathname.match(
-    /^(.*\.(?:html?|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip))\/+$/);
+    /^(.*\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip))\/+$/);
   if (!m) return null;
   if (m[1].split("/").filter(Boolean).includes("press")) return null;
   return m[1];
