@@ -45,12 +45,30 @@ function aliasRedirect(url) {
   return null;
 }
 
+// redirect-headers-2026-12-20: redirects built by this middleware
+// (.com -> .org, slash/case/percent canonicalisation, language
+// aliases) went out with NO security headers live, while static and
+// _redirects responses carry HSTS/nosniff/referrer-policy from
+// _headers (Response.redirect headers are immutable and _headers
+// does not apply to function responses). Build every middleware
+// redirect through this helper with the same header values _headers
+// uses; the unknown-API JSON 404 gets them too.
+const SECURE_HEADERS = {
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "strict-origin-when-cross-origin",
+};
+function secureRedirect(url, status) {
+  return new Response(null, { status,
+    headers: { location: url.toString(), ...SECURE_HEADERS } });
+}
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (url.hostname === "leadfreegeneration.com" || url.hostname === "www.leadfreegeneration.com") {
     url.hostname = "leadfreegeneration.org";
     url.protocol = "https:";
-    return Response.redirect(url.toString(), 301);
+    return secureRedirect(url, 301);
   }
   // double-slash-2026-12-20: repeated-slash paths (//vi/, /vi//academy/,
   // //sitemap.xml) answered 200 with duplicate content live instead of
@@ -98,10 +116,10 @@ export async function onRequest(context) {
     } else if (lowered === "/readme.md" || lowered === "/.gitignore") {
       url.pathname = "/";
       url.search = "";
-      return Response.redirect(url.toString(), status);
+      return secureRedirect(url, status);
     } else {
       url.pathname = SENSITIVE[lowered];
-      return Response.redirect(url.toString(), status);
+      return secureRedirect(url, status);
     }
   } else {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
@@ -109,13 +127,13 @@ export async function onRequest(context) {
       url.pathname = canonical;
       const chained = aliasRedirect(url);
       if (chained) url.pathname = chained;
-      return Response.redirect(url.toString(), status);
+      return secureRedirect(url, status);
     }
   }
   const alias = aliasRedirect(url);
   if (alias) {
     url.pathname = alias;
-    return Response.redirect(url.toString(), 301);
+    return secureRedirect(url, 301);
   }
   const res = await context.next();
   // allow-405-2026-12-20: every 405 live lacked the Allow header
@@ -144,7 +162,8 @@ export async function onRequest(context) {
         { status: 404,
           headers: { "content-type": "application/json; charset=utf-8",
                      "cache-control": "no-store",
-                     "x-robots-tag": "noindex" } });
+                     "x-robots-tag": "noindex",
+                     ...SECURE_HEADERS } });
     }
     const headers = new Headers(res.headers);
     headers.set("allow", API_ALLOW[path] || "GET, HEAD");
