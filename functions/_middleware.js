@@ -233,6 +233,9 @@ function htmlRedirect(pathname) {
   if (last === "sitemap") return "/sitemap.xml";
   if (MACHINE_ROOT[last]) return MACHINE_ROOT[last];
   if (last === "wp-login") return "/academy/dashboard/";
+  if (last === "wp-signup" || last === "wp-activate")
+    return "/academy/dashboard/"; // wp-legacy-2026-12-21
+  if (last === "xmlrpc" || last === "wp-cron") return "/";
   return base + "/";
 }
 // file-slash-2026-12-20: trailing-slash spellings of real files
@@ -434,7 +437,33 @@ function ampRedirect(pathname) {
   // edition and no sitemap URL contains /print/ or /embed/ (4,625
   // loc, 0), so strip trailing print/embed segments (repeated, and
   // mixed with amp/index/default) in this same single redirect.
-  const SUFFIX = ["amp", "print", "embed"];
+  // wp-legacy-2026-12-21: WordPress-era spellings answered 404
+  // live (/wp-json/, /wp-json/wp/v2/posts, /wp-admin/, /wp-content/,
+  // /wp-includes/, /about/trackback/, /about/comment-page-1/,
+  // /about/attachment/, /about/comments/, /comments/), and
+  // canonicalisation moved one step to that 404 (/WP-JSON/,
+  // /ABOUT/TRACKBACK/, /vi-vn/about/trackback/, /articles/trackback/
+  // via _redirects, /about/trackback/amp/). This site is not
+  // WordPress and no sitemap URL contains wp-json/wp-admin/
+  // wp-content/wp-includes/trackback/comment/attachment (4,625
+  // loc, 0), so: wp-json lands on the real JSON feed, wp-admin/
+  // wp-signup/wp-activate on the dashboard (like wp-login),
+  // wp-content/wp-includes/xmlrpc/wp-cron on the language home,
+  // and trailing trackback/comment/comments/attachment/
+  // comment-page-N segments strip onto the page itself, mixed
+  // with amp/print/embed/feed/page/index/default, one redirect.
+  const wpLang = ALIAS_LANGS.includes(seg[0]) ? seg[0] : "";
+  const wpRest = wpLang ? seg.slice(1) : seg;
+  const wpHome = wpLang ? "/" + wpLang + "/" : "/";
+  if (wpRest[0] === "wp-json") return wpHome + "feed.json";
+  if (wpRest[0] === "wp-admin" || wpRest[0] === "wp-signup" ||
+      wpRest[0] === "wp-activate") return "/academy/dashboard/";
+  if (wpRest[0] === "wp-content" || wpRest[0] === "wp-includes" ||
+      wpRest[0] === "xmlrpc" || wpRest[0] === "wp-cron")
+    return wpHome;
+  const SUFFIX = ["amp", "print", "embed", "trackback",
+    "comment", "comments", "attachment"];
+  const isCommentPage = (t) => /^comment-page-\d+$/.test(t);
   // feed-page-suffix-2026-12-21: trailing per-page feed and
   // pagination spellings (/about/feed/, /vi/about/feed/,
   // /about/rss/, /about/atom/, /updates/page/1/, /page/1/,
@@ -452,6 +481,7 @@ function ampRedirect(pathname) {
     seg[e - 2] === "page";
   if (!SUFFIX.includes(seg[seg.length - 1]) &&
       !FEEDSEG.includes(seg[seg.length - 1]) &&
+      !isCommentPage(seg[seg.length - 1]) &&
       seg[seg.length - 1] !== "page" && !isPageNum(seg.length))
     return null;
   let end = seg.length, feedSeg = null;
@@ -459,7 +489,7 @@ function ampRedirect(pathname) {
     if (isPageNum(end)) { end -= 2; continue; }
     const t = seg[end - 1];
     if (SUFFIX.includes(t) || t === "index" || t === "default" ||
-        t === "page") { end--; continue; }
+        t === "page" || isCommentPage(t)) { end--; continue; }
     if (FEEDSEG.includes(t)) {
       const before = seg.slice(0, end - 1);
       if (!before.length ||
