@@ -89,6 +89,23 @@ function htmlRedirect(pathname) {
   if (last === "404" || last === "offline") return base;
   return base + "/";
 }
+// file-slash-2026-12-20: trailing-slash spellings of real files
+// (/sitemap.xml/, /vi/feed.xml/, /robots.txt/, /assets/favicon.svg/)
+// all answered 404 live -- 72 machine files x 12 languages plus root
+// files inventoried 404, while the slashless forms are canonical.
+// No sitemap URL has a dot in its last segment (4,625 loc), so strip
+// the slash after a known file extension onto the canonical file URL
+// in the same single redirect as slash/case/locale/html/alias
+// canonicalisation (/about.html/ -> /about/, /vi-vn/feed.xml/ ->
+// /vi/feed.xml/). api/ and press/ paths are never touched.
+function fileSlashRedirect(pathname) {
+  if (pathname.startsWith("/api/")) return null;
+  const m = pathname.match(
+    /^(.*\.(?:html?|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip))\/+$/);
+  if (!m) return null;
+  if (m[1].split("/").filter(Boolean).includes("press")) return null;
+  return m[1];
+}
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
 // resolve them here too so /login.html lands in ONE redirect.
@@ -168,15 +185,16 @@ export async function onRequest(context) {
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
-  if (Object.hasOwn(SENSITIVE, lowered)) {
-    if (url.pathname === SENSITIVE[lowered] && !hasDotSegment) {
+  const sensitiveKey = lowered.replace(/\/+$/, "");
+  if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
+    if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment) {
       // exact rule-102 spelling: fall through untouched
-    } else if (lowered === "/readme.md" || lowered === "/.gitignore") {
+    } else if (sensitiveKey === "/readme.md" || sensitiveKey === "/.gitignore") {
       url.pathname = "/";
       url.search = "";
       return secureRedirect(url, status);
     } else {
-      url.pathname = SENSITIVE[lowered];
+      url.pathname = SENSITIVE[sensitiveKey];
       return secureRedirect(url, status);
     }
   } else {
@@ -185,6 +203,8 @@ export async function onRequest(context) {
       url.pathname = canonical;
       const locale = localeRedirect(url.pathname);
       if (locale) url.pathname = locale;
+      const fileSlash = fileSlashRedirect(url.pathname);
+      if (fileSlash) url.pathname = fileSlash;
       const html = htmlRedirect(url.pathname);
       if (html) url.pathname = html;
       const chained = chainAlias(url);
@@ -195,6 +215,8 @@ export async function onRequest(context) {
   let target = url.pathname;
   const locale = localeRedirect(target);
   if (locale) target = locale;
+  const fileSlash = fileSlashRedirect(target);
+  if (fileSlash) target = fileSlash;
   const html = htmlRedirect(target);
   if (html) target = html;
   if (target !== url.pathname) {
