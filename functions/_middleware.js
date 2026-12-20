@@ -23,11 +23,44 @@ const ALIAS_MAP = {
   "manifest.webmanifest": "site.webmanifest",
 };
 const ALIAS_SPLAT = ["news", "blog", "articles"];
+// lang-machine-2026-12-20: root-only machine files guessed under a
+// language prefix (/vi/robots.txt, /ar/robots.txt, /zh/llms.txt,
+// /vi/humans.txt, /vi/security.txt, /vi/.well-known/security.txt,
+// /vi/sw.js, /vi/favicon.ico) all answered a localised 404 live,
+// while per-language machine files that really exist (feed.xml,
+// atom.xml, feed.json, opensearch.xml, site.webmanifest) load fine
+// and are never touched here. Redirect the whole root-only family
+// (11 languages x every root machine file + bare alias forms that
+// _redirects already serves in English) onto its canonical root
+// URL in the same single redirect as slash/case/locale/html
+// canonicalisation. No sitemap URL is a language prefix plus one
+// of these names, so no real page can match.
+const MACHINE_ROOT = {
+  "robots.txt": "/robots.txt", "robots": "/robots.txt",
+  "humans.txt": "/humans.txt", "humans": "/humans.txt",
+  "llms.txt": "/llms.txt", "llms": "/llms.txt",
+  "ads.txt": "/ads.txt", "ads": "/ads.txt",
+  "app-ads.txt": "/app-ads.txt", "app-ads": "/app-ads.txt",
+  "browserconfig.xml": "/browserconfig.xml",
+  "browserconfig": "/browserconfig.xml",
+  "speculation-rules.json": "/speculation-rules.json",
+  "sw.js": "/sw.js", "service-worker.js": "/sw.js",
+  "favicon.ico": "/favicon.ico", "favicon": "/favicon.ico",
+  "sitemap.xml": "/sitemap.xml",
+  "security.txt": "/.well-known/security.txt",
+  "security": "/.well-known/security.txt",
+  "gpc.json": "/.well-known/gpc.json", "gpc": "/.well-known/gpc.json",
+};
 function aliasRedirect(url) {
   const seg = url.pathname.split("/").filter(Boolean);
   let lang = "", rest = seg;
   if (seg.length && ALIAS_LANGS.includes(seg[0])) { lang = seg[0]; rest = seg.slice(1); }
   if (!rest.length) return null;
+  if (lang && rest.length === 1 && MACHINE_ROOT[rest[0]])
+    return MACHINE_ROOT[rest[0]];
+  if (lang && rest.length === 2 && rest[0] === ".well-known" &&
+      (rest[1] === "security.txt" || rest[1] === "gpc.json"))
+    return "/.well-known/" + rest[1];
   const prefix = lang ? "/" + lang + "/" : "/";
   if (ALIAS_SPLAT.includes(rest[0])) {
     if (!lang) return null; // English splat already in _redirects
