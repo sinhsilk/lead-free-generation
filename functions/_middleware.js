@@ -425,11 +425,36 @@ function unicodeRedirect(pathname) {
 function junkRedirect(pathname) {
   const seg = pathname.split("/").filter(Boolean);
   if (!seg.length) return null;
-  const clean = (x) => x
-    .replace(/;.*$/, "")
-    .replace(/(?:%20|%09|%0a|%0d)+(?=\.)/gi, "")
-    .replace(/^(?:%20|%09|%0a|%0d)+/i, "")
-    .replace(/(?:%20|%09|%0a|%0d)+$/i, "");
+  // encoded-ws-control-2026-12-21: encoded whitespace BETWEEN
+  // words (/get%20involved/, /privacy%20policy/, /vi/get%20
+  // involved/, /get%09involved/, /get%0ainvolved/, /get%20%20
+  // involved/, /get-%20involved/) and encoded C0/DEL control
+  // characters anywhere (/about%7f/, /%7fabout/, /ab%7fout/,
+  // /about%01/, /about%08/, /about%0b/, /about%1f/, /vi/about
+  // %7f/) all answered 404 live; spellings carrying another
+  // trigger moved one step only to the still-404 junk spelling
+  // (/get%20involved.html, /vi-vn/get%20involved/, /feed%7f.xml,
+  // /about%7f.html, /README%7f.md). Edge whitespace already
+  // stripped above. No sitemap URL contains % (4,625 loc, 0), so
+  // a whitespace run (%20/%09/%0a/%0b/%0c/%0d) becomes one hyphen
+  // exactly like the Unicode space-like family (a hyphen hugging
+  // a dot or a segment edge is junk), and the remaining C0/DEL
+  // controls (%00-%08/%0e-%1f/%7f) are stripped. Combined into
+  // the same single redirect as slash/case/locale/dup-lang/
+  // underscore/hyphen/html/alias/query canonicalisation;
+  // sensitive root variants keep their rule-102 answers via the
+  // junk-stripped sensitive key below. api/ and press/ paths are
+  // never touched, including spellings that would clean into
+  // them (the stripped check below returns null for those).
+  const WS = /(?:%20|%09|%0a|%0b|%0c|%0d)+/gi;
+  const CTRL = /%(?:0[0-8]|0e|0f|1[0-9a-f]|7f)/gi;
+  const clean = (x) => {
+    x = x.replace(/;.*$/, "");
+    if (!/%(?:20|09|0[0-9a-f]|1[0-9a-f]|7f)/i.test(x)) return x;
+    return x.replace(CTRL, "").replace(WS, "-")
+      .replace(/-\./g, ".").replace(/\.-/g, ".")
+      .replace(/^-+|-+$/g, "");
+  };
   const stripped = seg.map(clean).filter(Boolean);
   if (stripped.join("/") === seg.join("/")) return null;
   if (stripped.includes("press") || stripped[0] === "api") return null;
