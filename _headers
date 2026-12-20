@@ -161,6 +161,9 @@
 /ads.txt
   X-Robots-Tag: noindex
 
+/app-ads.txt
+  X-Robots-Tag: noindex
+
 /site.webmanifest
   X-Robots-Tag: noindex
 
