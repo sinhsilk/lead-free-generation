@@ -349,6 +349,66 @@ function dotSuffixRedirect(pathname) {
     out += "/";
   return out;
 }
+// unicode-junk-2026-12-21: copy-paste Unicode junk on path
+// segments -- invisible/format characters (ZWSP U+200B, ZWNJ
+// U+200C, ZWJ U+200D, BOM U+FEFF, soft hyphen U+00AD, word
+// joiner U+2060, Mongolian vowel separator U+180E, bidi marks/
+// controls U+200E/200F/202A-202E/2066-2069), space-like
+// characters (NBSP U+00A0, narrow NBSP U+202F, figure space
+// U+2007, U+2000-200A, ideographic space U+3000), combining
+// marks (U+0300-036F) and fullwidth ASCII (U+FF01-FF5E:
+// /\uFF41bout/, /get\uFF0Dinvolved/, /feed\uFF0Exml,
+// /about\uFF0F) -- all answered 404 live (POST 405), and
+// spellings carrying another trigger moved one step only to the
+// still-404 junk spelling (/feed%20ZWSP.xml -> /feedZWSP/,
+// /vi-vn/aboutZWSP/ -> /vi/aboutZWSP/, /READMEZWSP.md ->
+// /READMEZWSP/). No sitemap URL contains non-ASCII or %
+// (4,625 loc, 0/0), so: invisible/format and combining marks
+// are stripped, space-like runs become one hyphen (edge runs
+// stripped, all-junk segments dropped), fullwidth ASCII maps
+// to plain ASCII (fullwidth slash becomes a separator, the
+// rest then flows through junk/punct/underscore handling).
+// Combined into the same single redirect as slash/case/locale/
+// dup-lang/underscore/hyphen/html/alias/query canonicalisation;
+// sensitive root variants keep their rule-102 answers via the
+// unicode-stripped sensitive key below. api/ and press/ paths
+// and segments starting with "_" are never touched, including
+// spellings that would clean into them.
+function unicodeRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (seg.includes("press") || seg[0] === "api" ||
+      seg.some((x) => x.startsWith("_"))) return null;
+  const INVISIBLE = /%(?:e2%80%(?:8b|8c|8d|8e|8f|aa|ab|ac|ad|ae)|ef%bb%bf|c2%ad|e2%81%(?:a0|a6|a7|a8|a9)|e1%a0%8e|cc%[89ab][0-9a-f]|cd%[89a][0-9a-f])/gi;
+  const SPACELIKE = /%(?:c2%a0|e2%80%(?:80|81|82|83|84|85|86|87|88|89|8a|af)|e3%80%80|e1%9a%80)+/gi;
+  const clean = (x) => {
+    x = x.replace(/%ef%(?:bc%[89a-f][0-9a-f]|bd%[89][0-9a-f])/gi, (m) => {
+      const b = m.toLowerCase().split("%").filter(Boolean)
+        .map((h) => parseInt(h, 16));
+      const cp = ((b[0] & 0x0f) << 12) | ((b[1] & 0x3f) << 6) | (b[2] & 0x3f);
+      return cp >= 0xff01 && cp <= 0xff5e
+        ? String.fromCharCode(cp - 0xfee0) : m;
+    });
+    x = x.replace(INVISIBLE, "");
+    // space-like -> hyphen, but a hyphen hugging a dot is junk
+    // (/feed NBSP .xml -> /feed.xml, /get NBSP involved.html ->
+    // /get-involved.html, then the html step finishes it)
+    return x.replace(SPACELIKE, "-").replace(/-\./g, ".")
+      .replace(/\.-/g, ".").replace(/^-+|-+$/g, "");
+  };
+  const stripped = seg.map(clean).join("/").split("/").filter(Boolean);
+  if (stripped.join("/") === seg.join("/")) return null;
+  if (stripped.includes("press") || stripped[0] === "api" ||
+      stripped.some((x) => x.startsWith("_"))) return null;
+  if (!stripped.length) return "/";
+  let out = "/" + stripped.join("/");
+  if (!out.includes("%")) out = out.toLowerCase();
+  const last = stripped[stripped.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // segment-junk-2026-12-21: copy-paste junk on path segments --
 // encoded whitespace at a segment edge (/about%20/, /%20about/,
 // /vi%20/about/, /feed.xml%20, /about%20.php) and semicolon path
@@ -920,7 +980,8 @@ export async function onRequest(context) {
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
-  const junkedKey = junkRedirect(lowered) || lowered;
+  const unicodeKey = unicodeRedirect(lowered) || lowered;
+  const junkedKey = junkRedirect(unicodeKey) || unicodeKey;
   const sensitiveKey = (punctRedirect(junkedKey) || junkedKey).replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
     if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment && !hasBackslash && !hasEncodedDotSegment) {
@@ -937,6 +998,8 @@ export async function onRequest(context) {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
     if (canonical !== url.pathname || hasDotSegment || hasBackslash || hasEncodedDotSegment) {
       url.pathname = canonical;
+      const unicode = unicodeRedirect(url.pathname);
+      if (unicode) url.pathname = unicode;
       const junk = junkRedirect(url.pathname);
       if (junk) url.pathname = junk;
       const punct = punctRedirect(url.pathname);
@@ -975,6 +1038,8 @@ export async function onRequest(context) {
     }
   }
   let target = url.pathname;
+  const unicode = unicodeRedirect(target);
+  if (unicode) target = unicode;
   const junk = junkRedirect(target);
   if (junk) target = junk;
   const punct = punctRedirect(target);
