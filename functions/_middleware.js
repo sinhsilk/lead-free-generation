@@ -694,8 +694,22 @@ function stripLegacyQuery(url) {
   // order, in the same single redirect. Unknown parameters,
   // machine files, api/ and press/ stay untouched.
   if (url.search !== "") {
+    // query-value-2026-12-21: the remaining own parameters
+    // (sent/subscribed/title/url, read by site.js exactly like
+    // q/as/send/via) kept non-canonical key spellings live
+    // (?SENT=1, ?SUBSCRIBED=1, /search/?TITLE=lead all 200),
+    // empty or blank own/utm values duplicated canonical pages
+    // (?utm_source=, ?q=, ?q=%20, ?code=, ?as= all 200), and the
+    // enumerated result values are matched exactly in site.js
+    // (send === "failed", via === "newsletter"), so ?send=FAILED
+    // showed no error and ?via=NEWSLETTER misattributed it.
+    // Join sent/subscribed/title/url to the own set, drop own/utm
+    // parameters whose value is empty or whitespace-only, and
+    // respell send=failed / via=newsletter values to lowercase,
+    // in the same single redirect. Unknown parameters, machine
+    // files, api/ and press/ stay untouched.
     const own = new Set(["q", "as", "send", "via", "code",
-      "affiliate", "v"]);
+      "affiliate", "v", "sent", "subscribed", "title", "url"]);
     const seen = new Set();
     const parts = [];
     let respelled = false;
@@ -709,8 +723,18 @@ function stripLegacyQuery(url) {
       if (own.has(canon) || canon.startsWith("utm_")) {
         if (seen.has(canon)) { respelled = true; continue; }
         seen.add(canon);
-        if (rawKey !== canon) {
-          parts.push(canon + (eq === -1 ? "" : part.slice(eq)));
+        const rawVal = eq === -1 ? "" : part.slice(eq + 1);
+        let val = rawVal;
+        try { val = decodeURIComponent(rawVal.replace(/\+/g, " ")); }
+        catch { /* malformed escape: keep the raw value */ }
+        if (val.trim() === "") { respelled = true; continue; }
+        const enumVal = (canon === "send" &&
+            val.toLowerCase() === "failed") ? "failed"
+          : (canon === "via" &&
+            val.toLowerCase() === "newsletter") ? "newsletter"
+          : null;
+        if (rawKey !== canon || (enumVal !== null && rawVal !== enumVal)) {
+          parts.push(canon + "=" + (enumVal ?? rawVal));
           respelled = true;
           continue;
         }
