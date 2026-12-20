@@ -10,6 +10,15 @@
 /android-chrome-192x192.png /assets/icon-192.png 301
 /android-chrome-512x512.png /assets/icon-512.png 301
 /safari-pinned-tab.svg /assets/mask-icon.svg 301
+/apple-touch-icon-precomposed.png /assets/apple-touch-icon.png 301
+/mask-icon.svg /assets/mask-icon.svg 301
+/favicon-32.png /assets/favicon-32.png 301
+/icon-192.png /assets/icon-192.png 301
+/icon-512.png /assets/icon-512.png 301
+/mstile-150x150.png /assets/icon-192.png 301
+/og-image.png /assets/og-image.png 301
+/logo.png /assets/logo.png 301
+/logo.svg /assets/logo.svg 301
 /manifest.json /site.webmanifest 301
 /manifest.webmanifest /site.webmanifest 301
 /assets/donor-pack.pdf /assets/donor-pack-2026.pdf 301
