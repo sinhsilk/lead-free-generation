@@ -387,10 +387,21 @@ function ampRedirect(pathname) {
   const seg = pathname.split("/").filter(Boolean);
   if (!seg.length) return null;
   if (seg.includes("press") || seg[0] === "api") return null;
-  if (seg[seg.length - 1] !== "amp") return null;
+  // print-embed-suffix-2026-12-21: trailing /print/ and /embed/
+  // spellings answered 404 live the same way /amp/ did (/about/print/,
+  // /vi/about/print/, /print/ and /vi/print/ for the homes,
+  // /about/embed/, /academy/catalog/print/), and canonicalisation
+  // only moved one step to that 404 (/ABOUT/PRINT/, /vi-vn/about/print/,
+  // /about_us/print/, /about/print.html, /articles/print/ via
+  // _redirects to /updates/print/). The site has no print or embed
+  // edition and no sitemap URL contains /print/ or /embed/ (4,625
+  // loc, 0), so strip trailing print/embed segments (repeated, and
+  // mixed with amp/index/default) in this same single redirect.
+  const SUFFIX = ["amp", "print", "embed"];
+  if (!SUFFIX.includes(seg[seg.length - 1])) return null;
   let end = seg.length;
-  while (end > 0 && (seg[end - 1] === "amp" || seg[end - 1] === "index" ||
-                     seg[end - 1] === "default"))
+  while (end > 0 && (SUFFIX.includes(seg[end - 1]) ||
+                     seg[end - 1] === "index" || seg[end - 1] === "default"))
     end--;
   const rest = seg.slice(0, end);
   if (!rest.length) return "/";
