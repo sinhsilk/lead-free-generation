@@ -152,10 +152,7 @@
 /humans.txt
   X-Robots-Tag: noindex
 
-/.well-known/security.txt
-  X-Robots-Tag: noindex
-
-/.well-known/gpc.json
+/.well-known/*
   X-Robots-Tag: noindex
 
 /ads.txt
