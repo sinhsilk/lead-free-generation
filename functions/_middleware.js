@@ -53,6 +53,21 @@ function aliasRedirect(url) {
 // does not apply to function responses). Build every middleware
 // redirect through this helper with the same header values _headers
 // uses; the unknown-API JSON 404 gets them too.
+// locale-alias-2026-12-20: region/script locale prefixes guessed
+// from browsers and shared links (/vi-vn/, /en-us/, /zh-cn/,
+// /pt-br/ and the other 8 site languages) all answered 404 live,
+// while bare /en/ already redirects home. Map <lang>-<region> (and
+// zh-hans/zh-hant, underscore spellings) onto the site's bare
+// language prefix, English onto the root, preserving the rest of
+// the path and query. No sitemap URL starts with a <lang>-<xx>/
+// segment (checked 4,625 loc), so no real page can match.
+function localeRedirect(pathname) {
+  const m = pathname.match(/^\/(en|vi|zh|ar|ur|fr|es|pt|ru|hi|bn|id)[-_](?:[a-z]{2}|hans|hant)(\/.*)?$/);
+  if (!m) return null;
+  const rest = m[2] || "/";
+  return m[1] === "en" ? rest : "/" + m[1] + rest;
+}
+
 const SECURE_HEADERS = {
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "x-content-type-options": "nosniff",
@@ -136,10 +151,19 @@ export async function onRequest(context) {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
     if (canonical !== url.pathname || hasDotSegment) {
       url.pathname = canonical;
+      const locale = localeRedirect(url.pathname);
+      if (locale) url.pathname = locale;
       const chained = aliasRedirect(url);
       if (chained) url.pathname = chained;
       return secureRedirect(url, status);
     }
+  }
+  const locale = localeRedirect(url.pathname);
+  if (locale) {
+    url.pathname = locale;
+    const chained = aliasRedirect(url);
+    if (chained) url.pathname = chained;
+    return secureRedirect(url, status);
   }
   const alias = aliasRedirect(url);
   if (alias) {
