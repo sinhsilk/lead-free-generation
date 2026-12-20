@@ -68,6 +68,38 @@ function localeRedirect(pathname) {
   return m[1] === "en" ? rest : "/" + m[1] + rest;
 }
 
+// html-suffix-2026-12-20: .html/.htm spellings of directory pages
+// (/about.html, /vi/about.html, /academy/catalog.html, /about.htm)
+// all answered 404 live, while /index.html and /404.html already
+// redirect via Pages. No sitemap URL ends .html (4,625 loc, 0), so
+// strip the suffix onto the canonical directory URL in the same
+// single redirect as slash/case/locale/alias canonicalisation:
+// index -> its directory, 404/offline -> bare (Pages serves them
+// slashless), anything else -> directory slash. api/ and press/
+// paths are never touched.
+function htmlRedirect(pathname) {
+  if (pathname.startsWith("/api/")) return null;
+  const m = pathname.match(/^(.*)\.(?:html|htm)$/);
+  if (!m) return null;
+  const base = m[1];
+  const seg = base.split("/").filter(Boolean);
+  if (!seg.length || seg.includes("press")) return null;
+  const last = seg[seg.length - 1];
+  if (last === "index") return base.slice(0, -5) || "/";
+  if (last === "404" || last === "offline") return base;
+  return base + "/";
+}
+// English alias slash forms (/login/) normally fall to _redirects;
+// when this middleware is already redirecting (html/locale/case),
+// resolve them here too so /login.html lands in ONE redirect.
+function chainAlias(url) {
+  const chained = aliasRedirect(url);
+  if (chained) return chained;
+  const seg = url.pathname.split("/").filter(Boolean);
+  if (seg.length === 1 && ALIAS_MAP[seg[0]]) return "/" + ALIAS_MAP[seg[0]];
+  return null;
+}
+
 const SECURE_HEADERS = {
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "x-content-type-options": "nosniff",
@@ -153,15 +185,21 @@ export async function onRequest(context) {
       url.pathname = canonical;
       const locale = localeRedirect(url.pathname);
       if (locale) url.pathname = locale;
-      const chained = aliasRedirect(url);
+      const html = htmlRedirect(url.pathname);
+      if (html) url.pathname = html;
+      const chained = chainAlias(url);
       if (chained) url.pathname = chained;
       return secureRedirect(url, status);
     }
   }
-  const locale = localeRedirect(url.pathname);
-  if (locale) {
-    url.pathname = locale;
-    const chained = aliasRedirect(url);
+  let target = url.pathname;
+  const locale = localeRedirect(target);
+  if (locale) target = locale;
+  const html = htmlRedirect(target);
+  if (html) target = html;
+  if (target !== url.pathname) {
+    url.pathname = target;
+    const chained = chainAlias(url);
     if (chained) url.pathname = chained;
     return secureRedirect(url, status);
   }
