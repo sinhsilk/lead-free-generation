@@ -281,6 +281,35 @@ function junkRedirect(pathname) {
     out += "/";
   return out;
 }
+// underscore-slug-2026-12-21: underscore spellings of hyphenated
+// directory pages (/about_us/, /vi/about_us/, /get_involved/,
+// /get_involved/volunteer/, /privacy_policy/, /sign_in/) all
+// answered 404 live, and /ABOUT_US/ + /about_us.html +
+// /vi-vn/about_us/ + /vi/vi/about_us/ redirected one step only to
+// the still-404 underscore spelling. No sitemap URL contains an
+// underscore (4,625 loc, 0; 4,061 carry a hyphen), so map
+// underscores to hyphens in dotless segments onto the canonical
+// URL in the same single redirect as slash/case/locale/dup-lang/
+// html/alias canonicalisation: directory pages gain their slash,
+// files/404/offline stay bare, index -> its directory. Segments
+// starting with "_" (_headers, _redirects) and dotted file names
+// are never touched. api/ and press/ paths are never touched.
+function underscoreRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (seg.includes("press") || seg[0] === "api" ||
+      seg.some((x) => x.startsWith("_"))) return null;
+  const mapped = seg.map((x) => x.includes(".") ? x :
+    x.replace(/_+/g, "-").replace(/^-+|-+$/g, ""));
+  if (mapped.join("/") === seg.join("/") || mapped.some((x) => !x))
+    return null;
+  let out = "/" + mapped.join("/");
+  const last = mapped[mapped.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // English alias slash forms (/login/) normally fall to _redirects;
 // when this middleware is already redirecting (html/locale/case),
 // resolve them here too so /login.html lands in ONE redirect.
@@ -384,10 +413,14 @@ export async function onRequest(context) {
       if (locale) url.pathname = locale;
       const dupLang = dupLangRedirect(url.pathname);
       if (dupLang) url.pathname = dupLang;
+      const underscored = underscoreRedirect(url.pathname);
+      if (underscored) url.pathname = underscored;
       const fileSlash = fileSlashRedirect(url.pathname);
       if (fileSlash) url.pathname = fileSlash;
       const html = htmlRedirect(url.pathname);
       if (html) url.pathname = html;
+      const underscored2 = underscoreRedirect(url.pathname);
+      if (underscored2) url.pathname = underscored2;
       const chained = chainAlias(url);
       if (chained) url.pathname = chained;
       return secureRedirect(url, status);
@@ -402,10 +435,14 @@ export async function onRequest(context) {
   if (locale) target = locale;
   const dupLang = dupLangRedirect(target);
   if (dupLang) target = dupLang;
+  const underscored = underscoreRedirect(target);
+  if (underscored) target = underscored;
   const fileSlash = fileSlashRedirect(target);
   if (fileSlash) target = fileSlash;
   const html = htmlRedirect(target);
   if (html) target = html;
+  const underscored2 = underscoreRedirect(target);
+  if (underscored2) target = underscored2;
   if (target !== url.pathname) {
     url.pathname = target;
     const chained = chainAlias(url);
