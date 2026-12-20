@@ -155,6 +155,9 @@
 /.well-known/security.txt
   X-Robots-Tag: noindex
 
+/.well-known/gpc.json
+  X-Robots-Tag: noindex
+
 /site.webmanifest
   X-Robots-Tag: noindex
 
