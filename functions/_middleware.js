@@ -1075,12 +1075,99 @@ export async function onRequest(context) {
         (/%25/i.test(overlong) && !/%25/i.test(unwrapped)))
       overlong = unwrapped;
   }
-  const decoded = overlong.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+  // invalid-utf8-2026-12-21: percent-encoded bytes that are not
+  // valid UTF-8 -- never-valid leads (/about%ff/, /%ffabout/,
+  // /about%fe/, /about%f5/, /vi/about%ff/, /get%ffinvolved/,
+  // /login%ff), lone continuation bytes (/about%80/, /ab%80out/),
+  // truncated sequences (/about%c3/, /about%df/, /about%e2%82/),
+  // bad continuations (/about%c3%28/ moved one step only to the
+  // still-404 /about%c3/), surrogates (/about%ed%a0%80/) and
+  // out-of-range four-byte forms (/about%f4%90%80%80/) -- all
+  // answered 404 live (POST 405), and spellings carrying another
+  // trigger moved one step only to the still-404 invalid spelling
+  // (/vi-vn/about%ff/ -> /vi/about%ff/, /about%ff.html ->
+  // /about%ff/, /feed%ff.xml -> /feed%ff/, /README%ff.md ->
+  // /README%ff/). Malformed percent spellings (%zz, bare %) never
+  // reach here: the edge answers 400 first. No sitemap URL
+  // contains % (4,625 loc, 0), so drop each maximal run of
+  // invalid bytes -- a hyphen when it sits between two letters/
+  // digits, like the punctuation/whitespace junk families
+  // (/get%ffinvolved/ -> /get-involved/), nothing at segment
+  // edges or beside a dot (/feed%ff.xml -> /feed.xml) -- and let
+  // the existing slash/case/locale/html/alias/query/junk/punct
+  // steps finish in the same single redirect. Valid UTF-8
+  // sequences stay byte-identical (/caf%c3%a9/ untouched), as do
+  // overlong sequences, including ones the step above refused
+  // under its press/api/%25 guards. A
+  // spelling that would clean into press/ or api/, or already
+  // sits under them, stays untouched. Sensitive root variants
+  // keep their rule-102 answers via the sensitive key below
+  // (/readme%ff.md -> /, /package%ff.json -> /package.json).
+  let invalidUtf8 = overlong;
+  if (/%[89a-f][0-9a-f]/i.test(overlong)) {
+    const toks = [];
+    for (let i = 0; i < overlong.length;) {
+      const m = /^%([0-9a-f]{2})/i.exec(overlong.slice(i, i + 3));
+      if (m) { toks.push({ t: m[0], b: parseInt(m[1], 16), bad: false }); i += 3; }
+      else { toks.push({ t: overlong[i], b: null, bad: false }); i += 1; }
+    }
+    const cont = (j) => toks[j] && toks[j].b !== null &&
+      toks[j].b >= 0x80 && toks[j].b <= 0xbf;
+    for (let i = 0; i < toks.length;) {
+      const b = toks[i].b;
+      if (b === null || b < 0x80) { i += 1; continue; }
+      let len = 0;
+      // Overlong sequences belong to the step above, including
+      // the ones it refused (press/api/%25 guards): never strip
+      // their bytes here or the refusal is undone.
+      if ((b === 0xc0 || b === 0xc1) && cont(i + 1)) len = 2;
+      else if (b === 0xe0 && cont(i + 1) && toks[i + 1].b <= 0x81 && cont(i + 2)) len = 3;
+      else if (b === 0xf0 && toks[i + 1] && toks[i + 1].b === 0x80 &&
+        cont(i + 2) && toks[i + 2].b <= 0x81 && cont(i + 3)) len = 4;
+      else if (b >= 0xc2 && b <= 0xdf && cont(i + 1)) len = 2;
+      else if (b === 0xe0 && cont(i + 1) && toks[i + 1].b >= 0xa0 && cont(i + 2)) len = 3;
+      else if (b >= 0xe1 && b <= 0xec && cont(i + 1) && cont(i + 2)) len = 3;
+      else if (b === 0xed && cont(i + 1) && toks[i + 1].b <= 0x9f && cont(i + 2)) len = 3;
+      else if ((b === 0xee || b === 0xef) && cont(i + 1) && cont(i + 2)) len = 3;
+      else if (b === 0xf0 && cont(i + 1) && toks[i + 1].b >= 0x90 && cont(i + 2) && cont(i + 3)) len = 4;
+      else if (b >= 0xf1 && b <= 0xf3 && cont(i + 1) && cont(i + 2) && cont(i + 3)) len = 4;
+      else if (b === 0xf4 && cont(i + 1) && toks[i + 1].b <= 0x8f && cont(i + 2) && cont(i + 3)) len = 4;
+      if (len) { i += len; continue; }
+      toks[i].bad = true; i += 1;
+    }
+    const near = (j) => {
+      const tk = toks[j];
+      if (!tk) return "";
+      return tk.b === null ? tk.t
+        : tk.b < 0x80 ? String.fromCharCode(tk.b) : "";
+    };
+    let out = "";
+    for (let i = 0; i < toks.length;) {
+      if (!toks[i].bad) { out += toks[i].t; i += 1; continue; }
+      let j = i;
+      while (j < toks.length && toks[j].bad) j += 1;
+      out += /[A-Za-z0-9]/.test(near(i - 1)) &&
+        /[A-Za-z0-9]/.test(near(j)) ? "-" : "";
+      i = j;
+    }
+    invalidUtf8 = out;
+  }
+  if (invalidUtf8 !== overlong) {
+    const probeSeg = invalidUtf8.replace(/%(?:2f|5c)/gi, "/")
+      .replace(/%([0-9a-f]{2})/gi, (m, h) =>
+        String.fromCharCode(parseInt(h, 16))).toLowerCase()
+      .split("/").filter(Boolean);
+    const rawSeg = url.pathname.split("/").filter(Boolean);
+    if (probeSeg.includes("press") || probeSeg[0] === "api" ||
+        rawSeg.includes("press") || rawSeg[0] === "api")
+      invalidUtf8 = overlong;
+  }
+  const decoded = invalidUtf8.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
   }).replace(/\\/g, "/");
   const collapsed0 = decoded.replace(/\/{2,}/g, "/");
-  const collapsed = overlong === url.pathname ? collapsed0 :
+  const collapsed = invalidUtf8 === url.pathname ? collapsed0 :
     "/" + collapsed0.split("/").reduce((acc, s) => {
       if (s === "..") acc.pop();
       else if (s && s !== ".") acc.push(s);
