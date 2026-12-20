@@ -841,6 +841,26 @@ export async function onRequest(context) {
   // backslash spelling of a sensitive root file is a variant,
   // never the exact rule-102 spelling.
   const hasBackslash = rawPath.includes("\\");
+  // encoded-dot-segment-2026-12-21: percent-encoded dot-segment
+  // spellings (/%2e/about/, /about/%2e/, /vi/%2e%2e/about/,
+  // /about/.%2e/about/, /academy/%2e/catalog/, /login/%2e/,
+  // /%2e/, /vi/%2e/about/) all answered 404 live (POST 405), and
+  // /articles/%2e/ redirected one step to /updates/%2e/ (still
+  // 404), while plain dot segments already redirect. The URL
+  // parser silently resolves %2e / %2e%2e / .%2e / %2e. segments
+  // in url.pathname exactly like "." / "..", so canonical equals
+  // url.pathname and no redirect triggers; the resolved path is
+  // then 404'd by the asset layer. Detect encoded dot segments in
+  // the RAW request path (like plain dot segments and backslash
+  // above) and redirect once to the resolved canonical path,
+  // combined with slash/case/locale/html/alias/query
+  // canonicalisation; 301 GET/HEAD, 308 otherwise. No sitemap URL
+  // contains % (4,625 loc, 0). An encoded-dot spelling of a
+  // sensitive root file is a variant, never the exact rule-102
+  // spelling. Triple-dot segments (%2e%2e%2e, ...) are not dot
+  // segments and stay untouched.
+  const hasEncodedDotSegment = rawPath.split("/").some((s) =>
+    /^(?:\.|%2e){1,2}$/i.test(s) && /%2e/i.test(s));
   const decoded = url.pathname.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
@@ -851,7 +871,7 @@ export async function onRequest(context) {
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
   const sensitiveKey = (junkRedirect(lowered) || lowered).replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
-    if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment && !hasBackslash) {
+    if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment && !hasBackslash && !hasEncodedDotSegment) {
       // exact rule-102 spelling: fall through untouched
     } else if (sensitiveKey === "/readme.md" || sensitiveKey === "/.gitignore") {
       url.pathname = "/";
@@ -863,7 +883,7 @@ export async function onRequest(context) {
     }
   } else {
     const canonical = collapsed.includes("%") ? collapsed : lowered;
-    if (canonical !== url.pathname || hasDotSegment || hasBackslash) {
+    if (canonical !== url.pathname || hasDotSegment || hasBackslash || hasEncodedDotSegment) {
       url.pathname = canonical;
       const junk = junkRedirect(url.pathname);
       if (junk) url.pathname = junk;
