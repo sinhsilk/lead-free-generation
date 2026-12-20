@@ -997,11 +997,51 @@ export async function onRequest(context) {
   // segments and stay untouched.
   const hasEncodedDotSegment = rawPath.split("/").some((s) =>
     /^(?:\.|%2e){1,2}$/i.test(s) && /%2e/i.test(s));
-  const decoded = url.pathname.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+  // double-encoded-2026-12-21: double-encoded spellings
+  // (/%2561bout/, /about%252f, /get%2520involved/, /vi%252fabout/,
+  // /feed%252exml, /%2576i/about/, /about%252ehtml, /login%252f,
+  // /academy%252fcatalog/, /%252fabout/, /about%2520/) and
+  // triple-encoded ones (/about%2525252f, /%25252561bout/) all
+  // answered 404 live, and /vi-vn/%2561bout/ redirected one step
+  // only to the still-404 double-encoded spelling. No sitemap URL
+  // contains % (4,625 loc, 0), so unwrap %25XX layers (ASCII only,
+  // at most four) back to the single-encoded spelling and let the
+  // existing slash/case/locale/html/alias/query/junk/punct steps
+  // finish in the same single redirect; dot segments the unwrap
+  // creates (/%252e/about/, /about/%252e%252e/about/) are resolved
+  // here because the URL parser never saw them. A spelling that
+  // would clean into press/ or api/, or already sits under them,
+  // stays untouched, as does one still carrying a literal %25
+  // after unwrapping (/about%2525/ -> /about%25/ would only chain
+  // to another 404). Sensitive root variants keep their rule-102
+  // answers via the sensitive key below (/readme%252emd -> /,
+  // /package%252ejson -> /package.json).
+  let unwrapped = url.pathname;
+  for (let i = 0; i < 4 && /%25[0-7][0-9a-f]/i.test(unwrapped); i++)
+    unwrapped = unwrapped.replace(/%25([0-7][0-9a-f])/gi, "%$1");
+  if (unwrapped !== url.pathname) {
+    const probeSeg = unwrapped.replace(/%(?:2f|5c)/gi, "/")
+      .replace(/%([0-9a-f]{2})/gi, (m, h) =>
+        String.fromCharCode(parseInt(h, 16))).toLowerCase()
+      .split("/").filter(Boolean);
+    const rawSeg = url.pathname.split("/").filter(Boolean);
+    if (probeSeg.includes("press") || probeSeg[0] === "api" ||
+        rawSeg.includes("press") || rawSeg[0] === "api" ||
+        /%25(?![0-9a-f]{2})/i.test(unwrapped))
+      unwrapped = url.pathname;
+  }
+  const decoded = unwrapped.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
   }).replace(/\\/g, "/");
-  const collapsed = decoded.replace(/\/{2,}/g, "/");
+  const collapsed0 = decoded.replace(/\/{2,}/g, "/");
+  const collapsed = unwrapped === url.pathname ? collapsed0 :
+    "/" + collapsed0.split("/").reduce((acc, s) => {
+      if (s === "..") acc.pop();
+      else if (s && s !== ".") acc.push(s);
+      return acc;
+    }, []).join("/") +
+    (collapsed0.endsWith("/") && collapsed0 !== "/" ? "/" : "");
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
