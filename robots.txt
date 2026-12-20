@@ -1,6 +1,6 @@
 # Lead-Free Generation Organization — robots.txt
-# All crawlers are welcome, including AI search and training crawlers.
-# There is nothing on this site to hide: every page is public.
+# Crawlers are welcome, including AI search and training crawlers,
+# except Bytespider below.
 User-agent: GPTBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
@@ -45,9 +45,8 @@ User-agent: Meta-ExternalAgent
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
-# OPTIONAL — remove this block if you prefer to allow every crawler without
-# exception. Bytespider (ByteDance) is a high-volume scraper with no search or
-# AI-search benefit to this programme; blocking it costs nothing.
+# Bytespider (ByteDance) is blocked: high-volume scraping with no
+# search or AI-search benefit to this programme.
 User-agent: Bytespider
 Disallow: /
 
