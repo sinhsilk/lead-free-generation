@@ -571,9 +571,28 @@ function stripLegacyQuery(url) {
     print: ["1", "true", "yes"],
     format: ["json", "html", "amp", "print"],
     view: ["print"], tmpl: ["component"] };
+  // tracking-query-2026-12-21: third-party click-id and legacy
+  // session parameters (gclid/fbclid/msclkid/ttclid/mc_cid/_ga/
+  // srsltid/igshid/PHPSESSID/jsessionid ...) all answered 200 with
+  // duplicate content live. The site runs no ads and uses none of
+  // these names (own parameters q/as/send/via/code/affiliate/v,
+  // utm_* kept for campaign attribution), so strip the whole
+  // click-id/session family in the same single redirect; machine
+  // files, api/ and press/ stay untouched via the guard above.
+  const tracking = new Set(["gclid", "dclid", "gbraid", "wbraid",
+    "fbclid", "msclkid", "ttclid", "twclid", "li_fat_id", "mc_cid",
+    "mc_eid", "_ga", "_gl", "yclid", "igshid", "srsltid", "epik",
+    "rdt_cid", "vero_id", "oly_anon_id", "oly_enc_id", "_hsenc",
+    "_hsmi", "mkt_tok", "rb_clickid", "s_cid", "phpsessid",
+    "jsessionid", "asp.net_sessionid", "cfid", "cftoken"]);
   let changed = false;
   for (const key of [...url.searchParams.keys()]) {
     if (!url.searchParams.has(key)) continue;
+    if (tracking.has(key.toLowerCase())) {
+      url.searchParams.delete(key);
+      changed = true;
+      continue;
+    }
     const rule = legacy[key.toLowerCase()];
     if (rule === undefined) continue;
     if (rule === null ||
