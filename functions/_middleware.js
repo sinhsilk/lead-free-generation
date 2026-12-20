@@ -632,10 +632,26 @@ function stripLegacyQuery(url) {
     "rdt_cid", "vero_id", "oly_anon_id", "oly_enc_id", "_hsenc",
     "_hsmi", "mkt_tok", "rb_clickid", "s_cid", "phpsessid",
     "jsessionid", "asp.net_sessionid", "cfid", "cftoken"]);
+  // cms-query-2026-12-21: legacy CMS/referral query parameters
+  // (ref/source/sid/session/sessionid/lang/locale plus the
+  // WordPress set p/page/s/cat/tag/author/m/post_type/feed/
+  // preview/withoutcomments/replytocom/amp_action) all answered
+  // 200 with duplicate content live, and path canonicalisation
+  // carried them through (/ABOUT/?ref=x -> /about/?ref=x,
+  // /login/?ref=x -> /academy/dashboard/?ref=x). The site uses
+  // none of these names (own parameters q/as/send/via/code/
+  // affiliate/v, utm_* kept; grep of build source = 0), and
+  // lang/locale are ignored rather than honoured, so strip the
+  // whole family in the same single redirect; machine files,
+  // api/ and press/ stay untouched via the guard above.
+  const cms = new Set(["ref", "source", "sid", "session",
+    "sessionid", "lang", "locale", "p", "page", "s", "cat",
+    "tag", "author", "m", "post_type", "feed", "preview",
+    "withoutcomments", "replytocom", "amp_action"]);
   let changed = false;
   for (const key of [...url.searchParams.keys()]) {
     if (!url.searchParams.has(key)) continue;
-    if (tracking.has(key.toLowerCase())) {
+    if (tracking.has(key.toLowerCase()) || cms.has(key.toLowerCase())) {
       url.searchParams.delete(key);
       changed = true;
       continue;
