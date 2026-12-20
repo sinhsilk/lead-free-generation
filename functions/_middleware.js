@@ -384,6 +384,57 @@ function junkRedirect(pathname) {
     out += "/";
   return out;
 }
+// punct-junk-2026-12-21: punctuation junk on path segments, raw
+// (/about+/, /about:/, /about@/, /about|/, /about^/, /about(/,
+// /about,/, /about=/, /about&/, /about$/, /about!/, /about'/,
+// /~about/, /get+involved/, /get~involved/, /vi/about+/,
+// /academy/catalog+/, /login+/, /feed.xml!, /about.html+) and
+// percent-encoded (/about%3b/, /about%3f/, /about%23/,
+// /about%2b/, /about%3a/, /about%40/, /about%7c/, /about%26/,
+// /about%24/, /about%21/, /about%27/, /about%2c/, /about%3d/,
+// /about%22/, /about%3c/, /about%5b/, /about%60/, /about%2a/,
+// /login%2b/) all answered 404 live (POST /about+/ 405), and
+// spellings carrying another trigger moved one step only to the
+// still-404 junk spelling (/ABOUT+/ -> /about+/, /about+.html ->
+// /about+/, /vi-vn/about+/ -> /vi/about+/, /README.md+ ->
+// /readme.md+). Sitemap paths carry only alphanumerics, "/" and
+// "-" (4,625 loc), so no canonical URL contains any of these
+// characters: in dotless segments a punctuation run becomes one
+// hyphen (edge runs stripped, all-junk segments dropped), in
+// dotted file segments punctuation is removed, and encoded
+// ;/?/# terminate the segment exactly like their raw forms.
+// Combined into the same single redirect as slash/case/locale/
+// dup-lang/underscore/hyphen/html/alias/query canonicalisation;
+// sensitive root variants keep their rule-102 answers via the
+// punctuation-stripped sensitive key below. Double-encoded forms
+// (/about%252b/) and segments starting with "_" (_headers) stay
+// untouched. api/ and press/ paths are never touched.
+function punctRedirect(pathname) {
+  const seg = pathname.split("/").filter(Boolean);
+  if (!seg.length) return null;
+  if (seg.includes("press") || seg[0] === "api" ||
+      seg.some((x) => x.startsWith("_"))) return null;
+  const clean = (x) => {
+    x = x.replace(/%(?:3b|3f|23).*$/i, "")
+      .replace(/%(?:21|22|24|26|27|28|29|2a|2b|2c|3a|3c|3d|3e|40|5b|5d|5e|60|7b|7c|7d|7e)/gi,
+        (m) => String.fromCharCode(parseInt(m.slice(1), 16)));
+    if (x.includes("."))
+      return x.replace(/[+:@|^(),=&$!'"<>[\]{}`*#?;~]+/g, "");
+    return x.replace(/[+:@|^(),=&$!'"<>[\]{}`*#?;~]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  };
+  const stripped = seg.map(clean).filter(Boolean);
+  if (stripped.join("/") === seg.join("/")) return null;
+  if (stripped.includes("press") || stripped[0] === "api") return null;
+  if (!stripped.length) return "/";
+  let out = "/" + stripped.join("/");
+  if (!out.includes("%")) out = out.toLowerCase();
+  const last = stripped[stripped.length - 1];
+  if (last === "index") out = out.slice(0, -5) || "/";
+  else if (last !== "404" && last !== "offline" && !last.includes("."))
+    out += "/";
+  return out;
+}
 // underscore-slug-2026-12-21: underscore spellings of hyphenated
 // directory pages (/about_us/, /vi/about_us/, /get_involved/,
 // /get_involved/volunteer/, /privacy_policy/, /sign_in/) all
@@ -869,7 +920,8 @@ export async function onRequest(context) {
   const lowered = collapsed.toLowerCase();
   const m = context.request.method;
   const status = (m === "GET" || m === "HEAD") ? 301 : 308;
-  const sensitiveKey = (junkRedirect(lowered) || lowered).replace(/[./]+$/, "");
+  const junkedKey = junkRedirect(lowered) || lowered;
+  const sensitiveKey = (punctRedirect(junkedKey) || junkedKey).replace(/[./]+$/, "");
   if (Object.hasOwn(SENSITIVE, sensitiveKey)) {
     if (url.pathname === SENSITIVE[sensitiveKey] && !hasDotSegment && !hasBackslash && !hasEncodedDotSegment) {
       // exact rule-102 spelling: fall through untouched
@@ -887,6 +939,8 @@ export async function onRequest(context) {
       url.pathname = canonical;
       const junk = junkRedirect(url.pathname);
       if (junk) url.pathname = junk;
+      const punct = punctRedirect(url.pathname);
+      if (punct) url.pathname = punct;
       const dotted = dotSuffixRedirect(url.pathname);
       if (dotted) url.pathname = dotted;
       const locale = localeRedirect(url.pathname);
@@ -923,6 +977,8 @@ export async function onRequest(context) {
   let target = url.pathname;
   const junk = junkRedirect(target);
   if (junk) target = junk;
+  const punct = punctRedirect(target);
+  if (punct) target = punct;
   const dotted = dotSuffixRedirect(target);
   if (dotted) target = dotted;
   const locale = localeRedirect(target);
