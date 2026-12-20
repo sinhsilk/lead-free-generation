@@ -57,5 +57,39 @@ export async function onRequest(context) {
     url.pathname = alias;
     return Response.redirect(url.toString(), 301);
   }
-  return context.next();
+  const res = await context.next();
+  // allow-405-2026-12-20: every 405 live lacked the Allow header
+  // RFC 9110 requires (13 API endpoints + static pages, OPTIONS/PUT).
+  // Method map mirrors the onRequestGet/onRequestPost exports in
+  // functions/api/**; HEAD is not routed to GET handlers (404 live),
+  // so API Allow lists GET/POST only. Unknown /api/* paths answered
+  // 405 to non-GET methods but 404 to GET: normalise to 404 JSON.
+  if (res.status === 405 && !res.headers.has("allow")) {
+    const path = url.pathname.replace(/\/+$/, "") || "/";
+    const API_ALLOW = {
+      "/api/account": "POST", "/api/contact": "POST",
+      "/api/academy/events": "POST", "/api/exam/start": "POST",
+      "/api/exam/submit": "POST",
+      "/api/verify": "GET", "/api/academy/badge": "GET",
+      "/api/academy/apply": "GET, POST",
+      "/api/academy/cohort": "GET, POST",
+      "/api/academy/portfolio": "GET, POST",
+      "/api/academy/portfolio-review": "GET, POST",
+      "/api/academy/referral": "GET, POST",
+      "/api/network/affiliate": "GET, POST",
+    };
+    if (path.startsWith("/api/") && !(path in API_ALLOW)) {
+      return new Response(
+        JSON.stringify({ ok: false, error: "not_found" }),
+        { status: 404,
+          headers: { "content-type": "application/json; charset=utf-8",
+                     "cache-control": "no-store",
+                     "x-robots-tag": "noindex" } });
+    }
+    const headers = new Headers(res.headers);
+    headers.set("allow", API_ALLOW[path] || "GET, HEAD");
+    return new Response(res.body, { status: res.status,
+      statusText: res.statusText, headers });
+  }
+  return res;
 }
