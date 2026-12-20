@@ -208,6 +208,40 @@ export async function onRequest(context) {
     url.pathname = alias;
     return secureRedirect(url, 301);
   }
+  // api-routing-2026-12-20: the Allow map missed the four
+  // pathway/track endpoints, so a wrong method on those real
+  // endpoints answered 404 JSON instead of 405 Allow: POST; and
+  // unknown /api/* paths answered HTML 404 to GET/HEAD while every
+  // other method got JSON 404 (/api itself: HTML 404 / bare 405).
+  // One endpoint map for both checks, unknown API paths are JSON
+  // 404 for every method, known endpoints pass through untouched.
+  const API_ALLOW = {
+    "/api/account": "POST", "/api/contact": "POST",
+    "/api/academy/events": "POST", "/api/exam/start": "POST",
+    "/api/exam/submit": "POST",
+    "/api/academy/pathway/start": "POST",
+    "/api/academy/pathway/submit": "POST",
+    "/api/academy/track/start": "POST",
+    "/api/academy/track/submit": "POST",
+    "/api/verify": "GET", "/api/academy/badge": "GET",
+    "/api/academy/apply": "GET, POST",
+    "/api/academy/cohort": "GET, POST",
+    "/api/academy/portfolio": "GET, POST",
+    "/api/academy/portfolio-review": "GET, POST",
+    "/api/academy/referral": "GET, POST",
+    "/api/network/affiliate": "GET, POST",
+  };
+  const apiPath = url.pathname.replace(/\/+$/, "") || "/";
+  if ((apiPath === "/api" || apiPath.startsWith("/api/")) &&
+      !(apiPath in API_ALLOW)) {
+    return new Response(
+      JSON.stringify({ ok: false, error: "not_found" }),
+      { status: 404,
+        headers: { "content-type": "application/json; charset=utf-8",
+                   "cache-control": "no-store",
+                   "x-robots-tag": "noindex",
+                   ...SECURE_HEADERS } });
+  }
   const res = await context.next();
   // allow-405-2026-12-20: every 405 live lacked the Allow header
   // RFC 9110 requires (13 API endpoints + static pages, OPTIONS/PUT).
@@ -217,18 +251,6 @@ export async function onRequest(context) {
   // 405 to non-GET methods but 404 to GET: normalise to 404 JSON.
   if (res.status === 405 && !res.headers.has("allow")) {
     const path = url.pathname.replace(/\/+$/, "") || "/";
-    const API_ALLOW = {
-      "/api/account": "POST", "/api/contact": "POST",
-      "/api/academy/events": "POST", "/api/exam/start": "POST",
-      "/api/exam/submit": "POST",
-      "/api/verify": "GET", "/api/academy/badge": "GET",
-      "/api/academy/apply": "GET, POST",
-      "/api/academy/cohort": "GET, POST",
-      "/api/academy/portfolio": "GET, POST",
-      "/api/academy/portfolio-review": "GET, POST",
-      "/api/academy/referral": "GET, POST",
-      "/api/network/affiliate": "GET, POST",
-    };
     if (path.startsWith("/api/") && !(path in API_ALLOW)) {
       return new Response(
         JSON.stringify({ ok: false, error: "not_found" }),
