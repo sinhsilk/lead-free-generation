@@ -36,6 +36,9 @@
 /app-ads /app-ads.txt 301
 /security /.well-known/security.txt 301
 /gpc /.well-known/gpc.json 301
+/gpc.json /.well-known/gpc.json 301
+/change-password /.well-known/change-password 301
+/service-worker.js /sw.js 301
 /news /updates/ 301
 /news/ /updates/ 301
 /news/* /updates/:splat 301
