@@ -199,14 +199,29 @@ function htmlRedirect(pathname) {
   // (/about/feed.json, /about/rss.xml) lands on that page; at root
   // or language level it lands on its real .xml file.
   const m = pathname.match(
-    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml)$/);
+    /^(.*)\.(html|htm|php|asp|aspx|jsp|shtml|cfm|cgi|pl|json|xml|txt|md|rss|yaml|yml|gz|bz2)$/);
   if (!m) return null;
   const base = m[1], ext = m[2];
   const seg = base.split("/").filter(Boolean);
   if (!seg.length || seg.includes("press")) return null;
   const last = seg[seg.length - 1];
-  const machineExt = ["json","xml","txt","md","rss","yaml","yml"].includes(ext);
+  const machineExt = ["json","xml","txt","md","rss","yaml","yml","gz","bz2"].includes(ext);
   if (machineExt) {
+    // sitemap-variants-2026-12-21: sub-sitemap spellings from other
+    // CMSs (/post-sitemap.xml, /page-sitemap.xml, /wp-sitemap.xml,
+    // /news-sitemap.xml, /sitemap1.xml, /vi/post-sitemap.xml,
+    // /sitemaps.xml) redirected one step to a 404 directory, and
+    // compressed forms (/sitemap.xml.gz, /sitemap.gz,
+    // /post-sitemap.xml.gz) answered 404. This site serves ONE
+    // sitemap and no sitemap.xml loc contains "sitemap" (4,625
+    // loc, 0), so any last segment containing "sitemap" with a
+    // machine/legacy extension lands on /sitemap.xml in the same
+    // single redirect. The exact root /sitemap.xml and the HTML
+    // /sitemap/ page (no extension) are never touched; press/ and
+    // api/ are excluded above.
+    if (last.replace(/_/g, "-").includes("sitemap") &&
+        !(seg.length === 1 && last === "sitemap" && ext === "xml"))
+      return "/sitemap.xml";
     if (last.includes(".") || seg[0] === "assets") return null;
     if (seg.length === 1 &&
         ["readme","agents","memory","package"].includes(last.toLowerCase()))
@@ -230,7 +245,8 @@ function htmlRedirect(pathname) {
   if (last === "404" || last === "offline") return base;
   if (last === "feed" || last === "rss") return base + ".xml";
   if (last === "atom") return base + ".xml";
-  if (last === "sitemap") return "/sitemap.xml";
+  if (last.replace(/_/g, "-").includes("sitemap"))
+    return "/sitemap.xml"; // sitemap-variants-2026-12-21
   if (MACHINE_ROOT[last]) return MACHINE_ROOT[last];
   if (last === "wp-login") return "/academy/dashboard/";
   if (last === "wp-signup" || last === "wp-activate")
@@ -250,7 +266,7 @@ function htmlRedirect(pathname) {
 function fileSlashRedirect(pathname) {
   if (pathname.startsWith("/api/")) return null;
   const m = pathname.match(
-    /^(.*\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip))\/+$/);
+    /^(.*\.(?:html?|php|asp|aspx|jsp|shtml|cfm|cgi|pl|xml|json|geojson|txt|js|css|svg|png|jpe?g|gif|webp|avif|ico|pdf|csv|md|webmanifest|woff2?|zip|gz|bz2))\/+$/);
   if (!m) return null;
   if (m[1].split("/").filter(Boolean).includes("press")) return null;
   return m[1];
