@@ -37,6 +37,7 @@
     {
       "name": "Kit gratuito",
       "short_name": "Kit gratuito",
+      "description": "Materiales gratuitos CC BY 4.0: gobierno local, escuelas, prensa, familias, pequeños talleres. Niños y ambiente en el centro; educación, pilar principal.",
       "url": "/es/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Academia",
       "short_name": "Academia",
+      "description": "Lead-Free Generation Academy: once facultades, seis rutas por audiencia, exámenes en línea gratuitos y certificados verificables, de Foundation a Advanced.",
       "url": "/es/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Novedades",
       "short_name": "Novedades",
+      "description": "Seiscientos artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
       "url": "/es/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Contacto",
       "short_name": "Contacto",
+      "description": "Un solo buzón para todos los países. Escríbenos, en inglés o en vietnamita, y te responderemos. Los mensajes de protección infantil tienen prioridad.",
       "url": "/es/contact/",
       "icons": [
         {

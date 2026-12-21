@@ -37,6 +37,7 @@
     {
       "name": "免费工具包",
       "short_name": "免费工具包",
+      "description": "按受众划分的 CC BY 4.0 免费材料：地方政府、学校、媒体、家庭和小型作坊。儿童与环境为中心，教育为主要支柱。",
       "url": "/zh/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "学院",
       "short_name": "学院",
+      "description": "Lead-Free Generation Academy：十一个学院、六条受众路径、免费在线考试与可查验证书，从 Foundation 到 Advanced 级别。",
       "url": "/zh/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "最新动态",
       "short_name": "最新动态",
+      "description": "六百篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
       "url": "/zh/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "联系我们",
       "short_name": "联系我们",
+      "description": "一个面向所有国家的收件箱。请写信给我们——可用英文或越南语——我们会回复。儿童保护信息会被优先处理。",
       "url": "/zh/contact/",
       "icons": [
         {

@@ -37,6 +37,7 @@
     {
       "name": "Boîte à outils gratuite",
       "short_name": "Boîte à outils gratuite",
+      "description": "Matériels gratuits CC BY 4.0 : collectivités, écoles, presse, familles, petits ateliers. Enfants, environnement au centre ; éducation, pilier principal.",
       "url": "/fr/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Académie",
       "short_name": "Académie",
+      "description": "Lead-Free Generation Academy : onze facultés, six parcours par public, examens en ligne gratuits et certificats vérifiables, de Foundation à Advanced.",
       "url": "/fr/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Actualités",
       "short_name": "Actualités",
+      "description": "Six cents articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire pour le prévenir.",
       "url": "/fr/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Contact",
       "short_name": "Contact",
+      "description": "Une seule boîte de réception pour tous les pays. Écrivez-nous — en anglais ou en vietnamien — et nous vous répondrons. Protection de l'enfance prioritaire.",
       "url": "/fr/contact/",
       "icons": [
         {

@@ -37,6 +37,7 @@
     {
       "name": "Perangkat gratis",
       "short_name": "Perangkat gratis",
+      "description": "Materi gratis CC BY 4.0 menurut audiens: pemerintah lokal, sekolah, pers, keluarga, bengkel kecil. Anak dan lingkungan di pusat; pendidikan pilar utama.",
       "url": "/id/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Akademi",
       "short_name": "Akademi",
+      "description": "Lead-Free Generation Academy: sebelas fakultas, enam jalur audiens, ujian daring gratis dan sertifikat terverifikasi, Foundation–Advanced.",
       "url": "/id/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Pembaruan",
       "short_name": "Pembaruan",
+      "description": "Enam ratus artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
       "url": "/id/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Kontak",
       "short_name": "Kontak",
+      "description": "Satu kotak masuk untuk setiap negara. Tulis dalam bahasa Inggris atau Vietnam dan kami akan membalas. Pesan perlindungan anak diprioritaskan.",
       "url": "/id/contact/",
       "icons": [
         {

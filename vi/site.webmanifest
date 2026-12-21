@@ -37,6 +37,7 @@
     {
       "name": "Bộ công cụ miễn phí",
       "short_name": "Bộ công cụ miễn phí",
+      "description": "Gói CC BY 4.0 miễn phí cho chính quyền địa phương, trường học, báo chí, gia đình và xưởng nhỏ. Trẻ em và môi trường ở trung tâm; giáo dục là trụ cột chính.",
       "url": "/vi/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Học viện",
       "short_name": "Học viện",
+      "description": "Học viện Lead-Free Generation: mười một khoa, sáu lộ trình theo đối tượng, thi trực tuyến miễn phí và chứng chỉ tra cứu được, từ Foundation đến Advanced.",
       "url": "/vi/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Cập nhật",
       "short_name": "Cập nhật",
+      "description": "Sáu trăm bài giải thích bằng lời dễ hiểu về tình trạng nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.",
       "url": "/vi/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Liên hệ",
       "short_name": "Liên hệ",
+      "description": "Một hộp thư cho mọi quốc gia. Hãy viết thư cho chúng tôi — bằng tiếng Anh hoặc tiếng Việt — và chúng tôi sẽ trả lời. Thư về bảo vệ trẻ em được ưu tiên.",
       "url": "/vi/contact/",
       "icons": [
         {

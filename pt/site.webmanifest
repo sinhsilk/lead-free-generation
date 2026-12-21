@@ -37,6 +37,7 @@
     {
       "name": "Kit gratuito",
       "short_name": "Kit gratuito",
+      "description": "Materiais gratuitos CC BY 4.0: governo local, escolas, imprensa, famílias, pequenas oficinas. Crianças e ambiente no centro; educação, pilar principal.",
       "url": "/pt/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Academia",
       "short_name": "Academia",
+      "description": "Lead-Free Generation Academy: onze faculdades, seis trilhas por público, exames on-line gratuitos e certificados verificáveis, de Foundation a Advanced.",
       "url": "/pt/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Atualizações",
       "short_name": "Atualizações",
+      "description": "Seiscentos artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.",
       "url": "/pt/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Contato",
       "short_name": "Contato",
+      "description": "Uma caixa de correio para todos os países. Escreva para nós — em inglês ou vietnamita — e responderemos. Mensagens de salvaguarda têm prioridade.",
       "url": "/pt/contact/",
       "icons": [
         {

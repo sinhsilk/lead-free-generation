@@ -37,6 +37,7 @@
     {
       "name": "Toolkit & education",
       "short_name": "Toolkit",
+      "description": "Free CC BY 4.0 packs for local government, schools, press, families and small workshops. Children and environment at the centre; education the main pillar.",
       "url": "/toolkit/",
       "icons": [
         {
@@ -50,6 +51,7 @@
     {
       "name": "Academy",
       "short_name": "Academy",
+      "description": "Eleven faculties with free online examinations and verifiable certificates, from child health to ESG, carbon, environment and energy.",
       "url": "/academy/",
       "icons": [
         {
@@ -63,6 +65,7 @@
     {
       "name": "Articles / News",
       "short_name": "Articles",
+      "description": "Six hundred plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
       "url": "/updates/",
       "icons": [
         {
@@ -76,6 +79,7 @@
     {
       "name": "Contact",
       "short_name": "Contact",
+      "description": "Contact Lead-Free Generation Organization — one inbox for every country. Write in English or Vietnamese and we reply; safeguarding prioritised.",
       "url": "/contact/",
       "icons": [
         {
