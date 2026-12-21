@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>如何为逆变器确定铅酸蓄电池组的容量？ | Lead-Free Generation Organization</title>
+<meta name="description" content="按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — 最新动态" href="/zh/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — 最新动态 (JSON)" href="/zh/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — 最新动态 (Atom)" href="/zh/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/zh/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/zh/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="如何为逆变器确定铅酸蓄电池组的容量？ | Lead-Free Generation Organization">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-21">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="儿童铅中毒">
+<meta property="article:tag" content="儿童铅中毒">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何为逆变器确定铅酸蓄电池组的容量？ | Lead-Free Generation Organization">
+<meta name="twitter:description" content="按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "让铅远离儿童的血液", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "一般咨询", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/zh/contact/", "availableLanguage": ["en", "vi"]}, "description": "一个由 RIDES 托管的项目，RIDES 是现有的越南法律实体，该项目正致力于注册为独立的国际非营利组织——通过再生铅酸电池而非熔炼它们，让铅远离儿童的血液。尚未注册为独立的非营利组织。", "knowsAbout": ["儿童铅中毒", "铅酸电池再生", "非正规电池回收"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/zh/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#article", "headline": "如何为逆变器确定铅酸蓄电池组的容量？", "name": "如何为逆变器确定铅酸蓄电池组的容量？", "description": "按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "inLanguage": "zh-CN", "articleSection": "儿童铅中毒", "keywords": "儿童铅中毒", "wordCount": 1796, "timeRequired": "PT5M", "citation": ["Trojan Battery，Lead Acid FAQs（2026年访问）， https://www.trojanbattery.com/resources/faqs", "Trojan Battery，Battery Maintenance（2026年访问）， https://www.trojanbattery.com/battery-maintenance", "Victron Energy，Wiring Unlimited（2026年访问）， https://www.victronenergy.com/upload/documents/Wiring-Unlimited-EN.pdf", "美国环境保护署，Used Household Batteries（2024年）， https://www.epa.gov/recycle/used-household-batteries"], "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#webpage", "dateModified": "2026-12-21", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/", "name": "如何为逆变器确定铅酸蓄电池组的容量？ | Lead-Free Generation Organization", "description": "按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/#breadcrumb", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/", "name": "如何为逆变器确定铅酸蓄电池组的容量？", "inLanguage": "zh-CN", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://leadfreegeneration.org/zh/", "url": "https://leadfreegeneration.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "最新动态", "item": "https://leadfreegeneration.org/zh/updates/", "url": "https://leadfreegeneration.org/zh/updates/"}, {"@type": "ListItem", "position": 3, "name": "如何为逆变器确定铅酸蓄电池组的容量？", "item": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">跳至导航</a>
+<a class="skip-link" href="#main">跳至正文</a>
+<a class="skip-link" href="#site-footer">跳至页脚</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">一项致力于终结儿童铅中毒的国际倡议 · 正在全球寻求国家合作伙伴</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>语言 <span class="u-lang-code">ZH</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="en" hreflang="en">English</a><a href="/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a><a href="/hi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="hi" hreflang="hi">हिन्दी</a><a href="/es/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="es" hreflang="es">Español</a><a href="/fr/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/zh/" aria-label="Lead-Free Generation Organization 让铅远离儿童的血液——首页">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Lead-Free Generation Organization 标志">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">让铅远离儿童的血液</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="主导航">
+      <a href="/zh/about/">关于我们</a><div class="has-sub"><a href="/zh/what-we-do/">我们的工作</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="“我们的工作”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div></div><div class="has-sub"><a href="/zh/academy/">学院</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="学院 子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div></div><div class="has-sub"><a href="/zh/network/">网络</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="网络子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="has-sub"><a href="/zh/get-involved/">参与我们</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="“参与我们”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+      <a class="cta" href="/zh/get-involved/"><span class="cta-full">参与我们</span><span class="cta-short">支持我们</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="菜单">
+    <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+    <a href="/zh/about/">关于我们</a><div class="mm-row"><a href="/zh/what-we-do/">我们的工作</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="“我们的工作”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div><div class="mm-row"><a href="/zh/academy/">学院</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="学院 子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div><div class="mm-row"><a href="/zh/network/">网络</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="网络子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="mm-row"><a href="/zh/get-involved/">参与我们</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="“参与我们”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="面包屑导航"><ol><li><a href="/zh/">首页</a></li><li class="crumb-mid"><a href="/zh/updates/">最新动态</a></li><li><span aria-current="page">如何为逆变器确定铅酸蓄电池组的容量？</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">文章</p><h1>如何为逆变器确定铅酸蓄电池组的容量？</h1><p class="lede">按能量确定电池组大小，而不是按逆变器的瓦数：把负载所需的瓦时相加，除以铅酸电池组的可用份额（约一半）和逆变器效率，再除以系统电压，得到所需的安时。</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">阅读约 5 分钟</p>
+<nav class="toc" aria-label="目录"><h2>目录</h2><ul><li><a href="#第一步-按瓦时清点负载">第一步：按瓦时清点负载</a></li><li><a href="#第二步-除以可用份额和逆变器效率">第二步：除以可用份额和逆变器效率</a></li><li><a href="#第三步-按你的电压把瓦时换算为安时">第三步：按你的电压把瓦时换算为安时</a></li><li><a href="#第四步-核查功率-电流和放电速率">第四步：核查功率、电流和放电速率</a></li><li><a href="#第五步-确保充电能补满电池组">第五步：确保充电能补满电池组</a></li><li><a href="#结论">结论</a></li><li><a href="#sources">来源</a></li></ul></nav>
+<p>大多数容量不足的电池组源于一个错误：把电池安时与逆变器瓦数对等，好像两个数字可以互换。并非如此。逆变器标称说明某一时刻能流过多少功率；电池组说明为接下来的小时存了多少能量。大逆变器配小电池组只能短暂带动重负载然后切断，而适中逆变器配正确定容的电池组能撑过长时间停电。因此定容首先是能量计算，其次是功率核查。</p>
+<h2 id="第一步-按瓦时清点负载" tabindex="-1">第一步：按瓦时清点负载</h2>
+<p>列出逆变器必须承担的每个负载，写明瓦数和在能充电之前将运行的小时数。每项瓦数乘小时数，再相加。举例说明：40瓦LED照明运行5小时用200Wh；10瓦路由器全天运行用240Wh；50瓦风扇运行6小时用300Wh；笔记本电脑和手机充电65瓦运行4小时用260Wh。合计正好每天1,000Wh。像冰箱那样的周期负载按平均瓦数计入，而不是压缩机峰值。这一步要诚实：这里忘记的每个负载都会变成日后的缺口，而停电时能放弃的每个负载都是你不必购买的容量。</p>
+<p>还要决定电池组必须在不充电情况下撑多少天——自主天数。一天适合由电网或发电机充电的备用系统；离网太阳能系统常规划两个或更多阴天。每日瓦时乘以自主天数，得到电池组必须提供的能量。</p>
+<h2 id="第二步-除以可用份额和逆变器效率" tabindex="-1">第二步：除以可用份额和逆变器效率</h2>
+<p>铅酸电池组不应放空。Trojan Battery一般建议为最佳寿命放电至额定容量的20%到50%，尽管其深循环电池可循环至80%（Trojan Battery，2026年访问）。按50%放电深度规划，意味着电池组必须存下你打算使用能量的两倍。<a href="/zh/updates/what-is-depth-of-discharge-in-a-lead-acid-battery/">放电深度是什么意思</a>解释了为何是这一份额、而非标签容量，决定使用寿命。</p>
+<p>逆变器也会消耗它转换的一部分。用逆变器数据表在实际负载下的效率；90%是举例用的合理规划值，不是普遍常数。合并两项修正：所需存储能量 = 所需瓦时 ÷ (0.50 × 0.90)。对于1,000Wh、自主一天的例子，即1,000 ÷ 0.45 ≈ 2,222Wh电池组标称容量。自主两天则翻倍，约4,444Wh。</p>
+<h2 id="第三步-按你的电压把瓦时换算为安时" tabindex="-1">第三步：按你的电压把瓦时换算为安时</h2>
+<p>存储瓦时除以系统电压。2,222Wh电池组在12V约185Ah，在24V约93Ah，在48V约46Ah——每种情况能量相同。实际中向上取整到可买到的电池规格：两块12V、100Ah并联成12V、200Ah电池组，而同样两块串联成24V、100Ah，也以一半电流满足需求。<a href="/zh/updates/how-do-you-connect-lead-acid-batteries-in-series-and-parallel/">如何串联和并联铅酸蓄电池</a>涵盖接线规则。</p>
+<p>负载增大时，较高电压通常是更好的工程选择，因为电流成比例下降：同样功率在24V所需安培是12V的一半，在48V是四分之一。电流较低意味着电缆更细、压降更小、发热更少。Victron Energy的《Wiring Unlimited》指南把电缆定径和压降视为核心设计约束，而不是事后想法（2026年访问）。电池组电压必须与逆变器输入电压完全匹配；两者成对购买，不能独立。</p>
+<h2 id="第四步-核查功率-电流和放电速率" tabindex="-1">第四步：核查功率、电流和放电速率</h2>
+<p>仅按能量定容不够。把可能同时运行的瓦数相加，考虑电机启动浪涌，确认逆变器连续标称能覆盖该峰值。然后核查峰值对电池组意味着什么：600瓦同时负载经90%效率逆变器，从12V电池组拉取约600 ÷ (12 × 0.90) ≈ 56安培，或在24V约28安培。把该电流与电池组的标称基础比较。20 小时率额定 200Ah 的电池组规格电流为 10 安培；抽取 56 安培快得多，而铅酸容量随放电率上升而下降。制造商正因此公布多个小时率下的容量——例如Trojan的T-105在20小时率为225Ah，在5小时率只有185Ah（Trojan Battery，2026年访问）。如果你的典型电流意味着远快于标称的速率，就放大电池组或提高电压，直到数字吻合。</p>
+<p>这项任务要用深循环电池，不要用启动电池，后者为短暂启动爆发而造，在反复深放电下很快失效；<a href="/zh/updates/what-is-the-difference-between-a-starter-battery-and-a-deep-cycle-battery/">启动电池与深循环电池的区别</a>解释了构造差异。电池组中所有电池应同型号、同年龄、同状态，一起购买安装；新旧混用会让最弱的电池限制整个电池组。</p>
+<h2 id="第五步-确保充电能补满电池组" tabindex="-1">第五步：确保充电能补满电池组</h2>
+<p>为负载定容却配弱充电器的电池组会逐日下滑。充电来源——电网充电器、发电机或太阳能板——必须在可用充电窗口内补回每日瓦时加充电损耗。作为太阳能的经验法则，Trojan的维护指南建议光伏充电电流定为电池组安时容量的约10%到20%（2026年访问）：因此200Ah电池组需要约20到40安培充电电流。富液式电池还需要通风，因为充电释放氢气，绝不能在密封舱内安装或充电。靠近电池的熔断器、直流断开开关和正确尺寸的电缆是设计的一部分，固定家庭布线应由合格电工按当地规则安装或检查。</p>
+<p>最后，在规划电池组开始时规划其寿命终点。当容量测试显示电池组再也承担不了清点的负载时，整组更换，旧电池送受控回收；美国环境保护署（2024年）建议废旧铅酸蓄电池走零售商回收或家庭危险废物渠道。关于家庭备用的更广泛图景，见铅酸蓄电池能否用于家庭备用电源。</p>
+<h2 id="结论" tabindex="-1">结论</h2>
+<p>为逆变器确定铅酸电池组大小是一串短除法：负载瓦时，除以约0.50的可用放电深度，除以逆变器效率，除以系统电压，再向上取整到真实电池。用峰值电流和放电速率核查结果，负载增大时选24V或48V，并确认充电器能补回负载取走的。这样定容的电池组纸面上比乐观版本贵——而它正是停电进入第二天时仍在工作的那个。</p>
+<h2 id="sources" tabindex="-1">来源</h2>
+<ul>
+<li>Trojan Battery，Lead Acid FAQs（2026年访问），<a href="https://www.trojanbattery.com/resources/faqs">https://www.trojanbattery.com/resources/faqs</a></li>
+<li>Trojan Battery，Battery Maintenance（2026年访问），<a href="https://www.trojanbattery.com/battery-maintenance">https://www.trojanbattery.com/battery-maintenance</a></li>
+<li>Victron Energy，Wiring Unlimited（2026年访问），<a href="https://www.victronenergy.com/upload/documents/Wiring-Unlimited-EN.pdf" type="application/pdf">https://www.victronenergy.com/upload/documents/Wiring-Unlimited-EN.pdf</a></li>
+<li>美国环境保护署，Used Household Batteries（2024年），<a href="https://www.epa.gov/recycle/used-household-batteries">https://www.epa.gov/recycle/used-household-batteries</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>您的国家可能是下一个。</h2>
+      <p>申请面向任何国家已建立的组织。请告诉我们您在哪里、您已经在做什么——我们力求回复每一份认真的咨询。</p>
+    </div><a class="btn" href="/zh/get-involved/">参与我们</a></div><div class="related"><h2>阅读更多</h2><ul><li><a href="/zh/updates/how-do-you-charge-a-24-volt-lead-acid-battery-bank/">如何给24伏铅酸电池组充电？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/how-long-will-a-100ah-lead-acid-battery-run-a-load/">100Ah铅酸蓄电池能带动负载多久？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/what-is-the-round-trip-efficiency-of-a-lead-acid-battery/">铅酸电池的往返效率是多少？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/">最新动态 →</a></li><li><a href="/zh/sources/">全部资料来源 →</a></li></ul></div><nav class="related article-pager" aria-label="文章导航"><ul><li><a rel="prev" href="/zh/updates/how-long-will-a-100ah-lead-acid-battery-run-a-load/">← 上一篇文章: 100Ah铅酸蓄电池能带动负载多久？</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a rel="next" href="/zh/updates/how-do-you-maintain-golf-cart-lead-acid-batteries/">下一篇文章: 如何维护高尔夫球车铅酸电池？ →</a> <span class="reading-time">(阅读约 4 分钟)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-21">最近更新：2026年12月21日。</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Lead-Free Generation Organization 标志">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">让铅远离儿童的血液</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">一项正在全球寻求独立国家合作伙伴的国际倡议。</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">探索</h2>
+      <ul>
+        <li><a href="/zh/about/">关于我们</a></li>
+        <li><a href="/zh/what-we-do/">我们的工作</a></li>
+        <li><a href="/zh/academy/">学院</a></li>
+        <li><a href="/zh/network/">网络</a></li>
+        <li><a href="/zh/network/affiliates/">项目联结组织</a></li>
+        <li><a href="/zh/updates/">文章 / 最新动态</a></li>
+        <li><a href="/zh/evidence/">证据</a></li>
+        <li><a href="/zh/where-we-work/">我们在哪里开展工作</a></li>
+        <li><a href="/zh/transparency/">透明度</a></li>
+        <li><a href="/zh/donate/">资助讨论</a></li>
+        <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
+        <li><a href="/zh/sitemap/">网站地图</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">项目</h2>
+      <ul>
+        <li><a href="/zh/what-we-do/regeneration-network/">再生网络</a></li>
+        <li><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a></li>
+        <li><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></li>
+        <li><a href="/zh/safeguarding/">儿童保护</a></li>
+        <li><a href="/zh/get-involved/">参与我们</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">联系方式</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/zh/press/">媒体</a></li>
+        <li><a href="/zh/press/republish/">可转载文章</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">本页面数字的资料来源</p><ul><li>见文章末尾的<a href="#sources">来源列表</a>。</li></ul><p class="src-more"><a href="/zh/sources/">全部资料来源 →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/zh/privacy/">隐私政策</a></li>
+      <li><a href="/zh/terms/">使用条款</a></li>
+      <li><a href="/zh/accessibility/">无障碍声明</a></li>
+      <li><a href="/zh/sitemap/">网站地图</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization。本页面内容可注明出处后分享。</p>
+    本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Chinese">
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">每月一期，人工管理。我们只保存您的电子邮件地址和语言；随时退订，我们即删除您的地址。我们绝不分享。首期将在我们的法律实体成立后发送——尚未承诺具体日期。</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/zh/feed.xml">RSS</a></p>
+    
+    <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
+    <p id="languages" tabindex="-1"><strong>语言:</strong> <a href="/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="zh-CN" hreflang="zh-CN" aria-current="true" class="u-white-bold">中文</a> · <a href="/hi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="hi" hreflang="hi">हिन्दी</a> · <a href="/es/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="es" hreflang="es">Español</a> · <a href="/fr/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/how-do-you-size-a-lead-acid-battery-bank-for-an-inverter/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.zh.aebbec72.js"></script>
+</body>
+</html>

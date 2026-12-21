@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?</title>
+<meta name="description" content="आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है.">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — अपडेट" href="/hi/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — अपडेट (JSON)" href="/hi/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — अपडेट (Atom)" href="/hi/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/hi/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/hi/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है.">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-21">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="बचपन में सीसा विषाक्तता">
+<meta property="article:tag" content="बचपन में सीसा विषाक्तता">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?">
+<meta name="twitter:description" content="आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है.">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "बच्चों के खून से सीसा दूर रखना", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "सामान्य पूछताछ", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/hi/contact/", "availableLanguage": ["en", "vi"]}, "description": "RIDES द्वारा संचालित एक कार्यक्रम, जो एक मौजूदा वियतनामी कानूनी इकाई है, एक स्वतंत्र अंतरराष्ट्रीय गैर-लाभकारी संगठन के रूप में पंजीकरण की दिशा में काम कर रहा है — सीसा-अम्ल बैटरियों को गलाने के बजाय पुनर्जीवित करके बच्चों के खून से सीसा दूर रखना। अभी स्वतंत्र गैर-लाभकारी संगठन के रूप में पंजीकृत नहीं है।", "knowsAbout": ["बचपन में सीसा विषाक्तता", "सीसा-अम्ल बैटरी पुनर्जीवन", "अनौपचारिक बैटरी पुनर्चक्रण"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/hi/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#article", "headline": "आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?", "name": "आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?", "description": "आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है.", "url": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना", "name": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "inLanguage": "hi", "articleSection": "बचपन में सीसा विषाक्तता", "keywords": "बचपन में सीसा विषाक्तता", "wordCount": 927, "timeRequired": "PT5M", "citation": ["Enos, D. G. et al., Understanding Function and Performance of Carbon Additives in Lead-Acid Batteries, Journal of The Electrochemical Society 164(13) (2017), https://www.osti.gov/servlets/purl/1429766", "Hund, T. and Baca, W., Sandia National Laboratories, Ultrabattery Test Results for Utility Cycling Applications, high-rate partial-state-of-charge testing (2008), https://www.osti.gov/servlets/purl/1142660", "Hund, T. and Baca, W., Sandia National Laboratories, Large Format Carbon Enhanced VRLA Battery Test Results, partial-state-of-charge cycling (2009), https://www.sandia.gov/files/ess/EESAT/2009_papers/Large%20Format%20Carbon%20Enhanced%20VRLA%20Battery%20Test%20Results.pdf", "Clarios, hAGM Advanced Low-voltage Battery Technology, partial state-of-charge performance guidance, (2026 में देखा गया) https://www.clarios.com/products-and-services/agm/hagm"], "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/hi/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#webpage", "dateModified": "2026-12-21", "url": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/", "name": "आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?", "description": "आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है.", "inLanguage": "hi", "isPartOf": {"@id": "https://leadfreegeneration.org/hi/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना", "name": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/#breadcrumb", "url": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/", "name": "आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?", "inLanguage": "hi", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://leadfreegeneration.org/hi/", "url": "https://leadfreegeneration.org/hi/"}, {"@type": "ListItem", "position": 2, "name": "अपडेट", "item": "https://leadfreegeneration.org/hi/updates/", "url": "https://leadfreegeneration.org/hi/updates/"}, {"@type": "ListItem", "position": 3, "name": "आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?", "item": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/", "url": "https://leadfreegeneration.org/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">नेविगेशन पर जाएँ</a>
+<a class="skip-link" href="#main">सामग्री पर जाएँ</a>
+<a class="skip-link" href="#site-footer">फ़ुटर पर जाएँ</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">बच्चों में सीसा विषाक्तता समाप्त करने की एक अंतरराष्ट्रीय पहल · दुनिया भर में देश साझेदारों की तलाश</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>भाषाएँ <span class="u-lang-code">HI</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="en" hreflang="en">English</a><a href="/zh/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a><a href="/es/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="es" hreflang="es">Español</a><a href="/fr/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/hi/" aria-label="Lead-Free Generation Organization बच्चों के खून से सीसा दूर रखना — होम">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Lead-Free Generation Organization का लोगो">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">बच्चों के खून से सीसा दूर रखना</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="मुख्य">
+      <a href="/hi/about/">हमारे बारे में</a><div class="has-sub"><a href="/hi/what-we-do/">हम क्या करते हैं</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="हम क्या करते हैं सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></div></div><div class="has-sub"><a href="/hi/academy/">अकादमी</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="अकादमी सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/hi/academy/">अकादमी</a><a href="/hi/academy/catalog/">कैटलॉग</a><a href="/hi/academy/chd/">CHD — बाल स्वास्थ्य और सीसा विषाक्तता रोकथाम</a><a href="/hi/academy/edu/">EDU — सामुदायिक शिक्षा और सीसा-सुरक्षित विद्यालय</a><a href="/hi/academy/bat/">BAT — सीसा बैटरी जीवन चक्र, सुरक्षित पुनर्चक्रण और व्यावसायिक सुरक्षा</a><a href="/hi/academy/wst/">WST — अपशिष्ट प्रबंधन, EPR और स्थानीय पर्यावरण नीति</a><a href="/hi/academy/gis/">GIS — डेटा, GIS और पर्यावरणीय संपर्क निगरानी</a><a href="/hi/academy/res/">RES — वैज्ञानिक अनुसंधान, लेखन और साक्ष्य संचार</a><a href="/hi/academy/npo/">NPO — गैर-लाभकारी नेतृत्व, नैतिक धन-संग्रह और कार्यक्रम प्रबंधन</a><a href="/hi/academy/esg/">ESG — ESG, स्थिरता रिपोर्टिंग और जलवायु शासन</a><a href="/hi/academy/car/">CAR — कार्बन, जलवायु और ऊर्जा</a><a href="/hi/academy/env/">ENV — पर्यावरण, प्रदूषण नियंत्रण और सार्वजनिक स्वास्थ्य</a><a href="/hi/academy/ene/">ENE — ऊर्जा, जलवायु लचीलापन और निर्मित पर्यावरण</a><a href="/hi/academy/pathways/lead-safe-schools/">सीसा-सुरक्षित विद्यालय मार्ग</a><a href="/hi/academy/library/">पुस्तकालय</a><a href="/hi/learn/">खुले पाठ्यक्रम</a><a href="/hi/toolkit/">मुफ़्त टूलकिट</a><a href="/hi/learn/exam/">ऑनलाइन परीक्षा और प्रमाणपत्र</a><a href="/hi/verify/">प्रमाणपत्र सत्यापित करें</a><a href="/hi/academy/practitioner/">व्यवसायी स्तर</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/regulations/">नियम</a><a href="/hi/academy/help/">सहायता और सामान्य प्रश्न</a><a href="/hi/academy/dashboard/">मेरा डैशबोर्ड</a></div></div><div class="has-sub"><a href="/hi/network/">नेटवर्क</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="नेटवर्क सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a><a href="/hi/network/">नेटवर्क</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारियाँ</a><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/get-involved/partner/">देश साझेदार बनें</a><a href="/hi/contact/">संपर्क</a></div></div><a href="/hi/updates/" class="nav-articles" aria-current="true">लेख / अपडेट</a><a href="/hi/evidence/">प्रमाण</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/transparency/">पारदर्शिता</a><div class="has-sub"><a href="/hi/get-involved/">शामिल हों</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="शामिल हों सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/hi/get-involved/partner/">साझेदार</a><a href="/hi/get-involved/funder/">फंडर</a><a href="/hi/get-involved/knowledge/">ज्ञान</a></div></div><a href="/hi/donate/">वित्तपोषण चर्चा</a><a href="/hi/contact/">संपर्क</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="साइट खोजें" action="/hi/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="पृष्ठ और लेख खोजें" aria-label="साइट खोजें" inputmode="search" autocorrect="off"><button type="submit">खोजें</button></form>
+      <a class="cta" href="/hi/get-involved/"><span class="cta-full">शामिल हों</span><span class="cta-short">समर्थन करें</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="मेनू खोलें">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="मेनू">
+    <form class="header-search" role="search" aria-label="साइट खोजें" action="/hi/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="पृष्ठ और लेख खोजें" aria-label="साइट खोजें" inputmode="search" autocorrect="off"><button type="submit">खोजें</button></form>
+    <a href="/hi/about/">हमारे बारे में</a><div class="mm-row"><a href="/hi/what-we-do/">हम क्या करते हैं</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="हम क्या करते हैं सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></div><div class="mm-row"><a href="/hi/academy/">अकादमी</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="अकादमी सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/hi/academy/">अकादमी</a><a href="/hi/academy/catalog/">कैटलॉग</a><a href="/hi/academy/chd/">CHD — बाल स्वास्थ्य और सीसा विषाक्तता रोकथाम</a><a href="/hi/academy/edu/">EDU — सामुदायिक शिक्षा और सीसा-सुरक्षित विद्यालय</a><a href="/hi/academy/bat/">BAT — सीसा बैटरी जीवन चक्र, सुरक्षित पुनर्चक्रण और व्यावसायिक सुरक्षा</a><a href="/hi/academy/wst/">WST — अपशिष्ट प्रबंधन, EPR और स्थानीय पर्यावरण नीति</a><a href="/hi/academy/gis/">GIS — डेटा, GIS और पर्यावरणीय संपर्क निगरानी</a><a href="/hi/academy/res/">RES — वैज्ञानिक अनुसंधान, लेखन और साक्ष्य संचार</a><a href="/hi/academy/npo/">NPO — गैर-लाभकारी नेतृत्व, नैतिक धन-संग्रह और कार्यक्रम प्रबंधन</a><a href="/hi/academy/esg/">ESG — ESG, स्थिरता रिपोर्टिंग और जलवायु शासन</a><a href="/hi/academy/car/">CAR — कार्बन, जलवायु और ऊर्जा</a><a href="/hi/academy/env/">ENV — पर्यावरण, प्रदूषण नियंत्रण और सार्वजनिक स्वास्थ्य</a><a href="/hi/academy/ene/">ENE — ऊर्जा, जलवायु लचीलापन और निर्मित पर्यावरण</a><a href="/hi/academy/pathways/lead-safe-schools/">सीसा-सुरक्षित विद्यालय मार्ग</a><a href="/hi/academy/library/">पुस्तकालय</a><a href="/hi/learn/">खुले पाठ्यक्रम</a><a href="/hi/toolkit/">मुफ़्त टूलकिट</a><a href="/hi/learn/exam/">ऑनलाइन परीक्षा और प्रमाणपत्र</a><a href="/hi/verify/">प्रमाणपत्र सत्यापित करें</a><a href="/hi/academy/practitioner/">व्यवसायी स्तर</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/regulations/">नियम</a><a href="/hi/academy/help/">सहायता और सामान्य प्रश्न</a><a href="/hi/academy/dashboard/">मेरा डैशबोर्ड</a></div><div class="mm-row"><a href="/hi/network/">नेटवर्क</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="नेटवर्क सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a><a href="/hi/network/">नेटवर्क</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारियाँ</a><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/get-involved/partner/">देश साझेदार बनें</a><a href="/hi/contact/">संपर्क</a></div><a href="/hi/updates/" class="nav-articles" aria-current="true">लेख / अपडेट</a><a href="/hi/evidence/">प्रमाण</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/transparency/">पारदर्शिता</a><div class="mm-row"><a href="/hi/get-involved/">शामिल हों</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="शामिल हों सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/hi/get-involved/partner/">साझेदार</a><a href="/hi/get-involved/funder/">फंडर</a><a href="/hi/get-involved/knowledge/">ज्ञान</a></div><a href="/hi/donate/">वित्तपोषण चर्चा</a><a href="/hi/contact/">संपर्क</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="ब्रेडक्रंब"><ol><li><a href="/hi/">होम</a></li><li class="crumb-mid"><a href="/hi/updates/">अपडेट</a></li><li><span aria-current="page">आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">लेख</p><h1>आंशिक चार्ज अवस्था संचालन क्या है, और यह लेड-एसिड बैटरी जीवन क्यों घटा सकता है?</h1><p class="lede">आंशिक चार्ज अवस्था (PSoC) संचालन का अर्थ है लेड-एसिड बैटरी अपने कार्य जीवन का अधिकांश पूर्ण चार्ज से नीचे बिताती है, 100% लौटने के बजाय मध्य बैंड में डिस्चार्ज और रिचार्ज करती है। यह जीवन घटा सकता है क्योंकि उस बैंड में अरूपांतरित लेड सल्फेट धीरे ऋणात्मक प्लेट पर कठोर होता है, प्रक्रिया कठोर सल्फेशन कहलाती है, जो लगातार उपयोगी क्षमता छीनती है।</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">पढ़ने में 5 मिनट</p>
+<nav class="toc" aria-label="विषय-सूची"><h2>विषय-सूची</h2><ul><li><a href="#आंशिक-चार्ज-संचालन-कैसा-दिखता-है">आंशिक चार्ज संचालन कैसा दिखता है</a></li><li><a href="#मध्य-बैंड-लेड-एसिड-रसायन-के-लिए-कठोर-क्यों">मध्य बैंड लेड-एसिड रसायन के लिए कठोर क्यों</a></li><li><a href="#अंतर-कितना-बड़ा-हो-सकता-है">अंतर कितना बड़ा हो सकता है?</a></li><li><a href="#व्यवहार-में-psoc-क्षति-घटाना">व्यवहार में PSoC क्षति घटाना</a></li><li><a href="#sources">स्रोत</a></li></ul></nav>
+<p>PSoC स्वयं दोष नहीं; यह कार्य पैटर्न वर्णन करता है। यह समस्या बनता है जब पूर्ण चार्ज पास रहने डिज़ाइन बैटरी पूर्ण रिचार्ज बिना सप्ताह या महीने मध्य बैंड में रखी जाए। पैटर्न समझना बताता है क्यों कुछ सौर, स्टार्ट-स्टॉप और छोटी यात्रा बैटरियां चक्र रेटिंग संकेत से बहुत पहले क्षमता खोती हैं।</p>
+<h2 id="आंशिक-चार्ज-संचालन-कैसा-दिखता-है" tabindex="-1">आंशिक चार्ज संचालन कैसा दिखता है</h2>
+<p>चार्ज अवस्था बैटरी कितनी भरी है, क्षमता प्रतिशत में। लंबी यात्रा कार की सामान्य स्टार्टर बैटरी, या फ्लोट स्टैंडबाय बैटरी, 100% पास रहती और केवल संक्षेप गिरती है। PSoC संचालन बैटरी इसके बजाय मध्य स्तर के आसपास चक्र करती है: डिस्चार्ज, कुछ चार्ज लेती, फिर डिस्चार्ज, और शायद ही सच्चा संतृप्त पूर्ण चार्ज पाती है।</p>
+<p>कई सामान्य कार्य यह पैटर्न बनाते हैं। ऑफ-ग्रिड और हाइब्रिड सौर प्रणालियों में छोटे या बादल दिन धीमे अंतिम चरण समाप्त पर्याप्त चार्ज घंटे न दे सकें, इसलिए बैंक हर शाम आंशिक चार्ज शुरू करता है। स्टार्ट-स्टॉप वाहनों में बैटरी बार-बार इंजन चालू और इंजन बंद पर लोड देती है, और ब्रेक ऊर्जा पुनर्प्राप्ति प्रणालियां जानबूझ चार्ज पूर्ण से नीचे रखती हैं ताकि पुनर्प्राप्त ऊर्जा लेने जगह रहे। Clarios, बड़ा वाहन बैटरी निर्माता, अपनी उन्नत AGM तकनीक वास्तविक वाहन उपयोग आंशिक चार्ज स्थितियों में विश्वसनीय प्रदर्शन डिज़ाइन बताता है, बार-बार विद्युत मांग और लंबे पार्किंग सहित (Clarios, hAGM उत्पाद मार्गदर्शन)। छोटी यात्राएं, कमजोर चार्ज प्रणाली, पार्क पर परजीवी खिंचाव और हमेशा जल्दी रुकने अवसर चार्ज सामान्य बैटरी अनजाने उसी पैटर्न धकेल सकते हैं।</p>
+<h2 id="मध्य-बैंड-लेड-एसिड-रसायन-के-लिए-कठोर-क्यों" tabindex="-1">मध्य बैंड लेड-एसिड रसायन के लिए कठोर क्यों</h2>
+<p>डिस्चार्ज प्लेट सामग्री लेड सल्फेट में रूपांतरित करता है; पूर्ण रिचार्ज वापस रूपांतरित करता है। बैटरी शीघ्र पूर्ण चार्ज लौटे तो वह सल्फेट नरम और उलटनीय रहता है। बैटरी पूर्ण चार्ज नीचे लंबे बैठे या चक्र करे तो कुछ सल्फेट कभी वापस रूपांतरित नहीं होता। छोटे क्रिस्टल बड़े कठोर क्रिस्टल बनते हैं, विशेष ऋणात्मक प्लेट पर, और बाद चार्ज में रूपांतरण रोकते हैं।</p>
+<p>Sandia National Laboratories शोधकर्ता प्रक्रिया सीधे वर्णन करते हैं: लेड-एसिड बैटरियां लंबे उच्च-दर आंशिक चार्ज संचालन से तेजी क्षय हो सकती हैं, मुख्यतः कठोर सल्फेशन से, जहां बड़े लेड सल्फेट क्रिस्टल ऋणात्मक प्लेटों पर बन चार्ज स्वीकृति बाधित और क्षमता घटाते हैं (Enos et al., Journal of The Electrochemical Society, 2017)। वही अध्ययन नोट करता है नियमित 100% चार्ज अवस्था चक्र सल्फेट क्रिस्टल निर्माण और वृद्धि घटाता है, लेकिन कई स्थिर भंडारण कार्यों के लिए संभव नहीं — ठीक PSoC संचालन बनाया तनाव। <a href="/hi/updates/what-is-sulfation-in-a-lead-acid-battery/">लेड-एसिड बैटरी में सल्फेशन क्या है</a> क्रिस्टल प्रक्रिया अधिक विस्तार समझाता है।</p>
+<p>क्षति स्वयं मजबूत होती है। कठोर सल्फेट सक्रिय प्लेट क्षेत्र ढकता है, इसलिए क्षमता घटती और आंतरिक प्रतिरोध बढ़ता है। बैटरी फिर चार्ज खराब लेती, चार्जर वोल्टेज सीमा जल्दी पहुंचती और क्रमशः कम ऊर्जा जमा «भरी» दिखती है। हर बाद चक्र छोटी प्रभावी बैटरी कठोर काम कराता, सापेक्ष डिस्चार्ज गहरा करता और अधिक सल्फेट छोड़ता है। फ्लडेड बैटरियों में आंशिक चार्ज खड़े एसिड स्तरीकरण प्लेट असमान काम जोड़ता है; सभी प्रकारों में आंशिक डिस्चार्ज समय ठंड में इलेक्ट्रोलाइट जमने जोखिम भी बढ़ाता है, क्योंकि डिस्चार्ज इलेक्ट्रोलाइट पूर्ण चार्ज से बहुत आसानी जमती है।</p>
+<h2 id="अंतर-कितना-बड़ा-हो-सकता-है" tabindex="-1">अंतर कितना बड़ा हो सकता है?</h2>
+<p>प्रभाव इतना बड़ा है बैटरी डिज़ाइन विशेष इसके विरुद्ध बदला गया। Sandia सामान्य वाल्व-नियंत्रित (VRLA) बैटरी उच्च-दर आंशिक चार्ज प्रोफाइल, 50% चार्ज अवस्था पास चक्र परीक्षण में पाया लगभग 100 चक्र पुनर्प्राप्ति चार्ज चाहिए और 1,100 चक्र 20% से अधिक क्षमता खोई, जबकि उस कार्य कार्बन-वर्धित डिज़ाइन उसी प्रोफाइल बहुत अधिक चक्र किया (Sandia National Laboratories, 2008)। ऋणात्मक सक्रिय सामग्री कार्बन जोड़ मुख्य प्रतिकार है, क्योंकि PSoC चक्र ऋणात्मक प्लेट सल्फेशन न्यूनतम करता है (Sandia National Laboratories, 2009)।</p>
+<p>पाठ नहीं PSoC हमेशा विनाशकारी है। इसके डिज़ाइन बैटरियां — स्टार्ट-स्टॉप वाहन कार्बन-वर्धित AGM और EFB प्रकार, और नवीकरणीय कार्य डीप-साइकिल मॉडल — सामान्य फ्लडेड स्टार्टर बैटरी से मध्य बैंड बहुत बेहतर सहती हैं। क्षति बेमेल से आती है: नियमित पूर्ण चार्ज चाहिए प्रकार, लंबे ऐसे कार्य रखा जो कभी न दे। <a href="/hi/updates/what-is-the-difference-between-a-starter-battery-and-a-deep-cycle-battery/">स्टार्टर बैटरी और डीप-साइकिल बैटरी अंतर क्या है</a> क्यों बैटरी प्रकार कार्य मिलना चाहिए देखता है।</p>
+<h2 id="व्यवहार-में-psoc-क्षति-घटाना" tabindex="-1">व्यवहार में PSoC क्षति घटाना</h2>
+<p>सबसे प्रभावी कदम आवधिक पूर्ण रिचार्ज है। जहां दैनिक संचालन चार्ज समाप्त न कर सके, प्रणाली अनुमति दे निर्माता वोल्टेज संतृप्त पूर्ण चार्ज निर्धारित करें — उदाहरण मेन चार्जर, अवशोषण समाप्त पर्याप्त जनरेटर चलना, या लंबी ड्राइव — केवल आसान पहला भाग लौटाने संक्षिप्त टॉप-अप बजाय। चार्ज अंतिम भाग धीमा है, और ठीक वही भाग सल्फेट वापस रूपांतरित करता है।</p>
+<p>दूसरे, खरीद पहले बैटरी कार्य मिलाएं। स्टार्ट-स्टॉप वाहन वाहन निर्माता निर्दिष्ट AGM या EFB प्रकार रखें; सौर बैंक सच्ची डीप-साइकिल बैटरियां उपयोग और ऐसा आकार करें सामान्य दैनिक डिस्चार्ज पर्याप्त उथला हो ऐरे सामान्य दिन पूर्ण रिचार्ज कर सके। कम आकार PSoC क्षति छिपा कारण है, क्योंकि कम बैंक गहरा डिस्चार्ज और वापस भरने अधिक समय लेता है।</p>
+<p>तीसरे, चार्ज कम रखने मौन खिंचाव और दोष हटाएं: पार्क पर परजीवी लोड, क्षरित टर्मिनल, विफल अल्टरनेटर या गलत बैटरी प्रकार चार्जर। हर दिन पहले आंशिक चार्ज शुरू बैटरी PSoC संचालन में है कोई योजना करे या न। <a href="/hi/updates/how-long-can-a-lead-acid-battery-sit-unused/">लेड-एसिड बैटरी कितने समय अप्रयुक्त रह सकती है</a> उसी समस्या पार्क वाहन पक्ष देखता है।</p>
+<p>अंत में, पुनर्प्राप्ति प्रयास मापी क्षमता आंकें। प्रारंभिक नरम सल्फेशन बैटरी और चार्जर निर्माता निर्देश लंबे नियंत्रित रिचार्ज प्रतिक्रिया दे सकता है। महीने PSoC संचालन कठोर सल्फेशन आमतौर पूर्ण नहीं उलटता, और जबरदस्ती आक्रामक अधिक चार्ज मुख्यतः गैस, पानी हानि और क्षरण जोड़ता है। पूर्ण चार्ज बाद लोड या क्षमता परीक्षण दिखाता वास्तव में क्या लौटा।</p>
+<p>संक्षेप में, आंशिक चार्ज अवस्था संचालन मध्य बैंड, पूर्ण चार्ज नीचे जीवन है। अरूपांतरित सल्फेट ऋणात्मक प्लेट कठोर हो क्षमता और स्वीकृति बिगड़ते चक्र काटे तो यह लेड-एसिड जीवन घटाता है। पैटर्न डिज़ाइन बैटरियां, सही आकार और नियमित पूर्ण रिचार्ज मध्य बैंड शीघ्र जीवन-अंत बनने रोकते हैं।</p>
+<h2 id="sources" tabindex="-1">स्रोत</h2>
+<ul>
+<li>Enos, D. G. et al., Understanding Function and Performance of Carbon Additives in Lead-Acid Batteries, Journal of The Electrochemical Society 164(13) (2017), <a href="https://www.osti.gov/servlets/purl/1429766">https://www.osti.gov/servlets/purl/1429766</a></li>
+<li>Hund, T. and Baca, W., Sandia National Laboratories, Ultrabattery Test Results for Utility Cycling Applications, high-rate partial-state-of-charge testing (2008), <a href="https://www.osti.gov/servlets/purl/1142660">https://www.osti.gov/servlets/purl/1142660</a></li>
+<li>Hund, T. and Baca, W., Sandia National Laboratories, Large Format Carbon Enhanced VRLA Battery Test Results, partial-state-of-charge cycling (2009), <a href="https://www.sandia.gov/files/ess/EESAT/2009_papers/Large%20Format%20Carbon%20Enhanced%20VRLA%20Battery%20Test%20Results.pdf" type="application/pdf">https://www.sandia.gov/files/ess/EESAT/2009_papers/Large%20Format%20Carbon%20Enhanced%20VRLA%20Battery%20Test%20Results.pdf</a></li>
+<li>Clarios, hAGM Advanced Low-voltage Battery Technology, partial state-of-charge performance guidance, (2026 में देखा गया) <a href="https://www.clarios.com/products-and-services/agm/hagm">https://www.clarios.com/products-and-services/agm/hagm</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>अगला आपका देश हो सकता है।</h2>
+      <p>किसी भी देश के स्थापित संगठनों से आवेदन खुले हैं। हमें बताएँ आप कहाँ हैं और आप पहले से क्या करते हैं — हम हर गंभीर पूछताछ का जवाब देने का लक्ष्य रखते हैं।</p>
+    </div><a class="btn" href="/hi/get-involved/">शामिल हों</a></div><div class="related"><h2>और पढ़ें</h2><ul><li><a href="/hi/updates/what-is-sulfation-in-a-lead-acid-battery/">लेड-एसिड बैटरी में सल्फेशन क्या है? →</a> <span class="reading-time">(पढ़ने में 4 मिनट)</span></li><li><a href="/hi/updates/what-is-positive-grid-corrosion-in-a-lead-acid-battery/">सीसा-अम्ल बैटरी में धनात्मक ग्रिड क्षरण क्या है? →</a> <span class="reading-time">(पढ़ने में 5 मिनट)</span></li><li><a href="/hi/updates/why-does-a-lead-acid-battery-lose-water/">लेड-एसिड बैटरी पानी क्यों खोती है? →</a> <span class="reading-time">(पढ़ने में 6 मिनट)</span></li><li><a href="/hi/updates/">अपडेट →</a></li><li><a href="/hi/sources/">सभी स्रोत →</a></li></ul></div><nav class="related article-pager" aria-label="लेख नेविगेशन"><ul><li><a rel="prev" href="/hi/updates/what-is-the-difference-between-calendar-ageing-and-cycle-ageing-in-a-lead-acid-battery/">← पिछला लेख: लेड-एसिड बैटरी में कैलेंडर एजिंग और साइकिल एजिंग में क्या अंतर है?</a> <span class="reading-time">(पढ़ने में 5 मिनट)</span></li><li><a rel="next" href="/hi/updates/what-is-the-round-trip-efficiency-of-a-lead-acid-battery/">अगला लेख: सीसा-अम्ल बैटरी की राउंड-ट्रिप दक्षता क्या है? →</a> <span class="reading-time">(पढ़ने में 6 मिनट)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-21">अंतिम अद्यतन: 21 दिसंबर 2026.</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Lead-Free Generation Organization का लोगो">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">बच्चों के खून से सीसा दूर रखना</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">दुनिया भर में स्वतंत्र देश साझेदारों की तलाश में एक अंतरराष्ट्रीय पहल।</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">खोजें</h2>
+      <ul>
+        <li><a href="/hi/about/">हमारे बारे में</a></li>
+        <li><a href="/hi/what-we-do/">हम क्या करते हैं</a></li>
+        <li><a href="/hi/academy/">अकादमी</a></li>
+        <li><a href="/hi/network/">नेटवर्क</a></li>
+        <li><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a></li>
+        <li><a href="/hi/updates/">लेख / अपडेट</a></li>
+        <li><a href="/hi/evidence/">प्रमाण</a></li>
+        <li><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a></li>
+        <li><a href="/hi/transparency/">पारदर्शिता</a></li>
+        <li><a href="/hi/donate/">वित्तपोषण चर्चा</a></li>
+        <li><a href="/hi/faq/">सामान्य प्रश्न</a></li>
+        <li><a href="/hi/careers/">करियर</a></li>
+        <li><a href="/hi/sitemap/">साइटमैप</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">कार्यक्रम</h2>
+      <ul>
+        <li><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a></li>
+        <li><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a></li>
+        <li><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></li>
+        <li><a href="/hi/safeguarding/">बाल सुरक्षा</a></li>
+        <li><a href="/hi/get-involved/">शामिल हों</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">संपर्क</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/hi/press/">प्रेस</a></li>
+        <li><a href="/hi/press/republish/">पुनः प्रकाशन के लिए लेख</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">इस पृष्ठ के आँकड़ों के स्रोत</p><ul><li>लेख के अंत में <a href="#sources">स्रोतों की सूची</a> देखें।</li></ul><p class="src-more"><a href="/hi/sources/">सभी स्रोत →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/hi/privacy/">गोपनीयता</a></li>
+      <li><a href="/hi/terms/">उपयोग की शर्तें</a></li>
+      <li><a href="/hi/accessibility/">सुगम्यता</a></li>
+      <li><a href="/hi/sitemap/">साइटमैप</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization। इस पृष्ठ की सामग्री श्रेय के साथ साझा की जा सकती है।</p>
+    इस साइट के चित्र इस पहल के लिए बनाए गए मूल जलरंग-शैली के कलाकृतियाँ हैं; ये अस्थायी चित्र हैं — पहली क्षेत्र यात्रा के बाद इन्हें असली तस्वीरों से बदल दिया जाएगा — और इनमें कोई असली बच्चा, स्थल या घटना नहीं दिखाई गई है। “लक्ष्य” लेबल वाले आँकड़े उद्देश्य हैं, परिणाम नहीं।
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>न्यूज़लेटर के लिए साइन अप करें</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Hindi">
+      <label for="nl-email">आपका ईमेल</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">सब्सक्राइब करें</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>धन्यवाद — आपकी सदस्यता का अनुरोध भेज दिया गया है।</p>
+    <p class="form-note">महीने में एक अंक, हाथ से संभाला जाता है। हम केवल आपका ईमेल पता और भाषा संग्रहीत करते हैं; कभी भी सदस्यता समाप्त करें और हम आपका पता हटा देंगे। हम इसे कभी साझा नहीं करते हैं। पहला अंक हमारी कानूनी इकाई बनने के बाद भेजा जाएगा — अभी कोई तिथि का वादा नहीं है।</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">ऊपर जाएँ ↑</a> · <a href="/hi/feed.xml">RSS</a></p>
+    
+    <p>RIDES द्वारा संचालित एक कार्यक्रम। अभी किसी भी देश में एक स्वतंत्र गैर-लाभकारी संगठन के रूप में पंजीकृत नहीं है। <a href="/hi/transparency/">वर्तमान स्थिति के लिए पारदर्शिता देखें।</a></p>
+    <p id="languages" tabindex="-1"><strong>भाषाएँ:</strong> <a href="/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="zh-CN" hreflang="zh-CN">中文</a> · <a href="/hi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="hi" hreflang="hi" aria-current="true" class="u-white-bold">हिन्दी</a> · <a href="/es/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="es" hreflang="es">Español</a> · <a href="/fr/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/what-is-partial-state-of-charge-operation-and-why-can-it-shorten-lead-acid-battery-life/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.hi.3bd7ad06.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>如何测试汽车电池的寄生漏电？ | Lead-Free Generation Organization</title>
+<meta name="description" content="给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — 最新动态" href="/zh/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — 最新动态 (JSON)" href="/zh/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — 最新动态 (Atom)" href="/zh/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/zh/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/zh/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="如何测试汽车电池的寄生漏电？ | Lead-Free Generation Organization">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-21">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="儿童铅中毒">
+<meta property="article:tag" content="儿童铅中毒">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何测试汽车电池的寄生漏电？ | Lead-Free Generation Organization">
+<meta name="twitter:description" content="给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "让铅远离儿童的血液", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "一般咨询", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/zh/contact/", "availableLanguage": ["en", "vi"]}, "description": "一个由 RIDES 托管的项目，RIDES 是现有的越南法律实体，该项目正致力于注册为独立的国际非营利组织——通过再生铅酸电池而非熔炼它们，让铅远离儿童的血液。尚未注册为独立的非营利组织。", "knowsAbout": ["儿童铅中毒", "铅酸电池再生", "非正规电池回收"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/zh/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#article", "headline": "如何测试汽车电池的寄生漏电？", "name": "如何测试汽车电池的寄生漏电？", "description": "给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "inLanguage": "zh-CN", "articleSection": "儿童铅中毒", "keywords": "儿童铅中毒", "wordCount": 1747, "timeRequired": "PT5M", "citation": ["Battery Tender，Parasitic Battery Drain: How to Find and Fix It（2026 年访问）， https://www.batterytender.com/blogs/battery-tender-blog/parasitic-battery-drain-how-to-find-and-fix-it", "Fluke，How to find parasitic battery drain with a multimeter（2026 年访问）， https://www.fluke.com/en-au/learn/blog/digital-multimeters/how-to-find-parasitic-battery-drain-with-a-multimeter", "Battery Tender，What Can Drain a Car Battery When the Car Is Off? Causes and Fixes（2026 年访问）， https://www.batterytender.com/blogs/automotive/what-can-drain-a-car-battery-when-the-car-is-off-causes-fixes"], "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#webpage", "dateModified": "2026-12-21", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/", "name": "如何测试汽车电池的寄生漏电？ | Lead-Free Generation Organization", "description": "给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/#breadcrumb", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/", "name": "如何测试汽车电池的寄生漏电？", "inLanguage": "zh-CN", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://leadfreegeneration.org/zh/", "url": "https://leadfreegeneration.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "最新动态", "item": "https://leadfreegeneration.org/zh/updates/", "url": "https://leadfreegeneration.org/zh/updates/"}, {"@type": "ListItem", "position": 3, "name": "如何测试汽车电池的寄生漏电？", "item": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">跳至导航</a>
+<a class="skip-link" href="#main">跳至正文</a>
+<a class="skip-link" href="#site-footer">跳至页脚</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">一项致力于终结儿童铅中毒的国际倡议 · 正在全球寻求国家合作伙伴</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>语言 <span class="u-lang-code">ZH</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="en" hreflang="en">English</a><a href="/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a><a href="/hi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="hi" hreflang="hi">हिन्दी</a><a href="/es/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="es" hreflang="es">Español</a><a href="/fr/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/zh/" aria-label="Lead-Free Generation Organization 让铅远离儿童的血液——首页">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Lead-Free Generation Organization 标志">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">让铅远离儿童的血液</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="主导航">
+      <a href="/zh/about/">关于我们</a><div class="has-sub"><a href="/zh/what-we-do/">我们的工作</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="“我们的工作”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div></div><div class="has-sub"><a href="/zh/academy/">学院</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="学院 子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div></div><div class="has-sub"><a href="/zh/network/">网络</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="网络子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="has-sub"><a href="/zh/get-involved/">参与我们</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="“参与我们”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+      <a class="cta" href="/zh/get-involved/"><span class="cta-full">参与我们</span><span class="cta-short">支持我们</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="菜单">
+    <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+    <a href="/zh/about/">关于我们</a><div class="mm-row"><a href="/zh/what-we-do/">我们的工作</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="“我们的工作”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div><div class="mm-row"><a href="/zh/academy/">学院</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="学院 子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div><div class="mm-row"><a href="/zh/network/">网络</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="网络子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="mm-row"><a href="/zh/get-involved/">参与我们</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="“参与我们”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="面包屑导航"><ol><li><a href="/zh/">首页</a></li><li class="crumb-mid"><a href="/zh/updates/">最新动态</a></li><li><span aria-current="page">如何测试汽车电池的寄生漏电？</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">文章</p><h1>如何测试汽车电池的寄生漏电？</h1><p class="lede">给电池充电，让锁好的汽车完全睡着，然后把设为直流安培的万用表与拆下的负极电缆串联，读取熄火电流。约 20 至 50 毫安正常；高于 50 毫安值得调查，高于 100 毫安不正常。</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">阅读约 5 分钟</p>
+<nav class="toc" aria-label="目录"><h2>目录</h2><ul><li><a href="#测量之前-充电-检查并确保安全">测量之前：充电、检查并确保安全</a></li><li><a href="#让汽车睡着">让汽车睡着</a></li><li><a href="#在负极侧串联万用表">在负极侧串联万用表</a></li><li><a href="#对照正常范围读取结果">对照正常范围读取结果</a></li><li><a href="#如果拉取高-隔离电路">如果拉取高，隔离电路</a></li><li><a href="#sources">来源</a></li></ul></nav>
+<p>每辆现代汽车停放时都拉取小电流。时钟、防盗报警、无钥匙进入接收器和电脑记忆故意保持存活。寄生漏电是超出那份小配额的电流：永不关闭的灯、继电器、配件或控制模块。它是电池行车时充电正常、停放后却没电的主要原因，正如<a href="/zh/updates/why-does-my-car-battery-keep-dying-overnight/">为什么我的汽车电池总是过夜没电？</a>所描述。下面的测试直接测量那份熄火电流。它需要的耐心多于技巧，因为读数只有在汽车睡着后才算数。</p>
+<h2 id="测量之前-充电-检查并确保安全" tabindex="-1">测量之前：充电、检查并确保安全</h2>
+<p>从充满电的电池开始。弱或部分充电的电池给出误导结果，且本身可能就是全部问题，所以先充电并确认它能保持电量；<a href="/zh/updates/what-is-a-load-test-for-a-car-battery/">汽车电池的负载测试是什么？</a>讲述证明电池本身。检查端子清洁紧固，因为连接不良会模仿其他故障。</p>
+<p>安全作业。戴护目镜，远离火花和火焰，万用表串联时绝不启动发动机或打开大灯等重负载——启动电流会烧断万用表保险丝并可能损坏万用表。只拆负极电缆，测试中让拆下的夹子不再碰到极柱，否则电流会绕过万用表。如果电池膨胀、泄漏或损坏，不要在其周围测试；通过适当的收集渠道按危险废物处理。</p>
+<h2 id="让汽车睡着" tabindex="-1">让汽车睡着</h2>
+<p>关掉一切，拔出钥匙，让钥匙遥控器远离汽车使接收器保持安静，关好所有车门和后备箱，像平常一样锁车。然后等待。Battery Tender 建议让车辆静置 20 至 30 分钟，使所有模块进入睡眠模式，并指出一些现代车辆需要这么久才能完全断电（Battery Tender，2026 年访问）。万用表制造商 Fluke 给出类似的 10 至 45 分钟窗口，并警告一些车辆需要全部时间（Fluke，2026 年访问）。</p>
+<p>测得太早是最常见的虚假警报。熄火几分钟后取的读数可能显示仍在完成工作的模块的数百毫安，然后在它们睡着时落到正常数字。开门、按遥控器或重新连接电池会唤醒模块并重启等待，所以开始前计划好接触保险丝盒的方式，只有当你知道汽车如何报告车门状态时才用门闩技巧或开关夹。</p>
+<h2 id="在负极侧串联万用表" tabindex="-1">在负极侧串联万用表</h2>
+<p>在碰电缆之前把万用表设为直流安培，红线插入 10 安培插孔，黑线插入 COM。从高量程开始可在负载仍开着时保护万用表。松开并抬起负极夹子离开极柱，然后把一根万用表线牢固连接到负极柱，另一根连接到拆下的夹子，使离开电池的全部电流必须流过万用表。夹子有帮助，因为探头滑脱会断开电路、唤醒汽车并毁掉读数。</p>
+<p>连接后再次等待，因为断开和重新连接电源可能唤醒模块。看着显示稳定。在 10 安培量程，0.03 安培表示 30 毫安。只有当读数安全低于毫安插孔限值时才移到该插孔以获得更细分辨率，并遵循万用表手册；断开电路移动表线可能唤醒汽车，所以许多测试者就留在 10 安培量程。直流钳形表可避免断开电路，但前提是它能准确分辨几毫安——许多不能，其零点漂移可能超过你正在判断的数字。</p>
+<h2 id="对照正常范围读取结果" tabindex="-1">对照正常范围读取结果</h2>
+<p>Battery Tender 将正常寄生漏电定为通常 20 至 50 毫安，不正常漏电从约 75 至 100 毫安及以上开始；高于 50 毫安值得调查，高于 100 毫安确定不正常（Battery Tender，2026 年访问）。Fluke 同样把汽车睡着后低于 50 毫安视为正常、高于 100 毫安视为可疑（Fluke，2026 年访问）。你汽车自己的维修信息设定真实限值，装备繁重的车辆可能略高，所以把这些区间当作指导而非法律。</p>
+<p>算术显示为什么小数字重要。50 毫安的拉取每天移除约 1.2 安时，而几百毫安在几天而非几周内放空典型电池（Battery Tender，2026 年访问）。整安培的读数根本不是细微漏电：某种实质性东西，如灯或卡住的继电器，开着。</p>
+<p>如果睡眠拉取正常，漏电大概不是你的故障。转而看电池状况、充电输出和短途使用。<a href="/zh/updates/what-does-cca-mean-on-a-car-battery/">汽车电池上的 CCA 是什么意思？</a>解释决定部分放电电池是否仍能启动发动机的启动额定值。</p>
+<h2 id="如果拉取高-隔离电路" tabindex="-1">如果拉取高，隔离电路</h2>
+<p>让万用表保持连接，逐个拔保险丝，每次后观察读数，并在继续前装回每个保险丝，除非读数下降。当拔掉某保险丝使电流落到正常数字时，该保险丝为藏有故障的电路供电。从保险丝盒图记下保险丝位置及其供应对象，然后检查该电路：常亮的车内、后备箱和手套箱灯，卡住的继电器，接恒定电源的加装音响、防盗或行车记录仪，留着插着的手机充电器或诊断适配器，以及水损连接器都是常见元凶。Battery Tender 将接线不良的加装配件列入常见原因（Battery Tender，2026 年访问）。</p>
+<p>一些电路在保险丝重新插入时唤醒模块，所以在判断下一读数前留出稳定时间。绝不换更高额定的保险丝来阻止它烧断，如果故障在控制模块或线束内部，或拉取时有时无，把测得数字和可疑电路交给汽车电工——那份证据节省诊断时间。任何修理后重复睡眠拉取测试，确认电流已回到正常区间，再信任汽车停放。</p>
+<p>耐心测量，这个测试把从驾驶座感觉完全相同的三个不同问题分开：疲惫的电池、充电故障，以及永不真正关闭的汽车。睡着后取的数字告诉你你有哪一个。</p>
+<h2 id="sources" tabindex="-1">来源</h2>
+<ul>
+<li>Battery Tender，Parasitic Battery Drain: How to Find and Fix It（2026 年访问），<a href="https://www.batterytender.com/blogs/battery-tender-blog/parasitic-battery-drain-how-to-find-and-fix-it">https://www.batterytender.com/blogs/battery-tender-blog/parasitic-battery-drain-how-to-find-and-fix-it</a></li>
+<li>Fluke，How to find parasitic battery drain with a multimeter（2026 年访问），<a href="https://www.fluke.com/en-au/learn/blog/digital-multimeters/how-to-find-parasitic-battery-drain-with-a-multimeter">https://www.fluke.com/en-au/learn/blog/digital-multimeters/how-to-find-parasitic-battery-drain-with-a-multimeter</a></li>
+<li>Battery Tender，What Can Drain a Car Battery When the Car Is Off? Causes and Fixes（2026 年访问），<a href="https://www.batterytender.com/blogs/automotive/what-can-drain-a-car-battery-when-the-car-is-off-causes-fixes">https://www.batterytender.com/blogs/automotive/what-can-drain-a-car-battery-when-the-car-is-off-causes-fixes</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>您的国家可能是下一个。</h2>
+      <p>申请面向任何国家已建立的组织。请告诉我们您在哪里、您已经在做什么——我们力求回复每一份认真的咨询。</p>
+    </div><a class="btn" href="/zh/get-involved/">参与我们</a></div><div class="related"><h2>阅读更多</h2><ul><li><a href="/zh/updates/what-is-a-load-test-for-a-car-battery/">汽车电池负载测试是什么？ →</a> <span class="reading-time">(阅读约 4 分钟)</span></li><li><a href="/zh/updates/should-you-disconnect-a-car-battery-before-charging-it/">充电前应该断开汽车蓄电池吗？ →</a> <span class="reading-time">(阅读约 4 分钟)</span></li><li><a href="/zh/updates/how-is-a-lead-acid-battery-capacity-test-done/">铅酸蓄电池容量测试是如何进行的？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/">最新动态 →</a></li><li><a href="/zh/sources/">全部资料来源 →</a></li></ul></div><nav class="related article-pager" aria-label="文章导航"><ul><li><a rel="prev" href="/zh/updates/why-does-a-lead-acid-battery-give-fewer-amp-hours-at-high-discharge-rates/">← 上一篇文章: 为什么铅酸电池在高放电率下给出的安时更少？</a> <span class="reading-time">(阅读约 4 分钟)</span></li><li><a rel="next" href="/zh/updates/how-can-you-tell-if-it-is-the-alternator-or-the-battery-that-has-failed/">下一篇文章: 怎样判断是发电机坏了还是蓄电池坏了？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-21">最近更新：2026年12月21日。</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Lead-Free Generation Organization 标志">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">让铅远离儿童的血液</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">一项正在全球寻求独立国家合作伙伴的国际倡议。</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">探索</h2>
+      <ul>
+        <li><a href="/zh/about/">关于我们</a></li>
+        <li><a href="/zh/what-we-do/">我们的工作</a></li>
+        <li><a href="/zh/academy/">学院</a></li>
+        <li><a href="/zh/network/">网络</a></li>
+        <li><a href="/zh/network/affiliates/">项目联结组织</a></li>
+        <li><a href="/zh/updates/">文章 / 最新动态</a></li>
+        <li><a href="/zh/evidence/">证据</a></li>
+        <li><a href="/zh/where-we-work/">我们在哪里开展工作</a></li>
+        <li><a href="/zh/transparency/">透明度</a></li>
+        <li><a href="/zh/donate/">资助讨论</a></li>
+        <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
+        <li><a href="/zh/sitemap/">网站地图</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">项目</h2>
+      <ul>
+        <li><a href="/zh/what-we-do/regeneration-network/">再生网络</a></li>
+        <li><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a></li>
+        <li><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></li>
+        <li><a href="/zh/safeguarding/">儿童保护</a></li>
+        <li><a href="/zh/get-involved/">参与我们</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">联系方式</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/zh/press/">媒体</a></li>
+        <li><a href="/zh/press/republish/">可转载文章</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">本页面数字的资料来源</p><ul><li>见文章末尾的<a href="#sources">来源列表</a>。</li></ul><p class="src-more"><a href="/zh/sources/">全部资料来源 →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/zh/privacy/">隐私政策</a></li>
+      <li><a href="/zh/terms/">使用条款</a></li>
+      <li><a href="/zh/accessibility/">无障碍声明</a></li>
+      <li><a href="/zh/sitemap/">网站地图</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization。本页面内容可注明出处后分享。</p>
+    本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Chinese">
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">每月一期，人工管理。我们只保存您的电子邮件地址和语言；随时退订，我们即删除您的地址。我们绝不分享。首期将在我们的法律实体成立后发送——尚未承诺具体日期。</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/zh/feed.xml">RSS</a></p>
+    
+    <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
+    <p id="languages" tabindex="-1"><strong>语言:</strong> <a href="/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="zh-CN" hreflang="zh-CN" aria-current="true" class="u-white-bold">中文</a> · <a href="/hi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="hi" hreflang="hi">हिन्दी</a> · <a href="/es/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="es" hreflang="es">Español</a> · <a href="/fr/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/how-do-you-test-for-parasitic-drain-on-a-car-battery/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.zh.aebbec72.js"></script>
+</body>
+</html>

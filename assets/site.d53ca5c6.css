@@ -1,0 +1,1306 @@
+
+  @font-face{font-family:"Fraunces";font-style:italic;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-italic-ad6983fd.woff2") format("woff2");unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+  @font-face{font-family:"Fraunces";font-style:italic;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-italic-53d2f54b.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  @font-face{font-family:"Fraunces";font-style:italic;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-italic-8f0c0084.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-7a8ffacf.woff2") format("woff2");unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+  @font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-eaeb5b03.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  @font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/fraunces-600-33da70d4.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  
+  
+  
+  @font-face{font-family:"Public Sans";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/public-sans-400-94593e69.woff2") format("woff2");unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+  @font-face{font-family:"Public Sans";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/public-sans-400-3a00a32f.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  @font-face{font-family:"Public Sans";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/public-sans-400-5ed4d31c.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  :root{
+    --bg:#ffffff; --bg2:#f2f6f1; --card:#ffffff; --ink:#14231c; --ink2:#4d5f55;
+    --line:#d9e2db; --green:#0b4634; --green-deep:#073325; --green2:#146c50; --leaf:#e6f0e9;
+    --amber:#b25e00; --amber-text:#8a4d05; --amber-bg:#fdf2df; --src:#3d4f45;
+    --radius:20px; --shadow:0 14px 34px rgba(7,51,37,.13);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1510; --bg2:#101d16; --card:#14231b; --ink:#edf4ef; --ink2:#a9bdb1;
+      --line:#2a3d33; --green:#8fd3b2; --green-deep:#0a2a1f; --green2:#a5e0c2; --leaf:#182b21;
+      --amber:#eda64f; --amber-text:#eda64f; --amber-bg:#2b2113; --src:#a9c4b2;
+      --shadow:0 14px 34px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16.5px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  img{max-width:100%;display:block}
+  a{color:var(--green2)}
+  h1,h2,h3{line-height:1.18;margin:0}
+  h1,h2{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}
+  h2{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:900}
+  h3{font-size:1.18rem;font-weight:700}
+  p{margin:0 0 1em}
+  section{scroll-margin-top:96px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  .src{font-size:.74rem;color:var(--src)}
+  .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+
+  .skip-link{position:absolute;left:16px;top:-80px;z-index:200;background:var(--green-deep);color:#fff;padding:12px 18px;border-radius:0 0 12px 12px;font-weight:700;text-decoration:none}
+  .skip-link:focus{top:0;color:#fff}
+
+  /* utility bar */
+  .util{background:var(--green-deep);color:#dcebe2;font-size:.8rem}
+  .util-in{display:flex;gap:16px;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:7px 22px;flex-wrap:wrap}
+  .util a{color:#f3c98a;text-decoration:none;font-weight:600}
+  .util .u-right{display:flex;gap:18px;flex-wrap:wrap}
+  @media(max-width:640px){.util .u-domain{display:none}.util-in{flex-wrap:nowrap}.util .u-right{gap:8px}}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:10px;padding:12px 22px;max-width:1180px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-width:0}
+  .brand img{width:40px;height:40px;flex:none;display:block}
+  .brand .b-name{font-family:"Fraunces",Georgia,serif;font-weight:700;color:currentColor;font-size:1.12rem;line-height:1.1;white-space:nowrap}
+  .brand .b-tag{font-size:.68rem;color:var(--ink2);letter-spacing:.04em}
+  nav.links{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto;align-items:center}
+  nav.links a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600;padding:9px 11px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+  nav.links a:hover{background:var(--leaf)}
+  nav.links a.cta{background:var(--amber);color:#fff;margin-left:8px;padding:11px 20px;border-radius:999px;font-weight:800}
+  @media (prefers-color-scheme: dark){nav.links a.cta{color:#1a1206}}
+  nav.links a.cta:hover{filter:brightness(1.06)}
+  .cta-short{display:none}
+  .menu-btn{display:none;margin-left:auto;width:44px;height:44px;min-width:44px;min-height:44px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;cursor:pointer;align-items:center;justify-content:center;padding:0}
+  .menu-btn svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round}
+  .mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg);padding:10px 22px 18px}
+  .mobile-menu.open{display:block}
+  .mobile-menu a{display:flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 6px;border-bottom:1px dashed var(--line)}
+  .mobile-menu a:last-child{border-bottom:0}
+  .mobile-menu a.mm-cta{margin-top:10px;background:var(--amber);color:#fff;border-radius:999px;justify-content:center;font-weight:800;border-bottom:0}
+  @media (prefers-color-scheme: dark){.mobile-menu a.mm-cta{color:#1a1206}}
+  @media(max-width:900px){
+    nav.links>a:not(.cta),nav.links .has-sub{display:none}
+    .menu-btn{display:inline-flex}
+    .brand .b-tag{display:none}
+  }
+  @media(max-width:480px){
+    .cta-full{display:none}
+    .cta-short{display:inline}
+    .nav-in{padding:10px 14px;gap:6px}
+    .brand{gap:7px}
+    .brand img{width:30px;height:30px}
+    .brand .b-name{font-size:.93rem;letter-spacing:-.02em}
+    nav.links a.cta{padding:10px 12px;margin-left:2px;font-size:.85rem}
+  }
+
+  /* hero */
+  .hero{position:relative;color:#fff;overflow:hidden;background:var(--green-deep)}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .hero-shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(5,38,26,.93) 30%,rgba(5,38,26,.62) 62%,rgba(5,38,26,.25) 100%)}
+  @media (prefers-color-scheme: dark){.hero-shade{background:linear-gradient(100deg,rgba(4,26,18,.95) 30%,rgba(4,26,18,.7) 62%,rgba(4,26,18,.35) 100%)}}
+  .hero-in{position:relative;max-width:1180px;margin:0 auto;padding:84px 22px 120px}
+  .hero-copy{max-width:640px}
+  .hero .eyebrow{color:#f3c98a}
+  .hero h1{font-size:clamp(2.6rem,6.4vw,4.4rem);font-weight:900;margin-bottom:18px}
+  .hero h1 em{font-style:italic;font-weight:600;color:#f3c98a}
+  .hero .lede{font-size:1.16rem;color:#e3efe7;max-width:560px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;font-size:.97rem;padding:14px 24px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;min-height:50px;transition:filter .15s}
+  .btn:hover{filter:brightness(1.07)}
+  .btn.amber{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(178,94,0,.4)}
+  @media (prefers-color-scheme: dark){.btn.amber{color:#1a1206}}
+  .btn.outline{border-color:rgba(255,255,255,.75);color:#fff;background:rgba(255,255,255,.06)}
+  .btn.green{background:var(--green);color:#fff;border-color:var(--green)}
+  @media (prefers-color-scheme: dark){.btn.green{color:#0b1510}}
+  .hero-cap{position:relative;max-width:1180px;margin:0 auto;padding:0 22px}
+  .hero-cap p{position:absolute;right:22px;bottom:104px;font-size:.74rem;color:rgba(255,255,255,.85);margin:0;text-align:right;max-width:320px}
+  @media(max-width:760px){.hero-cap p{display:none}.hero-in{padding:60px 22px 108px}}
+
+  /* impact strip overlapping hero */
+  .impact{max-width:1180px;margin:-72px auto 0;padding:0 22px;position:relative;z-index:5}
+  .impact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+  .impact-cell{padding:24px 22px;border-left:1px solid var(--line)}
+  .impact-cell:first-child{border-left:0}
+  .impact-cell b{display:block;font-family:"Fraunces",Georgia,serif;font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:900;color:var(--green);line-height:1.02}
+  .impact-cell span{display:block;font-size:.87rem;color:var(--ink2);margin-top:7px}
+  .impact-cell .src{margin-top:6px;display:block}
+  @media(max-width:860px){.impact-card{grid-template-columns:1fr 1fr}.impact-cell:nth-child(3){border-left:0}.impact-cell{border-top:1px solid var(--line)}.impact-cell:nth-child(-n+2){border-top:0}}
+
+  /* generic sections */
+  .section{padding:76px 0 10px}
+  .sec-head{max-width:780px;margin-bottom:30px}
+  .sec-head p{color:var(--ink2);margin-top:12px;font-size:1.05rem}
+  .section.tint{background:var(--bg2)}
+  .section.deep{background:var(--green-deep);color:#eaf3ec}
+  .section.deep .sec-head p{color:#bcd2c4}
+  .section.deep h2{color:#fff}
+
+  /* mission */
+  .mission{padding:84px 0 8px}
+  .mission .statement{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.55rem,3.4vw,2.3rem);font-weight:600;line-height:1.35;max-width:920px}
+  .mission .statement em{color:var(--green2);font-style:italic}
+  .legal-status{margin-top:20px;background:var(--amber-bg);border:1px solid var(--amber);border-radius:14px;padding:16px 18px;font-size:.95rem;max-width:820px}
+  .legal-status p{margin:0}
+  .mission .founder{margin-top:18px;color:var(--ink2);font-size:.95rem;max-width:820px}
+  .principles{margin-top:44px;border-top:2px solid var(--ink)}
+  .principle{display:grid;grid-template-columns:90px 240px 1fr;gap:22px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .principle .p-num{font-family:"Fraunces",Georgia,serif;font-size:1.7rem;font-weight:900;color:var(--amber-text)}
+  .principle h3{font-size:1.25rem}
+  .principle p{margin:0;color:var(--ink2)}
+  @media(max-width:760px){.principle{grid-template-columns:56px 1fr}.principle p{grid-column:2}}
+
+  /* crisis */
+  .crisis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+  @media(max-width:860px){.crisis-grid{grid-template-columns:1fr}}
+  .crisis-item{border-top:3px solid #e07f13;padding-top:18px}
+  .crisis-item .big{font-family:"Fraunces",Georgia,serif;font-size:clamp(2.2rem,4vw,3rem);font-weight:900;color:#fff;line-height:1}
+  .crisis-item h3{color:#f3c98a;margin:10px 0 8px;font-size:1.05rem;letter-spacing:.02em}
+  .crisis-item p{color:#c4d8ca;font-size:.96rem}
+  .crisis-item .src{color:#a9c4b2}
+  .why-box{margin-top:44px;border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:26px 28px;background:rgba(255,255,255,.05)}
+  .why-box h3{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;font-weight:900;color:#fff;margin-bottom:10px}
+  .why-box p{color:#dcebe2;margin:0;max-width:860px}
+
+  /* solution + evidence */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  @media(max-width:900px){.split{grid-template-columns:1fr}}
+  .photo-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .photo-frame img{width:100%;height:100%;object-fit:cover}
+  .caption{font-size:.78rem;color:var(--ink2);margin-top:9px}
+  .checklist{list-style:none;padding:0;margin:6px 0 0}
+  .checklist li{padding:13px 0 13px 38px;position:relative;border-bottom:1px dashed var(--line);color:var(--ink2)}
+  .checklist li:last-child{border-bottom:0}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:12px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:.82rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+  @media (prefers-color-scheme: dark){.checklist li::before{color:#0b1510}}
+  .checklist li b{color:var(--ink)}
+  .target-note{margin-top:20px;background:var(--amber-bg);border:1px solid var(--amber);border-radius:14px;padding:16px 18px;font-size:.95rem}
+  .target-note p{margin:0 0 .6em}
+  .target-note p:last-child{margin-bottom:0}
+  .baseline{margin-top:14px;font-size:.93rem;color:var(--ink2)}
+  .evidence-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 32px;max-width:920px}
+  .evidence-box p{color:var(--ink2)}
+  .evidence-box p b{color:var(--ink)}
+  .evidence-box .src{margin-top:14px;display:block}
+
+  /* image band + pull quote */
+  .band{margin-top:70px}
+  .band figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+  .band img{width:100%;height:auto}
+  .band figcaption{font-size:.78rem;color:var(--ink2);margin-top:9px}
+  .pullquote{max-width:860px;margin:44px auto 6px;text-align:center;padding:0 22px}
+  .pullquote blockquote{margin:0;font-family:"Fraunces",Georgia,serif;font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:600;line-height:1.35}
+  .pullquote blockquote em{color:var(--green2);font-style:italic}
+  .pullquote cite{display:block;margin-top:14px;font-style:normal;font-family:"Public Sans",system-ui,sans-serif;font-size:.9rem;color:var(--ink2)}
+
+  /* process */
+  .process{display:grid;grid-template-columns:repeat(4,1fr);margin-top:8px;gap:0}
+  @media(max-width:860px){.process{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.process{grid-template-columns:1fr}}
+  .step{padding:22px 20px 6px;position:relative}
+  .step::before{content:"";position:absolute;top:37px;left:0;right:0;border-top:2px dashed var(--line)}
+  .step .dot{position:relative;z-index:1;width:32px;height:32px;border-radius:50%;background:var(--amber);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem;margin-bottom:14px}
+  @media (prefers-color-scheme: dark){.step .dot{color:#1a1206}}
+  .step h3{margin-bottom:6px;font-size:1.05rem}
+  .step p{color:var(--ink2);font-size:.93rem}
+  .step .step-status{font-size:.82rem;color:var(--src);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+  .none-yet{background:var(--leaf);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.97rem;max-width:860px;margin-bottom:26px}
+  .none-yet p{margin:0}
+  .fees-box{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;max-width:860px}
+  .fees-box h3{margin-bottom:8px}
+  .fees-box p{color:var(--ink2);font-size:.95rem}
+  .fees-box p:last-child{margin-bottom:0}
+
+  /* programmes */
+  .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:900px){.prog-grid{grid-template-columns:1fr}}
+  .prog{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .prog .ph{height:190px;overflow:hidden}
+  .prog .ph img{width:100%;height:100%;object-fit:cover}
+  .prog .pb{padding:22px 24px 26px}
+  .prog .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-text);margin-bottom:8px}
+  .prog h3{margin-bottom:8px;font-size:1.28rem;font-family:"Fraunces",Georgia,serif;font-weight:900}
+  .prog p{color:var(--ink2);font-size:.96rem;margin:0 0 .8em}
+  .prog p:last-child{margin-bottom:0}
+  .img-note{font-size:.74rem;color:var(--src);padding:8px 24px 0}
+
+  /* CTA band */
+  .cta-band{background:linear-gradient(120deg,#0b4634,#073325);color:#fff;border-radius:26px;padding:44px 40px;display:grid;grid-template-columns:1.4fr .6fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+  @media(max-width:760px){.cta-band{grid-template-columns:1fr;padding:34px 26px}}
+  .cta-band h2{color:#fff;font-size:clamp(1.7rem,3.6vw,2.4rem)}
+  .cta-band p{color:#dcebe2;margin:10px 0 0;max-width:520px}
+  .cta-band .btn{background:#fff;color:#073325;border-color:#fff;justify-self:start}
+  @media(min-width:761px){.cta-band .btn{justify-self:end}}
+
+  /* get involved */
+  .paths{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:900px){.paths{grid-template-columns:1fr}}
+  .path{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--card)}
+  .path .p-ic{width:46px;height:46px;border-radius:14px;background:var(--leaf);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .path .p-ic svg{width:24px;height:24px;stroke:var(--green2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .path h2,.path h3{font-family:"Public Sans",system-ui,sans-serif;font-size:1.18rem;font-weight:700;margin-bottom:8px}
+  .path p{color:var(--ink2);font-size:.96rem;margin:0}
+  .path a.more{display:inline-block;margin-top:12px;font-weight:700;text-decoration:none;min-height:44px;padding-top:8px}
+  .path a.more:hover{text-decoration:underline}
+  .funder-box{margin-top:26px;border:1.5px dashed var(--amber);border-radius:var(--radius);padding:24px 26px;background:var(--amber-bg)}
+  .funder-box h2,.funder-box h3{font-family:"Public Sans",system-ui,sans-serif;font-size:1.18rem;font-weight:700;margin-bottom:8px}
+  .funder-box p{margin:0;color:var(--ink2);font-size:.97rem}
+  .funder-box p b{color:var(--ink)}
+
+  /* transparency table */
+  .table-scroll{overflow-x:auto}
+  table.transp-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.96rem}
+  table.transp-table th,table.transp-table td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  table.transp-table tr:last-child th,table.transp-table tr:last-child td{border-bottom:0}
+  table.transp-table thead th{background:var(--leaf);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+  table.transp-table td{color:var(--ink2)}
+  table.transp-table td b,table.transp-table th[scope="row"]{color:var(--ink)}
+  table.transp-table th[scope="row"]{font-weight:700;width:34%}
+  @media(max-width:640px){
+    table.transp-table,table.transp-table tbody,table.transp-table tr,table.transp-table th,table.transp-table td{display:block;width:100%}
+    table.transp-table thead{display:none}
+    table.transp-table tr{border-bottom:1px solid var(--line);padding:8px 0}
+    table.transp-table tr:last-child{border-bottom:0}
+    table.transp-table th,table.transp-table td{border-bottom:0;padding:8px 18px}
+  }
+
+  /* faq + form */
+  details{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:4px 20px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer;padding:14px 0;min-height:48px;display:flex;align-items:center}
+  details p{color:var(--ink2);padding-bottom:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+  input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:48px}
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--green2);outline-offset:1px}
+  .form-note{font-size:.82rem;color:var(--ink2);margin-top:10px}
+  .form-sent{background:#e7f4e8;border:1.5px solid #2e7d32;color:#14532d;border-radius:12px;padding:12px 14px;font-weight:700;margin:0 0 16px}
+  .form-status{font-size:.9rem;color:var(--ink2);margin-top:12px}
+  .form-error{background:#fdf0ec;border:1.5px solid #b3261e;color:#7a1f18;border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0}
+  .form-error a{color:inherit}
+  @media (prefers-color-scheme: dark){.form-error{background:#3a1712;border-color:#e57373;color:#ffcdd2}}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  @media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+  .contact-big{font-family:"Fraunces",Georgia,serif;font-size:1.5rem;font-weight:900;line-height:1.3}
+  .contact-line{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--line)}
+  .contact-line:last-child{border-bottom:0}
+  .contact-line svg{width:21px;height:21px;flex:none;stroke:var(--green2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+  .contact-line p{margin:0}
+  .email-note{font-size:.85rem;color:var(--ink2);margin-top:10px}
+
+  /* footer */
+  footer{margin-top:80px;background:var(--green-deep);color:#c4d8ca;padding:56px 0 0}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:36px}
+  @media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.foot-grid{grid-template-columns:1fr}}
+  footer h2.foot-h{font-family:"Public Sans",system-ui,sans-serif;color:#fff;font-size:.95rem;font-weight:700;margin:0 0 14px;letter-spacing:.02em}
+  footer p,footer li{font-size:.88rem}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{margin-bottom:9px}
+  footer a{color:#c4d8ca;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .foot-brand{font-family:"Fraunces",Georgia,serif;font-size:1.35rem;font-weight:900;color:#fff;line-height:1.25}
+  .foot-brand span{color:#f3c98a}
+  .foot-brand-row{display:flex;align-items:center;gap:13px}
+  .foot-brand-row img{width:40px;height:40px;flex:none;display:block}
+  .foot-brand-row .foot-brand{margin:0}
+  .foot-tagline{color:#f3c98a;font-size:.9rem;margin:3px 0 0}
+  .foot-vi{margin-top:14px;color:#f3c98a;font-size:.88rem}
+  .foot-sources{border-top:1px solid rgba(255,255,255,.16);margin-top:40px;padding:22px 0}
+  .foot-sources li{color:#a9c4b2}
+  .foot-sources a{color:#f3c98a}
+  .foot-legal{border-top:1px solid rgba(255,255,255,.16);padding:18px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.8rem;color:#a9c4b2}
+
+  .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);background:var(--green);color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99;max-width:92vw;text-align:center}
+  @media (prefers-color-scheme: dark){.toast{color:#0b1510}}
+  .toast.show{opacity:1}
+
+  /* reveal: visible by default; hidden only once JS has run (Q10) */
+  .reveal{opacity:1;transform:none}
+  .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .reveal,.js .reveal{opacity:1;transform:none;transition:none}
+  }
+  @media print{
+    .reveal{opacity:1!important;transform:none!important;transition:none}
+    header.nav{position:static}
+    .menu-btn,.mobile-menu,.hero-cta,.toast{display:none!important}
+  }
+
+/* ---- multipage additions (10 Dec 2026) ---- */
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green2);outline-offset:2px}
+.skip-link{left:16px}
+.skip-link:focus{top:0}
+
+/* breadcrumb */
+.crumbs{padding-top:14px;font-size:.85rem;color:var(--ink2)}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.crumbs li{display:flex;gap:8px;align-items:center}
+.crumbs li+li::before{content:"›";color:var(--ink2)}
+.crumbs a{text-decoration:none;font-weight:600}
+.crumbs a:hover{text-decoration:underline}
+.crumbs [aria-current="page"]{color:var(--ink);font-weight:700}
+@media(max-width:640px){.crumbs .crumb-mid{display:none}}
+
+/* subpage hero (small) */
+.page-hero{padding-top:34px;padding-bottom:8px}
+.page-hero .lede{color:var(--ink2);font-size:1.08rem;max-width:780px;margin-top:12px}
+.page-hero h1{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:900}
+.page-hero .hero-img{margin-top:26px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.page-hero .hero-img img{width:100%;height:auto}
+
+/* status banner */
+.status-banner{margin:22px 0 0;border:2px solid var(--amber);background:var(--amber-bg);border-radius:14px;padding:16px 20px;font-size:1.02rem;max-width:860px}
+.status-banner p{margin:0}
+.status-banner b{color:var(--amber-text)}
+
+/* key facts box */
+.key-facts{background:var(--leaf);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;margin:24px 0;max-width:920px}
+.key-facts h2{font-size:1.15rem;font-family:"Public Sans",system-ui,sans-serif;font-weight:800;margin-bottom:10px}
+.key-facts ul{margin:0;padding-left:20px;color:var(--ink2)}
+.key-facts li{margin-bottom:6px}
+.key-facts li b{color:var(--ink)}
+
+/* page body */
+.page-body{padding-top:26px;padding-bottom:8px}
+.page-body h2{margin:34px 0 12px}
+.page-body h3{margin:24px 0 8px}
+.page-body p,.page-body li{color:var(--ink2)}
+.page-body p b,.page-body li b,.page-body p strong{color:var(--ink)}
+.page-body ul,.page-body ol{margin:0 0 1em;padding-left:22px}
+.page-body li{margin-bottom:6px}
+.page-body .lead{color:var(--ink);font-size:1.08rem}
+.page-body section{scroll-margin-top:96px}
+.page-body details p{padding-bottom:14px}
+.page-body details{scroll-margin-top:110px}
+.last-updated{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--src)}
+
+/* related links + end CTA */
+.end-cta{margin-top:44px}
+.related{margin-top:26px}
+.related h2{font-size:1.15rem;font-family:"Public Sans",system-ui,sans-serif;font-weight:800}
+.related ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.related a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1.5px solid var(--line);border-radius:999px;text-decoration:none;font-weight:700;font-size:.93rem;background:var(--card)}
+.related a:hover{border-color:var(--green2)}
+
+/* desktop submenu */
+.has-sub{position:relative;display:inline-flex;align-items:center}
+.has-sub>a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600;padding:9px 4px 9px 11px;border-radius:10px 0 0 10px;min-height:44px;display:inline-flex;align-items:center}
+.has-sub>a:hover{background:var(--leaf)}
+.has-sub>a[aria-current]{background:var(--leaf)}
+.sub-btn{border:0;background:transparent;cursor:pointer;padding:9px 8px 9px 2px;border-radius:0 10px 10px 0;min-width:32px;min-height:44px;color:var(--ink);font-size:.8rem}
+.sub-btn:hover{background:var(--leaf)}
+.submenu{position:absolute;top:calc(100% + 6px);left:0;min-width:280px;max-width:min(360px,90vw);max-height:min(78vh,640px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;display:none;z-index:60}
+.submenu a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.submenu a:hover{background:var(--leaf)}
+.has-sub:hover .submenu,.has-sub:focus-within .submenu,.has-sub.open .submenu{display:block}
+nav.links a[aria-current="page"]{background:var(--leaf)}
+
+/* mobile menu, two levels */
+.mm-row{display:flex;align-items:stretch;border-bottom:1px dashed var(--line)}
+.mm-row a{flex:1;border-bottom:0}
+.mm-row .mm-sub-btn{width:auto;min-width:48px;justify-content:center;border-bottom:0;padding:10px 12px}
+.mm-sub-btn{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:44px;background:none;border:0;border-bottom:1px dashed var(--line);padding:10px 6px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;text-align:left}
+.mm-sub-btn .chev{font-size:.85rem;color:var(--ink2)}
+.mm-submenu{display:none;padding-left:16px}
+.mm-submenu.open{display:block}
+.mm-submenu a{border-bottom:1px dashed var(--line)}
+.mobile-menu a[aria-current="page"]{font-weight:800;color:var(--green2)}
+
+/* footer additions */
+.foot-sources .src-more{margin-top:12px}
+.foot-legal ul{list-style:none;margin:0 0 10px;padding:0;display:flex;gap:18px;flex-wrap:wrap}
+.foot-legal ul a{color:#c4d8ca}
+.foot-final{border-top:1px solid rgba(255,255,255,.16);padding:18px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.8rem;color:#a9c4b2}
+.foot-final p{margin:0 0 8px}
+.foot-final a{color:#f3c98a}
+.foot-final .to-top{float:right;color:#f3c98a;font-weight:700}
+/* footer newsletter signup (Tier-2, 11 Dec 2026): posts to /api/contact */
+.foot-newsletter{border-top:1px solid rgba(255,255,255,.16);padding:18px 0}
+.foot-newsletter p{margin:0 0 10px;color:#c4d8ca}
+.foot-newsletter p strong{color:#fff}
+.foot-newsletter form{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.foot-newsletter label{color:#c4d8ca;font-size:.88rem}
+.foot-newsletter input[type=email]{flex:1;min-width:220px;min-height:44px;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:.95rem}
+.foot-newsletter input[type=email]::placeholder{color:#a9c4b2}
+.foot-newsletter button{min-height:44px;padding:10px 18px;border-radius:8px;border:0;background:#f59e0b;color:#1a1a1a;font:inherit;font-size:.95rem;font-weight:700;cursor:pointer}
+.foot-newsletter .form-note{color:#a9c4b2;font-size:.82rem;margin:0 0 8px}
+
+/* tables on subpages */
+table.mini-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem;margin:14px 0}
+table.mini-table th,table.mini-table td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.mini-table tr:last-child th,table.mini-table tr:last-child td{border-bottom:0}
+table.mini-table thead th{background:var(--leaf);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+table.mini-table td{color:var(--ink2)}
+table.mini-table td b,table.mini-table th[scope="row"]{color:var(--ink)}
+
+/* toc */
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:20px 0;max-width:720px}
+.toc h2{font-size:1rem;font-family:"Public Sans",system-ui,sans-serif;font-weight:800;margin:0 0 8px}
+.toc ul{margin:0;padding-left:20px}
+.toc li{margin-bottom:4px}
+
+/* share box */
+.share-box{border:1px dashed var(--line);border-radius:var(--radius);padding:22px 24px;background:var(--card);margin-top:22px}
+.share-box blockquote{margin:12px 0 0;padding:12px 16px;background:var(--bg2);border-left:3px solid var(--green2);border-radius:0 10px 10px 0;font-size:.95rem;color:var(--ink2)}
+
+/* 404 */
+.big-404{font-family:"Fraunces",Georgia,serif;font-size:clamp(4rem,12vw,7rem);font-weight:900;color:var(--green);line-height:1}
+@media(max-width:480px){.crumbs{font-size:.8rem}}
+
+/* ---- Tier-1 (10 Dec 2026): search, updates filters, 4-column tiles ---- */
+.prog-grid.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.prog-grid.four{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.prog-grid.four{grid-template-columns:1fr}}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* header search (desktop nav + mobile menu) */
+.header-search{display:flex;align-items:center;gap:6px;margin-left:10px}
+.header-search input{width:170px;min-height:40px;padding:8px 12px;font-size:.88rem;border-radius:999px}
+.header-search button{min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.header-search button:hover{background:var(--leaf)}
+@media(max-width:900px){nav.links .header-search{display:none}}
+.mobile-menu .header-search{display:flex;margin:0 0 12px}
+.mobile-menu .header-search input{flex:1;width:auto}
+/* search page */
+.search-page-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 18px}
+.search-page-form input{flex:1;min-width:220px}
+.search-list{list-style:none;margin:0;padding:0}
+.search-list li{padding:14px 0;border-bottom:1px dashed var(--line)}
+.search-list a{font-weight:700;font-size:1.05rem}
+.search-snippet{margin:4px 0 0;font-size:.93rem;color:var(--ink2)}
+.search-list mark{background:var(--amber-bg);color:inherit;padding:0 .12em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (forced-colors:active){.search-list mark{background:Highlight;color:HighlightText}}
+/* updates library filters */
+.updates-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+.filter-btn{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.93rem;font-weight:700;cursor:pointer}
+.filter-btn:hover{background:var(--leaf)}
+.filter-btn.active{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme: dark){.filter-btn.active{color:#0b1510}}
+.updates-filters label{margin:0;font-weight:700}
+.updates-filters select{width:auto;min-width:170px}
+
+/* ---- queue2 fixa 13 Dec 2026: accessibility/mobile (job4 M1-M8 + minors) ---- */
+html{scroll-padding-top:84px}
+:root{--control-line:#7d8f84}
+@media (prefers-color-scheme: dark){:root{--control-line:#54685c}}
+input,select,textarea,.menu-btn,.related a,.header-search button,.filter-btn{border-color:var(--control-line)}
+.mobile-menu{max-height:calc(100dvh - 65px);overflow-y:auto}
+.header-search input{font-size:1rem;min-height:44px}
+.header-search button{min-height:44px}
+.foot-newsletter input[type=email]{font-size:1rem}
+@media(max-width:640px){.util-in>span:first-child{display:none}}
+@media(max-width:760px){.hero-shade{background:linear-gradient(180deg,rgba(5,38,26,.92),rgba(5,38,26,.78))}}
+footer li a{display:inline-flex;align-items:center;min-height:36px}
+#languages a{display:inline-block;padding:10px 6px}
+footer a:focus-visible,.hero a:focus-visible{outline-color:#f3c98a}
+.foot-sources a,li a{overflow-wrap:anywhere}
+.brand{min-height:44px}
+.crumbs a{display:inline-block;padding:8px 2px}
+.util a{display:inline-flex;align-items:center;min-height:36px}
+.toc a{display:inline-flex;align-items:center;min-height:36px}
+.founder-block .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.founder-block figure{margin:0}
+.founder-block p{max-width:640px;font-size:1.05rem}
+
+/* ---- queue3 job2 13 Dec 2026: mobile render fixes ----
+   .crumbs/.page-hero/.page-body padding shorthand was overriding .wrap
+   horizontal padding (same specificity, later in file): all 593 subpages
+   rendered flush to the screen edge at <=1180px. Fixed above by using
+   padding-top/bottom only. Tap targets measured <24px in real render: */
+.prog .pb p a,.mission .founder a{display:inline-flex;align-items:center;min-height:44px}
+.foot-sources .src-more a,.foot-final a{display:inline-flex;align-items:center;min-height:36px}
+@media(max-width:640px){.page-body li a{display:inline-block;padding-top:6px;padding-bottom:6px;max-width:100%}}
+/* grid blowout measured on /contact/ 360px: .split item min-content
+   (contact email line) forced column to 338.7px in a 316px wrap */
+.split>*,.prog-grid>*,.crisis-grid>*,.paths>*,.process>*,.impact-card>*,.cta-band>*,.form-grid>*,.foot-grid>*{min-width:0}
+.contact-line a{overflow-wrap:anywhere}
+/* inline/standalone text links measured 17-20px tall: vertical padding
+   expands the tap area without changing line layout */
+@media(max-width:640px){.sec-head p a,.sec-head li a,.section p a,.split p a,.page-body p a,.why-box p a,main td a{padding-top:10px;padding-bottom:10px}}
+@media(max-width:640px){.contact-card{padding:22px}.contact-line a{font-size:.92rem}}
+
+/* ---- queue34 job1 13 Dec 2026: CSP stage 2, inline style attributes -> utility classes ----
+   Every former style="..." value (32 distinct) is one utility below, verbatim.
+   Selector is doubled (.u-x.u-x = specificity 0,2,0) and this block is last in
+   the file, so each utility wins exactly where the inline style used to win
+   (e.g. .crisis-item .big color, .page-body h2 margin, .foot-final a color,
+   .crisis-grid 3 columns even under the 860px media query, as inline did).
+   No !important: the learn-page certificate is shown by JS setting
+   box.style.display='block' (CSSOM), which must keep overriding .u-cert-box.
+   Honeypot inputs use .u-hidden; no rule sets display on them, so they stay
+   hidden. Do not add new inline style attributes: CSP style-src-attr is 'none'. */
+.u-hidden.u-hidden{display:none}
+.u-mb8.u-mb8{margin:0 0 8px}
+.u-mt12-w340.u-mt12-w340{margin-top:12px;max-width:340px}
+.u-white-bold-mb10.u-white-bold-mb10{color:#fff;font-weight:700;margin-bottom:10px}
+.u-white-bold.u-white-bold{color:#fff;font-weight:700}
+.u-minw560.u-minw560{min-width:560px}
+.u-display-135.u-display-135{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900}
+.u-mt16.u-mt16{margin-top:16px}
+.u-w100.u-w100{width:100%}
+.u-founder-img.u-founder-img{max-width:320px;width:100%;height:auto;border-radius:12px}
+.u-mt18.u-mt18{margin-top:18px}
+.u-crisis-top.u-crisis-top{border-top:3px solid #e07f13;padding-top:18px}
+.u-big-num.u-big-num{font-family:'Fraunces',Georgia,serif;font-size:clamp(2.2rem,4vw,3rem);font-weight:900;color:var(--ink);line-height:1}
+.u-m10-8-fs105.u-m10-8-fs105{margin:10px 0 8px;font-size:1.05rem}
+.u-mt26.u-mt26{margin-top:26px}
+.u-sec-56-110.u-sec-56-110{padding-top:56px;padding-bottom:110px}
+.u-sec-8-56.u-sec-8-56{padding-top:8px;padding-bottom:56px}
+.u-mt66.u-mt66{margin-top:66px}
+.u-amber-light.u-amber-light{color:#f3c98a}
+.u-amber-light-bold.u-amber-light-bold{color:#f3c98a;font-weight:700}
+.u-h66.u-h66{height:66px}
+.u-pt56.u-pt56{padding-top:56px}
+.u-mt66-pb76.u-mt66-pb76{margin-top:66px;padding-bottom:76px}
+.u-mt06em.u-mt06em{margin-top:.6em}
+.u-mt8.u-mt8{margin-top:8px}
+.u-ink2-mt4.u-ink2-mt4{color:var(--ink2);margin-top:4px}
+.u-grid3.u-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.u-why-light.u-why-light{margin-top:44px;border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;background:var(--bg2)}
+.u-display-140-mb10.u-display-140-mb10{font-family:'Fraunces',Georgia,serif;font-size:1.4rem;font-weight:900;margin-bottom:10px}
+.u-m0.u-m0{margin:0}
+.u-display-145.u-display-145{font-family:'Fraunces',Georgia,serif;font-size:1.45rem;font-weight:900}
+.u-cert-box.u-cert-box{border:2px solid var(--line,#ccc);padding:24px;display:none}
+
+/* ---- header overlap + articles prominence 13 Dec 2026 ---- */
+.nav-in{flex-wrap:wrap;row-gap:6px}
+.brand{flex:0 0 auto}
+.brand .b-tag{white-space:nowrap}
+nav.links{flex:1 1 0;min-width:0;justify-content:flex-end;row-gap:2px}
+nav.links a{padding-left:9px;padding-right:9px}
+.has-sub>a{padding-left:9px}
+.sub-btn{min-width:28px}
+.header-search{flex:0 0 auto}
+.latest-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.latest-list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.latest-list a{font-weight:800;text-decoration:none;color:var(--ink)}
+.latest-list a:hover{text-decoration:underline}
+.latest-list p{margin:8px 0 0;color:var(--ink2);font-size:.92rem}
+@media(max-width:900px){.latest-list{grid-template-columns:1fr}}
+@media(min-width:1025px){html{scroll-padding-top:132px}section{scroll-margin-top:132px}}
+@media(max-width:1024px){
+  nav.links>a:not(.cta),nav.links .has-sub,nav.links .header-search{display:none}
+  .menu-btn{display:inline-flex;margin-left:8px}
+  .brand .b-tag{display:none}
+}
+@media(max-width:380px){
+  .brand img{width:28px;height:28px}
+  .brand .b-name{font-size:.82rem}
+  nav.links a.cta{padding:9px 10px;font-size:.8rem}
+}
+
+/* ---- header one-row compact + hero gap 13 Dec 2026 16:35 ---- */
+.nav-in{flex-wrap:nowrap;max-width:1360px;padding:10px 18px;gap:8px}
+.brand .b-name{font-size:1.02rem}
+.brand .b-tag{font-size:.62rem}
+nav.links{flex-wrap:nowrap;gap:0}
+nav.links a{white-space:nowrap;font-size:.86rem;padding:8px 7px}
+.has-sub>a{padding-left:7px}
+.sub-btn{min-width:22px}
+.header-search{margin-left:6px;gap:4px}
+.header-search input{width:118px;padding:8px 10px}
+.header-search button{padding:8px 11px}
+nav.links a.cta{margin-left:6px;padding:10px 14px}
+.hero-in{padding:52px 22px 68px}
+@media(min-width:1025px){html{scroll-padding-top:84px}section{scroll-margin-top:84px}}
+@media(max-width:1240px){
+  nav.links>a:not(.cta),nav.links .has-sub,nav.links .header-search{display:none}
+  .menu-btn{display:inline-flex;margin-left:8px}
+  .brand .b-tag{display:none}
+}
+@media(max-width:760px){.hero-in{padding:36px 18px 52px}}
+/* Articles/News prominence without amber underline (thay bao 13 Dec 2026 16:37) */
+nav.links a.nav-articles,.mobile-menu a.nav-articles{font-weight:800;color:var(--green2);border:0;box-shadow:none;text-decoration:none;background:none}
+nav.links a.nav-articles:hover,nav.links a.nav-articles:active,.mobile-menu a.nav-articles:hover,.mobile-menu a.nav-articles:active{border:0;box-shadow:none;text-decoration:none;background:none}
+
+/* ---- header two-row, no-overlap by construction (13 Dec 2026 17:09) ----
+   Root cause of the recurring overlap: the one-row header needs ~1403px
+   (EN; more in fr/ru) but .nav-in was capped at 1360px, so at EVERY width
+   above the 1240px hamburger breakpoint the nowrap nav overflowed its
+   flex box leftwards over the brand and cut the tagline. Raising the
+   breakpoint alone cannot fix a capped container. Structural fix:
+   brand + search/CTA on row 1, the 9 nav links on their own row 2
+   (grid areas, separate rows => overlap is impossible), hamburger
+   below 1280px. Tagline is shown in full at every width (wraps under
+   the brand name on narrow screens, never hidden, never cut).
+   DOM (build.py): .brand | nav.links (links only) | .header-actions
+   (search + CTA) | .menu-btn. This block is last and wins over the
+   earlier one-row/1240px rules above; do not re-add a one-row header. */
+.nav-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand . actions" "nav nav nav";align-items:center;column-gap:16px;row-gap:2px;max-width:1220px;padding:10px 22px 4px}
+.brand{grid-area:brand;flex:none;min-width:0}
+.brand-text{display:flex;flex-direction:column;min-width:0}
+.brand .b-name{display:block;white-space:nowrap;font-size:1.08rem}
+.brand .b-tag{display:block;white-space:nowrap;font-size:.66rem;line-height:1.35}
+nav.links{grid-area:nav;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 2px;margin:0;min-width:0;border-top:1px solid var(--line);padding-top:2px}
+nav.links a{white-space:nowrap;font-size:.87rem;padding:8px 7px}
+.has-sub>a{padding-left:8px;white-space:nowrap}
+.sub-btn{min-width:24px}
+.header-actions{grid-area:actions;display:flex;align-items:center;gap:10px;justify-self:end;min-width:0}
+.header-actions .header-search{margin:0}
+.header-actions .header-search input{width:170px}
+.header-actions a.cta{background:var(--amber);color:#fff;padding:11px 20px;border-radius:999px;font-weight:800;text-decoration:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;font-size:.9rem}
+@media (prefers-color-scheme: dark){.header-actions a.cta{color:#1a1206}}
+.header-actions a.cta:hover{filter:brightness(1.06)}
+.menu-btn{grid-area:menu;margin:0}
+@media(min-width:1280px){html{scroll-padding-top:122px}section{scroll-margin-top:122px}}
+@media(max-width:1279px){
+  .nav-in{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand actions menu";padding:10px 18px}
+  nav.links{display:none}
+  .menu-btn{display:inline-flex}
+  .header-actions .header-search{display:none}
+  .brand .b-tag{white-space:normal}
+  html{scroll-padding-top:92px}section{scroll-margin-top:92px}
+}
+@media(max-width:640px){
+  .cta-full{display:none}
+  .cta-short{display:inline}
+}
+@media(max-width:480px){
+  .nav-in{padding:8px 12px;column-gap:8px}
+  .brand{gap:7px}
+  .brand img{width:28px;height:28px}
+  .brand .b-name{font-size:.92rem}
+  .brand .b-tag{font-size:.6rem;letter-spacing:.02em}
+  .header-actions a.cta{padding:9px 12px;font-size:.82rem}
+}
+@media(max-width:560px){
+  /* CTA lives in the hamburger menu here; brand+tagline keep full room */
+  .header-actions{display:none}
+}
+@media(max-width:374px){
+  .brand .b-name{font-size:.88rem}
+}
+/* Articles/News: bold green, no amber streak/underline in any state */
+nav.links a.nav-articles,.mobile-menu a.nav-articles,
+nav.links a.nav-articles:hover,nav.links a.nav-articles:active,nav.links a.nav-articles:focus-visible,
+nav.links a.nav-articles[aria-current],.mobile-menu a.nav-articles:hover,.mobile-menu a.nav-articles:active{
+  font-weight:800;color:var(--green2);border:0;box-shadow:none;text-decoration:none;background:none}
+/* Forced-colors (Windows High Contrast): backgrounds, gradients
+   and shadows are stripped and text is forced to CanvasText, but
+   images still render - hide the hero photo/shade so hero copy
+   does not sit on the photograph, and give fill-only pills,
+   toast and step dots a system-colour border. No effect outside
+   forced-colors mode. */
+@media (forced-colors:active){
+  .hero-bg,.hero-shade{display:none}
+  .hero,.cta-band,.toast,.skip-link{border:1px solid CanvasText}
+  .btn,nav.links a.cta,.mobile-menu a.mm-cta,.header-actions a.cta{border:1.5px solid ButtonText}
+  .step .dot{border:1px solid CanvasText}
+  :focus-visible{outline-color:Highlight}
+}
+
+/* Print family (16 Dec 2026, QT72gl Ban 1): the early print block
+   only hid the menu/toast, so the utility bar, nav, search,
+   breadcrumbs, forms and footer nav all printed, and hero /
+   cta-band / footer white-on-dark text printed near-white on
+   white once the browser dropped backgrounds. Force light
+   variables and dark text, hide chrome and forms, expand
+   external URLs in main. No screen effect. */
+@page{margin:18mm}
+@media print{
+  :root{--bg:#fff;--bg2:#fff;--card:#fff;--ink:#000;--ink2:#222;
+    --line:#bbb;--green:#0b4634;--green-deep:#fff;--green2:#0b4634;
+    --leaf:#fff;--amber-bg:#fff;--src:#333;--shadow:none}
+  body{background:#fff;color:#000;padding-bottom:0}
+  .util,.skip-link,nav.links,.header-actions,.menu-btn,.mobile-menu,
+  .crumbs,.foot-newsletter,.foot-grid nav,.to-top,.toast,.hero-cta,
+  .hero-bg,.hero-shade,form{display:none!important}
+  header.nav{position:static;backdrop-filter:none}
+  .hero,.cta-band{color:#000;background:#fff}
+  .hero a,.cta-band a{color:#000}
+  footer{background:#fff;color:#000;margin-top:40px}
+  footer h2.foot-h,.foot-brand,.foot-tagline,.foot-sources li,
+  .foot-legal{color:#000}
+  footer a,.foot-sources a{color:#000}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  a{color:#000}
+  main a[href^="https://"]::after{content:" (" attr(href) ")";
+    font-size:.85em;overflow-wrap:anywhere}
+  main a.btn[href^="https://"]::after{content:none}
+  h1,h2,h3{break-after:avoid}
+  table,figure,img{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+}
+
+/* Table-scroll focus (16 Dec 2026, QT72gq Ban 1): 110 scrollable
+   table regions (tabindex=0, role=region) on 62 pages were the
+   only keyboard-focusable elements with no designed focus
+   indicator -- the :focus-visible rule covers links, buttons,
+   summary and form controls only, so table-region focus relied
+   on the UA default outline. Same 2px green outline as other
+   controls, inset so overflow-x:auto cannot clip it. */
+.table-scroll:focus-visible{outline:2px solid var(--green2);outline-offset:-2px}
+@media (forced-colors:active){
+  .table-scroll:focus-visible{outline-color:Highlight}
+}
+
+/* Details chevron (16 Dec 2026, website-improvement-hourly):
+   228 <details> on 36 pages had summary{display:flex} with no
+   marker rule -- WebKit/Firefox drop the native disclosure
+   triangle for non-list-item summary, leaving no expand
+   affordance or open/closed cue. One consistent chevron
+   instead: native marker hidden, ::after border chevron at
+   the inline end (RTL-safe), rotating when open. */
+summary{list-style:none;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;margin-inline-start:auto;border-inline-end:2px solid var(--green2);border-bottom:2px solid var(--green2);transform:rotate(45deg);transition:transform .2s}
+details[open]>summary::after{transform:rotate(225deg)}
+@media (prefers-reduced-motion: reduce){
+  summary::after{transition:none}
+}
+@media (forced-colors:active){
+  summary::after{border-color:CanvasText}
+}
+
+/* Desktop submenu state truth (16 Dec 2026,
+   website-improvement-hourly): .sub-closed must beat the
+   :hover/:focus-within open rules so Escape and click-close
+   actually close the submenu while pointer/focus is still
+   inside; the ::before bridge covers the 6px gap under the
+   toggle so :hover survives the crossing; inset-inline-start
+   aligns the submenu to the inline start on RTL pages too. */
+.has-sub.sub-closed .submenu{display:none}
+.submenu{left:auto;inset-inline-start:0}
+.submenu::before{content:"";position:absolute;top:-6px;left:0;right:0;height:6px}
+
+/* RTL logical layout (16 Dec 2026, website-improvement-hourly):
+   ar/ur pages are dir=rtl but several rules used physical
+   left/right -- checklist tick at the far left under the text
+   end, table cells and mobile submenu buttons left-aligned,
+   list/menu indent padded on the wrong side, breadcrumb
+   separator pointing backwards, hero shade darkest opposite
+   the RTL copy. Logical properties fix RTL and render
+   identically in LTR. */
+.checklist li{padding-inline-start:38px;padding-inline-end:0}
+.checklist li::before{left:auto;inset-inline-start:0}
+.impact-cell{border-left:0;border-inline-start:1px solid var(--line)}
+.impact-cell:first-child{border-inline-start:0}
+@media(max-width:860px){.impact-cell:nth-child(3){border-inline-start:0}}
+.key-facts ul{padding-left:0;padding-inline-start:20px}
+.page-body ul,.page-body ol{padding-left:0;padding-inline-start:22px}
+.toc ul{padding-left:0;padding-inline-start:20px}
+.mm-sub-btn{text-align:start}
+.mm-submenu{padding-left:0;padding-inline-start:16px}
+table.transp-table th,table.transp-table td,
+table.mini-table th,table.mini-table td{text-align:start}
+.share-box blockquote{border-left:0;
+  border-inline-start:3px solid var(--green2);
+  border-start-start-radius:0;border-end-start-radius:0;
+  border-start-end-radius:10px;border-end-end-radius:10px}
+[dir="rtl"] .hero-shade{background:linear-gradient(-100deg,rgba(5,38,26,.93) 30%,rgba(5,38,26,.62) 62%,rgba(5,38,26,.25) 100%)}
+@media (prefers-color-scheme: dark){
+  [dir="rtl"] .hero-shade{background:linear-gradient(-100deg,rgba(4,26,18,.95) 30%,rgba(4,26,18,.7) 62%,rgba(4,26,18,.35) 100%)}
+}
+[dir="rtl"] .hero-cap p{right:auto;inset-inline-end:22px;text-align:end}
+[dir="rtl"] .skip-link{left:auto;inset-inline-start:16px}
+[dir="rtl"] .crumbs li+li::before{content:"\2039"}
+[dir="rtl"] .foot-final .to-top{float:left}
+
+/* Selection, text-wrap, contrast (16 Dec 2026,
+   website-improvement-hourly): inventory of live CSS found no
+   ::selection (browser default blue on a green brand site), no
+   text-wrap (headings break with orphan words, paragraphs with
+   widows), and no prefers-contrast response. Selection uses the
+   theme green already in the head meta (#14532d, white text
+   8.6:1); balance/pretty are progressive enhancement, ignored
+   where unsupported; contrast-more darkens borders/secondary
+   ink and underlines links, in both colour schemes. */
+::selection{background:#14532d;color:#fff}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+@media (prefers-contrast:more){
+  :root{--line:#5c7264;--control-line:#3d5546;--ink2:#33463b}
+  a{text-decoration:underline;text-underline-offset:2px}
+}
+@media (prefers-contrast:more) and (prefers-color-scheme:dark){
+  :root{--line:#7d9a89;--control-line:#9db8a9;--ink2:#c4d6ca}
+}
+
+/* Form controls, scrollbar, mobile text (16 Dec 2026,
+   website-improvement-hourly): inventory of live CSS found no
+   accent-color (checkbox/radio/progress render browser blue),
+   no caret-color, no scrollbar-color, placeholder styled only
+   in the footer newsletter (browser-default grey, dimmed
+   further by Firefox opacity), and no text-size-adjust (iOS
+   Safari inflates body text in landscape). Colours reuse the
+   existing --green2/--ink2/--control-line variables, so both
+   colour schemes and the prefers-contrast overrides above
+   carry through; the footer placeholder rule is more specific
+   and still wins on the dark footer. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{accent-color:var(--green2);
+  scrollbar-color:var(--control-line) transparent}
+input,textarea{caret-color:var(--green2)}
+::placeholder{color:var(--ink2);opacity:1}
+
+/* Layout stability, numerals, hyphenation (16 Dec 2026,
+   website-improvement-hourly): inventory of live CSS found no
+   scrollbar-gutter (short pages shift sideways against long
+   ones on classic-scrollbar systems), no tabular numerals
+   (data tables and big-number stats set proportional figures,
+   so columns of numbers do not align), no hyphens (long
+   compound words in translations overflow narrow cards
+   instead of breaking), and no underline metrics (body links
+   use the browser-default underline hugging descenders).
+   Every page carries a lang attribute, so hyphens:auto uses
+   the right dictionary and is a no-op where none exists
+   (vi/zh/ar/ur); tabular-nums only affects figure glyphs;
+   scrollbar-gutter is ignored with overlay scrollbars. */
+html{scrollbar-gutter:stable}
+table,.u-big-num,.p-num{font-variant-numeric:tabular-nums}
+p,li,td{hyphens:auto}
+a{text-underline-offset:.15em;
+  text-decoration-thickness:from-font}
+
+/* Scroll containment, touch response (16 Dec 2026,
+   website-improvement-hourly): inventory of live CSS found no
+   overscroll-behavior and no touch-action. Data tables sit in
+   .table-scroll (overflow-x:auto): swiping a wide table to its
+   edge chained into page scroll and the browser back/forward
+   gesture. The mobile menu (overflow-y:auto) scrolled the page
+   behind it once its own end was reached. Links, buttons and
+   form controls kept the double-tap-zoom tap delay.
+   overscroll-behavior:contain stops chaining without blocking
+   pinch zoom or pull-to-refresh at page level;
+   touch-action:manipulation keeps panning and pinch zoom,
+   removing only double-tap zoom on the control itself. */
+.table-scroll{overscroll-behavior-x:contain}
+.mobile-menu{overscroll-behavior:contain}
+a,button,summary,input,select,textarea,label{
+  touch-action:manipulation}
+
+/* Deep-link target cue, list markers, hanging punctuation
+   (16 Dec 2026, website-improvement-hourly): inventory of live
+   CSS found no :target rule, no ::marker rule and no
+   hanging-punctuation. Section/FAQ deep links already land
+   clear of the sticky header (scroll-margin), but nothing
+   showed the reader which block was linked to; an amber
+   outline (theme-aware --amber, visible on light and dark
+   sections alike, no background override) marks it without
+   shifting layout. List markers take the brand green
+   (--green2) instead of body ink. hanging-punctuation lets
+   opening quotes/brackets hang into the margin where the
+   browser supports it (Safari); other browsers ignore it. */
+:target{outline:2px solid var(--amber);outline-offset:6px}
+li::marker{color:var(--green2)}
+body{hanging-punctuation:first last}
+
+/* Form-control state cues, underline skip-ink (16 Dec 2026,
+   website-improvement-hourly): site.js disables submit buttons
+   while sending (label "Sending...") but the stylesheet had no
+   :disabled rule, so the button looked unchanged; email inputs
+   had no cue after a failed attempt. :user-invalid fires only
+   after interaction, never on load. Amber outline reuses the
+   theme token; footer newsletter input sits on dark green, so
+   it keeps a light outline there. text-decoration-skip-ink
+   keeps link underlines clear of descenders (g, y, p). */
+button:disabled,input:disabled{opacity:.65;cursor:progress}
+input:user-invalid{outline:2px solid var(--amber);outline-offset:1px}
+.foot-newsletter input:user-invalid{outline-color:#eda64f}
+a{text-decoration-skip-ink:auto}
+
+/* Smooth details, auto-growing textarea (16 Dec 2026,
+   website-improvement-hourly): FAQ <details> snapped open
+   while the chevron already transitions; the contact
+   textarea (maxlength 1500) stayed 110px tall with internal
+   scroll. interpolate-size + ::details-content animate the
+   disclosure height where supported (screen only, print
+   keeps native closed-details behaviour, reduced-motion
+   turns it off); field-sizing:content grows the textarea
+   with the message up to 60dvh. Unsupported browsers ignore
+   both and keep today's behaviour. */
+@media screen{
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow:hidden;transition:block-size .25s ease,content-visibility .25s allow-discrete}
+details[open]::details-content{block-size:auto}
+}
+@media (prefers-reduced-motion:reduce){
+details::details-content{transition:none}
+}
+textarea{field-sizing:content;max-height:60dvh}
+
+/* Heading type rendering (16 Dec 2026,
+   website-improvement-hourly): headings set in Fraunces, a
+   variable optical-size serif, at clamp sizes up to 4.4rem,
+   but the stylesheet never opted into optical sizing, so
+   large headings kept text-size letterforms. font-optical-
+   sizing:auto lets the opsz axis track rendered size;
+   font-kerning + text-rendering:optimizeLegibility apply to
+   headings only, not body copy, to avoid layout cost on
+   long articles. Unsupported browsers ignore all three. */
+h1,h2,h3{font-optical-sizing:auto;font-kerning:normal;text-rendering:optimizeLegibility}
+/* underline-position-2026-12-16 */
+main a{text-underline-position:under}
+/* tap-highlight-2026-12-16 */
+a,button,summary,input,select,textarea{-webkit-tap-highlight-color:transparent}
+
+/* Print markers (16 Dec 2026, website-improvement-hourly): print
+   palette forces white bg/black text, but the checklist check and
+   step numbers are white glyphs on coloured discs -- with print
+   backgrounds dropped they vanish on white. exact on just these
+   two markers keeps the glyph/disc pair; nothing else changes. */
+@media print{
+  .checklist li::before,.step .dot{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+/* Print breaks (16 Dec 2026, website-improvement-hourly): print
+   block already keeps table/figure/img whole, but steps, impact/
+   contact cards, blockquotes and FAQ details still split mid-block
+   across printed pages. Short blocks only, so avoid is safe. */
+@media print{
+  .step,.impact-card,.contact-card,blockquote,details{break-inside:avoid}
+}
+
+/* Hidden guard + autofill (16 Dec 2026, website-improvement-hourly):
+   no [hidden] rule existed, so any future display rule on a hidden
+   element (form status/sent/error, newsletter-sent) would silently
+   un-hide it; Chrome autofill painted email inputs pale yellow over
+   the card background and the dark-green footer. Inset shadow is
+   the only way to repaint the autofill background; colours reuse
+   theme tokens, footer keeps white text on --green-deep. */
+/* hidden-autofill-2026-12-16 */
+[hidden]{display:none!important}
+input:-webkit-autofill{-webkit-text-fill-color:var(--ink);caret-color:var(--green2);box-shadow:0 0 0 1000px var(--card) inset;transition:background-color 9999s ease-in-out 0s}
+.foot-newsletter input:-webkit-autofill{-webkit-text-fill-color:#fff;box-shadow:0 0 0 1000px var(--green-deep) inset}
+
+/* Sticky hover on touch (16 Dec 2026, website-improvement-hourly):
+   18 :hover rules had no hover-capability gating, so on phones a
+   tap left nav/button/filter hover paint stuck until the next tap
+   elsewhere, and the desktop submenu could open on hover alone.
+   Restore base values where hover is unavailable; .cta,
+   [aria-current], .filter-btn.active and open/focus-within
+   submenus keep their real state. :active feedback stays. */
+/* hover-none-2026-12-16 */
+@media (hover:none){
+nav.links a:hover:not(.cta):not([aria-current]){background:transparent}
+nav.links a.cta:hover,.header-actions a.cta:hover,.btn:hover{filter:none}
+.path a.more:hover,.crumbs a:hover,.latest-list a:hover{text-decoration:none}
+footer a:hover{color:#c4d8ca;text-decoration:none}
+.related a:hover{border-color:var(--line)}
+.has-sub>a:hover:not([aria-current]),.sub-btn:hover,.submenu a:hover{background:transparent}
+.has-sub:hover:not(.open):not(:focus-within) .submenu{display:none}
+.header-search button:hover,.filter-btn:hover:not(.active){background:var(--card)}
+}
+
+/* Visited content links (16 Dec 2026, website-improvement-hourly):
+   0 :visited rules meant read and unread article/source links
+   looked identical across 177 articles. Plum token per colour
+   scheme (light 7.11:1 on white, dark 8.80:1 on --bg), main
+   content only; .btn/.cta excluded, header/footer outside main. */
+/* visited-links-2026-12-16 */
+:root{--visited:#6b4e71}
+@media (prefers-color-scheme:dark){:root{--visited:#c9a6d8}}
+main a:visited:not(.btn):not(.cta){color:var(--visited)}
+
+/* Cross-document view transitions (16 Dec 2026,
+   website-improvement-hourly): 0 view-transition rules meant
+   every navigation was a hard cut with header/footer repaint.
+   Opt in both documents; unsupported browsers ignore the
+   at-rule. Short .18s root crossfade, none under reduced
+   motion. Frozen press/ keeps old CSS, no transition there. */
+/* view-transition-2026-12-16 */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s;animation-timing-function:ease}
+@media (prefers-reduced-motion:reduce){
+::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+
+/* Press feedback (16 Dec 2026, website-improvement-hourly):
+   tap-highlight transparent + hover neutralised on touch left
+   taps with no visual response at all. :active mirrors each
+   :hover value with the same tokens; equal specificity and
+   last in file, so it wins over the hover-none resets while
+   pressed. nav-articles stays unpainted by design. Frozen
+   press/ keeps old CSS. */
+/* active-feedback-2026-12-16 */
+nav.links a:active:not(.cta):not([aria-current]):not(.nav-articles),.mobile-menu a:active:not(.nav-articles){background:var(--leaf)}
+nav.links a.cta:active,.header-actions a.cta:active,.btn:active{filter:brightness(.94)}
+.path a.more:active,.crumbs a:active,.latest-list a:active{text-decoration:underline}
+footer a:active{color:#fff;text-decoration:underline}
+.related a:active{border-color:var(--green2);background:var(--leaf)}
+.has-sub>a:active:not([aria-current]),.sub-btn:active,.submenu a:active{background:var(--leaf)}
+.header-search button:active,.filter-btn:active:not(.active){background:var(--leaf)}
+.foot-newsletter button:active{filter:brightness(.92)}
+summary:active{color:var(--green2)}
+main a:active:not(.btn):not(.cta){color:var(--amber-text)}
+
+/* No accidental text selection on controls (16 Dec 2026,
+   website-improvement-hourly): 0 user-select rules meant a
+   tap-drag on nav, buttons, FAQ summaries, filter pills or
+   breadcrumbs selected the label text on phones. Chrome only:
+   content links, body copy, footer contact email and form
+   fields stay selectable. -webkit- prefix for iOS Safari.
+   Frozen press/ keeps old CSS. */
+/* user-select-chrome-2026-12-16 */
+button,summary,nav.links a,.mobile-menu a,.btn,.crumbs a,.filter-btn{-webkit-user-select:none;user-select:none}
+
+/* Required-field marker (16 Dec 2026, website-improvement-hourly):
+   contact name/email/country/message and the footer newsletter
+   email are required in markup but their labels showed no visual
+   marker; only the post-submit validation error revealed it.
+   Every required label immediately precedes its control, so :has
+   marks exactly those labels in all 12 languages, no copy change;
+   optional selects stay unmarked. Footer label is on dark green
+   in both schemes, hence the lighter amber override. Frozen
+   press/ keeps old CSS. */
+/* required-marker-2026-12-16 */
+label:has(+ :required)::after{content:" *";color:var(--amber-text);font-weight:800}
+.foot-newsletter label:has(+ :required)::after{color:#eda64f}
+
+/* Content-link wrap (16 Dec 2026, website-improvement-hourly):
+   overflow-wrap:anywhere already covered li a, .foot-sources a
+   and .contact-line a, but not links inside paragraphs or table
+   cells, where a long unbroken anchor (DOI, source URL) can
+   force horizontal overflow on narrow phones; hyphens:auto does
+   not break URLs. Scoped to main p a and main td a; nav, buttons
+   and cards untouched. Frozen press/ keeps old CSS. */
+/* content-link-wrap-2026-12-16 */
+main p a,main td a{overflow-wrap:anywhere}
+
+/* Table text-wrap (16 Dec 2026, website-improvement-hourly):
+   h1,h2,h3 already balance and p,li already use pretty, but
+   td/th/figcaption had no text-wrap rule, so narrow table
+   columns wrapped with orphan last-line words and column
+   headers broke unevenly. td/figcaption pretty, th balance.
+   Frozen press/ keeps old CSS. */
+/* table-text-wrap-2026-12-16 */
+td,figcaption{text-wrap:pretty}
+th{text-wrap:balance}
+
+/* Hyphens coverage (16 Dec 2026, website-improvement-hourly):
+   p,li,td already hyphenate, but th, figcaption, blockquote
+   and summary had no hyphens rule, so long compound words in
+   translations overflowed narrow table headers, FAQ rows and
+   quote cards instead of breaking. lang is on every page, so
+   hyphens:auto picks the right dictionary and is a no-op
+   where none exists. Frozen press/ keeps old CSS. */
+/* hyphens-coverage-2026-12-16 */
+th,figcaption,blockquote,summary{hyphens:auto}
+
+/* Quiz radios + fieldset/legend (16 Dec 2026,
+   website-improvement-hourly): the generic input rule sets
+   width:100%, padding, border and min-height:48px, and no
+   radio/checkbox rule existed, so the 36 quiz radios on
+   /learn/ and /vi/learn/ rendered stretched full-width and
+   boxed. Reset them to natural size (checkbox too, so a
+   future one cannot inherit the bug) and give fieldset/
+   legend, which had no rule at all, the site card treatment.
+   Frozen press/ keeps old CSS. */
+/* quiz-radio-fieldset-2026-12-16 */
+input[type=radio],input[type=checkbox]{width:auto;min-height:0;padding:0;border:0;border-radius:0;background:none;vertical-align:-2px;margin-inline-end:8px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:6px 18px 14px;margin:0 0 14px;min-width:0}
+legend{font-weight:700;padding:0 6px}
+#lfg-quiz label{font-weight:400;margin:8px 0}
+
+/* Reduced transparency (16 Dec 2026, website-improvement-hourly):
+   the sticky header is translucent (color-mix 92% of --bg) with a
+   12px backdrop blur, and the hero shade, why-box, outline button
+   and footer newsletter field use translucent fills, but no
+   prefers-reduced-transparency rule existed, so visitors who ask
+   their OS for reduced transparency still got blurred see-through
+   chrome over scrolling content. Make the header solid, drop the
+   blur, deepen the hero shade and clear the translucent fills.
+   Frozen press/ keeps old CSS. */
+/* reduced-transparency-2026-12-16 */
+@media (prefers-reduced-transparency:reduce){
+header.nav{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hero-shade{background:linear-gradient(100deg,rgba(5,38,26,.97) 30%,rgba(5,38,26,.88) 62%,rgba(5,38,26,.7) 100%)}
+[dir="rtl"] .hero-shade{background:linear-gradient(-100deg,rgba(5,38,26,.97) 30%,rgba(5,38,26,.88) 62%,rgba(5,38,26,.7) 100%)}
+.why-box,.btn.outline,.foot-newsletter input[type=email]{background:none}
+}
+
+/* Language typography (16 Dec 2026, website-improvement-hourly):
+   no :lang() rule existed. letter-spacing on the eyebrow (.14em),
+   programme tag (.1em), table headers (.08em), brand tag, crisis
+   h3, footer h2 and h1/h2 (-.01em) breaks the joins between
+   Arabic-script letters on ar/ur pages, so those labels render
+   as disconnected letters. Heading line-height 1.18 is also too
+   tight for Urdu Nastaliq, Arabic Naskh and Bengali/Hindi matra
+   marks, and Chinese had no strict line-breaking. Reset spacing
+   for ar/ur (the brand name itself stays Latin, so .b-name keeps
+   its spacing), give ur/ar/bn/hi headings room, and set
+   line-break:strict for zh. Frozen press/ keeps old CSS. */
+/* lang-typography-2026-12-16 */
+:lang(ar) h1,:lang(ar) h2,:lang(ar) .eyebrow,:lang(ar) .brand .b-tag,:lang(ar) .crisis-item h3,:lang(ar) .prog .tag,:lang(ar) table.transp-table thead th,:lang(ar) table.mini-table thead th,:lang(ar) footer h2.foot-h,:lang(ur) h1,:lang(ur) h2,:lang(ur) .eyebrow,:lang(ur) .brand .b-tag,:lang(ur) .crisis-item h3,:lang(ur) .prog .tag,:lang(ur) table.transp-table thead th,:lang(ur) table.mini-table thead th,:lang(ur) footer h2.foot-h{letter-spacing:normal}
+:lang(ur) body{line-height:2}
+:lang(ur) h1,:lang(ur) h2,:lang(ur) h3{line-height:1.9}
+:lang(ur) .mission .statement,:lang(ur) .pullquote blockquote{line-height:1.9}
+:lang(ar) h1,:lang(ar) h2,:lang(ar) h3{line-height:1.45}
+:lang(bn) h1,:lang(bn) h2,:lang(bn) h3,:lang(hi) h1,:lang(hi) h2,:lang(hi) h3{line-height:1.4}
+:lang(zh){line-break:strict}
+
+/* Form-state family (16 Dec 2026, website-improvement-hourly):
+   :user-invalid already cues a failed field, but :user-valid,
+   :checked and fieldset :focus-within had no rule at all. The
+   36 quiz radios on /learn/ and /vi/learn/ showed the chosen
+   answer only by the small radio dot, its label identical to
+   the unchosen ones, and required contact/newsletter fields
+   never showed success. Highlight the checked quiz label with
+   the site leaf tint and bold, let the quiz fieldset border
+   follow focus inside it, and turn a :user-valid field border
+   green2 (footer newsletter override for contrast on the
+   dark-green footer). Frozen press/ keeps old CSS. */
+/* form-state-family-2026-12-16 */
+#lfg-quiz label{padding:8px 10px;border-radius:10px;cursor:pointer}
+#lfg-quiz label:has(>input:checked){background:var(--leaf);font-weight:700}
+#lfg-quiz fieldset:focus-within{border-color:var(--green2)}
+input:user-valid,select:user-valid,textarea:user-valid{border-color:var(--green2)}
+.foot-newsletter input:user-valid{border-color:#a5e0c2}
+
+/* Print-table pagination + inverted colours (16 Dec 2026,
+   website-improvement-hourly): the print block forced every table
+   break-inside:avoid, so a long table could not split across
+   printed pages (blank gap or overflow), its thead never repeated
+   on the next page and a row could split mid-row. Let tables
+   break between rows, repeat thead/tfoot, keep each row and its
+   caption whole. Separately inverted-colors had no rule, so
+   photos and illustrations rendered as negatives when the OS
+   inverts colours; invert media back. Frozen press/ keeps old CSS. */
+/* print-table-inverted-2026-12-16 */
+@media print{
+  table{break-inside:auto}
+  thead{display:table-header-group}
+  tfoot{display:table-footer-group}
+  tr{break-inside:avoid}
+  caption{break-after:avoid}
+}
+@media (inverted-colors:inverted){
+  img,video{filter:invert(1)}
+}
+
+/* Coarse-pointer touch targets (16 Dec 2026,
+   website-improvement-hourly): no pointer:coarse rule existed,
+   yet util-bar, footer, table-of-contents and foot-final links
+   are min-height:36px, the header search field and button
+   40px, the desktop submenu button min-width:32px and
+   breadcrumb links only 8px vertical padding -- all under the
+   44px touch guideline on phones/tablets, while nav, mobile
+   menu and the menu button already meet it. Raise these to
+   44px only for coarse pointers, so mouse layout is unchanged.
+   Frozen press/ keeps old CSS. */
+/* coarse-pointer-targets-2026-12-16 */
+@media (pointer:coarse){
+  .util a,footer li a,.toc a,.foot-sources .src-more a,.foot-final a{min-height:44px}
+  .header-search input,.header-search button{min-height:44px}
+  .sub-btn{min-width:44px}
+  .crumbs a{padding-top:12px;padding-bottom:12px}
+}
+
+/* aria-current cue beyond colour (16 Dec 2026,
+   website-improvement-hourly): desktop nav and submenu-parent
+   current links were cued by a pale leaf background only, the
+   submenu child had no current rule, and Articles/News current
+   looked identical to non-current; a background-only cue is
+   stripped in forced-colors mode and is weak at low vision.
+   Weight + underline survive forced-colors; Articles/News keeps
+   its no-underline design and gains the leaf background only
+   when current. Mobile/crumbs already had weight. Frozen
+   press/ keeps old CSS. */
+/* aria-current-cue-2026-12-16 */
+nav.links a[aria-current="page"],.has-sub>a[aria-current],.submenu a[aria-current="page"],.mobile-menu a[aria-current="page"]{font-weight:800;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+nav.links a.nav-articles[aria-current="page"]{background:var(--leaf);text-decoration:none}
+
+/* External-link indicator (17 Dec 2026,
+   website-improvement-hourly): links in main that open a new tab
+   (target=_blank -- most citations and partner links) looked
+   identical to internal links on screen; only print expanded
+   their URLs. A small outward arrow now marks them before the
+   tap: NBSP-joined so it never wraps alone, empty alt text so
+   screen readers skip the glyph, mirrored on RTL pages, buttons
+   and image-only links excluded. Screen only, so the print URL
+   expansion is untouched. Frozen press/ keeps old CSS. */
+/* external-link-indicator-2026-12-17 */
+@media screen{
+  main a[target="_blank"]:not(.btn):not(:has(>img))::after{content:"\00a0\2197";content:"\00a0\2197" / "";font-size:.82em}
+  [dir="rtl"] main a[target="_blank"]:not(.btn):not(:has(>img))::after{content:"\00a0\2196";content:"\00a0\2196" / ""}
+}
+
+/* Academy/Network secondary nav as chips (17 Dec 2026): the
+   .academy-subnav / .network-hub lists had no CSS and rendered as
+   a raw vertical bullet list filling the phone screen (founder
+   screenshot 12:15). Chip bar: horizontal scroll on phone,
+   wrapped rows on desktop, logical group order (learn, exam,
+   community, support) via flex order, current page filled.
+   Hero/anchor offset clears the sticky header. */
+/* academy-subnav-chips-2026-12-17 */
+html{scroll-padding-top:96px}
+.page-hero,.page-hero h1{scroll-margin-top:96px}
+.academy-subnav,.network-hub ul{list-style:none;margin:0 0 22px;padding:2px;display:flex;flex-wrap:wrap;gap:8px}
+.academy-subnav li,.network-hub li{margin:0}
+.academy-subnav a,.network-hub a{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:650;line-height:1.25;white-space:nowrap}
+.academy-subnav a:hover,.network-hub a:hover{background:var(--leaf);border-color:var(--green2)}
+.academy-subnav a[aria-current="page"],.network-hub a[aria-current="page"]{background:var(--green);border-color:var(--green);color:#fff;font-weight:800}
+@media (prefers-color-scheme:dark){.academy-subnav a[aria-current="page"],.network-hub a[aria-current="page"]{color:#0b1510}}
+.academy-subnav li:nth-child(1){order:1}
+.academy-subnav li:nth-child(2){order:2}
+.academy-subnav li:nth-child(3){order:3}
+.academy-subnav li:nth-child(12){order:4}
+.academy-subnav li:nth-child(13){order:5}
+.academy-subnav li:nth-child(6){order:6}
+.academy-subnav li:nth-child(7){order:7}
+.academy-subnav li:nth-child(5){order:8}
+.academy-subnav li:nth-child(8){order:9}
+.academy-subnav li:nth-child(9){order:10}
+.academy-subnav li:nth-child(10){order:11}
+.academy-subnav li:nth-child(11){order:12}
+.academy-subnav li:nth-child(4){order:13}
+@media(max-width:720px){
+  html{scroll-padding-top:84px}
+  .page-hero{padding-top:22px}
+  .page-hero,.page-hero h1{scroll-margin-top:84px}
+  .academy-subnav,.network-hub ul{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:-22px;padding-inline:22px}
+  .academy-subnav::-webkit-scrollbar,.network-hub ul::-webkit-scrollbar{display:none}
+  .academy-subnav li,.network-hub li{flex:0 0 auto}
+}
+
+/* Mobile menu submenu clarity (17 Dec 2026, founder screenshots
+   12:31): submenu items were indistinguishable from main items,
+   the chevron was tiny and static, Articles/News was always green
+   (looked selected). Submenu now indents under its parent with a
+   tinted panel + green inline-start bar, smaller type; chevron is
+   a 48px target that rotates 180deg when aria-expanded=true (the
+   word still links to the overview); current child is filled
+   green, current parent is bold+underlined on leaf; Articles/News
+   is plain ink unless it is the current section. RTL via logical
+   properties. Frozen press/ keeps old CSS. */
+/* mobile-menu-submenu-2026-12-17 */
+.mm-submenu{background:var(--bg2);border-inline-start:3px solid var(--green2);border-radius:0 10px 10px 0;margin:2px 0 8px 10px;padding-inline-start:10px}
+[dir="rtl"] .mm-submenu{border-radius:10px 0 0 10px;margin:2px 10px 8px 0}
+.mm-submenu a{font-size:.94rem;font-weight:550;padding-inline-start:14px}
+.mm-submenu a:last-child{border-bottom:0}
+.mm-row .mm-sub-btn{min-width:52px}
+.mm-sub-btn .chev{display:inline-block;font-size:1.25rem;line-height:1;color:var(--green2);transition:transform .18s ease}
+.mm-sub-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.mm-sub-btn[aria-expanded="true"]{background:var(--leaf);border-radius:10px}
+.sub-btn{font-size:1.05rem;transition:transform .18s ease}
+.has-sub.open .sub-btn,.sub-btn[aria-expanded="true"]{transform:rotate(180deg)}
+.mobile-menu .mm-row a[aria-current],.mobile-menu>a[aria-current]{background:var(--leaf);font-weight:800;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;border-radius:8px}
+.mm-submenu a[aria-current="page"],.submenu a[aria-current="page"]{background:var(--green);color:#fff;font-weight:800;text-decoration:none;border-radius:8px}
+@media (prefers-color-scheme:dark){.mm-submenu a[aria-current="page"],.submenu a[aria-current="page"]{color:#0b1510}}
+nav.links a.nav-articles:not([aria-current]),.mobile-menu a.nav-articles:not([aria-current]){color:var(--ink);font-weight:600}
+nav.links a.nav-articles[aria-current],.mobile-menu a.nav-articles[aria-current]{color:var(--green2);font-weight:800;background:var(--leaf);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+@media (prefers-reduced-motion:reduce){.mm-sub-btn .chev,.sub-btn{transition:none}}
+
+/* util-header-2026-12-21: email left with mail icon; languages right
+   with globe, current-language code and chevron; 44px tap targets. */
+.util a{min-height:44px}
+.util .u-mail,.util .u-lang{gap:6px}
+.util .u-lang{border:1px solid rgba(243,201,138,.5);border-radius:999px;padding-inline:12px}
+.util .u-lang-code{font-size:.72rem;letter-spacing:.05em}
+@media(max-width:640px){
+  .util-in{padding:2px 16px;flex-wrap:nowrap}
+  .util .u-right{flex:1;justify-content:space-between;gap:10px;flex-wrap:nowrap}
+  .util .u-mail{font-size:.78rem;min-width:0}
+  .util .u-lang{flex:none}
+}
+
+/* util-header2-2026-12-21: mail left, note centre, languages dropdown at header; 44px targets. */
+.util-in{flex-wrap:nowrap}.util .u-mail{flex:none;gap:6px}.util .u-note{flex:1;text-align:center;padding-inline:14px;min-width:0}.util .u-right{flex:none;align-items:center}.util .u-lang-wrap{position:relative;display:inline-flex}.util .u-lang{cursor:pointer;list-style:none}.util .u-lang::-webkit-details-marker{display:none}.util .u-lang-menu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:90;display:grid;min-width:190px;padding:8px;background:var(--green-deep,#0e3524);border:1px solid rgba(243,201,138,.55);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}.util .u-lang-menu[hidden]{display:none}.util .u-lang-menu a{display:flex;align-items:center;min-height:44px;padding-inline:12px;border-radius:9px;color:#f3c98a}.util .u-lang-menu a:hover,.util .u-lang-menu a:focus-visible{background:rgba(243,201,138,.16)}.util .u-lang-menu a[aria-current]{color:#fff;font-weight:800}@media(max-width:1024px){.util .u-note{display:none}.util .u-right{margin-inline-start:auto}}@media(max-width:640px){.util-in{padding:2px 16px;gap:10px}.util .u-mail{font-size:.78rem;min-width:0}.util .u-lang{flex:none}}

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>¿Cómo estima el estado de carga un monitor de batería con shunt?</title>
+<meta name="description" content="Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería.">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — Novedades" href="/es/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — Novedades (JSON)" href="/es/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — Novedades (Atom)" href="/es/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/es/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/es/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="¿Cómo estima el estado de carga un monitor de batería con shunt?">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería.">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-21">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="Envenenamiento infantil por plomo">
+<meta property="article:tag" content="Envenenamiento infantil por plomo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Cómo estima el estado de carga un monitor de batería con shunt?">
+<meta name="twitter:description" content="Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería.">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "Mantener el plomo fuera de la sangre de los niños", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "consultas generales", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/es/contact/", "availableLanguage": ["en", "vi"]}, "description": "Un programa acogido por RIDES, una entidad jurídica vietnamita existente, que trabaja para registrarse como organización internacional independiente sin fines de lucro: mantener el plomo fuera de la sangre de los niños regenerando baterías de plomo-ácido en lugar de fundirlas. Aún no registrado como organización independiente sin fines de lucro.", "knowsAbout": ["envenenamiento infantil por plomo", "regeneración de baterías de plomo-ácido", "reciclaje informal de baterías"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/es/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#article", "headline": "¿Cómo estima el estado de carga un monitor de batería con shunt?", "name": "¿Cómo estima el estado de carga un monitor de batería con shunt?", "description": "Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería.", "url": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños", "name": "Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "inLanguage": "es", "articleSection": "Envenenamiento infantil por plomo", "keywords": "Envenenamiento infantil por plomo", "wordCount": 1095, "timeRequired": "PT5M", "citation": ["Victron Energy, Manual SmartShunt — Funcionamiento (consultado en 2026): medición continua de corriente, conteo de amperios-hora, compensación Peukert y de eficiencia, sincronización. https://www.victronenergy.com/media/pg/SmartShunt/en/operation.html", "Victron Energy, Manual SmartShunt IP65 — Todas las funciones y ajustes (consultado en 2026): voltaje cargado 14,0 V por defecto para plomo-ácido de 12 V, corriente de cola 4 %, exponente Peukert 1,25, eficiencia 95 %, umbral 0,10 A. https://www.victronenergy.com/media/pg/SmartShunt_IP65/en/all-features-and-settings.html", "Trojan Battery, Mantenimiento de baterías (consultado en 2026): densidad como medida más exacta del estado de carga; voltaje en circuito abierto solo tras al menos 6 horas, preferiblemente 24. https://www.trojanbattery.com/battery-maintenance"], "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/es/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#webpage", "dateModified": "2026-12-21", "url": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/", "name": "¿Cómo estima el estado de carga un monitor de batería con shunt?", "description": "Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería.", "inLanguage": "es", "isPartOf": {"@id": "https://leadfreegeneration.org/es/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños", "name": "Lead-Free Generation Organization — Mantener el plomo fuera de la sangre de los niños"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/#breadcrumb", "url": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/", "name": "¿Cómo estima el estado de carga un monitor de batería con shunt?", "inLanguage": "es", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://leadfreegeneration.org/es/", "url": "https://leadfreegeneration.org/es/"}, {"@type": "ListItem", "position": 2, "name": "Novedades", "item": "https://leadfreegeneration.org/es/updates/", "url": "https://leadfreegeneration.org/es/updates/"}, {"@type": "ListItem", "position": 3, "name": "¿Cómo estima el estado de carga un monitor de batería con shunt?", "item": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/", "url": "https://leadfreegeneration.org/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">Saltar a la navegación</a>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<a class="skip-link" href="#site-footer">Saltar al pie de página</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">Una iniciativa internacional para acabar con la intoxicación por plomo en la infancia · Buscamos socios por país en todo el mundo</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>Idiomas <span class="u-lang-code">ES</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="en" hreflang="en">English</a><a href="/zh/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/hi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="hi" hreflang="hi">हिन्दी</a><a href="/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="es" hreflang="es" aria-current="true">Español</a><a href="/fr/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/es/" aria-label="Lead-Free Generation Organization Mantener el plomo fuera de la sangre de los niños — inicio">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Logotipo de Lead-Free Generation Organization">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">Mantener el plomo fuera de la sangre de los niños</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="Principal">
+      <a href="/es/about/">Sobre nosotros</a><div class="has-sub"><a href="/es/what-we-do/">Qué hacemos</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="Submenú de Qué hacemos"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/es/what-we-do/regeneration-network/">Red de regeneración</a><a href="/es/what-we-do/testing-child-health/">Salud infantil (fase 2)</a><a href="/es/what-we-do/country-partnerships/">Alianzas por país</a></div></div><div class="has-sub"><a href="/es/academy/">Academia</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="Submenú de Academia"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/es/academy/">Academia</a><a href="/es/academy/catalog/">Catálogo</a><a href="/es/academy/chd/">CHD — Salud infantil y prevención del envenenamiento por plomo</a><a href="/es/academy/edu/">EDU — Educación comunitaria y escuelas seguras frente al plomo</a><a href="/es/academy/bat/">BAT — Ciclo de vida de las baterías de plomo, reciclaje seguro y seguridad laboral</a><a href="/es/academy/wst/">WST — Gestión de residuos, EPR y política ambiental local</a><a href="/es/academy/gis/">GIS — Datos, GIS y monitoreo de la exposición ambiental</a><a href="/es/academy/res/">RES — Investigación científica, redacción y comunicación de la evidencia</a><a href="/es/academy/npo/">NPO — Liderazgo sin fines de lucro, recaudación ética y gestión de programas</a><a href="/es/academy/esg/">ESG — ESG, Informes de Sostenibilidad y Gobernanza Climática</a><a href="/es/academy/car/">CAR — Carbono, Clima y Energía</a><a href="/es/academy/env/">ENV — Medio ambiente, control de la contaminación y salud pública</a><a href="/es/academy/ene/">ENE — Energía, resiliencia climática y entorno construido</a><a href="/es/academy/pathways/lead-safe-schools/">Ruta de escuelas seguras frente al plomo</a><a href="/es/academy/library/">Biblioteca</a><a href="/es/learn/">Cursos abiertos</a><a href="/es/toolkit/">Kit gratuito</a><a href="/es/learn/exam/">Examen en línea y certificado</a><a href="/es/verify/">Verificar un certificado</a><a href="/es/academy/practitioner/">Nivel profesional</a><a href="/es/academy/cohorts/">Cohortes y comunidad</a><a href="/es/academy/partners/">Socios</a><a href="/es/academy/regulations/">Reglamento</a><a href="/es/academy/help/">Ayuda y Preguntas frecuentes</a><a href="/es/academy/dashboard/">Mi panel</a></div></div><div class="has-sub"><a href="/es/network/">Red</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="Submenú de Red"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/es/network/affiliates/">Organizaciones afiliadas al programa</a><a href="/es/network/">Red</a><a href="/es/where-we-work/">Dónde trabajamos</a><a href="/es/what-we-do/country-partnerships/">Alianzas por país</a><a href="/es/what-we-do/regeneration-network/">Red de regeneración</a><a href="/es/academy/partners/">Socios</a><a href="/es/academy/cohorts/">Cohortes y comunidad</a><a href="/es/get-involved/partner/">Conviértete en socio por país</a><a href="/es/contact/">Contacto</a></div></div><a href="/es/updates/" class="nav-articles" aria-current="true">Artículos / Novedades</a><a href="/es/evidence/">Evidencia</a><a href="/es/where-we-work/">Dónde trabajamos</a><a href="/es/transparency/">Transparencia</a><div class="has-sub"><a href="/es/get-involved/">Participa</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="Submenú de Participa"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/es/get-involved/partner/">Socio</a><a href="/es/get-involved/funder/">Financiador</a><a href="/es/get-involved/knowledge/">Conocimiento</a></div></div><a href="/es/donate/">Diálogo de financiación</a><a href="/es/contact/">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="Buscar en el sitio" action="/es/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Buscar páginas y artículos" aria-label="Buscar en el sitio" inputmode="search" autocorrect="off"><button type="submit">Buscar</button></form>
+      <a class="cta" href="/es/get-involved/"><span class="cta-full">Participa</span><span class="cta-short">Apoya</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menú">
+    <form class="header-search" role="search" aria-label="Buscar en el sitio" action="/es/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Buscar páginas y artículos" aria-label="Buscar en el sitio" inputmode="search" autocorrect="off"><button type="submit">Buscar</button></form>
+    <a href="/es/about/">Sobre nosotros</a><div class="mm-row"><a href="/es/what-we-do/">Qué hacemos</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="Submenú de Qué hacemos"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/es/what-we-do/regeneration-network/">Red de regeneración</a><a href="/es/what-we-do/testing-child-health/">Salud infantil (fase 2)</a><a href="/es/what-we-do/country-partnerships/">Alianzas por país</a></div><div class="mm-row"><a href="/es/academy/">Academia</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="Submenú de Academia"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/es/academy/">Academia</a><a href="/es/academy/catalog/">Catálogo</a><a href="/es/academy/chd/">CHD — Salud infantil y prevención del envenenamiento por plomo</a><a href="/es/academy/edu/">EDU — Educación comunitaria y escuelas seguras frente al plomo</a><a href="/es/academy/bat/">BAT — Ciclo de vida de las baterías de plomo, reciclaje seguro y seguridad laboral</a><a href="/es/academy/wst/">WST — Gestión de residuos, EPR y política ambiental local</a><a href="/es/academy/gis/">GIS — Datos, GIS y monitoreo de la exposición ambiental</a><a href="/es/academy/res/">RES — Investigación científica, redacción y comunicación de la evidencia</a><a href="/es/academy/npo/">NPO — Liderazgo sin fines de lucro, recaudación ética y gestión de programas</a><a href="/es/academy/esg/">ESG — ESG, Informes de Sostenibilidad y Gobernanza Climática</a><a href="/es/academy/car/">CAR — Carbono, Clima y Energía</a><a href="/es/academy/env/">ENV — Medio ambiente, control de la contaminación y salud pública</a><a href="/es/academy/ene/">ENE — Energía, resiliencia climática y entorno construido</a><a href="/es/academy/pathways/lead-safe-schools/">Ruta de escuelas seguras frente al plomo</a><a href="/es/academy/library/">Biblioteca</a><a href="/es/learn/">Cursos abiertos</a><a href="/es/toolkit/">Kit gratuito</a><a href="/es/learn/exam/">Examen en línea y certificado</a><a href="/es/verify/">Verificar un certificado</a><a href="/es/academy/practitioner/">Nivel profesional</a><a href="/es/academy/cohorts/">Cohortes y comunidad</a><a href="/es/academy/partners/">Socios</a><a href="/es/academy/regulations/">Reglamento</a><a href="/es/academy/help/">Ayuda y Preguntas frecuentes</a><a href="/es/academy/dashboard/">Mi panel</a></div><div class="mm-row"><a href="/es/network/">Red</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="Submenú de Red"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/es/network/affiliates/">Organizaciones afiliadas al programa</a><a href="/es/network/">Red</a><a href="/es/where-we-work/">Dónde trabajamos</a><a href="/es/what-we-do/country-partnerships/">Alianzas por país</a><a href="/es/what-we-do/regeneration-network/">Red de regeneración</a><a href="/es/academy/partners/">Socios</a><a href="/es/academy/cohorts/">Cohortes y comunidad</a><a href="/es/get-involved/partner/">Conviértete en socio por país</a><a href="/es/contact/">Contacto</a></div><a href="/es/updates/" class="nav-articles" aria-current="true">Artículos / Novedades</a><a href="/es/evidence/">Evidencia</a><a href="/es/where-we-work/">Dónde trabajamos</a><a href="/es/transparency/">Transparencia</a><div class="mm-row"><a href="/es/get-involved/">Participa</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="Submenú de Participa"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/es/get-involved/partner/">Socio</a><a href="/es/get-involved/funder/">Financiador</a><a href="/es/get-involved/knowledge/">Conocimiento</a></div><a href="/es/donate/">Diálogo de financiación</a><a href="/es/contact/">Contacto</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="Migas de pan"><ol><li><a href="/es/">Inicio</a></li><li class="crumb-mid"><a href="/es/updates/">Novedades</a></li><li><span aria-current="page">¿Cómo estima el estado de carga un monitor de batería con shunt?</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">Artículo</p><h1>¿Cómo estima el estado de carga un monitor de batería con shunt?</h1><p class="lede">Un monitor de batería con shunt no adivina el estado de carga solo por el voltaje: mide cada amperio que entra y sale de la batería, suma esa corriente con el tiempo y compara el total acumulado con la capacidad que usted le ha indicado. Las correcciones por ritmo de descarga y pérdidas de carga, más una sincronización regular con una carga completa real, mantienen honesta la estimación.</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">5 min de lectura</p>
+<nav class="toc" aria-label="Contenido"><h2>Contenido</h2><ul><li><a href="#que-mide-realmente-un-shunt">Qué mide realmente un shunt</a></li><li><a href="#contar-amperios-hora-que-entran-y-salen">Contar amperios-hora que entran y salen</a></li><li><a href="#dos-correcciones-peukert-y-eficiencia-de-carga">Dos correcciones: Peukert y eficiencia de carga</a></li><li><a href="#sincronizar-con-una-carga-completa-real">Sincronizar con una carga completa real</a></li><li><a href="#por-que-la-lectura-aun-puede-ser-incorrecta">Por qué la lectura aún puede ser incorrecta</a></li><li><a href="#usar-bien-la-estimacion">Usar bien la estimación</a></li><li><a href="#sources">Fuentes</a></li></ul></nav>
+<p>Ese método de conteo explica por qué estos monitores son comunes en sistemas solares, barcos y respaldo, donde el voltaje sube y baja con la carga y la recarga y puede engañar. <a href="/es/updates/what-does-state-of-charge-mean-for-a-lead-acid-battery/">¿Qué significa el estado de carga en una batería de plomo-ácido?</a> explica el porcentaje en sí; este artículo explica cómo llega el instrumento a ese número y por qué aún puede desviarse.</p>
+<h2 id="que-mide-realmente-un-shunt" tabindex="-1">Qué mide realmente un shunt</h2>
+<p>Un shunt es una resistencia precisa y muy baja instalada en serie con la batería, normalmente en el cable negativo. Toda la corriente que entra o sale debe pasar por él. Esa corriente crea una caída de voltaje diminuta en el shunt, proporcional a la corriente, y el monitor lee esa caída para saber cuántos amperios fluyen y en qué dirección. Un cable fino separado detecta el voltaje de la batería.</p>
+<p>La ubicación, por tanto, no es un detalle. El manual del SmartShunt de Victron Energy subraya que las cargas o cargadores conectados del lado de la batería del shunt no se incluyen en el cálculo del estado de carga, porque su corriente nunca pasa por el elemento de medición. Una nevera, un inversor o un cargador solar conectado directo al borne negativo puede hacer silenciosamente incorrecto el porcentaje mostrado, aunque el monitor funcione perfectamente.</p>
+<h2 id="contar-amperios-hora-que-entran-y-salen" tabindex="-1">Contar amperios-hora que entran y salen</h2>
+<p>El cálculo central es el conteo de culombios: integrar la corriente con el tiempo. Victron lo describe con sencillez: el monitor mide continuamente el flujo de corriente de entrada y salida, y multiplicar una corriente fija por el tiempo da los amperios-hora (Ah) netos añadidos o retirados. Su ejemplo es una descarga de 12 A durante 3 horas, que retira 36 Ah (Victron Energy, manual SmartShunt, capítulo de funcionamiento).</p>
+<p>Luego el monitor compara ese total acumulado con la capacidad programada. Si un banco de 200 Ah totalmente cargado entrega un neto de 50 Ah, la aritmética simple apunta a cerca del 75 % restante. Todo lo demás que hace el monitor es una corrección a esa resta simple, porque una batería de plomo-ácido no se comporta como un depósito de combustible de volumen fijo.</p>
+<h2 id="dos-correcciones-peukert-y-eficiencia-de-carga" tabindex="-1">Dos correcciones: Peukert y eficiencia de carga</h2>
+<p>Primero, la capacidad útil depende de la rapidez de descarga. A un ritmo fuerte, una batería de plomo-ácido entrega menos amperios-hora antes de que su voltaje caiga al corte que a un ritmo suave. Los monitores lo modelan con el exponente de Peukert. El valor por defecto de Victron para plomo-ácido es 1,25, a sustituir por el del fabricante si lo publica (Victron Energy, capítulo de ajustes del SmartShunt). Con esa corrección, una carga grande hace caer el porcentaje más rápido de lo que sugieren los amperios-hora brutos, acorde con lo que la batería realmente puede entregar.</p>
+<p>Segundo, cargar no es sin pérdidas. Hay que introducir más amperios-hora de los que luego se pueden retirar, porque parte de la energía se va en calor y en reacciones secundarias como la gasificación cerca de la carga completa. El factor de eficiencia de carga por defecto de Victron para plomo-ácido es 95 %: en su ejemplo, 10 Ah transferidos a la batería almacenan 9,5 Ah (Victron Energy, capítulo de ajustes del SmartShunt). Sin ese factor, cada carga halagaría un poco más la lectura.</p>
+<p>La temperatura y la edad también cambian la capacidad real, y algunos monitores aceptan entrada de temperatura. Pero ningún ajuste sabe que un banco viejo ahora guarda menos de lo que dice su etiqueta. Si la capacidad programada es la nominal de una batería gastada, el 100 % en pantalla significa lleno de un depósito menor del que el monitor supone. <a href="/es/updates/what-is-depth-of-discharge-in-a-lead-acid-battery/">¿Qué es la profundidad de descarga en una batería de plomo-ácido?</a> trata por qué cuánto descarga el banco importa tanto como el porcentaje mostrado.</p>
+<h2 id="sincronizar-con-una-carga-completa-real" tabindex="-1">Sincronizar con una carga completa real</h2>
+<p>Como el monitor integra muchas mediciones pequeñas, los errores pequeños se acumulan: una desviación diminuta de corriente, un valor de Peukert imperfecto, una carga que esquivó el shunt o la autodescarga que el shunt no ve. Sin corrección, la estimación se desvía. La cura es la sincronización: reiniciar el contador al 100 % cuando la batería está demostrablemente llena.</p>
+<p>Los monitores de Victron lo hacen automáticamente cuando se cumplen tres condiciones a la vez: el voltaje se mantiene sobre un nivel de voltaje cargado fijado (por defecto 14,0 V para un sistema de plomo-ácido de 12 V), la corriente de carga cae bajo una corriente de cola fijada (por defecto 4 % de la capacidad) y ambas se mantienen durante un tiempo de detección fijado (Victron Energy, capítulo de ajustes del SmartShunt). Esa combinación —voltaje alto con corriente reducida a un goteo— es la firma eléctrica de una batería que dejó de aceptar carga significativa. Los sistemas que rara vez llegan a carga completa real, por ejemplo bancos solares en temporada nublada que solo recargan en parte cada día, pueden pasar semanas sin sincronizar, y el porcentaje merece menos confianza cuanto más dure eso.</p>
+<h2 id="por-que-la-lectura-aun-puede-ser-incorrecta" tabindex="-1">Por qué la lectura aún puede ser incorrecta</h2>
+<p>Las causas comunes son mundanas. Una carga o cargador que esquiva el shunt cuenta de menos en una dirección. Una capacidad, Peukert o eficiencia incorrectos sesgan cada cálculo. Corrientes muy pequeñas pueden quedar bajo el umbral del monitor —el de Victron por defecto es 0,10 A—, de modo que un consumo en espera diminuto puede ignorarse durante semanas. Y un banco nunca totalmente cargado nunca se resincroniza, así que la desviación no tiene ocasión de limpiarse.</p>
+<p>Las comprobaciones cruzadas ayudan. Para una batería inundada, Trojan Battery señala que el estado de carga se determina con mayor exactitud por la densidad del electrolito con un densímetro, y que el voltaje en circuito abierto indica carga solo tras reposo: al menos 6 horas, preferiblemente 24, sin cargar ni descargar (Trojan Battery, guía de mantenimiento). <a href="/es/updates/how-do-you-test-a-lead-acid-battery-with-a-multimeter/">¿Cómo probar una batería de plomo-ácido con un multímetro?</a> muestra cómo tomar bien esa lectura en reposo. Si un voltaje en reposo o un densímetro discrepa sistemáticamente del monitor, crea la discrepancia y busque el cableado o ajuste detrás.</p>
+<h2 id="usar-bien-la-estimacion" tabindex="-1">Usar bien la estimación</h2>
+<p>Trate el porcentaje como un libro de cuentas bien llevado, no una medición de laboratorio. Conecte cada carga y cargador a través del shunt, programe la capacidad real del banco al envejecer, use cifras de Peukert y eficiencia del fabricante cuando existan y asegure que el sistema llegue regularmente a carga completa real para sincronizar. Haciendo eso, un monitor con shunt informa mucho más que un voltímetro observado bajo carga; omitiéndolo, presentará un número de aspecto preciso que poco a poco deja de significar algo.</p>
+<h2 id="sources" tabindex="-1">Fuentes</h2>
+<ul>
+<li>Victron Energy, <em>Manual SmartShunt — Funcionamiento</em> (consultado en 2026): medición continua de corriente, conteo de amperios-hora, compensación Peukert y de eficiencia, sincronización. <a href="https://www.victronenergy.com/media/pg/SmartShunt/en/operation.html">https://www.victronenergy.com/media/pg/SmartShunt/en/operation.html</a></li>
+<li>Victron Energy, <em>Manual SmartShunt IP65 — Todas las funciones y ajustes</em> (consultado en 2026): voltaje cargado 14,0 V por defecto para plomo-ácido de 12 V, corriente de cola 4 %, exponente Peukert 1,25, eficiencia 95 %, umbral 0,10 A. <a href="https://www.victronenergy.com/media/pg/SmartShunt_IP65/en/all-features-and-settings.html">https://www.victronenergy.com/media/pg/SmartShunt_IP65/en/all-features-and-settings.html</a></li>
+<li>Trojan Battery, <em>Mantenimiento de baterías</em> (consultado en 2026): densidad como medida más exacta del estado de carga; voltaje en circuito abierto solo tras al menos 6 horas, preferiblemente 24. <a href="https://www.trojanbattery.com/battery-maintenance">https://www.trojanbattery.com/battery-maintenance</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>Tu país podría ser el próximo.</h2>
+      <p>Las solicitudes están abiertas a organizaciones establecidas de cualquier país. Cuéntanos dónde estás y qué haces ya: nuestro objetivo es responder a cada consulta seria.</p>
+    </div><a class="btn" href="/es/get-involved/">Participa</a></div><div class="related"><h2>Leer más</h2><ul><li><a href="/es/updates/what-does-state-of-charge-mean-for-a-lead-acid-battery/">¿Qué significa el estado de carga en una batería de plomo-ácido? →</a> <span class="reading-time">(6 min de lectura)</span></li><li><a href="/es/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/">¿Qué es la carga superficial y cuánto debe reposar una batería antes de una prueba de voltaje? →</a> <span class="reading-time">(6 min de lectura)</span></li><li><a href="/es/updates/how-long-does-it-take-to-charge-a-car-battery-at-10-amps/">¿Cuánto tiempo se tarda en cargar una batería de coche a 10 amperios? →</a> <span class="reading-time">(5 min de lectura)</span></li><li><a href="/es/updates/">Novedades →</a></li><li><a href="/es/sources/">Todas las fuentes →</a></li></ul></div><nav class="related article-pager" aria-label="Navegación de artículos"><ul><li><a rel="prev" href="/es/updates/why-must-specific-gravity-readings-be-corrected-for-temperature/">← Artículo anterior: ¿Por qué deben corregirse por temperatura las lecturas de densidad?</a> <span class="reading-time">(5 min de lectura)</span></li><li><a rel="next" href="/es/updates/why-does-lead-acid-battery-voltage-sag-under-load-and-then-recover/">Artículo siguiente: ¿Por qué cae el voltaje de una batería de plomo-ácido bajo carga y luego se recupera? →</a> <span class="reading-time">(6 min de lectura)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-21">Última actualización: 21 de diciembre de 2026.</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Logotipo de Lead-Free Generation Organization">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">Mantener el plomo fuera de la sangre de los niños</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">Una iniciativa internacional que busca socios por país independientes en todo el mundo.</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">Explorar</h2>
+      <ul>
+        <li><a href="/es/about/">Sobre nosotros</a></li>
+        <li><a href="/es/what-we-do/">Qué hacemos</a></li>
+        <li><a href="/es/academy/">Academia</a></li>
+        <li><a href="/es/network/">Red</a></li>
+        <li><a href="/es/network/affiliates/">Organizaciones afiliadas al programa</a></li>
+        <li><a href="/es/updates/">Artículos / Novedades</a></li>
+        <li><a href="/es/evidence/">Evidencia</a></li>
+        <li><a href="/es/where-we-work/">Dónde trabajamos</a></li>
+        <li><a href="/es/transparency/">Transparencia</a></li>
+        <li><a href="/es/donate/">Diálogo de financiación</a></li>
+        <li><a href="/es/faq/">Preguntas frecuentes</a></li>
+        <li><a href="/es/careers/">Empleo</a></li>
+        <li><a href="/es/sitemap/">Mapa del sitio</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">Programas</h2>
+      <ul>
+        <li><a href="/es/what-we-do/regeneration-network/">Red de regeneración</a></li>
+        <li><a href="/es/what-we-do/testing-child-health/">Salud infantil (fase 2)</a></li>
+        <li><a href="/es/what-we-do/country-partnerships/">Alianzas por país</a></li>
+        <li><a href="/es/safeguarding/">Protección</a></li>
+        <li><a href="/es/get-involved/">Participa</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">Contacto</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/es/press/">Prensa</a></li>
+        <li><a href="/es/press/republish/">Artículos para republicar</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">Fuentes de las cifras de esta página</p><ul><li>Véase la <a href="#sources">lista de fuentes al final del artículo</a>.</li></ul><p class="src-more"><a href="/es/sources/">Todas las fuentes →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/es/privacy/">Privacidad</a></li>
+      <li><a href="/es/terms/">Condiciones de uso</a></li>
+      <li><a href="/es/accessibility/">Accesibilidad</a></li>
+      <li><a href="/es/sitemap/">Mapa del sitio</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization. El contenido de esta página puede compartirse con atribución.</p>
+    Las ilustraciones de este sitio son obras originales estilo acuarela creadas para esta iniciativa; son ilustraciones temporales, que se sustituirán por fotos reales tras la primera visita sobre el terreno, y no representan a ningún niño, lugar ni hecho real. Las cifras etiquetadas como «objetivo» son metas, no resultados.
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>Suscríbete al boletín</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Spanish">
+      <label for="nl-email">Tu correo electrónico</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">Suscribirse</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Gracias: tu solicitud de suscripción ha sido enviada.</p>
+    <p class="form-note">Un número al mes, gestionado a mano. Solo guardamos tu dirección de correo y tu idioma; date de baja cuando quieras y eliminaremos tu dirección. Nunca la compartimos. El primer número se enviará cuando nuestra entidad legal esté constituida: aún no se promete ninguna fecha.</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">Volver arriba ↑</a> · <a href="/es/feed.xml">RSS</a></p>
+    
+    <p>Un programa acogido por RIDES. Aún no registrado como organización independiente sin fines de lucro en ningún país. <a href="/es/transparency/">Consulta Transparencia para conocer el estado actual.</a></p>
+    <p id="languages" tabindex="-1"><strong>Idiomas:</strong> <a href="/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="zh-CN" hreflang="zh-CN">中文</a> · <a href="/hi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="hi" hreflang="hi">हिन्दी</a> · <a href="/es/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="es" hreflang="es" aria-current="true" class="u-white-bold">Español</a> · <a href="/fr/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/how-does-a-battery-monitor-with-a-shunt-estimate-state-of-charge/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.es.7bbd07ce.js"></script>
+</body>
+</html>
