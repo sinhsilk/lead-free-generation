@@ -952,6 +952,8 @@ function secureRedirect(url, status) {
     headers: { location: url.toString(), ...SECURE_HEADERS } });
 }
 
+const UTIL_HEADER_CSS = ".util a{min-height:44px}.util a[href^=\"mailto:\"]:not(.u-mail)::before{content:\"\";width:16px;height:16px;flex:none;margin-inline-end:6px;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3c98a' stroke-width='2'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E\") center/contain no-repeat}.util a[href=\"#languages\"]:not(.u-lang){border:1px solid rgba(243,201,138,.5);border-radius:999px;padding-inline:12px}.util a[href=\"#languages\"]:not(.u-lang)::before{content:\"\";width:16px;height:16px;flex:none;margin-inline-end:6px;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3c98a' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18'/%3E%3Cpath d='M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z'/%3E%3C/svg%3E\") center/contain no-repeat}.util a[href=\"#languages\"]:not(.u-lang)::after{margin-inline-start:7px;font-size:.72rem;letter-spacing:.05em}html[lang^=\"en\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"EN \\25BE\"}html[lang^=\"vi\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"VI \\25BE\"}html[lang^=\"zh\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"ZH \\25BE\"}html[lang^=\"hi\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"HI \\25BE\"}html[lang^=\"es\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"ES \\25BE\"}html[lang^=\"fr\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"FR \\25BE\"}html[lang^=\"ar\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"AR \\25BE\"}html[lang^=\"bn\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"BN \\25BE\"}html[lang^=\"pt\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"PT \\25BE\"}html[lang^=\"ru\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"RU \\25BE\"}html[lang^=\"ur\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"UR \\25BE\"}html[lang^=\"id\"] .util a[href=\"#languages\"]:not(.u-lang)::after{content:\"ID \\25BE\"}@media(max-width:640px){.util-in{padding:2px 16px;flex-wrap:nowrap}.util .u-right{flex:1;justify-content:space-between;gap:10px;flex-wrap:nowrap}.util a[href^=\"mailto:\"]:not(.u-mail){font-size:.78rem;min-width:0}.util a[href=\"#languages\"]:not(.u-lang){flex:none}}";
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (url.hostname === "leadfreegeneration.com" || url.hostname === "www.leadfreegeneration.com") {
@@ -1535,6 +1537,31 @@ export async function onRequest(context) {
     headers.set("allow", API_ALLOW[path] || "GET, HEAD");
     return new Response(res.body, { status: res.status,
       statusText: res.statusText, headers });
+  }
+  // util-header-2026-12-21 bridge: pages built before the source
+  // fix carry the old util bar (email + Languages bunched left on
+  // phones, no affordance). Inject one style block (CSP hash in
+  // _headers) that puts email left with a mail icon and Languages
+  // right with globe, current code and chevron. Native pages with
+  // .u-lang markup and press/ are untouched; remove this block once
+  // a full build from the fixed source is live everywhere.
+  if (context.request.method === "GET" && res.status === 200 &&
+      (res.headers.get("content-type") || "").includes("text/html") &&
+      !/^\/(?:[a-z]{2}\/)?press(?:\/|$)/.test(url.pathname)) {
+    const html = await res.text();
+    if (html.includes('class="util"') && !html.includes("u-lang")) {
+      const style = "<style>" + UTIL_HEADER_CSS + "</style>";
+      const out = html.replace("</head>", style + "</head>");
+      if (out !== html) {
+        const headers = new Headers(res.headers);
+        headers.delete("content-length");
+        headers.delete("etag");
+        return new Response(out, { status: res.status,
+          statusText: res.statusText, headers });
+      }
+    }
+    return new Response(html, { status: res.status,
+      statusText: res.statusText, headers: res.headers });
   }
   return res;
 }
