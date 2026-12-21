@@ -1224,12 +1224,78 @@ export async function onRequest(context) {
         rawSeg.some((x) => x.startsWith("_")))
       diacritic = invalidUtf8;
   }
-  const decoded = diacritic.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+  // homoglyph-fold-2026-12-21: lookalike non-Latin letters and
+  // compatibility forms on path segments -- Cyrillic
+  // (/\u0430bout/, /\u0410BOUT/, /ab\u043eut/, /g\u0435t-involved/, /l\u043egin/,
+  // /\u0441atalog/, /vi/\u0430bout/, /s\u0456temap.xml, /\u0445ml/, /\u0443ou/,
+  // /\u0440rivacy/, /\u0441ontact/, /\u0435vidence/), Greek (/\u03b1bout/,
+  // /ab\u03bfut/, /g\u03b5t-involved/, /\u03baatalog/) and compatibility
+  // forms (mathematical bold, circled letters, superscript
+  // letters, fi ligature, roman numerals) -- all answered 404
+  // live, and spellings carrying another trigger moved one step
+  // only to the still-404 lookalike spelling (/\u0430bout.html ->
+  // /\u0430bout/, /f\u0435\u0435d.xml -> /f\u0435\u0435d/, /r\u0435adme.md ->
+  // /r\u0435adme/, /p\u0430ckage.json -> /p\u0430ckage/). No sitemap URL
+  // contains non-ASCII or % (4,625 loc, 0/0), so fold each
+  // Cyrillic/Greek/Armenian lookalike to the Latin letter it
+  // mimics and each compatibility character whose NFKC form is
+  // plain ASCII letters/digits to that form, then let the
+  // existing slash/case/locale/html/alias/query/junk/punct
+  // steps finish in the same single redirect. Other scripts
+  // (CJK, Arabic, Hebrew) stay byte-identical. A spelling that
+  // would clean into press/ or api/, already sits under them, or
+  // carries a segment starting with "_" stays untouched.
+  // Sensitive root variants keep their rule-102 answers via the
+  // sensitive key below (/r\u0435adme.md -> /, /p\u0430ckage.json ->
+  // /package.json).
+  let homoglyph = diacritic;
+  if (/%(?:c[2-9a-f]|d[0-9a-f])%[89ab][0-9a-f]|%e[0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]|%f[0-4]%[89ab][0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]/i
+      .test(diacritic)) {
+    const LOOK = { 0x410: "a", 0x412: "b", 0x415: "e", 0x41a: "k",
+      0x41c: "m", 0x41d: "h", 0x41e: "o", 0x420: "p", 0x421: "c",
+      0x422: "t", 0x425: "x", 0x406: "i", 0x408: "j", 0x405: "s",
+      0x430: "a", 0x432: "b", 0x435: "e", 0x43a: "k", 0x43c: "m",
+      0x43d: "h", 0x43e: "o", 0x440: "p", 0x441: "c", 0x442: "t",
+      0x443: "y", 0x445: "x", 0x456: "i", 0x458: "j", 0x455: "s",
+      0x4bb: "h", 0x501: "d",
+      0x391: "a", 0x392: "b", 0x395: "e", 0x396: "z", 0x397: "h",
+      0x399: "i", 0x39a: "k", 0x39c: "m", 0x39d: "n", 0x39f: "o",
+      0x3a1: "p", 0x3a4: "t", 0x3a5: "y", 0x3a7: "x",
+      0x3b1: "a", 0x3b5: "e", 0x3b9: "i", 0x3ba: "k", 0x3bc: "u",
+      0x3bd: "v", 0x3bf: "o", 0x3c0: "n", 0x3c1: "p", 0x3c4: "t",
+      0x3c5: "u", 0x3c7: "x", 0x3c9: "w",
+      0x545: "o", 0x578: "n", 0x57d: "u", 0x570: "h" };
+    homoglyph = diacritic.replace(
+      /%(?:c[2-9a-f]|d[0-9a-f])%[89ab][0-9a-f]|%e[0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]|%f[0-4]%[89ab][0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]/gi,
+      (m) => {
+        let ch;
+        try { ch = decodeURIComponent(m); } catch { return m; }
+        const cp = ch.codePointAt(0);
+        if (LOOK[cp]) return LOOK[cp];
+        if (cp < 0x80) return m;
+        const compat = ch.normalize("NFKC").toLowerCase();
+        return compat !== ch && /^[a-z0-9]+$/.test(compat)
+          ? compat : m;
+      });
+  }
+  if (homoglyph !== diacritic) {
+    const probeSeg = homoglyph.replace(/%(?:2f|5c)/gi, "/")
+      .replace(/%([0-9a-f]{2})/gi, (m, h) =>
+        String.fromCharCode(parseInt(h, 16))).toLowerCase()
+      .split("/").filter(Boolean);
+    const rawSeg = url.pathname.split("/").filter(Boolean);
+    if (probeSeg.includes("press") || probeSeg[0] === "api" ||
+        rawSeg.includes("press") || rawSeg[0] === "api" ||
+        probeSeg.some((x) => x.startsWith("_")) ||
+        rawSeg.some((x) => x.startsWith("_")))
+      homoglyph = diacritic;
+  }
+  const decoded = homoglyph.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
   }).replace(/\\/g, "/");
   const collapsed0 = decoded.replace(/\/{2,}/g, "/");
-  const collapsed = diacritic === url.pathname ? collapsed0 :
+  const collapsed = homoglyph === url.pathname ? collapsed0 :
     "/" + collapsed0.split("/").reduce((acc, s) => {
       if (s === "..") acc.pop();
       else if (s && s !== ".") acc.push(s);
