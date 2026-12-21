@@ -58,6 +58,10 @@ const MACHINE_ROOT = {
   // same family as gpc/security above.
   "tdmrep.json": "/.well-known/tdmrep.json",
   "tdmrep": "/.well-known/tdmrep.json",
+  // api-catalog-wellknown-2026-12-22: RFC 9727 catalogue
+  // aliases, same family as gpc/tdmrep above.
+  "api-catalog.json": "/.well-known/api-catalog",
+  "api-catalog": "/.well-known/api-catalog",
 };
 function aliasRedirect(url) {
   const seg = url.pathname.split("/").filter(Boolean);
@@ -69,7 +73,7 @@ function aliasRedirect(url) {
     return MACHINE_ROOT[rest[0]];
   if (lang && rest.length === 2 && rest[0] === ".well-known" &&
       (rest[1] === "security.txt" || rest[1] === "gpc.json" ||
-       rest[1] === "tdmrep.json"))
+       rest[1] === "tdmrep.json" || rest[1] === "api-catalog"))
     return "/.well-known/" + rest[1];
   const prefix = lang ? "/" + lang + "/" : "/";
   // home-alias-2026-12-21: guessed home-page spellings (/home/,

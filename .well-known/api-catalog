@@ -1,0 +1,22 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://leadfreegeneration.org/api/verify",
+      "service-doc": [
+        {
+          "href": "https://leadfreegeneration.org/verify/",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "anchor": "https://leadfreegeneration.org/api/academy/badge",
+      "service-doc": [
+        {
+          "href": "https://leadfreegeneration.org/verify/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}
