@@ -1577,6 +1577,7 @@ export async function onRequest(context) {
         .replace('<link rel="help" href="/faq/">',
                  '<link rel="help" href="' + pfx + '/faq/">');
     }
+    let finalHtml = html;
     if (res.status === 200 && html.includes('class="util"') &&
         !html.includes("u-lang")) {
       // util-header2-2026-12-21: mail left, note centre, languages
@@ -1585,23 +1586,36 @@ export async function onRequest(context) {
       const script = "<script>" + UTIL_HEADER_JS + "</script>";
       const out = html.replace("</head>", style + "</head>")
                       .replace("</body>", script + "</body>");
-      if (out !== html) {
-        const headers = new Headers(res.headers);
-        headers.delete("content-length");
-        headers.delete("etag");
-        return new Response(out, { status: res.status,
-          statusText: res.statusText, headers });
+      if (out !== html) finalHtml = out;
+    }
+    const headers = new Headers(res.headers);
+    headers.delete("content-length");
+    if (res.status === 200) {
+      // html-etag-304-2026-12-22: this block returns a fresh
+      // Response, so Pages' ETag never reaches the client and every
+      // must-revalidate revalidation re-downloads the full page.
+      // Strong validator over the final bytes actually served;
+      // matching If-None-Match (exact, weak, list or *) answers 304.
+      // 404 stays no-store without a validator; HEAD never enters
+      // this GET-only block.
+      const digest = await crypto.subtle.digest(
+        "SHA-256", new TextEncoder().encode(finalHtml));
+      const etag = '"' + [...new Uint8Array(digest)]
+        .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
+      headers.set("etag", etag);
+      const inm = context.request.headers.get("if-none-match");
+      if (inm && inm.split(",").some((v) => {
+            v = v.trim();
+            return v === "*" || v === etag || v === "W/" + etag;
+          })) {
+        return new Response(null,
+          { status: 304, statusText: "Not Modified", headers });
       }
-    }
-    if (html !== origHtml) {
-      const headers = new Headers(res.headers);
-      headers.delete("content-length");
+    } else {
       headers.delete("etag");
-      return new Response(html, { status: res.status,
-        statusText: res.statusText, headers });
     }
-    return new Response(html, { status: res.status,
-      statusText: res.statusText, headers: res.headers });
+    return new Response(finalHtml, { status: res.status,
+      statusText: res.statusText, headers });
   }
   return res;
 }
