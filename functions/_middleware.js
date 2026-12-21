@@ -1565,6 +1565,38 @@ export async function onRequest(context) {
     res = new Response(res.body, { status: res.status,
       statusText: res.statusText, headers: clHeaders });
   }
+  // link-header-discovery-2026-12-22: HTML responses carried
+  // no Link header live although every head declares the
+  // per-language RSS/Atom/JSON feeds, so header-only clients
+  // could not discover the feeds or the sitemap. Append one
+  // Link header mirroring the head exactly (sitemap + the
+  // three alternate feeds of this page language) on HTML 200
+  // GET/HEAD, before the GET body block whose 304 return copies
+  // res.headers and inherits it. An existing Link header is
+  // extended, never overwritten.
+  if ((context.request.method === "GET" ||
+       context.request.method === "HEAD") &&
+      res.status === 200 &&
+      (res.headers.get("content-type") || "").includes("text/html") &&
+      !(res.headers.get("link") || "").includes('rel="sitemap"')) {
+    const lhSeg = url.pathname.split("/").filter(Boolean);
+    const lhPrefix = lhSeg.length && ALIAS_LANGS.includes(lhSeg[0])
+      ? "/" + lhSeg[0] : "";
+    const lhValue =
+      '</sitemap.xml>; rel="sitemap", ' +
+      "<" + lhPrefix + '/feed.xml>; rel="alternate"; ' +
+      'type="application/rss+xml", ' +
+      "<" + lhPrefix + '/atom.xml>; rel="alternate"; ' +
+      'type="application/atom+xml", ' +
+      "<" + lhPrefix + '/feed.json>; rel="alternate"; ' +
+      'type="application/feed+json"';
+    const lhHeaders = new Headers(res.headers);
+    const lhExisting = lhHeaders.get("link");
+    lhHeaders.set("link",
+      lhExisting ? lhExisting + ", " + lhValue : lhValue);
+    res = new Response(res.body, { status: res.status,
+      statusText: res.statusText, headers: lhHeaders });
+  }
   // util-header-2026-12-21 bridge + caret-svg-2026-12-21 (SVG chevrons, U+25BE outside font subsets): pages built before the source
   // fix carry the old util bar (email + Languages bunched left on
   // phones, no affordance). Inject one style block (CSP hash in
