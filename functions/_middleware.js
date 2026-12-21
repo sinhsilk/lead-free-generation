@@ -1669,6 +1669,17 @@ export async function onRequest(context) {
         .replace('<link rel="help" href="/faq/">',
                  '<link rel="help" href="' + pfx + '/faq/">');
     }
+    // og-share-clean-2026-12-22: pages built before the source
+    // fix carry og:image .../og-image.png?v=shield-green-20261217;
+    // Zalo's preview reader dropped the image (URL not ending in
+    // .png / stale card cache). Rewrite to the clean new filename
+    // at the edge (og/twitter/JSON-LD in one pass); press excluded;
+    // no-op once rebuilt pages carry the clean URL.
+    if (!seg.includes("press")) {
+      html = html.split(
+        "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217"
+      ).join("https://leadfreegeneration.org/assets/og-share.png");
+    }
     let finalHtml = html;
     if (res.status === 200 && html.includes('class="util"') &&
         !html.includes("u-lang")) {
@@ -1708,6 +1719,26 @@ export async function onRequest(context) {
     }
     return new Response(finalHtml, { status: res.status,
       statusText: res.statusText, headers });
+  }
+  // og-share-clean-2026-12-22 (feeds): RSS/Atom/JSON items carry
+  // the same query-suffixed image URL (enclosure/media/banner);
+  // rewrite in feed bodies too so every surface is clean live.
+  if (context.request.method === "GET" && res.status === 200 &&
+      /\/(feed\.xml|atom\.xml|feed\.json)$/.test(url.pathname)) {
+    const feedText = await res.text();
+    if (feedText.includes("og-image.png?v=shield-green-20261217")) {
+      const feedHeaders = new Headers(res.headers);
+      feedHeaders.delete("content-length");
+      feedHeaders.delete("etag");
+      return new Response(
+        feedText.split(
+          "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217"
+        ).join("https://leadfreegeneration.org/assets/og-share.png"),
+        { status: res.status, statusText: res.statusText,
+          headers: feedHeaders });
+    }
+    return new Response(feedText, { status: res.status,
+      statusText: res.statusText, headers: res.headers });
   }
   return res;
 }
