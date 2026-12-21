@@ -379,7 +379,26 @@ function unicodeRedirect(pathname) {
   if (!seg.length) return null;
   if (seg.includes("press") || seg[0] === "api" ||
       seg.some((x) => x.startsWith("_"))) return null;
-  const INVISIBLE = /%(?:e2%80%(?:8b|8c|8d|8e|8f|aa|ab|ac|ad|ae)|ef%bb%bf|c2%ad|e2%81%(?:a0|a6|a7|a8|a9)|e1%a0%8e|cc%[89ab][0-9a-f]|cd%[89a][0-9a-f])/gi;
+  // default-ignorable-2026-12-21: the remaining default-
+  // ignorable/format characters the unicode-junk family above
+  // did not yet strip -- variation selectors (U+FE00-FE0F,
+  // U+E0100-E01EF), tag characters (U+E0001, U+E0020-E007F),
+  // interlinear annotation/specials (U+FFF0-FFFD), Arabic
+  // letter mark U+061C, Hangul fillers (U+115F/1160/3164/
+  // FFA0), Khmer inherent aq/aa (U+17B4/17B5), Mongolian free
+  // variation selectors (U+180B-180D/180F), invisible math
+  // operators and deprecated format controls (U+2061-2064,
+  // U+206A-206F), and combining marks beyond U+036F
+  // (U+1AB0-1AFF, U+1DC0-1DFF, U+20D0-20FF, U+FE20-FE2F) --
+  // all answered 404 live, and spellings carrying another
+  // trigger moved one step only to the still-404 spelling
+  // (/abVS.html -> /abVS/, /feVSed.xml -> /feVSed/,
+  // /vi-vn/abVSout/ -> /vi/abVSout/). Strip them exactly like
+  // the invisible set above; press/api clean-into and
+  // _-segment guards and sensitive rule-102 answers are
+  // inherited from unicodeRedirect (/reVSadme.md -> /,
+  // /packaVSge.json -> /package.json).
+  const INVISIBLE = /%(?:e2%80%(?:8b|8c|8d|8e|8f|aa|ab|ac|ad|ae)|ef%bb%bf|c2%ad|e2%81%(?:a0|a1|a2|a3|a4|a6|a7|a8|a9|aa|ab|ac|ad|ae|af)|e1%a0%(?:8b|8c|8d|8e|8f)|cc%[89ab][0-9a-f]|cd%[89a][0-9a-f]|d8%9c|e1%85%(?:9f|a0)|e1%9e%(?:b4|b5)|e3%85%a4|ef%be%a0|ef%b8%(?:8[0-9a-f]|a[0-9a-f])|ef%bf%(?:b[0-9a-f]|c[0-9a-f]|d[0-9a-d])|e1%(?:aa%b[0-9a-f]|ab%[89ab][0-9a-f])|e1%b7%[89ab][0-9a-f]|e2%83%(?:9[0-9a-f]|[ab][0-9a-f]))|%f3%a0%(?:80%(?:81|[ab][0-9a-f])|81%[89ab][0-9a-f]|8[456]%[89ab][0-9a-f]|87%(?:[89a][0-9a-f]|b[0-9a-f]))/gi;
   const SPACELIKE = /%(?:c2%a0|e2%80%(?:80|81|82|83|84|85|86|87|88|89|8a|af)|e3%80%80|e1%9a%80)+/gi;
   const clean = (x) => {
     x = x.replace(/%ef%(?:bc%[89a-f][0-9a-f]|bd%[89][0-9a-f])/gi, (m) => {
