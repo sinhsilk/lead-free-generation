@@ -1162,12 +1162,74 @@ export async function onRequest(context) {
         rawSeg.includes("press") || rawSeg[0] === "api")
       invalidUtf8 = overlong;
   }
-  const decoded = invalidUtf8.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
+  // diacritic-fold-2026-12-21: Latin letters with diacritics on
+  // path segments -- Latin-1 (/\u00e0bout/, /\u00c1BOUT/, /vi/\u00e0bout/,
+  // /g\u00e9t-involved/, /l\u00f3gin/, /f\u00e9ed.xml, /acad\u00e9my/catalog/,
+  // /caf\u00e9/, /r\u00e9sum\u00e9/, /fa\u00e7ade/, /na\u00efve/, /se\u00f1or/, /\u00fcber/,
+  // /s\u00eftemap.xml, /where-w\u00e9-work/, /privacy-p\u00f6licy/), ligatures
+  // and stroked letters (/\u0153uvre/, /stra\u00dfe/, /\u00feing/, /\u0127ome/,
+  // /\u0142\u00f3d\u017a/) and Vietnamese precomposed letters (/\u0111\u1ed3ng/, /v\u1ec1/,
+  // /ti\u1ebfng-vi\u1ec7t/) -- all answered 404 live, and spellings carrying
+  // another trigger moved one step only to the still-404 accented
+  // spelling (/vi-vn/\u00e0bout/ -> /vi/\u00e0bout/, /\u00e0bout.html -> /\u00e0bout/,
+  // /f\u00e9ed.xml -> /f\u00e9ed/, /r\u00e9adme.md -> /r\u00e9adme/). No sitemap URL
+  // contains non-ASCII or % (4,625 loc, 0/0), so fold each Latin
+  // letter (U+00C0-024F, U+1E00-1EF9) to its ASCII base -- NFD
+  // decomposition minus combining marks, plus the letters NFD
+  // cannot split (ae/oe ligatures, eth, thorn, sharp s, stroked
+  // d/h/l/t/o, dotless i, eng, long s, florin, ij/dz) -- and let
+  // the existing slash/case/locale/html/alias/query/junk/punct
+  // steps finish in the same single redirect. Non-Latin scripts
+  // (Greek, Cyrillic, CJK) stay byte-identical. A spelling that
+  // would clean into press/ or api/, already sits under them, or
+  // carries a segment starting with "_" stays untouched.
+  // Sensitive root variants keep their rule-102 answers via the
+  // sensitive key below (/r\u00e9adme.md -> /, /packag\u00e9.json ->
+  // /package.json).
+  let diacritic = invalidUtf8;
+  if (/%(?:c[2-9a-f]|d[0-9a-f])%[89ab][0-9a-f]|%e[0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]/i
+      .test(invalidUtf8)) {
+    const SPECIAL = { 0xc6: "ae", 0xe6: "ae", 0xd0: "d", 0xf0: "d",
+      0xd8: "o", 0xf8: "o", 0xde: "th", 0xfe: "th", 0xdf: "ss",
+      0x110: "d", 0x111: "d", 0x126: "h", 0x127: "h", 0x131: "i",
+      0x132: "ij", 0x133: "ij", 0x138: "k", 0x13f: "l", 0x140: "l",
+      0x141: "l", 0x142: "l", 0x149: "n", 0x14a: "n", 0x14b: "n",
+      0x152: "oe", 0x153: "oe", 0x166: "t", 0x167: "t", 0x17f: "s",
+      0x192: "f", 0x1e2: "ae", 0x1e3: "ae", 0x1e4: "g", 0x1e5: "g",
+      0x1f1: "dz", 0x1f2: "dz", 0x1f3: "dz", 0x1fc: "ae",
+      0x1fd: "ae", 0x1fe: "o", 0x1ff: "o", 0x1e9e: "ss" };
+    diacritic = invalidUtf8.replace(
+      /%(?:c[2-9a-f]|d[0-9a-f])%[89ab][0-9a-f]|%e[0-9a-f]%[89ab][0-9a-f]%[89ab][0-9a-f]/gi,
+      (m) => {
+        let ch;
+        try { ch = decodeURIComponent(m); } catch { return m; }
+        const cp = ch.codePointAt(0);
+        if (!((cp >= 0xc0 && cp <= 0x24f) ||
+              (cp >= 0x1e00 && cp <= 0x1ef9))) return m;
+        if (SPECIAL[cp]) return SPECIAL[cp];
+        const base = ch.normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "").toLowerCase();
+        return /^[a-z]+$/.test(base) ? base : m;
+      });
+  }
+  if (diacritic !== invalidUtf8) {
+    const probeSeg = diacritic.replace(/%(?:2f|5c)/gi, "/")
+      .replace(/%([0-9a-f]{2})/gi, (m, h) =>
+        String.fromCharCode(parseInt(h, 16))).toLowerCase()
+      .split("/").filter(Boolean);
+    const rawSeg = url.pathname.split("/").filter(Boolean);
+    if (probeSeg.includes("press") || probeSeg[0] === "api" ||
+        rawSeg.includes("press") || rawSeg[0] === "api" ||
+        probeSeg.some((x) => x.startsWith("_")) ||
+        rawSeg.some((x) => x.startsWith("_")))
+      diacritic = invalidUtf8;
+  }
+  const decoded = diacritic.replace(/%([0-9a-fA-F]{2})/g, (m, h) => {
     const c = String.fromCharCode(parseInt(h, 16));
     return /[A-Za-z0-9\-._~\/\\]/.test(c) ? c : m;
   }).replace(/\\/g, "/");
   const collapsed0 = decoded.replace(/\/{2,}/g, "/");
-  const collapsed = invalidUtf8 === url.pathname ? collapsed0 :
+  const collapsed = diacritic === url.pathname ? collapsed0 :
     "/" + collapsed0.split("/").reduce((acc, s) => {
       if (s === "..") acc.pop();
       else if (s && s !== ".") acc.push(s);
