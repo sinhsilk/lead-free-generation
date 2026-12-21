@@ -56,6 +56,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/tile-wide-310x150.png
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/logo.png
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
