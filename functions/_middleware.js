@@ -54,6 +54,10 @@ const MACHINE_ROOT = {
   "security.txt": "/.well-known/security.txt",
   "security": "/.well-known/security.txt",
   "gpc.json": "/.well-known/gpc.json", "gpc": "/.well-known/gpc.json",
+  // tdmrep-wellknown-2026-12-22: TDMRep declaration aliases,
+  // same family as gpc/security above.
+  "tdmrep.json": "/.well-known/tdmrep.json",
+  "tdmrep": "/.well-known/tdmrep.json",
 };
 function aliasRedirect(url) {
   const seg = url.pathname.split("/").filter(Boolean);
@@ -64,7 +68,8 @@ function aliasRedirect(url) {
       (lang || url.pathname.endsWith("/")))
     return MACHINE_ROOT[rest[0]];
   if (lang && rest.length === 2 && rest[0] === ".well-known" &&
-      (rest[1] === "security.txt" || rest[1] === "gpc.json"))
+      (rest[1] === "security.txt" || rest[1] === "gpc.json" ||
+       rest[1] === "tdmrep.json"))
     return "/.well-known/" + rest[1];
   const prefix = lang ? "/" + lang + "/" : "/";
   // home-alias-2026-12-21: guessed home-page spellings (/home/,
@@ -280,7 +285,8 @@ function htmlRedirect(pathname) {
       "opensearch.xml": 1, "sitemap.xml": 1, "robots.txt": 1,
       "humans.txt": 1, "llms.txt": 1, "ads.txt": 1, "app-ads.txt": 1,
       "security.txt": 1, "browserconfig.xml": 1,
-      "speculation-rules.json": 1, "gpc.json": 1, "manifest.json": 1,
+      "speculation-rules.json": 1, "gpc.json": 1, "tdmrep.json": 1,
+      "manifest.json": 1,
       "rss.xml": 1, "index.xml": 1 };
     if (rootish && realFile[last + "." + ext]) return null;
     if (last.replace(/_/g, "-") === "sitemap-index") return "/sitemap.xml";

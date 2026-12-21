@@ -40,6 +40,8 @@
 /security /.well-known/security.txt 301
 /gpc /.well-known/gpc.json 301
 /gpc.json /.well-known/gpc.json 301
+/tdmrep /.well-known/tdmrep.json 301
+/tdmrep.json /.well-known/tdmrep.json 301
 /change-password /academy/dashboard/ 302
 /service-worker.js /sw.js 301
 /news /updates/ 301
