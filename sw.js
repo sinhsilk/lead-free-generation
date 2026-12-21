@@ -24,7 +24,7 @@
      feeds, JSON/search indexes and PDFs are never cached. */
 "use strict";
 
-var CACHE = "lfg-v4";  /* sw-cache-trim-2026-12-20 */
+var CACHE = "lfg-v5";  /* sw-cache-trim-2026-12-20 */
 var MAX_ENTRIES = 120;  /* sw-cache-trim-2026-12-20 */
 var OFFLINE = "/offline";  /* offline-fallback-2026-12-20 */
 var ASSET_RE = /\.(?:css|js|png|jpe?g|webp|avif|svg|ico|woff2?)$/i;
