@@ -1499,6 +1499,27 @@ export async function onRequest(context) {
                    "x-robots-tag": "noindex",
                    ...SECURE_HEADERS } });
   }
+  // public-cors-2026-12-22: preflight for the two public
+  // read-only certificate lookups. Only a real CORS preflight
+  // (Origin + Access-Control-Request-Method GET/HEAD) is
+  // answered here; plain OPTIONS falls through to the existing
+  // 405 Allow below.
+  if ((apiPath === "/api/verify" ||
+       apiPath === "/api/academy/badge") &&
+      context.request.method === "OPTIONS" &&
+      context.request.headers.get("origin") &&
+      ["GET", "HEAD"].includes(
+        context.request.headers.get(
+          "access-control-request-method") || "")) {
+    return new Response(null, { status: 204, headers: {
+      "access-control-allow-origin": "*",
+      "access-control-allow-methods": "GET, HEAD",
+      "access-control-max-age": "86400",
+      "allow": "GET, HEAD",
+      "cache-control": "no-store",
+      "vary": "Origin, Access-Control-Request-Method",
+      ...SECURE_HEADERS } });
+  }
   let res = await context.next();
   // api-response-headers-2026-12-21: Pages _headers does not apply
   // to Functions responses, so every real API answer (17 endpoints,
@@ -1514,6 +1535,15 @@ export async function onRequest(context) {
     for (const [k, v] of Object.entries(SECURE_HEADERS)) headers.set(k, v);
     headers.set("x-frame-options", "DENY");
     headers.set("cross-origin-resource-policy", "same-origin");
+    // public-cors-2026-12-22: verify/badge are public read-only
+    // lookups with no credentials and no score; let any site
+    // fetch them cross-origin so employers/partners can embed
+    // certificate verification. No other endpoint gets CORS.
+    if (apiPath === "/api/verify" ||
+        apiPath === "/api/academy/badge") {
+      headers.set("access-control-allow-origin", "*");
+      headers.set("cross-origin-resource-policy", "cross-origin");
+    }
     headers.set("content-security-policy",
       "default-src 'none'; frame-ancestors 'none'; sandbox");
     if ((headers.get("content-type") || "") === "application/json")
