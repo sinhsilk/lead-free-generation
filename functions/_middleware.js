@@ -1544,11 +1544,12 @@ export async function onRequest(context) {
   // phones, no affordance). Inject one style block (CSP hash in
   // _headers) that puts email left with a mail icon and Languages
   // right with globe, current code and chevron. Native pages with
-  // .u-lang markup and press/ are untouched; remove this block once
-  // a full build from the fixed source is live everywhere.
+  // .u-lang markup is untouched; press/ pages share the same util
+  // bar and caret, so they take the bridge too (press-caret-2026-12-21).
+  // Remove this block once a full build from the fixed source is
+  // live everywhere.
   if (context.request.method === "GET" && res.status === 200 &&
-      (res.headers.get("content-type") || "").includes("text/html") &&
-      !/^\/(?:[a-z]{2}\/)?press(?:\/|$)/.test(url.pathname)) {
+      (res.headers.get("content-type") || "").includes("text/html")) {
     const html = await res.text();
     if (html.includes('class="util"') && !html.includes("u-lang")) {
       // util-header2-2026-12-21: mail left, note centre, languages
