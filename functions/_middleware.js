@@ -1545,6 +1545,26 @@ export async function onRequest(context) {
     return new Response(res.body, { status: res.status,
       statusText: res.statusText, headers });
   }
+  // content-language-2026-12-22: HTML responses carried no
+  // Content-Language header live (GET/HEAD, 200/localised 404,
+  // all 12 languages) although <html lang> declares the language
+  // correctly, so header-only clients saw no language at all.
+  // Set it once from the language prefix (root = en, zh -> zh-CN,
+  // pt -> pt-BR: exactly the html lang values) before the GET
+  // body block below, whose 200/304/404 returns copy res.headers
+  // and inherit it; HEAD passes through with the same header.
+  if ((context.request.method === "GET" ||
+       context.request.method === "HEAD") &&
+      (res.status === 200 || res.status === 404) &&
+      (res.headers.get("content-type") || "").includes("text/html")) {
+    const clSeg = url.pathname.split("/").filter(Boolean);
+    const clLang = clSeg.length && ALIAS_LANGS.includes(clSeg[0])
+      ? ({ zh: "zh-CN", pt: "pt-BR" }[clSeg[0]] || clSeg[0]) : "en";
+    const clHeaders = new Headers(res.headers);
+    clHeaders.set("content-language", clLang);
+    res = new Response(res.body, { status: res.status,
+      statusText: res.statusText, headers: clHeaders });
+  }
   // util-header-2026-12-21 bridge + caret-svg-2026-12-21 (SVG chevrons, U+25BE outside font subsets): pages built before the source
   // fix carry the old util bar (email + Languages bunched left on
   // phones, no affordance). Inject one style block (CSP hash in
