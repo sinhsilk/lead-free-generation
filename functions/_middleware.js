@@ -1548,10 +1548,31 @@ export async function onRequest(context) {
   // bar and caret, so they take the bridge too (press-caret-2026-12-21).
   // Remove this block once a full build from the fixed source is
   // live everywhere.
-  if (context.request.method === "GET" && res.status === 200 &&
+  if (context.request.method === "GET" &&
+      (res.status === 200 || res.status === 404) &&
       (res.headers.get("content-type") || "").includes("text/html")) {
-    const html = await res.text();
-    if (html.includes('class="util"') && !html.includes("u-lang")) {
+    const origHtml = await res.text();
+    let html = origHtml;
+    // head-rel-i18n-2026-12-21: pages built before the source fix
+    // carry EN head rel hrefs (/privacy/, /terms/, /faq/) in every
+    // language tree; localise the three exact head tags at the
+    // edge (this block already reads the body for the util bridge,
+    // so no extra invocation). Press excluded; EN unchanged;
+    // no-op once rebuilt pages carry localised hrefs.
+    const seg = url.pathname.split("/").filter(Boolean);
+    if (seg.length && ALIAS_LANGS.includes(seg[0]) &&
+        !seg.includes("press")) {
+      const pfx = "/" + seg[0];
+      html = html
+        .replace('<link rel="privacy-policy" href="/privacy/">',
+                 '<link rel="privacy-policy" href="' + pfx + '/privacy/">')
+        .replace('<link rel="terms-of-service" href="/terms/">',
+                 '<link rel="terms-of-service" href="' + pfx + '/terms/">')
+        .replace('<link rel="help" href="/faq/">',
+                 '<link rel="help" href="' + pfx + '/faq/">');
+    }
+    if (res.status === 200 && html.includes('class="util"') &&
+        !html.includes("u-lang")) {
       // util-header2-2026-12-21: mail left, note centre, languages
       // dropdown at header (bridge JS clones footer #languages links).
       const style = "<style>" + UTIL_HEADER_CSS + "</style>";
@@ -1565,6 +1586,13 @@ export async function onRequest(context) {
         return new Response(out, { status: res.status,
           statusText: res.statusText, headers });
       }
+    }
+    if (html !== origHtml) {
+      const headers = new Headers(res.headers);
+      headers.delete("content-length");
+      headers.delete("etag");
+      return new Response(html, { status: res.status,
+        statusText: res.statusText, headers });
     }
     return new Response(html, { status: res.status,
       statusText: res.statusText, headers: res.headers });
