@@ -409,6 +409,29 @@ function unicodeRedirect(pathname) {
         ? String.fromCharCode(cp - 0xfee0) : m;
     });
     x = x.replace(INVISIBLE, "");
+    // separator-lookalike-2026-12-21: Unicode separator
+    // lookalikes between slug words -- dashes/minus/ties/tilde
+    // (U+2010-2017, U+2212, U+2043, U+2053, U+2E17, U+2E3A/
+    // 2E3B, U+301C, U+3030, U+FE58, U+FE63, U+203F, U+2040,
+    // U+2054, U+02DC, U+223C), curly quotes (U+2018/2019/201C/
+    // 201D), dot/bullet/multiplication separators (U+00B7,
+    // U+2022, U+2027, U+30FB, U+FF65, U+2219, U+22C5, U+00D7,
+    // U+2715) and slash lookalikes (U+2044, U+2215, U+29F5-
+    // 29F8, U+FE68, U+2571) -- all answered 404 live, and
+    // spellings carrying another trigger moved one step only
+    // to the still-404 spelling (/get\u2013involved.html ->
+    // /get\u2013involved/, /vi-vn/get\u2013involved/ ->
+    // /vi/get\u2013involved/). No sitemap URL is non-ASCII
+    // (4,625 loc, 0), so dash/dot/quote lookalike runs (with
+    // any hugging ASCII hyphens) become one hyphen exactly
+    // like the space-like family below (edge runs stripped,
+    // hyphen hugging a dot removed) and slash lookalikes
+    // become a real separator. press/api clean-into
+    // (/press\u2013/ -> press) and _-segment guards are
+    // inherited from unicodeRedirect.
+    const DASHLIKE = /(?:-|%(?:e2%80%(?:9[0-9a-d]|a2|a7|bf)|e2%81%(?:80|83|93|94)|e2%88%(?:92|99|bc)|e2%8b%85|e2%9c%95|e2%b8%(?:97|ba|bb)|e3%(?:80%(?:9c|b0)|83%bb)|ef%b9%(?:98|a3)|ef%bd%a5|c2%b7|c3%97|cb%9c))+/gi;
+    const SLASHLIKE = /%(?:e2%81%84|e2%88%95|e2%a7%b[5-8]|ef%b9%a8|e2%95%b1)/gi;
+    x = x.replace(SLASHLIKE, "/").replace(DASHLIKE, "-");
     // space-like -> hyphen, but a hyphen hugging a dot is junk
     // (/feed NBSP .xml -> /feed.xml, /get NBSP involved.html ->
     // /get-involved.html, then the html step finishes it)
