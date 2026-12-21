@@ -81,3 +81,9 @@
  .lfg-bottomnav{background:#102018}
  .lfg-bottomnav a[aria-current="page"]{background:#9fd8ae;color:#0b1510}
 }
+
+/* bottomnav-contrast-20261221: mục đang chọn tương phản rõ, kể cả :visited */
+.lfg-bottomnav a{color:#14231b}
+.lfg-bottomnav a:visited{color:#14231b}
+.lfg-bottomnav a[aria-current="page"],.lfg-bottomnav a[aria-current="page"]:visited{background:#14532d;color:#fff}
+@media (prefers-color-scheme:dark){.lfg-bottomnav a,.lfg-bottomnav a:visited{color:#e8f2ea}.lfg-bottomnav a[aria-current="page"],.lfg-bottomnav a[aria-current="page"]:visited{background:#9fd8ae;color:#0b1510}}

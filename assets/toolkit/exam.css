@@ -7,7 +7,9 @@
 .lfg-exam-meta{color:#44554c}
 .lfg-exam-nav button,.lfg-cert-controls button{padding:.6rem 1.1rem;border-radius:999px;border:1px solid #0b4634;background:#0b4634;color:#fff;cursor:pointer;font:inherit}
 .lfg-exam-nav button#lfg-prev{background:#fff;color:#0b4634}
-.lfg-exam-result{border:1px solid #146c50;border-radius:.8rem;padding:1rem 1.2rem;background:#f2f6f1}
+.lfg-exam-result{border:1px solid #146c50;border-radius:.8rem;padding:1rem 1.2rem;background:#f2f6f1;color:#14231b}
+.lfg-exam-result h3,.lfg-exam-result p{color:#14231b}
+.lfg-exam-rev{color:#14231b;background:#fff}
 .lfg-exam-rev{border-top:1px solid #d8e2da;padding:.6rem 0}
 .lfg-cert-sheet{background:radial-gradient(ellipse at 50% 30%,#ffffff 0%,#fffdf7 70%,#faf4e4 100%);color:#232a35;font-family:Georgia,'Times New Roman',serif;text-align:center;max-width:760px;margin:1.5rem auto;padding:3rem 3.4rem 2.2rem;box-shadow:0 2px 18px rgba(22,40,63,.14)}
 .lfg-cert-head{display:flex;align-items:center;justify-content:center;gap:1.6rem}

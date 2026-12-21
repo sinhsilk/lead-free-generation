@@ -99,7 +99,7 @@
           var pfx = LANG === "en" ? "" : "/" + LANG;
           var msg = {
             en: "Please sign in or register free first — your certificate is kept in your learner account.",
-            vi: "Hãy đăng nhập hoặc đăng ký miễn phí trước — bằng của bạn sẽ được giữ trong tài khoản học viên."
+            vi: "Hãy đăng nhập hoặc đăng ký miễn phí trước — chứng nhận của bạn sẽ được giữ trong tài khoản học viên."
           }[LANG] || "Please sign in or register free first — your certificate is kept in your learner account.";
           root.innerHTML = "<p role='alert'>" + esc(msg) + " <a href='" + pfx +
             "/academy/dashboard/'>" + esc(msg.split("—")[0].trim()) + "</a></p>";
@@ -220,7 +220,7 @@
     s.qs.forEach(function (q, i) {
       var body = q[s.qlang] || q.en;
       var ok = s.answers[q.id] === body.answer;
-      html += "<div class='lfg-exam-rev'><p><b>" + (i + 1) + ". " + esc(ok ? T.correct : T.incorrect) +
+      html += "<div class='lfg-exam-rev'><p><b>" + (i + 1) + ". " + esc(ok ? T.correct : (s.answers[q.id] == null ? (T.unanswered || T.incorrect) : T.incorrect)) +
         "</b> — " + esc(body.q) + "</p><p>" + esc(body.options[body.answer]) + "</p><p><i>" +
         esc(T.explanation) + ":</i> " + esc(body.why) + "</p></div>";
     });
@@ -239,7 +239,7 @@
       ? "Mã chứng nhận đang chờ (pending) của bạn: "
       : "Your pending certificate number: ")
       + "<b>" + esc(cert.code) + "</b>. " + esc(vi
-      ? "Đây chưa phải bằng có hiệu lực. Nộp portfolio/đề án kèm mã này trên trang chương trình; bằng chỉ được cấp sau khi Hội đồng duyệt và vấn đáp."
+      ? "Đây chưa phải chứng nhận có hiệu lực. Nộp portfolio/đề án kèm mã này trên trang chương trình; chứng nhận chỉ được cấp sau khi Hội đồng duyệt và vấn đáp."
       : "This is not yet a valid certificate. Submit your portfolio/project with this number on the programme page; the certificate is issued only after Assessment Board approval and viva.")
       + "</p><p><a href='/academy/practitioner/#lfg-portfolio'>" + esc(vi
       ? "Nộp portfolio / tra trạng thái" : "Submit portfolio / check status")
