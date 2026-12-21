@@ -15,4 +15,6 @@
   <AdultContent>false</AdultContent>
   <OutputEncoding>UTF-8</OutputEncoding>
   <SearchForm>https://leadfreegeneration.org/zh/search/</SearchForm>
+  <Tags>Lead-Free Generation</Tags>
+  <Query role="example" searchTerms="Lead-Free Generation"/>
 </OpenSearchDescription>
