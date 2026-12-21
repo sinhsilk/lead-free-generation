@@ -137,3 +137,17 @@ export async function onRequestGet(context) {
   if (r.kind !== "portfolio") return json({ found: false, code });
   return json(publicStatus(r));
 }
+
+// api-head-mirror-2026-12-22: Pages does not route HEAD to
+// onRequestGet (the static HTML 404 answered live while GET
+// answers JSON), so mirror GET here: same status and headers,
+// Content-Length from the GET body, no body. The GET handler
+// above is read-only.
+export async function onRequestHead(context) {
+  const res = await onRequestGet(context);
+  const body = await res.arrayBuffer();
+  const headers = new Headers(res.headers);
+  headers.set("content-length", String(body.byteLength));
+  return new Response(null, { status: res.status,
+    statusText: res.statusText, headers });
+}

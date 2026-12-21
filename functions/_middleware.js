@@ -1499,18 +1499,7 @@ export async function onRequest(context) {
                    "x-robots-tag": "noindex",
                    ...SECURE_HEADERS } });
   }
-  // api-head-mirror-2026-12-22: HEAD on the eight GET-capable
-  // endpoints answered the static HTML 404 live while GET on the
-  // same URL answers JSON, and Allow omitted HEAD. Run the GET
-  // handler for HEAD (all eight onRequestGet handlers are
-  // read-only: no KV write, mail or fetch), keep its status and
-  // headers, set Content-Length from the GET body and return no
-  // body. POST-only endpoints keep 405 Allow: POST.
-  const apiHeadMirror = context.request.method === "HEAD" &&
-    (API_ALLOW[apiPath] || "").includes("GET");
-  let res = apiHeadMirror
-    ? await context.next(new Request(context.request, { method: "GET" }))
-    : await context.next();
+  let res = await context.next();
   // api-response-headers-2026-12-21: Pages _headers does not apply
   // to Functions responses, so every real API answer (17 endpoints,
   // JSON and the contact 303) went out without the security headers
@@ -1534,19 +1523,12 @@ export async function onRequest(context) {
     res = new Response(res.body, { status: res.status,
       statusText: res.statusText, headers });
   }
-  if (apiHeadMirror) {
-    const headBody = await res.text();
-    const headHeaders = new Headers(res.headers);
-    headHeaders.set("content-length",
-      String(new TextEncoder().encode(headBody).length));
-    return new Response(null, { status: res.status,
-      statusText: res.statusText, headers: headHeaders });
-  }
   // allow-405-2026-12-20: every 405 live lacked the Allow header
   // RFC 9110 requires (13 API endpoints + static pages, OPTIONS/PUT).
   // Method map mirrors the onRequestGet/onRequestPost exports in
-  // functions/api/**; HEAD mirrors GET on GET-capable endpoints
-  // (api-head-mirror-2026-12-22 above), so Allow lists it there.
+  // functions/api/**; HEAD mirrors GET via onRequestHead in each
+  // GET-capable endpoint (api-head-mirror-2026-12-22), so Allow
+  // lists it there.
   // Unknown /api/* paths answered
   // 405 to non-GET methods but 404 to GET: normalise to 404 JSON.
   if (res.status === 405 && !res.headers.has("allow")) {
