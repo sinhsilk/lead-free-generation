@@ -1625,7 +1625,11 @@ export async function onRequest(context) {
       "<" + lhPrefix + '/atom.xml>; rel="alternate"; ' +
       'type="application/atom+xml", ' +
       "<" + lhPrefix + '/feed.json>; rel="alternate"; ' +
-      'type="application/feed+json"';
+      'type="application/feed+json", ' +
+      // api-catalog-link-2026-12-22: RFC 9727 discovery --
+      // the catalogue is root-only, same target every language.
+      '</.well-known/api-catalog>; rel="api-catalog"; ' +
+      'type="application/linkset+json"';
     const lhHeaders = new Headers(res.headers);
     const lhExisting = lhHeaders.get("link");
     lhHeaders.set("link",
