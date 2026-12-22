@@ -1595,8 +1595,15 @@ export async function onRequest(context) {
   // and inherit it; HEAD passes through with the same header.
   if ((context.request.method === "GET" ||
        context.request.method === "HEAD") &&
-      (res.status === 200 || res.status === 404) &&
-      (res.headers.get("content-type") || "").includes("text/html")) {
+      ((res.status === 200 || res.status === 404) &&
+       (res.headers.get("content-type") || "").includes("text/html") ||
+       // content-language-machine-2026-12-22: the per-language
+       // machine resources (feeds, OpenSearch, manifest x12)
+       // carried no Content-Language although the HTML of the
+       // same language does; same prefix rule applies.
+       (res.status === 200 &&
+        /\/(feed\.xml|atom\.xml|feed\.json|opensearch\.xml|site\.webmanifest)$/
+          .test(url.pathname)))) {
     const clSeg = url.pathname.split("/").filter(Boolean);
     const clLang = clSeg.length && ALIAS_LANGS.includes(clSeg[0])
       ? ({ zh: "zh-CN", pt: "pt-BR" }[clSeg[0]] || clSeg[0]) : "en";
