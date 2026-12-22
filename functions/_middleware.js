@@ -1603,6 +1603,13 @@ export async function onRequest(context) {
        // same language does; same prefix rule applies.
        (res.status === 200 &&
         /\/(feed\.xml|atom\.xml|feed\.json|opensearch\.xml|site\.webmanifest)$/
+          .test(url.pathname)) ||
+       // content-language-root-machine-2026-12-22: the root
+       // English machine documents (llms.txt, humans.txt,
+       // openapi.json) still carried no Content-Language;
+       // language-neutral files stay excluded.
+       (res.status === 200 &&
+        /^\/(llms\.txt|humans\.txt|openapi\.json)$/
           .test(url.pathname)))) {
     const clSeg = url.pathname.split("/").filter(Boolean);
     const clLang = clSeg.length && ALIAS_LANGS.includes(clSeg[0])
