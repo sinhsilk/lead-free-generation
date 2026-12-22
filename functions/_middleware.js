@@ -1696,6 +1696,12 @@ export async function onRequest(context) {
      if ((context.request.method === "GET" ||
           context.request.method === "HEAD") &&
          (res.status === 200 || res.status === 206 ||
+          // 416-accept-ranges-2026-12-22: Pages answers an
+          // unsatisfiable Range on /robots.txt itself, so it
+          // arrives here already 416 and missed the
+          // Accept-Ranges every other machine file/feed 416
+          // carries (46/47 had it, robots.txt alone did not).
+          res.status === 416 ||
           // machine-304-headers-2026-12-22: Pages' own 304
           // for the 11 root machine files bypassed this
           // block, so revalidation answered without ETag,
