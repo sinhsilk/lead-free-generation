@@ -1575,6 +1575,13 @@ export async function onRequest(context) {
         apiPath === "/api/academy/badge") {
       headers.set("access-control-allow-origin", "*");
       headers.set("cross-origin-resource-policy", "cross-origin");
+      // cors-readable-headers-2026-12-22: ACAO alone left the
+      // non-safelisted ETag/X-Robots-Tag unreadable to
+      // cross-origin browser JS and Resource Timing opaque
+      // (0/49 across the whole public-CORS family).
+      headers.set("access-control-expose-headers",
+        "ETag, X-Robots-Tag");
+      headers.set("timing-allow-origin", "*");
     }
     headers.set("content-security-policy",
       "default-src 'none'; frame-ancestors 'none'; sandbox");
@@ -1620,6 +1627,11 @@ export async function onRequest(context) {
        corsHeaders.set("access-control-allow-origin", "*");
        corsHeaders.set("cross-origin-resource-policy",
          "cross-origin");
+       // cors-readable-headers-2026-12-22 (continued): same
+       // readable-header completion on the 47 machine files.
+       corsHeaders.set("access-control-expose-headers",
+         "ETag, X-Robots-Tag");
+       corsHeaders.set("timing-allow-origin", "*");
        res = new Response(res.body, { status: res.status,
          statusText: res.statusText, headers: corsHeaders });
      }
