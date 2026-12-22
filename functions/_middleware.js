@@ -1663,7 +1663,12 @@ export async function onRequest(context) {
      // cross-origin so other sites/tools can fetch them.
      if ((context.request.method === "GET" ||
           context.request.method === "HEAD") &&
-         (res.status === 200 || res.status === 206) &&
+         (res.status === 200 || res.status === 206 ||
+          // machine-304-headers-2026-12-22: Pages' own 304
+          // for the 11 root machine files bypassed this
+          // block, so revalidation answered without ETag,
+          // CORS or any header the 200 carries.
+          res.status === 304) &&
          PUBLIC_MACHINE_CORS.test(url.pathname)) {
        const corsHeaders = new Headers(res.headers);
        corsHeaders.set("access-control-allow-origin", "*");
@@ -1677,6 +1682,26 @@ export async function onRequest(context) {
        // machine-range-2026-12-22 (continued): declare the
        // range support the blocks below now serve.
        corsHeaders.set("accept-ranges", "bytes");
+       if (res.status === 304) {
+         // machine-304-headers-2026-12-22 (continued):
+         // mirror the 200 negotiation/language headers and
+         // echo a single entity-tag validator back as the
+         // ETag RFC 9110 requires on a 304.
+         const vary304 = corsHeaders.get("vary");
+         if (!/(^|,)\s*accept-encoding\s*(,|$)/i
+               .test(vary304 || ""))
+           corsHeaders.set("vary", vary304
+             ? vary304 + ", Accept-Encoding"
+             : "Accept-Encoding");
+         if (/^\/(llms\.txt|humans\.txt|openapi\.json|ads\.txt|app-ads\.txt|robots\.txt|\.well-known\/security\.txt)$/
+               .test(url.pathname))
+           corsHeaders.set("content-language", "en");
+         const inm304 = (context.request.headers
+           .get("if-none-match") || "").trim();
+         if (!corsHeaders.has("etag") &&
+             /^(W\/)?"[^"]+"$/.test(inm304))
+           corsHeaders.set("etag", inm304);
+       }
        res = new Response(res.body, { status: res.status,
          statusText: res.statusText, headers: corsHeaders });
      }
