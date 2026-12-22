@@ -1921,14 +1921,37 @@ export async function onRequest(context) {
   // selected representation exists. Answer once here,
   // before the GET body block; press/ and dynamic /api/
   // excluded, 404 untouched.
+  // inm-list-304-2026-12-22: the list form was still
+  // ignored here (36 URLs: 12 root machine files plus
+  // manifest/opensearch x12 answered 200 to a list
+  // containing their ETag, weak form included, GET and
+  // HEAD) although RFC 9110 requires 304 on weak
+  // comparison against any list member. Match the list
+  // against the served ETag here; feed and HTML paths
+  // keep list handling in their computed-validator
+  // blocks below, star behaviour unchanged for all.
+  const inmListHeader =
+    context.request.headers.get("if-none-match");
   if ((context.request.method === "GET" ||
        context.request.method === "HEAD") &&
       res.status === 200 &&
       !(apiPath === "/api" || apiPath.startsWith("/api/")) &&
       !url.pathname.split("/").includes("press") &&
-      !ifMatchDeferred &&
-      (context.request.headers.get("if-none-match") || "")
-        .split(",").some((v) => v.trim() === "*")) {
+      !ifMatchDeferred && inmListHeader &&
+      (() => {
+        const list = inmListHeader.split(",")
+          .map((v) => v.trim());
+        if (list.includes("*")) return true;
+        const servedEtag = res.headers.get("etag");
+        if (!servedEtag ||
+            /\/(feed\.xml|atom\.xml|feed\.json)$/
+              .test(url.pathname) ||
+            (res.headers.get("content-type") || "")
+              .includes("text/html")) return false;
+        const bare = servedEtag.replace(/^W\//, "");
+        return list.some(
+          (v) => v.replace(/^W\//, "") === bare);
+      })()) {
     const starHeaders = new Headers(res.headers);
     starHeaders.delete("content-length");
     starHeaders.delete("content-encoding");
