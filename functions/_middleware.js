@@ -969,6 +969,48 @@ function secureRedirect(url, status) {
 const UTIL_HEADER_CSS = ".util a{min-height:44px}.util a[href^=\"mailto:\"]:not(.u-mail)::before,.util .u-mail::before{content:\"\";width:16px;height:16px;flex:none;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3c98a' stroke-width='2'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E\") center/contain no-repeat}.util .u-lang{border:1px solid rgba(243,201,138,.5);border-radius:999px;padding-inline:12px;gap:6px}.util .u-lang::before{content:\"\";width:16px;height:16px;flex:none;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3c98a' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18'/%3E%3Cpath d='M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z'/%3E%3C/svg%3E\") center/contain no-repeat}.util .u-lang::after{margin-inline-start:2px;padding-inline-end:15px;font-size:.72rem;letter-spacing:.05em;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3c98a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E\") right center/11px no-repeat}html[dir=\"rtl\"] .util .u-lang::after{background-position:left center}html[lang^=\"en\"] .util .u-lang::after{content:\"EN\"}html[lang^=\"vi\"] .util .u-lang::after{content:\"VI\"}html[lang^=\"zh\"] .util .u-lang::after{content:\"ZH\"}html[lang^=\"hi\"] .util .u-lang::after{content:\"HI\"}html[lang^=\"es\"] .util .u-lang::after{content:\"ES\"}html[lang^=\"fr\"] .util .u-lang::after{content:\"FR\"}html[lang^=\"ar\"] .util .u-lang::after{content:\"AR\"}html[lang^=\"bn\"] .util .u-lang::after{content:\"BN\"}html[lang^=\"pt\"] .util .u-lang::after{content:\"PT\"}html[lang^=\"ru\"] .util .u-lang::after{content:\"RU\"}html[lang^=\"ur\"] .util .u-lang::after{content:\"UR\"}html[lang^=\"id\"] .util .u-lang::after{content:\"ID\"}.util-in{flex-wrap:nowrap}.util .u-mail{flex:none;gap:6px}.util .u-note{flex:1;text-align:center;padding-inline:14px;min-width:0}.util .u-right{flex:none;align-items:center}.util .u-lang-wrap{position:relative;display:inline-flex}.util .u-lang{cursor:pointer;list-style:none}.util .u-lang::-webkit-details-marker{display:none}.util .u-lang-menu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:90;display:grid;min-width:190px;padding:8px;background:var(--green-deep,#0e3524);border:1px solid rgba(243,201,138,.55);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}.util .u-lang-menu[hidden]{display:none}.util .u-lang-menu a{display:flex;align-items:center;min-height:44px;padding-inline:12px;border-radius:9px;color:#f3c98a}.util .u-lang-menu a:hover,.util .u-lang-menu a:focus-visible{background:rgba(243,201,138,.16)}.util .u-lang-menu a[aria-current]{color:#fff;font-weight:800}@media(max-width:1024px){.util .u-note{display:none}.util .u-right{margin-inline-start:auto}}@media(max-width:640px){.util-in{padding:2px 16px;gap:10px}.util .u-mail{font-size:.78rem;min-width:0}.util .u-lang{flex:none}}.sub-btn{font-size:0}.sub-btn::after{content:\"\";display:inline-block;width:13px;height:13px;vertical-align:middle;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a3c2a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E\") center/contain no-repeat}.mm-sub-btn .chev{font-size:0;line-height:0}.mm-sub-btn .chev::after{content:\"\";display:inline-block;width:18px;height:18px;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a3c2a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E\") center/contain no-repeat}header.nav{background:var(--bg)!important;backdrop-filter:none!important}";
 const UTIL_HEADER_JS = "(function(){var u=document.querySelector('.util-in');if(!u||u.querySelector('.u-lang-wrap'))return;var mail=u.querySelector('a[href^=\"mailto:\"]'),lang=u.querySelector('a[href=\"#languages\"]'),note=u.querySelector(':scope>span:not(.u-right)');if(note)note.classList.add('u-note');if(mail){mail.classList.add('u-mail');u.insertBefore(mail,u.firstChild);}if(!lang)return;lang.classList.add('u-lang');lang.setAttribute('aria-haspopup','true');lang.setAttribute('aria-expanded','false');lang.setAttribute('aria-controls','u-lang-menu');var wrap=document.createElement('span');wrap.className='u-lang-wrap';lang.parentNode.insertBefore(wrap,lang);wrap.appendChild(lang);var menu=document.createElement('div');menu.className='u-lang-menu';menu.id='u-lang-menu';menu.hidden=true;document.querySelectorAll('#languages a').forEach(function(a){var c=a.cloneNode(true);c.removeAttribute('class');menu.appendChild(c);});wrap.appendChild(menu);function close(){menu.hidden=true;lang.setAttribute('aria-expanded','false');}lang.addEventListener('click',function(e){e.preventDefault();var open=menu.hidden;menu.hidden=!open;lang.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!wrap.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();lang.focus();}});})();";
 
+// machine-range-2026-12-22: single-range responder shared
+// by the feed block and the root machine-file block below.
+// Returns null when Range must be ignored (absent,
+// malformed, multi-range, or If-Range validator mismatch),
+// a 416 when the single range is unsatisfiable, else 206.
+function machineRangeResponse(request, bytes, baseHeaders) {
+  const range = request.headers.get("range");
+  if (!range) return null;
+  const ifRange = request.headers.get("if-range");
+  if (ifRange && ifRange.trim() !==
+      (baseHeaders.get("etag") || "")) return null;
+  const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+  if (!m || (m[1] === "" && m[2] === "")) return null;
+  const len = bytes.length;
+  let start, end;
+  if (m[1] === "") {
+    const suffix = Number(m[2]);
+    if (suffix === 0) return null;
+    start = Math.max(0, len - suffix);
+    end = len - 1;
+  } else {
+    start = Number(m[1]);
+    end = m[2] === "" ? len - 1
+      : Math.min(Number(m[2]), len - 1);
+  }
+  const headers = new Headers(baseHeaders);
+  headers.set("accept-ranges", "bytes");
+  headers.delete("content-encoding");
+  if (start >= len || end < start) {
+    headers.set("content-range", "bytes */" + len);
+    headers.set("content-length", "0");
+    return new Response(null, { status: 416,
+      statusText: "Range Not Satisfiable", headers });
+  }
+  const slice = bytes.subarray(start, end + 1);
+  headers.set("content-range",
+    "bytes " + start + "-" + end + "/" + len);
+  headers.set("content-length", String(slice.length));
+  return new Response(slice, { status: 206,
+    statusText: "Partial Content", headers });
+}
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (url.hostname === "leadfreegeneration.com" || url.hostname === "www.leadfreegeneration.com") {
@@ -1621,7 +1663,7 @@ export async function onRequest(context) {
      // cross-origin so other sites/tools can fetch them.
      if ((context.request.method === "GET" ||
           context.request.method === "HEAD") &&
-         res.status === 200 &&
+         (res.status === 200 || res.status === 206) &&
          PUBLIC_MACHINE_CORS.test(url.pathname)) {
        const corsHeaders = new Headers(res.headers);
        corsHeaders.set("access-control-allow-origin", "*");
@@ -1630,8 +1672,11 @@ export async function onRequest(context) {
        // cors-readable-headers-2026-12-22 (continued): same
        // readable-header completion on the 47 machine files.
        corsHeaders.set("access-control-expose-headers",
-         "ETag, X-Robots-Tag");
+         "ETag, X-Robots-Tag, Content-Range, Accept-Ranges");
        corsHeaders.set("timing-allow-origin", "*");
+       // machine-range-2026-12-22 (continued): declare the
+       // range support the blocks below now serve.
+       corsHeaders.set("accept-ranges", "bytes");
        res = new Response(res.body, { status: res.status,
          statusText: res.statusText, headers: corsHeaders });
      }
@@ -1918,10 +1963,36 @@ export async function onRequest(context) {
         { status: 304, statusText: "Not Modified",
           headers: feedHeaders });
     }
+    // machine-range-2026-12-22 (feeds): same single-range
+    // serving over the final rewritten feed bytes.
+    if (context.request.method === "GET") {
+      const feedRange = machineRangeResponse(
+        context.request, feedBytes, feedHeaders);
+      if (feedRange) return feedRange;
+    }
     return new Response(
       context.request.method === "HEAD" ? null : feedText,
       { status: res.status, statusText: res.statusText,
         headers: feedHeaders });
+  }
+  // machine-range-2026-12-22 (root files): sitemap.xml
+  // (13.5 MB), llms.txt and the other root/.well-known
+  // machine files ignored Range entirely; read the body
+  // only when a Range header is actually present. Feeds
+  // already returned above; robots.txt 206 from Pages is
+  // status 206 here and passes through untouched.
+  if (context.request.method === "GET" &&
+      res.status === 200 &&
+      PUBLIC_MACHINE_CORS.test(url.pathname) &&
+      context.request.headers.get("range")) {
+    const machineBytes = new Uint8Array(
+      await res.arrayBuffer());
+    const machineRange = machineRangeResponse(
+      context.request, machineBytes, res.headers);
+    if (machineRange) return machineRange;
+    return new Response(machineBytes,
+      { status: res.status, statusText: res.statusText,
+        headers: res.headers });
   }
   return res;
 }
