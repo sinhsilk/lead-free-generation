@@ -1862,6 +1862,57 @@ export async function onRequest(context) {
     res = new Response(res.body, { status: res.status,
       statusText: res.statusText, headers: lhHeaders });
   }
+  // if-match-412-2026-12-22: If-Match was ignored
+  // site-wide (19/19 sampled 200 URLs answered 200 to a
+  // non-matching validator; localised 404s answered 404 to
+  // If-Match: *) although RFC 9110 requires 412 when the
+  // precondition is false, strong comparison. Evaluate it
+  // before If-None-Match below; feed and HTML GET defer to
+  // their computed-validator blocks (ifMatchDeferred also
+  // suppresses the inm-star 304 so precedence holds).
+  // HTML HEAD carries no validator at this layer and stays
+  // a named exception; press/ and dynamic /api/ excluded.
+  let ifMatchDeferred = false;
+  const ifMatch = context.request.headers.get("if-match");
+  if (ifMatch &&
+      (context.request.method === "GET" ||
+       context.request.method === "HEAD") &&
+      !(apiPath === "/api" || apiPath.startsWith("/api/")) &&
+      !url.pathname.split("/").includes("press")) {
+    const ifMatchList = ifMatch.split(",")
+      .map((v) => v.trim());
+    const ifMatchFailed = () => {
+      const h = new Headers(res.headers);
+      h.delete("content-length");
+      h.delete("content-encoding");
+      h.set("content-type", "text/plain; charset=utf-8");
+      h.set("cache-control", "no-store");
+      return new Response(
+        context.request.method === "HEAD"
+          ? null : "Precondition Failed\n",
+        { status: 412, statusText: "Precondition Failed",
+          headers: h });
+    };
+    if (res.status === 404) return ifMatchFailed();
+    if ((res.status === 200 || res.status === 206) &&
+        !ifMatchList.includes("*")) {
+      const isFeedPath =
+        /\/(feed\.xml|atom\.xml|feed\.json)$/
+          .test(url.pathname);
+      const isHtmlPath = (res.headers.get("content-type")
+        || "").includes("text/html");
+      if (isFeedPath ||
+          (isHtmlPath &&
+           context.request.method === "GET")) {
+        ifMatchDeferred = true;
+      } else if (res.headers.get("etag")) {
+        if (!ifMatchList.includes(res.headers.get("etag")))
+          return ifMatchFailed();
+      } else {
+        ifMatchDeferred = true;
+      }
+    }
+  }
   // inm-star-304-2026-12-22: If-None-Match: * on an
   // existing static representation answered 200 on 60/103
   // inventoried URLs (HTML HEAD, manifest/opensearch x12,
@@ -1875,6 +1926,7 @@ export async function onRequest(context) {
       res.status === 200 &&
       !(apiPath === "/api" || apiPath.startsWith("/api/")) &&
       !url.pathname.split("/").includes("press") &&
+      !ifMatchDeferred &&
       (context.request.headers.get("if-none-match") || "")
         .split(",").some((v) => v.trim() === "*")) {
     const starHeaders = new Headers(res.headers);
@@ -1953,6 +2005,22 @@ export async function onRequest(context) {
       const etag = '"' + [...new Uint8Array(digest)]
         .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
       headers.set("etag", etag);
+      // if-match-412-2026-12-22 (HTML GET): deferred from
+      // the generic block; strong comparison against the
+      // computed validator, before If-None-Match.
+      const htmlIfMatch =
+        context.request.headers.get("if-match");
+      if (htmlIfMatch &&
+          !htmlIfMatch.split(",").map((v) => v.trim())
+            .some((v) => v === "*" || v === etag)) {
+        const h = new Headers(headers);
+        h.delete("content-encoding");
+        h.set("content-type", "text/plain; charset=utf-8");
+        h.set("cache-control", "no-store");
+        return new Response("Precondition Failed\n",
+          { status: 412,
+            statusText: "Precondition Failed", headers: h });
+      }
       const inm = context.request.headers.get("if-none-match");
       if (inm && inm.split(",").some((v) => {
             v = v.trim();
@@ -2010,6 +2078,26 @@ export async function onRequest(context) {
     else
       feedHeaders.delete("content-length");
     feedHeaders.set("etag", feedEtag);
+    // if-match-412-2026-12-22 (feeds): deferred from the
+    // generic block because the served validator is the
+    // computed feedEtag, not the Pages ETag; strong
+    // comparison, before If-None-Match.
+    const feedIfMatch =
+      context.request.headers.get("if-match");
+    if (feedIfMatch &&
+        !feedIfMatch.split(",").map((v) => v.trim())
+          .some((v) => v === "*" || v === feedEtag)) {
+      const h = new Headers(feedHeaders);
+      h.delete("content-length");
+      h.delete("content-encoding");
+      h.set("content-type", "text/plain; charset=utf-8");
+      h.set("cache-control", "no-store");
+      return new Response(
+        context.request.method === "HEAD"
+          ? null : "Precondition Failed\n",
+        { status: 412, statusText: "Precondition Failed",
+          headers: h });
+    }
     const feedInm = context.request.headers.get("if-none-match");
     if (feedInm && feedInm.split(",").some((v) => {
           v = v.trim();
