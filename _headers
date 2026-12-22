@@ -248,7 +248,7 @@
   ! Content-Type
   Content-Type: text/javascript; charset=utf-8
   ! Cache-Control
-  Cache-Control: no-store
+  Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex
   Service-Worker-Allowed: /
 
@@ -256,7 +256,7 @@
   ! Content-Type
   Content-Type: text/plain; charset=utf-8
   ! Cache-Control
-  Cache-Control: no-store
+  Cache-Control: public, max-age=0, must-revalidate
 
 /favicon.ico
   ! Cache-Control
