@@ -1635,6 +1635,33 @@ export async function onRequest(context) {
        res = new Response(res.body, { status: res.status,
          statusText: res.statusText, headers: corsHeaders });
      }
+     // vary-accept-encoding-2026-12-22: Atom, JSON Feed and
+     // OpenSearch in all 12 languages plus robots.txt and
+     // speculation-rules.json (38 URLs) are served brotli-
+     // compressed with no Vary header, although HTML/RSS/
+     // manifest/sitemap carry Vary: Accept-Encoding for the
+     // same negotiation -- a shared cache keying only on the
+     // URL could hand brotli bytes to an identity client.
+     // Declare it at the origin for exactly the missing
+     // family; the feed block below copies res.headers, so
+     // its 200/304 answers inherit the header.
+     if ((context.request.method === "GET" ||
+          context.request.method === "HEAD") &&
+         res.status === 200 &&
+         (/^\/(?:robots\.txt|speculation-rules\.json)$/.test(
+            url.pathname) ||
+          /^\/(?:(?:vi|zh|ar|ur|fr|es|pt|ru|hi|bn|id)\/)?(?:atom\.xml|feed\.json|opensearch\.xml)$/
+            .test(url.pathname)) &&
+         !/(^|,)\s*accept-encoding\s*(,|$)/i.test(
+           res.headers.get("vary") || "")) {
+       const varyHeaders = new Headers(res.headers);
+       const varyExisting = varyHeaders.get("vary");
+       varyHeaders.set("vary", varyExisting
+         ? varyExisting + ", Accept-Encoding"
+         : "Accept-Encoding");
+       res = new Response(res.body, { status: res.status,
+         statusText: res.statusText, headers: varyHeaders });
+     }
      // content-language-2026-12-22: HTML responses carried no
   // Content-Language header live (GET/HEAD, 200/localised 404,
   // all 12 languages) although <html lang> declares the language
