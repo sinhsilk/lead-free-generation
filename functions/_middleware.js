@@ -1667,7 +1667,13 @@ export async function onRequest(context) {
        // language-neutral files stay excluded.
        (res.status === 200 &&
         /^\/(ads\.txt|app-ads\.txt|\.well-known\/security\.txt)$/
-          .test(url.pathname)))) {
+          .test(url.pathname)) ||
+       // robots-content-language-2026-12-22: robots.txt is
+       // English prose too and was the last English machine
+       // document without Content-Language; sitemap/tdmrep/gpc/
+       // api-catalog/browserconfig stay excluded as neutral.
+       (res.status === 200 &&
+        url.pathname === "/robots.txt"))) {
     const clSeg = url.pathname.split("/").filter(Boolean);
     const clLang = clSeg.length && ALIAS_LANGS.includes(clSeg[0])
       ? ({ zh: "zh-CN", pt: "pt-BR" }[clSeg[0]] || clSeg[0]) : "en";
