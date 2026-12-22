@@ -1638,7 +1638,11 @@ export async function onRequest(context) {
       // OpenAPI description of the public verification APIs,
       // root-only, same target every language.
       '</openapi.json>; rel="service-desc"; ' +
-      'type="application/vnd.oai.openapi+json"';
+      'type="application/vnd.oai.openapi+json", ' +
+      // service-doc-link-2026-12-22: RFC 8631 human docs for
+      // the same APIs, per-language verify page.
+      "<" + lhPrefix + '/verify/>; rel="service-doc"; ' +
+      'type="text/html"';
     const lhHeaders = new Headers(res.headers);
     const lhExisting = lhHeaders.get("link");
     lhHeaders.set("link",
