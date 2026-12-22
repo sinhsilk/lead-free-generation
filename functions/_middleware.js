@@ -1815,20 +1815,34 @@ export async function onRequest(context) {
   // rewrite in feed bodies too so every surface is clean live.
   if (context.request.method === "GET" && res.status === 200 &&
       /\/(feed\.xml|atom\.xml|feed\.json)$/.test(url.pathname)) {
-    const feedText = await res.text();
-    if (feedText.includes("og-image.png?v=shield-green-20261217")) {
-      const feedHeaders = new Headers(res.headers);
-      feedHeaders.delete("content-length");
-      feedHeaders.delete("etag");
-      return new Response(
-        feedText.split(
-          "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217"
-        ).join("https://leadfreegeneration.org/assets/og-share.png"),
-        { status: res.status, statusText: res.statusText,
+    const feedRaw = await res.text();
+    const feedText = feedRaw.split(
+      "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217"
+    ).join("https://leadfreegeneration.org/assets/og-share.png");
+    // feed-etag-304-2026-12-22: feeds are must-revalidate but
+    // this block deleted the Pages ETag, so every poll
+    // re-downloaded the full feed (36/36, no validator at all).
+    // Strong validator over the final bytes actually served;
+    // matching If-None-Match (exact, weak, list or *) is 304.
+    const feedDigest = await crypto.subtle.digest(
+      "SHA-256", new TextEncoder().encode(feedText));
+    const feedEtag = '"' + [...new Uint8Array(feedDigest)]
+      .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
+    const feedHeaders = new Headers(res.headers);
+    feedHeaders.delete("content-length");
+    feedHeaders.set("etag", feedEtag);
+    const feedInm = context.request.headers.get("if-none-match");
+    if (feedInm && feedInm.split(",").some((v) => {
+          v = v.trim();
+          return v === "*" || v === feedEtag ||
+            v === "W/" + feedEtag;
+        })) {
+      return new Response(null,
+        { status: 304, statusText: "Not Modified",
           headers: feedHeaders });
     }
     return new Response(feedText, { status: res.status,
-      statusText: res.statusText, headers: res.headers });
+      statusText: res.statusText, headers: feedHeaders });
   }
   return res;
 }
