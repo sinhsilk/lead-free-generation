@@ -1862,6 +1862,28 @@ export async function onRequest(context) {
     res = new Response(res.body, { status: res.status,
       statusText: res.statusText, headers: lhHeaders });
   }
+  // inm-star-304-2026-12-22: If-None-Match: * on an
+  // existing static representation answered 200 on 60/103
+  // inventoried URLs (HTML HEAD, manifest/opensearch x12,
+  // root machine files, speculation-rules, browserconfig)
+  // although RFC 9110 requires 304 for GET/HEAD when the
+  // selected representation exists. Answer once here,
+  // before the GET body block; press/ and dynamic /api/
+  // excluded, 404 untouched.
+  if ((context.request.method === "GET" ||
+       context.request.method === "HEAD") &&
+      res.status === 200 &&
+      !(apiPath === "/api" || apiPath.startsWith("/api/")) &&
+      !url.pathname.split("/").includes("press") &&
+      (context.request.headers.get("if-none-match") || "")
+        .split(",").some((v) => v.trim() === "*")) {
+    const starHeaders = new Headers(res.headers);
+    starHeaders.delete("content-length");
+    starHeaders.delete("content-encoding");
+    return new Response(null,
+      { status: 304, statusText: "Not Modified",
+        headers: starHeaders });
+  }
   // util-header-2026-12-21 bridge + caret-svg-2026-12-21 (SVG chevrons, U+25BE outside font subsets): pages built before the source
   // fix carry the old util bar (email + Languages bunched left on
   // phones, no affordance). Inject one style block (CSP hash in
