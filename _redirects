@@ -44,6 +44,7 @@
 /tdmrep.json /.well-known/tdmrep.json 301
 /api-catalog /.well-known/api-catalog 301
 /api-catalog.json /.well-known/api-catalog 301
+/openapi /openapi.json 301
 /change-password /academy/dashboard/ 302
 /service-worker.js /sw.js 301
 /news /updates/ 301

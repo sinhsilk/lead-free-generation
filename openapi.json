@@ -1,0 +1,299 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Lead-Free Generation public verification API",
+    "version": "1.0.0",
+    "description": "Public, read-only certificate lookups for Lead-Free Generation Academy awards. No authentication; responses carry Access-Control-Allow-Origin: * so any website can verify a certificate code. HEAD mirrors GET with the same status and headers and no body. The examination score is never returned.",
+    "contact": {
+      "email": "contact@leadfreegeneration.org",
+      "url": "https://leadfreegeneration.org/verify/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://leadfreegeneration.org"
+    }
+  ],
+  "paths": {
+    "/api/verify": {
+      "get": {
+        "operationId": "verifyCertificate",
+        "summary": "Verify a certificate code",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "description": "Certificate code as printed on the certificate (case-insensitive, spaces ignored).",
+            "schema": {
+              "type": "string"
+            },
+            "example": "LFG-ENV-20261222-FND-XXXXXXXX"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Lookup result; valid is true only for a server-issued, unrevoked, unexpired certificate.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VerifyResult"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Certificate registry unavailable.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/academy/badge": {
+      "get": {
+        "operationId": "certificateBadge",
+        "summary": "Digital badge data for a certificate code",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "description": "Certificate code as printed on the certificate (case-insensitive, spaces ignored).",
+            "schema": {
+              "type": "string"
+            },
+            "example": "LFG-ENV-20261222-FND-XXXXXXXX"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Badge data; badge is true only for a valid, unexpired, unrevoked certificate, otherwise status explains why.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BadgeResult"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Certificate registry unavailable.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "string",
+            "example": "registry_unavailable"
+          }
+        },
+        "additionalProperties": true
+      },
+      "VerifyResult": {
+        "type": "object",
+        "required": [
+          "valid",
+          "code"
+        ],
+        "properties": {
+          "valid": {
+            "type": "boolean"
+          },
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "level": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date": {
+            "type": "string"
+          },
+          "faculty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pathway": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "track": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "programme": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cert_title": {
+            "type": "string"
+          },
+          "accent": {
+            "type": "string"
+          },
+          "expiry": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string"
+          },
+          "revoked_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pending": {
+            "type": "boolean"
+          },
+          "suspended": {
+            "type": "boolean"
+          },
+          "revoked": {
+            "type": "boolean"
+          },
+          "expired": {
+            "type": "boolean"
+          },
+          "test": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": true
+      },
+      "BadgeResult": {
+        "type": "object",
+        "required": [
+          "badge",
+          "code",
+          "status"
+        ],
+        "properties": {
+          "badge": {
+            "type": "boolean"
+          },
+          "code": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "level": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "faculty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pathway": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "track": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "programme": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cert_title": {
+            "type": "string"
+          },
+          "accent": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "expiry": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "revoked_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verify_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "badge_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "share_text": {
+            "type": "string"
+          },
+          "linkedin_share": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}

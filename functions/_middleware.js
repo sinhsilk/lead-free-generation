@@ -62,6 +62,10 @@ const MACHINE_ROOT = {
   // aliases, same family as gpc/tdmrep above.
   "api-catalog.json": "/.well-known/api-catalog",
   "api-catalog": "/.well-known/api-catalog",
+  // openapi-service-desc-2026-12-22: OpenAPI description
+  // aliases, same family as tdmrep/api-catalog above.
+  "openapi.json": "/openapi.json",
+  "openapi": "/openapi.json",
 };
 function aliasRedirect(url) {
   const seg = url.pathname.split("/").filter(Boolean);
@@ -289,7 +293,7 @@ function htmlRedirect(pathname) {
       "opensearch.xml": 1, "sitemap.xml": 1, "robots.txt": 1,
       "humans.txt": 1, "llms.txt": 1, "ads.txt": 1, "app-ads.txt": 1,
       "security.txt": 1, "browserconfig.xml": 1,
-      "speculation-rules.json": 1, "gpc.json": 1, "tdmrep.json": 1,
+      "speculation-rules.json": 1, "gpc.json": 1, "tdmrep.json": 1, "openapi.json": 1,
       "manifest.json": 1,
       "rss.xml": 1, "index.xml": 1 };
     if (rootish && realFile[last + "." + ext]) return null;
