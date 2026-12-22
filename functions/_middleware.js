@@ -1813,9 +1813,27 @@ export async function onRequest(context) {
   // og-share-clean-2026-12-22 (feeds): RSS/Atom/JSON items carry
   // the same query-suffixed image URL (enclosure/media/banner);
   // rewrite in feed bodies too so every surface is clean live.
-  if (context.request.method === "GET" && res.status === 200 &&
+  if ((context.request.method === "GET" ||
+       context.request.method === "HEAD") && res.status === 200 &&
       /\/(feed\.xml|atom\.xml|feed\.json)$/.test(url.pathname)) {
-    const feedRaw = await res.text();
+    // feed-head-etag-2026-12-22: HEAD bypassed this GET-only
+    // block, so all 36 feeds answered HEAD with the Pages ETag
+    // of the pre-rewrite body -- a different validator from
+    // GET, no Content-Length, and If-None-Match carrying the
+    // GET validator still answered 200. HEAD mirrors GET
+    // headers (RFC 9110): fetch the asset body via ASSETS,
+    // run the same rewrite and validator, answer headers only.
+    let feedRaw;
+    if (context.request.method === "HEAD") {
+      const assetRes = context.env && context.env.ASSETS
+        ? await context.env.ASSETS.fetch(
+            new Request(url, { method: "GET" }))
+        : null;
+      if (!assetRes || assetRes.status !== 200) return res;
+      feedRaw = await assetRes.text();
+    } else {
+      feedRaw = await res.text();
+    }
     const feedText = feedRaw.split(
       "https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217"
     ).join("https://leadfreegeneration.org/assets/og-share.png");
@@ -1824,12 +1842,16 @@ export async function onRequest(context) {
     // re-downloaded the full feed (36/36, no validator at all).
     // Strong validator over the final bytes actually served;
     // matching If-None-Match (exact, weak, list or *) is 304.
+    const feedBytes = new TextEncoder().encode(feedText);
     const feedDigest = await crypto.subtle.digest(
-      "SHA-256", new TextEncoder().encode(feedText));
+      "SHA-256", feedBytes);
     const feedEtag = '"' + [...new Uint8Array(feedDigest)]
       .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
     const feedHeaders = new Headers(res.headers);
-    feedHeaders.delete("content-length");
+    if (context.request.method === "HEAD")
+      feedHeaders.set("content-length", String(feedBytes.length));
+    else
+      feedHeaders.delete("content-length");
     feedHeaders.set("etag", feedEtag);
     const feedInm = context.request.headers.get("if-none-match");
     if (feedInm && feedInm.split(",").some((v) => {
@@ -1841,8 +1863,10 @@ export async function onRequest(context) {
         { status: 304, statusText: "Not Modified",
           headers: feedHeaders });
     }
-    return new Response(feedText, { status: res.status,
-      statusText: res.statusText, headers: feedHeaders });
+    return new Response(
+      context.request.method === "HEAD" ? null : feedText,
+      { status: res.status, statusText: res.statusText,
+        headers: feedHeaders });
   }
   return res;
 }
