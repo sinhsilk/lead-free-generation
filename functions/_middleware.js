@@ -1662,6 +1662,34 @@ export async function onRequest(context) {
        res = new Response(res.body, { status: res.status,
          statusText: res.statusText, headers: varyHeaders });
      }
+     // vary-head-parity-2026-12-22: HEAD answers for every
+     // compressible type (HTML all languages, RSS, sitemap,
+     // llms/humans/ads/security txt, manifest, CSS/JS,
+     // browserconfig, tdmrep/gpc, localised 404) carried
+     // Content-Encoding: br with no Vary, although GET carries
+     // the edge vary: accept-encoding and the atom/feed.json/
+     // opensearch block above declares it at the origin on both
+     // methods (25/31 sampled HEAD URLs missing). HEAD must
+     // mirror GET headers; declare the negotiation at the
+     // origin for the whole compressible family outside press/,
+     // extending any existing Vary, never overwriting it.
+     if ((context.request.method === "GET" ||
+          context.request.method === "HEAD") &&
+         (res.status === 200 || res.status === 404) &&
+         !/^\/(?:(?:vi|zh|ar|ur|fr|es|pt|ru|hi|bn|id)\/)?press(?:\/|$)/
+           .test(url.pathname) &&
+         /^(?:text\/|image\/svg\+xml|application\/(?:xml|json|javascript|[\w.+-]+\+(?:xml|json)))/i
+           .test(res.headers.get("content-type") || "") &&
+         !/(^|,)\s*accept-encoding\s*(,|$)/i.test(
+           res.headers.get("vary") || "")) {
+       const varyHeadHeaders = new Headers(res.headers);
+       const varyHeadExisting = varyHeadHeaders.get("vary");
+       varyHeadHeaders.set("vary", varyHeadExisting
+         ? varyHeadExisting + ", Accept-Encoding"
+         : "Accept-Encoding");
+       res = new Response(res.body, { status: res.status,
+         statusText: res.statusText, headers: varyHeadHeaders });
+     }
      // content-language-2026-12-22: HTML responses carried no
   // Content-Language header live (GET/HEAD, 200/localised 404,
   // all 12 languages) although <html lang> declares the language
