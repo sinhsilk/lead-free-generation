@@ -1610,6 +1610,13 @@ export async function onRequest(context) {
        // language-neutral files stay excluded.
        (res.status === 200 &&
         /^\/(llms\.txt|humans\.txt|openapi\.json)$/
+          .test(url.pathname)) ||
+       // content-language-english-docs-2026-12-22: ads.txt,
+       // app-ads.txt and .well-known/security.txt are English
+       // prose machine documents still without Content-Language;
+       // language-neutral files stay excluded.
+       (res.status === 200 &&
+        /^\/(ads\.txt|app-ads\.txt|\.well-known\/security\.txt)$/
           .test(url.pathname)))) {
     const clSeg = url.pathname.split("/").filter(Boolean);
     const clLang = clSeg.length && ALIAS_LANGS.includes(clSeg[0])
