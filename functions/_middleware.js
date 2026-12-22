@@ -1633,7 +1633,12 @@ export async function onRequest(context) {
       // api-catalog-link-2026-12-22: RFC 9727 discovery --
       // the catalogue is root-only, same target every language.
       '</.well-known/api-catalog>; rel="api-catalog"; ' +
-      'type="application/linkset+json"';
+      'type="application/linkset+json", ' +
+      // openapi-service-desc-link-2026-12-22: RFC 8631 --
+      // OpenAPI description of the public verification APIs,
+      // root-only, same target every language.
+      '</openapi.json>; rel="service-desc"; ' +
+      'type="application/vnd.oai.openapi+json"';
     const lhHeaders = new Headers(res.headers);
     const lhExisting = lhHeaders.get("link");
     lhHeaders.set("link",
