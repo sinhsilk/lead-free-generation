@@ -1561,13 +1561,18 @@ export async function onRequest(context) {
       ["GET", "HEAD"].includes(
         context.request.headers.get(
           "access-control-request-method") || "")) {
+    // preflight-allow-range-2026-12-22: no Allow-Headers
+    // meant a non-simple Range fetch was blocked at
+    // preflight on all 49 public-CORS URLs.
     return new Response(null, { status: 204, headers: {
       "access-control-allow-origin": "*",
       "access-control-allow-methods": "GET, HEAD",
+      "access-control-allow-headers": "Range",
       "access-control-max-age": "86400",
       "allow": "GET, HEAD",
       "cache-control": "no-store",
-      "vary": "Origin, Access-Control-Request-Method",
+      "vary": "Origin, Access-Control-Request-Method, " +
+        "Access-Control-Request-Headers",
       ...SECURE_HEADERS } });
   }
   // public-machine-cors-2026-12-22: public machine
@@ -1585,13 +1590,18 @@ export async function onRequest(context) {
          ["GET", "HEAD"].includes(
            context.request.headers.get(
              "access-control-request-method") || "")) {
+       // preflight-allow-range-2026-12-22 (continued):
+       // same Allow-Headers + Vary completion on the
+       // 47 machine files/feeds.
        return new Response(null, { status: 204, headers: {
          "access-control-allow-origin": "*",
          "access-control-allow-methods": "GET, HEAD",
+         "access-control-allow-headers": "Range",
          "access-control-max-age": "86400",
          "allow": "GET, HEAD",
          "cache-control": "no-store",
-         "vary": "Origin, Access-Control-Request-Method",
+         "vary": "Origin, Access-Control-Request-Method, " +
+           "Access-Control-Request-Headers",
          ...SECURE_HEADERS } });
      }
      let res = await context.next();
