@@ -48,6 +48,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/og-share.png
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/icon-192.png
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
