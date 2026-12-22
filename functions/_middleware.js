@@ -1665,6 +1665,28 @@ export async function onRequest(context) {
     }
     const headers = new Headers(res.headers);
     headers.set("allow", API_ALLOW[path] || "GET, HEAD");
+    // 405-cors-2026-12-22: the 47 public machine files/feeds
+    // answered this 405 without the CORS headers their
+    // 200/206/304 answers carry (ACAO missing 47/47, CORP
+    // same-origin, no Vary), because this return bypasses
+    // the GET/HEAD public-CORS block below; a cross-origin
+    // caller could not even read the refusal. Mirror that
+    // block here for exactly the same family.
+    if (PUBLIC_MACHINE_CORS.test(url.pathname)) {
+      headers.set("access-control-allow-origin", "*");
+      headers.set("cross-origin-resource-policy",
+        "cross-origin");
+      headers.set("access-control-expose-headers",
+        "ETag, X-Robots-Tag, Content-Range, Accept-Ranges");
+      headers.set("timing-allow-origin", "*");
+      headers.set("accept-ranges", "bytes");
+      const vary405 = headers.get("vary");
+      if (!/(^|,)\s*accept-encoding\s*(,|$)/i
+            .test(vary405 || ""))
+        headers.set("vary", vary405
+          ? vary405 + ", Accept-Encoding"
+          : "Accept-Encoding");
+    }
     return new Response(res.body, { status: res.status,
       statusText: res.statusText, headers });
   }
