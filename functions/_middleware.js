@@ -1528,7 +1528,31 @@ export async function onRequest(context) {
       "vary": "Origin, Access-Control-Request-Method",
       ...SECURE_HEADERS } });
   }
-  let res = await context.next();
+  // public-machine-cors-2026-12-22: public machine
+     // declarations/documents (47 URLs: 11 root/.well-known
+     // files + 36 feeds) carried no CORS and CORP same-origin,
+     // preflight 405, although they exist for third-party
+     // machines; search-index/sw.js/manifest/OpenSearch/
+     // speculation/browserconfig stay excluded (full text,
+     // code, or browser same-origin config).
+     const PUBLIC_MACHINE_CORS =
+       /^\/(?:robots\.txt|sitemap\.xml|llms\.txt|humans\.txt|ads\.txt|app-ads\.txt|openapi\.json|\.well-known\/(?:security\.txt|tdmrep\.json|gpc\.json|api-catalog))$|^\/(?:(?:vi|zh|ar|ur|fr|es|pt|ru|hi|bn|id)\/)?(?:feed\.xml|atom\.xml|feed\.json)$/;
+     if (PUBLIC_MACHINE_CORS.test(url.pathname) &&
+         context.request.method === "OPTIONS" &&
+         context.request.headers.get("origin") &&
+         ["GET", "HEAD"].includes(
+           context.request.headers.get(
+             "access-control-request-method") || "")) {
+       return new Response(null, { status: 204, headers: {
+         "access-control-allow-origin": "*",
+         "access-control-allow-methods": "GET, HEAD",
+         "access-control-max-age": "86400",
+         "allow": "GET, HEAD",
+         "cache-control": "no-store",
+         "vary": "Origin, Access-Control-Request-Method",
+         ...SECURE_HEADERS } });
+     }
+     let res = await context.next();
   // api-response-headers-2026-12-21: Pages _headers does not apply
   // to Functions responses, so every real API answer (17 endpoints,
   // JSON and the contact 303) went out without the security headers
@@ -1585,7 +1609,21 @@ export async function onRequest(context) {
     return new Response(res.body, { status: res.status,
       statusText: res.statusText, headers });
   }
-  // content-language-2026-12-22: HTML responses carried no
+  // public-machine-cors-2026-12-22 (continued): same family
+     // on the actual GET/HEAD 200 -- ACAO * and CORP
+     // cross-origin so other sites/tools can fetch them.
+     if ((context.request.method === "GET" ||
+          context.request.method === "HEAD") &&
+         res.status === 200 &&
+         PUBLIC_MACHINE_CORS.test(url.pathname)) {
+       const corsHeaders = new Headers(res.headers);
+       corsHeaders.set("access-control-allow-origin", "*");
+       corsHeaders.set("cross-origin-resource-policy",
+         "cross-origin");
+       res = new Response(res.body, { status: res.status,
+         statusText: res.statusText, headers: corsHeaders });
+     }
+     // content-language-2026-12-22: HTML responses carried no
   // Content-Language header live (GET/HEAD, 200/localised 404,
   // all 12 languages) although <html lang> declares the language
   // correctly, so header-only clients saw no language at all.
