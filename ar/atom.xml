@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ar">
   <title>Lead-Free Generation Organization — التحديثات</title>
-  <subtitle>ستمائة وخمسون مقالًا تفسيرية بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
+  <subtitle>خمسمائة وأربعة وستون مقالًا تفسيرية بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
   <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/" />
   <link href="https://leadfreegeneration.org/ar/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ar/atom.xml</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
@@ -21,12 +21,712 @@
     <id>https://leadfreegeneration.org/ar/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>الأدلة الجيدة تستحق أن تسافر. ساعدوا في العثور على متطوعين لنقل أرقام الرصاص الموثقة إلى الصحافة الدولية.</summary>
-    <content type="text">الأدلة الجيدة تستحق أن تسافر. ساعدوا في العثور على متطوعين لنقل أرقام الرصاص الموثقة إلى الصحافة الدولية.</content>
+    <summary>الأدلة الجيدة تستحق أن تسافر. ساعدونا في العثور على متطوعين وتقديمهم ممن يستطيعون نقل الأرقام الموثقة عن الرصاص وصحة الأطفال إلى الصحف والمجلات والنشرات الصحية الدولية — بصراحة ودقة ومع إرفاق مصادرها.</summary>
+    <content type="text">الأدلة الجيدة تستحق أن تسافر. ساعدونا في العثور على متطوعين وتقديمهم ممن يستطيعون نقل الأرقام الموثقة عن الرصاص وصحة الأطفال إلى الصحف والمجلات والنشرات الصحية الدولية — بصراحة ودقة ومع إرفاق مصادرها.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="تسمم الأطفال بالرصاص" />
   </entry>
-    <entry>
+  <entry>
+    <title>هل يمكن لحامض البطارية أن يحرق الملابس والجلد بسرعة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم. يمكن لحامض البطارية أن يتغلغل في الملابس العادية، ويدمر الألياف، ويحرق الجلد من تحتها، لذا يجب خلع الملابس الملوثة على الفور.</summary>
+    <content type="text">نعم. يمكن لحامض البطارية أن يتغلغل في الملابس العادية، ويدمر الألياف، ويحرق الجلد من تحتها، لذا يجب خلع الملابس الملوثة على الفور.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تعادل حمض البطارية بأمان في المنزل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-neutralize-battery-acid-safely-at-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-neutralize-battery-acid-safely-at-home/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يجب التعامل حصرياً مع الانسكابات الصغيرة في المنزل: احتوِ الانسكاب، وامصه، وأضف بيكربونات الصوديوم تدريجياً، ثم اجمع المخلفات باعتبارها نفايات خطرة.</summary>
+    <content type="text">يجب التعامل حصرياً مع الانسكابات الصغيرة في المنزل: احتوِ الانسكاب، وامصه، وأضف بيكربونات الصوديوم تدريجياً، ثم اجمع المخلفات باعتبارها نفايات خطرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يجب أن تفعل إذا انسكب حمض البطارية على الخرسانة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-should-you-do-if-battery-acid-spills-on-concrete/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-should-you-do-if-battery-acid-spills-on-concrete/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>أبعد الأشخاص، واحمِ المصارف، واحتوِ الحمض وامصه، وعادل المخلفات بحذر فقط، واجمع كل شيء باعتباره نفايات خطرة.</summary>
+    <content type="text">أبعد الأشخاص، واحمِ المصارف، واحتوِ الحمض وامصه، وعادل المخلفات بحذر فقط، واجمع كل شيء باعتباره نفايات خطرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يجب أن تفعل إذا كانت بطارية الرصاص الحمضية ساخنة عند اللمس؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>أوقف شحنها أو استخدامها، وأبعد أي شرارة عنها، واتركها تبرد دون لمسها في هواء جيدة تهويته، واخضعها للفحص قبل أي استخدام لاحق.</summary>
+    <content type="text">أوقف شحنها أو استخدامها، وأبعد أي شرارة عنها، واتركها تبرد دون لمسها في هواء جيدة تهويته، واخضعها للفحص قبل أي استخدام لاحق.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو مؤشر الهيدرومتر المدمج في بطارية السيارة، وهل يمكنك الوثوق به؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>العين الخضراء الصغيرة هي هيدرومتر ذو خلية واحدة: مفيدة بنظرة أولى على الشحن، ولكنها ليست أبداً دليلاً على سلامة البطارية بأكملها.</summary>
+    <content type="text">العين الخضراء الصغيرة هي هيدرومتر ذو خلية واحدة: مفيدة بنظرة أولى على الشحن، ولكنها ليست أبداً دليلاً على سلامة البطارية بأكملها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الانفلات الحراري في بطارية تنظيم الصمام الرصاصية الحمضية (VRLA)؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-thermal-runaway-in-a-vrla-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-thermal-runaway-in-a-vrla-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>الانفلات الحراري هو حلقة حرارية تغذي نفسها بنفسها أثناء الشحن: فالحرارة ترفع تيار الشحن، وهذا التيار يولد المزيد من الحرارة، وقد تتسبب البطارية في تنفيس الغازات أو انتفاخها.</summary>
+    <content type="text">الانفلات الحراري هو حلقة حرارية تغذي نفسها بنفسها أثناء الشحن: فالحرارة ترفع تيار الشحن، وهذا التيار يولد المزيد من الحرارة، وقد تتسبب البطارية في تنفيس الغازات أو انتفاخها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا يُشحن بنك بطاريات 24V بشكل غير متساوٍ؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-a-24v-battery-bank-charge-unevenly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-a-24v-battery-bank-charge-unevenly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>لأن الشاحن يرى الجهد الكلي فقط. فالاختلافات في العمر، أو المقاومة، أو درجات الحرارة، أو الكابلات، أو التوصيلات تجعل أحد نصفي النظام ذي الـ 12V يمتلئ قبل النصف الآخر.</summary>
+    <content type="text">لأن الشاحن يرى الجهد الكلي فقط. فالاختلافات في العمر، أو المقاومة، أو درجات الحرارة، أو الكابلات، أو التوصيلات تجعل أحد نصفي النظام ذي الـ 12V يمتلئ قبل النصف الآخر.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تعمل موازنات البطاريات في مجموعة بطاريات حمضية-رصاصية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يراقب جهاز موازنة البطاريات نقطة المنتصف بين البطاريات الموصولة على التوالي ويسحب التيار من البطارية الأكثر امتلاءً أثناء الشحن، لكي يتقارب النصفان في مستوى الشحن.</summary>
+    <content type="text">يراقب جهاز موازنة البطاريات نقطة المنتصف بين البطاريات الموصولة على التوالي ويسحب التيار من البطارية الأكثر امتلاءً أثناء الشحن، لكي يتقارب النصفان في مستوى الشحن.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكنك استبدال بطارية واحدة فقط في مجموعة بطاريات حمض-رصاص بجهد 48V؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>عادةً لا. في مجموعة بجهد 48V موصولة على التوالي، تتعرض بطارية جديدة واحدة بجانب ثلاث بطاريات قديمة للشحن الزائد بينما تبقى الوحدات القديمة ناقصة الشحن، لذا يجب استبدال المجموعة بأكملها.</summary>
+    <content type="text">عادةً لا. في مجموعة بجهد 48V موصولة على التوالي، تتعرض بطارية جديدة واحدة بجانب ثلاث بطاريات قديمة للشحن الزائد بينما تبقى الوحدات القديمة ناقصة الشحن، لذا يجب استبدال المجموعة بأكملها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تختار مقاس الكابل المناسب لمجموعة بطاريات الرصاص الحمضي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>حدِّد مقاس كابلات البطارية بناءً على التيار الذي يجب أن تنقله وانخفاض الجهد المحتمل — فعند 12 فولت، عادةً ما يكون الحد الثاني هو الحاسم.</summary>
+    <content type="text">حدِّد مقاس كابلات البطارية بناءً على التيار الذي يجب أن تنقله وانخفاض الجهد المحتمل — فعند 12 فولت، عادةً ما يكون الحد الثاني هو الحاسم.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تختبر كل بطارية في بنك موصول على التوالي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-test-each-battery-in-a-series-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-test-each-battery-in-a-series-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اشحن البنك بالكامل ودعه يستريح، ثم قس كل بطارية على أطرافها الخاصة وافحص كل خلية مغمورة، وقارن القراءات جنباً إلى جنب.</summary>
+    <content type="text">اشحن البنك بالكامل ودعه يستريح، ثم قس كل بطارية على أطرافها الخاصة وافحص كل خلية مغمورة، وقارن القراءات جنباً إلى جنب.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لبطارية ضعيفة واحدة أن تدمر مجموعة بطاريات عربة جولف كاملة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم. تحدّ بطارية ضعيفة واحدة من أداء مجموعة التوصيل على التوالي بأكملها، وتجبر البطاريات الأخرى على العمل بجهد أكبر، ويمكنها تقصير عمر كل بطارية مجاورة لها.</summary>
+    <content type="text">نعم. تحدّ بطارية ضعيفة واحدة من أداء مجموعة التوصيل على التوالي بأكملها، وتجبر البطاريات الأخرى على العمل بجهد أكبر، ويمكنها تقصير عمر كل بطارية مجاورة لها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تحتاج بطاريات عربات الجولف إلى إضافة الماء بانتظام؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-do-golf-cart-batteries-need-regular-watering/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-do-golf-cart-batteries-need-regular-watering/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تفقد بطاريات عربات الجولف المغمورة الماء على شكل غاز مع كل عملية شحن، لذا يجب فحص المستويات وتزويدها بالماء المقطر بعد الشحن.</summary>
+    <content type="text">تفقد بطاريات عربات الجولف المغمورة الماء على شكل غاز مع كل عملية شحن، لذا يجب فحص المستويات وتزويدها بالماء المقطر بعد الشحن.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تشحن بطاريات الرصاص الحمضية على متن القارب بأمان؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اشحن بطاريات القارب باستخدام شاحن بحري مناسب، وتوفير التهوية للهيدروجين، وتأمين الأقطاب، مع تجنب الشرر أو أبخرة الوقود أو الكابلات السائبة بالقرب منها.</summary>
+    <content type="text">اشحن بطاريات القارب باستخدام شاحن بحري مناسب، وتوفير التهوية للهيدروجين، وتأمين الأقطاب، مع تجنب الشرر أو أبخرة الوقود أو الكابلات السائبة بالقرب منها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الفرق بين بطاريات بدء التشغيل البحرية والبطاريات ذات دورة التفريغ العميق؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تُشغّل بطارية البدء البحرية المحرك عبر دفعات قصيرة؛ بينما تُشغّل بطارية دورة التفريغ العميق الأضواء، والأجهزة الإلكترونية، ومحركات التصيد لعدة ساعات.</summary>
+    <content type="text">تُشغّل بطارية البدء البحرية المحرك عبر دفعات قصيرة؛ بينما تُشغّل بطارية دورة التفريغ العميق الأضواء، والأجهزة الإلكترونية، ومحركات التصيد لعدة ساعات.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو حجم بطارية دورة العمق التي يحتاجها قارب الصيد؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اجمع الأمبير-ساعة التي تستهلكها محرك التصيد والأجهزة الإلكترونية في كل رحلة، ثم اختر بطارية بحجم ضعف ذلك على الأقل لتبقى قريباً من التفريغ النصفي.</summary>
+    <content type="text">اجمع الأمبير-ساعة التي تستهلكها محرك التصيد والأجهزة الإلكترونية في كل رحلة، ثم اختر بطارية بحجم ضعف ذلك على الأقل لتبقى قريباً من التفريغ النصفي.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تحافظ على بطارية القارب المصنوعة من الرصاص والحمض أثناء التخزين؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اشحنها بالكامل، وافصل أحمال القارب، وافظها باردة وجافة ومخفّاة التهوية، وافحصها وأشحنها وفق جدول زمني بحيث لا تبقى فارغة الشحنة أبداً.</summary>
+    <content type="text">اشحنها بالكامل، وافصل أحمال القارب، وافظها باردة وجافة ومخفّاة التهوية، وافحصها وأشحنها وفق جدول زمني بحيث لا تبقى فارغة الشحنة أبداً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تموت بطارية الدراجة النارية خلال الشتاء؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-a-motorcycle-battery-die-over-winter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-a-motorcycle-battery-die-over-winter/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نادراً ما يكون البرد وحده: فالتفريغ الذاتي والتيارات الاحتياطية وإيقاف الدراجة مشحونة جزئياً تفرغ بطارية صغيرة، ثم تسبب الكبرتة ضرراً دائماً.</summary>
+    <content type="text">نادراً ما يكون البرد وحده: فالتفريغ الذاتي والتيارات الاحتياطية وإيقاف الدراجة مشحونة جزئياً تفرغ بطارية صغيرة، ثم تسبب الكبرتة ضرراً دائماً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو حجم الشاحن الآمن لبطارية الدراجة النارية الرصاصية الحمضية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>حدد حجم الشاحن بما يتناسب مع البطارية: حوالي عشر سعتها بالأمبير-ساعة بالأمبير، مع ملف الجهد الصحيح للنوع السائل، أو AGM، أو الجل.</summary>
+    <content type="text">حدد حجم الشاحن بما يتناسب مع البطارية: حوالي عشر سعتها بالأمبير-ساعة بالأمبير، مع ملف الجهد الصحيح للنوع السائل، أو AGM، أو الجل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن شحن بطارية دراجة نارية باستخدام شاحن بطارية سيارة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>فقط باستخدام وضع دراجة نارية منخفض التيار يحدد الأمبير والجهد بشكل صحيح؛ فشاحن السيارات ذو الدخل المرتفع الثابت يمكن أن يتسبب في ارتفاع حرارة بطارية الدراجة الصغيرة.</summary>
+    <content type="text">فقط باستخدام وضع دراجة نارية منخفض التيار يحدد الأمبير والجهد بشكل صحيح؛ فشاحن السيارات ذو الدخل المرتفع الثابت يمكن أن يتسبب في ارتفاع حرارة بطارية الدراجة الصغيرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تحتاج بطاريات رافعات الشوكة الكهربائية إلى الشحن الفرصي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-do-electric-forklift-batteries-need-opportunity-charging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-do-electric-forklift-batteries-need-opportunity-charging/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يشحن الشحن الفرصي بطارية رافعة الشوكة جزئياً أثناء الاستراحات بحيث يمكن بطارية واحدة تغطية ورديات أطول - ولكن بشرط استخدام البطارية والشاحن المناسبين فقط.</summary>
+    <content type="text">يشحن الشحن الفرصي بطارية رافعة الشوكة جزئياً أثناء الاستراحات بحيث يمكن بطارية واحدة تغطية ورديات أطول - ولكن بشرط استخدام البطارية والشاحن المناسبين فقط.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تقوم بسقي بطاريات الرافعة الشوكية بأمان؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-water-forklift-batteries-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-water-forklift-batteries-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اسقِ بطاريات الرافعات الشوكية الغاطسة بعد الشحن الكامل، باستخدام الماء المقطر فقط، وحماية العينين والبشرة، مع التهوية — وليس أبداً قبل الشحن.</summary>
+    <content type="text">اسقِ بطاريات الرافعات الشوكية الغاطسة بعد الشحن الكامل، باستخدام الماء المقطر فقط، وحماية العينين والبشرة، مع التهوية — وليس أبداً قبل الشحن.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي بطارية الجر وكيف تختلف عن بطارية بدء التشغيل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تحرك بطارية الجر المركبة طوال وردية عمل كاملة؛ بينما تقوم بطارية بدء التشغيل بتشغيل المحرك فقط، ثم تظل بالقرب من حالة الشحن الكامل.</summary>
+    <content type="text">تحرك بطارية الجر المركبة طوال وردية عمل كاملة؛ بينما تقوم بطارية بدء التشغيل بتشغيل المحرك فقط، ثم تظل بالقرب من حالة الشحن الكامل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن تجديد بطاريات مزود الطاقة غير المنقطع (UPS) القديمة لاستخدامها كطاقة احتياطية منزلية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-old-ups-batteries-be-regenerated-for-home-backup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-old-ups-batteries-be-regenerated-for-home-backup/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>في بعض الأحيان، ولكن فقط بعد أن يثبت الاختبار السعة الحقيقية: معظم بطاريات مزود الطاقة غير المنقطع (UPS) المُحالة للتقاعد تكون تالفة، والنظام الاحتياطي المنزلي المُبني على الأمل يفشل في الظلام.</summary>
+    <content type="text">في بعض الأحيان، ولكن فقط بعد أن يثبت الاختبار السعة الحقيقية: معظم بطاريات مزود الطاقة غير المنقطع (UPS) المُحالة للتقاعد تكون تالفة، والنظام الاحتياطي المنزلي المُبني على الأمل يفشل في الظلام.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>متى يجب استبدال بطاريات الحمض والرصاص لمزود الطاقة غير المنقطع (UPS)؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/when-should-ups-lead-acid-batteries-be-replaced/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/when-should-ups-lead-acid-batteries-be-replaced/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>استبدل بطاريات الحمض والرصاص الخاصة بمزود الطاقة غير المنقطع (UPS) قبل أن تتسبب الشيخوخة، أو الحرارة، أو فشل الاختبار في عجزها عن تحمل الحمل الحقيقي أثناء انقطاع التيار الكهربائي الرئيسي.</summary>
+    <content type="text">استبدل بطاريات الحمض والرصاص الخاصة بمزود الطاقة غير المنقطع (UPS) قبل أن تتسبب الشيخوخة، أو الحرارة، أو فشل الاختبار في عجزها عن تحمل الحمل الحقيقي أثناء انقطاع التيار الكهربائي الرئيسي.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تختبر بطارية نظام طاقة الطوارئ (UPS) دون إيقاف تشغيل المعدات؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>استخدم الاختبار الذاتي لنظام طاقة الطوارئ (UPS)، أو فحص المقاومة أو التوصيل، وتتبع الاتجاهات المراقبة بينما يظل الحمل متصلاً بالطاقة؛ واحتفظ بالاختبارات الكاملة لتفريغ الشحنة لفترات الصيانة المخطط لها.</summary>
+    <content type="text">استخدم الاختبار الذاتي لنظام طاقة الطوارئ (UPS)، أو فحص المقاومة أو التوصيل، وتتبع الاتجاهات المراقبة بينما يظل الحمل متصلاً بالطاقة؛ واحتفظ بالاختبارات الكاملة لتفريغ الشحنة لفترات الصيانة المخطط لها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تتعطل بطاريات نظام الطاقة غير المنقطعة (UPS) حتى عندما نادرًا ما تُستخدم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-do-ups-batteries-fail-even-when-rarely-used/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-do-ups-batteries-fail-even-when-rarely-used/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>لأن بطارية نظام الطاقة غير المنقطعة تتقدم في السن وفقًا للتقويم وليس بسبب انقطاع التيار: فالسنوات التي تقضيها في الشحن العائم، وخصوصًا في الأجواء الحارة، تتسبب في تآكل الخلايا وجفافها حتى ينهار وقت التشغيل.</summary>
+    <content type="text">لأن بطارية نظام الطاقة غير المنقطعة تتقدم في السن وفقًا للتقويم وليس بسبب انقطاع التيار: فالسنوات التي تقضيها في الشحن العائم، وخصوصًا في الأجواء الحارة، تتسبب في تآكل الخلايا وجفافها حتى ينهار وقت التشغيل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو حجم العاكس الآمن لبطارية حمض رصاص بقدرة 12V؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>حدد حجمه بناءً على البطارية والكابلات وليس العكس: على بطارية واحدة بقدرة 12V، يُعد النطاق المتراوح بين بضع مئات إلى حوالي 1,000W هو النطاق المريح لمعظم المنازل.</summary>
+    <content type="text">حدد حجمه بناءً على البطارية والكابلات وليس العكس: على بطارية واحدة بقدرة 12V، يُعد النطاق المتراوح بين بضع مئات إلى حوالي 1,000W هو النطاق المريح لمعظم المنازل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>إلى متى يمكن لبطارية بحجم 200Ah تشغيل إضاءة المنزل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-long-can-a-200ah-battery-run-household-lights/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-long-can-a-200ah-battery-run-household-lights/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>مع الإضاءة باستخدام المصابيح ذات الصمام الثنائي الباعث للضوء (LED)، غالباً ما تستمر لعدة أَمْسيات: يمكن لبطارية 12V بسعة 200Ah مُفرَّغة حتى نصف سعتها تشغيل حمل إضاءة قدره 50W لمدة تقارب 20 ساعة عبر محول تيار (عاكس).</summary>
+    <content type="text">مع الإضاءة باستخدام المصابيح ذات الصمام الثنائي الباعث للضوء (LED)، غالباً ما تستمر لعدة أَمْسيات: يمكن لبطارية 12V بسعة 200Ah مُفرَّغة حتى نصف سعتها تشغيل حمل إضاءة قدره 50W لمدة تقارب 20 ساعة عبر محول تيار (عاكس).</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن بطارية حمض الرصاص تشغيل ثلاجة خلال انقطاع التيار الكهربائي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم، إذا كان العاكس قادراً على بدء تشغيل الضاغط وكانت البطارية تختزن ما يكفي من الطاقة القابلة للاستخدام؛ وعادةً ما تقصر بطارية السيارة الصغيرة وحدها عن تحقيق ذلك.</summary>
+    <content type="text">نعم، إذا كان العاكس قادراً على بدء تشغيل الضاغط وكانت البطارية تختزن ما يكفي من الطاقة القابلة للاستخدام؛ وعادةً ما تقصر بطارية السيارة الصغيرة وحدها عن تحقيق ذلك.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو قاطع الجهد المنخفض، ولماذا تحتاج بطارية الرصاص الحمضي إليه؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يقطع قاطع الجهد المنخفض أحمال التيار المستمر عند جهد مضبوط مسبقاً ويعيد توصيلها بعد إعادة الشحن، مما يمنع تفريغ بطارية الرصاص الحمضي بالكامل.</summary>
+    <content type="text">يقطع قاطع الجهد المنخفض أحمال التيار المستمر عند جهد مضبوط مسبقاً ويعيد توصيلها بعد إعادة الشحن، مما يمنع تفريغ بطارية الرصاص الحمضي بالكامل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تمنع التفريغ العميق في بطارية الطاقة الشمسية المنزلية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>حدد الحجم للاستخدام اليومي الخفيف، واترك وحدة التحكم والمحول يفصلان الأحمال مبكراً، وراقب حالة الشحن، وأعد الشحن بالكامل بمجرد أن تسمح الشمس بذلك.</summary>
+    <content type="text">حدد الحجم للاستخدام اليومي الخفيف، واترك وحدة التحكم والمحول يفصلان الأحمال مبكراً، وراقب حالة الشحن، وأعد الشحن بالكامل بمجرد أن تسمح الشمس بذلك.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي بطارية الرصاص الحمضية ذات الألواح الأنبوبية (OPzS)؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>بطارية OPzS هي خلية ثابتة ومغمورة تتواجد مادتها النشطة الموجبة داخل أنابيب منسوجة، وهي مصممة لعقود من الخدمة الاحتياطية والدورية.</summary>
+    <content type="text">بطارية OPzS هي خلية ثابتة ومغمورة تتواجد مادتها النشطة الموجبة داخل أنابيب منسوجة، وهي مصممة لعقود من الخدمة الاحتياطية والدورية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لمولد محمول شحن بطارية رصاص حمضي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-portable-generator-charge-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-portable-generator-charge-a-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم، بطريقتين: ببطء ودون تنظيم من مخرج التيار المستمر، أو بشكل صحيح عبر شاحن بطارية يعمل بمخرج التيار المتردد. الثانية أفضل.</summary>
+    <content type="text">نعم، بطريقتين: ببطء ودون تنظيم من مخرج التيار المستمر، أو بشكل صحيح عبر شاحن بطارية يعمل بمخرج التيار المتردد. الثانية أفضل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي بطارية الرصاص والكربون؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-lead-carbon-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-lead-carbon-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>بطارية الرصاص والكربون هي بطارية رصاص حمضي أُضيف الكربون إلى صفيحتها السالبة، وهي مصممة لتحمل دورات الشحن الجزئي التي تتسبب في تلف البطاريات العادية.</summary>
+    <content type="text">بطارية الرصاص والكربون هي بطارية رصاص حمضي أُضيف الكربون إلى صفيحتها السالبة، وهي مصممة لتحمل دورات الشحن الجزئي التي تتسبب في تلف البطاريات العادية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو البصمة الكربونية لبطارية الرصاص الحمضية المجددة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>وجدت دراسة ماليزية من &quot;البوابة إلى البوابة&quot; (gate-to-gate) أن البصمة الكربونية تبلغ 199.91 kg CO2e لإحياء ست بطاريات صناعية، ولكن الحدود والافتراضات هي ما يحدد هذا الرقم.</summary>
+    <content type="text">وجدت دراسة ماليزية من &quot;البوابة إلى البوابة&quot; (gate-to-gate) أن البصمة الكربونية تبلغ 199.91 kg CO2e لإحياء ست بطاريات صناعية، ولكن الحدود والافتراضات هي ما يحدد هذا الرقم.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي كمية التهوية التي تحتاجها غرفة بطاريات الرصاص-الحامض؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>ما يكفي للحفاظ على نسبة الهيدروجين أقل من واحد بالمائة من هواء الغرفة: هذا الهدف الوحيد، وليس حجم المروحة التخميني، هو الغرض من تهوية غرفة البطاريات.</summary>
+    <content type="text">ما يكفي للحفاظ على نسبة الهيدروجين أقل من واحد بالمائة من هواء الغرفة: هذا الهدف الوحيد، وليس حجم المروحة التخميني، هو الغرض من تهوية غرفة البطاريات.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لإعادة تجديد البطاريات تقليل الحاجة إلى تعدين الرصاص الجديد؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم، على الهامش: فكل سنة خدمة إضافية موثوقة تؤجل الحاجة إلى بطارية بديلة، إلا أن إعادة التدوير توفر بالفعل الجزء الأكبر من الرصاص المكرر.</summary>
+    <content type="text">نعم، على الهامش: فكل سنة خدمة إضافية موثوقة تؤجل الحاجة إلى بطارية بديلة، إلا أن إعادة التدوير توفر بالفعل الجزء الأكبر من الرصاص المكرر.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يجب وسم البطاريات المجددة للمشترين؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-should-regenerated-batteries-be-labelled-for-buyers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-should-regenerated-batteries-be-labelled-for-buyers/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>وسم البطارية بوضوح على أنها مجددة، واذكر اسم من أقام بالعمل، واطبع السعة المقاسة، وتاريخ الاختبار، والتقييم الأصلي، والضمان على البطارية.</summary>
+    <content type="text">وسم البطارية بوضوح على أنها مجددة، واذكر اسم من أقام بالعمل، واطبع السعة المقاسة، وتاريخ الاختبار، والتقييم الأصلي، والضمان على البطارية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي السعة التي يجب أن تبلغها البطارية المجددة مقارنة بالبطارية الجديدة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>لا توجد نسبة مئوية عالمية لعملية التجديد: احكم على الأمبير-ساعة المقاس مقابل القيمة المكتوبة على لوحة البيانات ومتطلبات المهمة، على أن يتم الاتفاق على علامة النجاح مسبقاً.</summary>
+    <content type="text">لا توجد نسبة مئوية عالمية لعملية التجديد: احكم على الأمبير-ساعة المقاس مقابل القيمة المكتوبة على لوحة البيانات ومتطلبات المهمة، على أن يتم الاتفاق على علامة النجاح مسبقاً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تحتاج البطارية المجددة إلى اختبار سعة قبل البيع؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يثبت اختبار السعة مقدار الطاقة التي تحتفظ بها البطارية المجددة بالفعل، لكي يدفع المشترون ثمن الأداء المقاس، وليس بناءً على قراءة جهد كهربائي باعثة على الأمل.</summary>
+    <content type="text">يثبت اختبار السعة مقدار الطاقة التي تحتفظ بها البطارية المجددة بالفعل، لكي يدفع المشترون ثمن الأداء المقاس، وليس بناءً على قراءة جهد كهربائي باعثة على الأمل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يعني رمز التاريخ الموجود على بطارية الرصاص الحمضية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يخبرك رمز التاريخ بموعد تصنيع البطارية أو شحنها، وليس بمدى سلامتها — وكل مصنع يكتب هذا الرمز بطريقته الخاصة.</summary>
+    <content type="text">يخبرك رمز التاريخ بموعد تصنيع البطارية أو شحنها، وليس بمدى سلامتها — وكل مصنع يكتب هذا الرمز بطريقته الخاصة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تحدد خليةً ميتة (بدارة قصيرة) في بطارية السيارة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>اشحن البطارية وأرِحها، ثم افحص جهدها في حالة الراحة، وبالنسبة للأنواع السائلة، افحص الكثافة النوعية لكل خلية: فالخلية التي تقل بكثير عن البقية تشير إلى وجود بدارة قصيرة.</summary>
+    <content type="text">اشحن البطارية وأرِحها، ثم افحص جهدها في حالة الراحة، وبالنسبة للأنواع السائلة، افحص الكثافة النوعية لكل خلية: فالخلية التي تقل بكثير عن البقية تشير إلى وجود بدارة قصيرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما الذي يسبب حدوث قصر دائرائي (شورت) في خلية بطارية الرصاص الحمضية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تحدث قصر الدائرة في الخلية عندما يتشكل مسار موصل بين صفيحتيها الموجبة والسالبة، وعادة ما ينجم ذلك عن المواد المتساقطة، أو تلف الفاصل، أو تضرر الصفائح.</summary>
+    <content type="text">تحدث قصر الدائرة في الخلية عندما يتشكل مسار موصل بين صفيحتيها الموجبة والسالبة، وعادة ما ينجم ذلك عن المواد المتساقطة، أو تلف الفاصل، أو تضرر الصفائح.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن إصلاح علبة البطارية المشققة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-cracked-battery-case-be-repaired/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-cracked-battery-case-be-repaired/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>لا ينبغي ترقيع علبة بطارية الرصاص الحمضية المشققة بغرض مواصلة استخدامها: أوقف شحنها، واحتوِ أي تسرب للحامض، وأرسل البطارية لإعادة التدوير.</summary>
+    <content type="text">لا ينبغي ترقيع علبة بطارية الرصاص الحمضية المشققة بغرض مواصلة استخدامها: أوقف شحنها، واحتوِ أي تسرب للحامض، وأرسل البطارية لإعادة التدوير.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تسرب غطاء البطارية الحمض أحياناً؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-do-battery-caps-sometimes-leak-acid/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-do-battery-caps-sometimes-leak-acid/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تتسرب الحوامض من أغطية البطاريات عندما تكون الخلايا ممتلئة بشكل زائد، أو مشحونة بشكل زائد، أو مائلة، أو مزودة بأغطية مفكوكة أو تالفة، مما يسمح للإلكتروليت بالهرب مع الغاز المتصاعد.</summary>
+    <content type="text">تتسرب الحوامض من أغطية البطاريات عندما تكون الخلايا ممتلئة بشكل زائد، أو مشحونة بشكل زائد، أو مائلة، أو مزودة بأغطية مفكوكة أو تالفة، مما يسمح للإلكتروليت بالهرب مع الغاز المتصاعد.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تتحقق من مستوى الإلكتروليت دون فتح بطارية مغلقة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>لا يمكنك رؤية الإلكتروليت في البطارية المغلقة، لذا تتحقق من حالتها كهربائياً: من خلال جهد الراحة، أو اختبار الموصلية أو اختبار الحمل، والفحص البصري.</summary>
+    <content type="text">لا يمكنك رؤية الإلكتروليت في البطارية المغلقة، لذا تتحقق من حالتها كهربائياً: من خلال جهد الراحة، أو اختبار الموصلية أو اختبار الحمل، والفحص البصري.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يحدث إذا كان مستوى إلكتروليت البطارية منخفضاً للغاية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-happens-if-battery-electrolyte-level-is-too-low/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-happens-if-battery-electrolyte-level-is-too-low/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>يؤدي انخفاض الإلكتروليت إلى تعريض قمم الصفائح للهواء، مما يسبب التآكل، والكبرتة، والفقد الدائم في السعة، كما يمكن أن يؤدي إلى ارتفاع حرارة البطارية.</summary>
+    <content type="text">يؤدي انخفاض الإلكتروليت إلى تعريض قمم الصفائح للهواء، مما يسبب التآكل، والكبرتة، والفقد الدائم في السعة، كما يمكن أن يؤدي إلى ارتفاع حرارة البطارية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن ملء بطارية الرصاص الحمضية بالماء أكثر من اللازم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-lead-acid-battery-be-overfilled-with-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-lead-acid-battery-be-overfilled-with-water/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>نعم. إن ملء بطارية رصاص حمضية مغمورة فوق مستوى الحد المخصص لها يؤدي إلى تخفيف الإلكتروليت ويمكن أن يدفع الحمض خارج أغطية الفتحات أثناء الشحن.</summary>
+    <content type="text">نعم. إن ملء بطارية رصاص حمضية مغمورة فوق مستوى الحد المخصص لها يؤدي إلى تخفيف الإلكتروليت ويمكن أن يدفع الحمض خارج أغطية الفتحات أثناء الشحن.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا تفقد بطارية الرصاص الحمضي سعتها في الطقس الحار؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>تؤدي الحرارة إلى زيادة طاقة بطارية الرصاص الحمضي لفترة وجيزة، ثم تعمل بانتظام على إزالة السعة القابلة للاستخدام من خلال التفريغ الذاتي الأسرع، وفقدان الماء، وتآكل الألواح.</summary>
+    <content type="text">تؤدي الحرارة إلى زيادة طاقة بطارية الرصاص الحمضي لفترة وجيزة، ثم تعمل بانتظام على إزالة السعة القابلة للاستخدام من خلال التفريغ الذاتي الأسرع، وفقدان الماء، وتآكل الألواح.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
     <title>كيف يمكن لأسرة أن تنشئ روتين تنظيف آمنًا من الرصاص للأطفال الصغار؟</title>
     <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-a-family-create-a-lead-safe-cleaning-routine-for-toddlers/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />

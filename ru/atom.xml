@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ru">
   <title>Lead-Free Generation Organization — Обновления</title>
-  <subtitle>Шестьсот пятьдесят разъяснительных статей простым языком об отравлении свинцом у детей — что это такое, откуда оно берётся и что можно с этим сделать.</subtitle>
+  <subtitle>Пятьсот шестьдесят четыре разъяснительных статей простым языком об отравлении свинцом у детей — что это такое, откуда оно берётся и что можно с этим сделать.</subtitle>
   <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/" />
   <link href="https://leadfreegeneration.org/ru/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ru/atom.xml</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
@@ -21,12 +21,712 @@
     <id>https://leadfreegeneration.org/ru/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>Помогите волонтёрам донести проверенные данные о свинце и здоровье детей до международных газет — открыто, точно и с источниками.</summary>
-    <content type="text">Помогите волонтёрам донести проверенные данные о свинце и здоровье детей до международных газет — открыто, точно и с источниками.</content>
+    <summary>Хорошие доказательства заслуживают того, чтобы путешествовать. Пожалуйста, помогите нам найти и представить волонтёров, которые смогут донести проверенные данные о свинце и здоровье детей до международных газет, журналов и медицинских бюллетеней — открыто, точно и с приложенными источниками.</summary>
+    <content type="text">Хорошие доказательства заслуживают того, чтобы путешествовать. Пожалуйста, помогите нам найти и представить волонтёров, которые смогут донести проверенные данные о свинце и здоровье детей до международных газет, журналов и медицинских бюллетеней — открыто, точно и с приложенными источниками.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Отравление свинцом в детстве" />
   </entry>
-    <entry>
+  <entry>
+    <title>Может ли аккумуляторная кислота быстро прожечь одежду и кожу?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да. Аккумуляторная кислота может пропитать обычную одежду, разрушить волокна и обжечь кожу под ней, поэтому загрязненную одежду нужно немедленно снять.</summary>
+    <content type="text">Да. Аккумуляторная кислота может пропитать обычную одежду, разрушить волокна и обжечь кожу под ней, поэтому загрязненную одежду нужно немедленно снять.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как безопасно нейтрализовать аккумуляторную кислоту в домашних условиях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-neutralize-battery-acid-safely-at-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-neutralize-battery-acid-safely-at-home/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Дома следует ликвидировать только небольшие разливы: локализовать их, абсорбировать, постепенно добавлять бикарбонат, а затем собрать остатки как опасные отходы.</summary>
+    <content type="text">Дома следует ликвидировать только небольшие разливы: локализовать их, абсорбировать, постепенно добавлять бикарбонат, а затем собрать остатки как опасные отходы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что делать, если аккумуляторная кислота пролилась на бетон?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-battery-acid-spills-on-concrete/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-should-you-do-if-battery-acid-spills-on-concrete/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Держите людей на расстоянии, защитите стоки, локализуйте и абсорбируйте кислоту, осторожно нейтрализуйте только остатки и соберите всё как опасные отходы.</summary>
+    <content type="text">Держите людей на расстоянии, защитите стоки, локализуйте и абсорбируйте кислоту, осторожно нейтрализуйте только остатки и соберите всё как опасные отходы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что делать, если свинцово-кислотный аккумулятор горячий на ощупь?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Прекратите заряжать или использовать его, держите искры подальше, дайте остыть нетронутым в проветриваемом воздухе и проверьте перед любым дальнейшим использованием.</summary>
+    <content type="text">Прекратите заряжать или использовать его, держите искры подальше, дайте остыть нетронутым в проветриваемом воздухе и проверьте перед любым дальнейшим использованием.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое встроенный глаз-гидрометр в автомобильном аккумуляторе и можно ли ему доверять?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Маленький зеленый глаз — это одноэлементный гидрометр: он полезен для беглого взгляда на заряд, но никогда не является доказательством того, что весь аккумулятор здоров.</summary>
+    <content type="text">Маленький зеленый глаз — это одноэлементный гидрометр: он полезен для беглого взгляда на заряд, но никогда не является доказательством того, что весь аккумулятор здоров.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое тепловой разгон в VRLA аккумуляторе?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-thermal-runaway-in-a-vrla-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-thermal-runaway-in-a-vrla-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Тепловой разгон — это самоподдерживающийся цикл нагрева при зарядке: тепло повышает зарядный ток, этот ток создает еще больше тепла, и аккумулятор может начать стравливать газы или раздуваться.</summary>
+    <content type="text">Тепловой разгон — это самоподдерживающийся цикл нагрева при зарядке: тепло повышает зарядный ток, этот ток создает еще больше тепла, и аккумулятор может начать стравливать газы или раздуваться.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему аккумуляторная сборка 24V заряжается неравномерно?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-24v-battery-bank-charge-unevenly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-a-24v-battery-bank-charge-unevenly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Потому что зарядное устройство видит только общее напряжение. Различия в возрасте, сопротивлении, температуре, кабелях или соединениях приводят к тому, что одна 12V половина заполняется раньше другой.</summary>
+    <content type="text">Потому что зарядное устройство видит только общее напряжение. Различия в возрасте, сопротивлении, температуре, кабелях или соединениях приводят к тому, что одна 12V половина заполняется раньше другой.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как работают балансиры аккумуляторов в свинцово-кислотных сборках?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Балансир следит за состоянием средней точки между последовательно соединенными аккумуляторами и отбирает ток от более заряженного элемента во время зарядки, чтобы обе половины достигли одинакового уровня заряда.</summary>
+    <content type="text">Балансир следит за состоянием средней точки между последовательно соединенными аккумуляторами и отбирает ток от более заряженного элемента во время зарядки, чтобы обе половины достигли одинакового уровня заряда.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли заменить только одну батарею в сборе 48V из свинцово-кислотных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Обычно нет. В последовательно соединенном сборе 48V одна новая батарея рядом с тремя старыми будет перезаряжаться, в то время как старые устройства будут недозаряжаться, поэтому заменяйте весь комплект.</summary>
+    <content type="text">Обычно нет. В последовательно соединенном сборе 48V одна новая батарея рядом с тремя старыми будет перезаряжаться, в то время как старые устройства будут недозаряжаться, поэтому заменяйте весь комплект.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как выбрать правильный размер кабеля для блока свинцово-кислотных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Подбирайте размер аккумуляторных кабелей исходя из тока, который они должны пропускать, и падения напряжения, которое может возникнуть — при 12 вольтах обычно определяющим является второй предел.</summary>
+    <content type="text">Подбирайте размер аккумуляторных кабелей исходя из тока, который они должны пропускать, и падения напряжения, которое может возникнуть — при 12 вольтах обычно определяющим является второй предел.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как проверить каждую батарею в последовательной сборке?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-each-battery-in-a-series-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-test-each-battery-in-a-series-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Полностью зарядите и дайте сборке отдохнуть, затем измерьте напряжение на клеммах каждой батареи по отдельности и проверьте каждую обслуживаемую ячейку, сравнивая показания друг с другом.</summary>
+    <content type="text">Полностью зарядите и дайте сборке отдохнуть, затем измерьте напряжение на клеммах каждой батареи по отдельности и проверьте каждую обслуживаемую ячейку, сравнивая показания друг с другом.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли один слабый аккумулятор испортить весь аккумуляторный блок гольф-кара?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да. Один слабый аккумулятор ограничивает весь последовательный блок, заставляет остальные работать усерднее и может сократить срок службы каждого аккумулятора рядом с ним.</summary>
+    <content type="text">Да. Один слабый аккумулятор ограничивает весь последовательный блок, заставляет остальные работать усерднее и может сократить срок службы каждого аккумулятора рядом с ним.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему аккумуляторы гольф-каров требуют регулярного долива воды?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-golf-cart-batteries-need-regular-watering/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-golf-cart-batteries-need-regular-watering/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>В обслуживаемых аккумуляторах гольф-каров вода уходит в виде газа при каждом заряде, поэтому необходимо проверять уровень электролита и доливать дистиллированную воду после зарядки.</summary>
+    <content type="text">В обслуживаемых аккумуляторах гольф-каров вода уходит в виде газа при каждом заряде, поэтому необходимо проверять уровень электролита и доливать дистиллированную воду после зарядки.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как безопасно заряжать свинцово-кислотные аккумуляторы на лодке?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Заряжайте лодочные аккумуляторы с помощью подходящего морского зарядного устройства, обеспечивая вентиляцию для водорода, надежное крепление клемм и отсутствие искр, паров топлива или незакрепленных кабелей поблизости.</summary>
+    <content type="text">Заряжайте лодочные аккумуляторы с помощью подходящего морского зарядного устройства, обеспечивая вентиляцию для водорода, надежное крепление клемм и отсутствие искр, паров топлива или незакрепленных кабелей поблизости.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>В чем разница между морскими пусковыми и глубокоразрядными аккумуляторами?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Морской пусковой аккумулятор выдает энергию короткими мощными импульсами; глубокоразрядный аккумулятор часами обеспечивает работу освещения, электроники и электромоторов для троллинга.</summary>
+    <content type="text">Морской пусковой аккумулятор выдает энергию короткими мощными импульсами; глубокоразрядный аккумулятор часами обеспечивает работу освещения, электроники и электромоторов для троллинга.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какой емкости должен быть аккумулятор глубокого цикла для рыбацкой лодки?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Сложите количество ампер-часов, которые потребляют ваш электромотор и электроника за одну поездку, а затем выберите аккумулятор как минимум в два раза больше этого значения, чтобы оставаться в пределах половины разряда.</summary>
+    <content type="text">Сложите количество ампер-часов, которые потребляют ваш электромотор и электроника за одну поездку, а затем выберите аккумулятор как минимум в два раза больше этого значения, чтобы оставаться в пределах половины разряда.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как обслуживать лодочный свинцово-кислотный аккумулятор во время хранения?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Полностью зарядите его, отключите нагрузки лодки, держите его в прохладном, сухом и вентилируемом месте, а также проверяйте и подзаряжайте его по графику, чтобы он никогда не оставался разряженным.</summary>
+    <content type="text">Полностью зарядите его, отключите нагрузки лодки, держите его в прохладном, сухом и вентилируемом месте, а также проверяйте и подзаряжайте его по графику, чтобы он никогда не оставался разряженным.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему аккумулятор мотоцикла разряжается за зиму?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-motorcycle-battery-die-over-winter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-a-motorcycle-battery-die-over-winter/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Дело редко только в холоде: саморазряд, дежурное потребление и хранение частично заряженным опустошают маленький аккумулятор, а затем сульфатация наносит непоправимый ущерб.</summary>
+    <content type="text">Дело редко только в холоде: саморазряд, дежурное потребление и хранение частично заряженным опустошают маленький аккумулятор, а затем сульфатация наносит непоправимый ущерб.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какой размер зарядного устройства безопасен для мотоциклетного свинцово-кислотного аккумулятора?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Подбирайте размер зарядного устройства под аккумулятор: примерно одна десятая от его емкости в ампер-часах в амперах, с соответствующим профилем напряжения для обслуживаемых, AGM или гелевых типов.</summary>
+    <content type="text">Подбирайте размер зарядного устройства под аккумулятор: примерно одна десятая от его емкости в ампер-часах в амперах, с соответствующим профилем напряжения для обслуживаемых, AGM или гелевых типов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли заряжать мотоциклетный аккумулятор автомобильным зарядным устройством?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Только при наличии специального режима для мотоциклов с низким током, который правильно ограничивает силу тока и напряжение; автомобильное зарядное устройство с фиксированной высокой мощностью может перегреть маленький аккумулятор мотоцикла.</summary>
+    <content type="text">Только при наличии специального режима для мотоциклов с низким током, который правильно ограничивает силу тока и напряжение; автомобильное зарядное устройство с фиксированной высокой мощностью может перегреть маленький аккумулятор мотоцикла.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему аккумуляторам электропогрузчиков требуется подзарядка в перерывах?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-electric-forklift-batteries-need-opportunity-charging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-electric-forklift-batteries-need-opportunity-charging/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Подзарядка в перерывах (opportunity charging) позволяет восполнять заряд аккумулятора погрузчика во время пауз, чтобы одного аккумулятора хватало на более длительные смены, — но только при наличии подходящего аккумулятора и зарядного устройства.</summary>
+    <content type="text">Подзарядка в перерывах (opportunity charging) позволяет восполнять заряд аккумулятора погрузчика во время пауз, чтобы одного аккумулятора хватало на более длительные смены, — но только при наличии подходящего аккумулятора и зарядного устройства.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как безопасно доливать воду в аккумуляторы погрузчиков?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-water-forklift-batteries-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-water-forklift-batteries-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Доливайте воду в обслуживаемые аккумуляторы погрузчиков только после полного заряда, используя исключительно дистиллированную воду, средства защиты глаз и кожи, а также при наличии вентиляции — никогда не делайте этого перед зарядкой.</summary>
+    <content type="text">Доливайте воду в обслуживаемые аккумуляторы погрузчиков только после полного заряда, используя исключительно дистиллированную воду, средства защиты глаз и кожи, а также при наличии вентиляции — никогда не делайте этого перед зарядкой.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое тяговая аккумуляторная батарея и чем она отличается от стартерной?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Тяговая аккумуляторная батарея обеспечивает движение транспортного средства в течение рабочей смены; стартерная батарея лишь запускает двигатель, после чего работает почти при полном заряде.</summary>
+    <content type="text">Тяговая аккумуляторная батарея обеспечивает движение транспортного средства в течение рабочей смены; стартерная батарея лишь запускает двигатель, после чего работает почти при полном заряде.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли восстановить старые аккумуляторы ИБП для домашнего резервного питания?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-old-ups-batteries-be-regenerated-for-home-backup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-old-ups-batteries-be-regenerated-for-home-backup/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Иногда можно, но только после того, как тестирование подтвердит реальную емкость: большинство списанных аккумуляторов ИБП изношены, а домашняя система резервного питания, построенная на надежде, подведет в темноте.</summary>
+    <content type="text">Иногда можно, но только после того, как тестирование подтвердит реальную емкость: большинство списанных аккумуляторов ИБП изношены, а домашняя система резервного питания, построенная на надежде, подведет в темноте.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Когда следует заменять свинцово-кислотные аккумуляторы ИБП?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/when-should-ups-lead-acid-batteries-be-replaced/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/when-should-ups-lead-acid-batteries-be-replaced/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Заменяйте свинцово-кислотные аккумуляторы ИБП до того, как возраст, нагрев или неудачный тест сделают их неспособными выдержать реальную нагрузку при отключении электроэнергии.</summary>
+    <content type="text">Заменяйте свинцово-кислотные аккумуляторы ИБП до того, как возраст, нагрев или неудачный тест сделают их неспособными выдержать реальную нагрузку при отключении электроэнергии.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как протестировать аккумулятор ИБП, не отключая оборудование?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Используйте самотестирование ИБП, проверку импеданса или проводимости и мониторинг тенденций, пока нагрузка остается под питанием; оставьте тесты на полный разряд для запланированных окон обслуживания.</summary>
+    <content type="text">Используйте самотестирование ИБП, проверку импеданса или проводимости и мониторинг тенденций, пока нагрузка остается под питанием; оставьте тесты на полный разряд для запланированных окон обслуживания.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему аккумуляторы ИБП выходят из строя, даже если ими редко пользуются?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-ups-batteries-fail-even-when-rarely-used/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-ups-batteries-fail-even-when-rarely-used/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Аккумулятор ИБП стареет по календарю, а не по количеству отключений энергии: годы на подпитке (float charge), особенно в тепле, вызывают коррозию и высушивают элементы, пока время автономной работы не упадет до нуля.</summary>
+    <content type="text">Аккумулятор ИБП стареет по календарю, а не по количеству отключений энергии: годы на подпитке (float charge), особенно в тепле, вызывают коррозию и высушивают элементы, пока время автономной работы не упадет до нуля.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какой мощности инвертор безопасен для свинцово-кислотного аккумулятора 12V?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Подбирайте мощность исходя из аккумулятора и кабелей, а не наоборот: для одного аккумулятора 12V комфортным диапазоном для большинства домов будет от нескольких сотен до примерно 1,000W.</summary>
+    <content type="text">Подбирайте мощность исходя из аккумулятора и кабелей, а не наоборот: для одного аккумулятора 12V комфортным диапазоном для большинства домов будет от нескольких сотен до примерно 1,000W.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как долго аккумулятор емкостью 200Ah может питать домашнее освещение?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-can-a-200ah-battery-run-household-lights/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-long-can-a-200ah-battery-run-household-lights/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>С использованием светодиодного освещения — часто на несколько вечеров: аккумулятор 12V 200Ah, разряженный наполовину, может питать освещение мощностью 50W примерно 20 часов через инвертор.</summary>
+    <content type="text">С использованием светодиодного освещения — часто на несколько вечеров: аккумулятор 12V 200Ah, разряженный наполовину, может питать освещение мощностью 50W примерно 20 часов через инвертор.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли свинцово-кислотный аккумулятор питать холодильник во время отключения электричества?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да, если инвертор может запустить компрессор, а аккумулятор держит достаточно полезной энергии; одного маленького автомобильного аккумулятора обычно не хватит.</summary>
+    <content type="text">Да, если инвертор может запустить компрессор, а аккумулятор держит достаточно полезной энергии; одного маленького автомобильного аккумулятора обычно не хватит.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое устройство защиты от низкого напряжения и зачем оно нужно свинцово-кислотному аккумулятору?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Устройство защиты от низкого напряжения (LVD) отключает нагрузки постоянного тока при заданном напряжении и подключает их снова после подзарядки, предотвращая глубокий разряд свинцово-кислотного аккумулятора.</summary>
+    <content type="text">Устройство защиты от низкого напряжения (LVD) отключает нагрузки постоянного тока при заданном напряжении и подключает их снова после подзарядки, предотвращая глубокий разряд свинцово-кислотного аккумулятора.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как предотвратить глубокий разряд домашней солнечной батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Выбирайте емкость с расчетом на неглубокое ежедневное использование, позволяйте контроллеру и инвертору отключать нагрузку заранее, следите за уровнем заряда и проводите полную зарядку, как только это позволяет солнце.</summary>
+    <content type="text">Выбирайте емкость с расчетом на неглубокое ежедневное использование, позволяйте контроллеру и инвертору отключать нагрузку заранее, следите за уровнем заряда и проводите полную зарядку, как только это позволяет солнце.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое свинцово-кислотный аккумулятор с трубчатыми пластинами (OPzS)?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Аккумулятор OPzS представляет собой необслуживаемую стационарную ячейку, в которой положительный активный материал находится внутри тканых трубок; он рассчитан на десятилетия работы в режиме ожидания и циклического режима.</summary>
+    <content type="text">Аккумулятор OPzS представляет собой необслуживаемую стационарную ячейку, в которой положительный активный материал находится внутри тканых трубок; он рассчитан на десятилетия работы в режиме ожидания и циклического режима.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли портативный генератор заряжать свинцово-кислотный аккумулятор?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-portable-generator-charge-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-portable-generator-charge-a-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да, двумя способами: медленно и нерегулируемо через выход постоянного тока (DC), или правильно — через зарядное устройство, питаемое от выхода переменного тока (AC). Второй способ лучше.</summary>
+    <content type="text">Да, двумя способами: медленно и нерегулируемо через выход постоянного тока (DC), или правильно — через зарядное устройство, питаемое от выхода переменного тока (AC). Второй способ лучше.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое свинцово-углеродный аккумулятор?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-lead-carbon-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-lead-carbon-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Свинцово-углеродный аккумулятор — это свинцово-кислотный аккумулятор с добавлением углерода в отрицательную пластину, созданный для того, чтобы выдерживать циклы работы при частичном заряде, которые губят обычные аккумуляторы.</summary>
+    <content type="text">Свинцово-углеродный аккумулятор — это свинцово-кислотный аккумулятор с добавлением углерода в отрицательную пластину, созданный для того, чтобы выдерживать циклы работы при частичном заряде, которые губят обычные аккумуляторы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Каков углеродный след регенерированного свинцово-кислотного аккумулятора?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Одно малайзийское исследование по методу «от ворот до ворот» показало 199.91 kg CO2e для восстановления шести промышленных аккумуляторов, но именно границы и допущения определяют это число.</summary>
+    <content type="text">Одно малайзийское исследование по методу «от ворот до ворот» показало 199.91 kg CO2e для восстановления шести промышленных аккумуляторов, но именно границы и допущения определяют это число.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Сколько вентиляции требуется помещению со свинцово-кислотными аккумуляторами?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Достаточно столько, чтобы содержание водорода не превышало одного процента в воздухе помещения: именно эта цель, а не угаданный размер вентилятора, является предназначением вентиляции аккумуляторной.</summary>
+    <content type="text">Достаточно столько, чтобы содержание водорода не превышало одного процента в воздухе помещения: именно эта цель, а не угаданный размер вентилятора, является предназначением вентиляции аккумуляторной.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли регенерация аккумуляторов снизить потребность в новой добыче свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да, на пределе: каждый проверенный дополнительный год службы откладывает сменный аккумулятор, но переработка уже поставляет большую часть рафинированного свинца.</summary>
+    <content type="text">Да, на пределе: каждый проверенный дополнительный год службы откладывает сменный аккумулятор, но переработка уже поставляет большую часть рафинированного свинца.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как следует маркировать регенерированные аккумуляторы для покупателей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-should-regenerated-batteries-be-labelled-for-buyers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-should-regenerated-batteries-be-labelled-for-buyers/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Маркируйте их четко как регенерированные, указывайте название организации, выполнившей работу, и наносите на аккумулятор измеренную емкость, дату теста, номинальные характеристики и гарантию.</summary>
+    <content type="text">Маркируйте их четко как регенерированные, указывайте название организации, выполнившей работу, и наносите на аккумулятор измеренную емкость, дату теста, номинальные характеристики и гарантию.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какую емкость должна иметь регенерированная батарея по сравнению с новой?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Единого процента для регенерации не существует: оценивайте измеренные ампер-часы относительно номинальной емкости и поставленной задачи, предварительно согласовав критерий прохождения теста.</summary>
+    <content type="text">Единого процента для регенерации не существует: оценивайте измеренные ампер-часы относительно номинальной емкости и поставленной задачи, предварительно согласовав критерий прохождения теста.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему восстановленной аккумуляторной батарее требуется тест на емкость перед продажей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Тест на емкость доказывает, сколько энергии на самом деле удерживает восстановленная аккумуляторная батарея, чтобы покупатели платили за измеренные показатели, а не за многообещающие показания напряжения.</summary>
+    <content type="text">Тест на емкость доказывает, сколько энергии на самом деле удерживает восстановленная аккумуляторная батарея, чтобы покупатели платили за измеренные показатели, а не за многообещающие показания напряжения.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что означает дата на аккумуляторе?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Дата на аккумуляторе указывает на то, когда он был изготовлен или отгружен, а не на то, насколько он исправен — и каждый производитель записывает этот код по-своему.</summary>
+    <content type="text">Дата на аккумуляторе указывает на то, когда он был изготовлен или отгружен, а не на то, насколько он исправен — и каждый производитель записывает этот код по-своему.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как определить закороченную ячейку в автомобильном аккумуляторе?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Зарядите и дайте аккумулятору отстояться, затем проверьте напряжение после отдыха и, для обслуживаемых типов, удельный вес в каждой ячейке: одна ячейка со значением значительно ниже остальных указывает на короткое замыкание.</summary>
+    <content type="text">Зарядите и дайте аккумулятору отстояться, затем проверьте напряжение после отдыха и, для обслуживаемых типов, удельный вес в каждой ячейке: одна ячейка со значением значительно ниже остальных указывает на короткое замыкание.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что вызывает короткое замыкание в ячейке свинцово-кислотного аккумулятора?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Короткое замыкание в ячейке происходит, когда между ее положительными и отрицательными пластинами образуется проводящий путь, обычно из-за осыпавшегося материала, выхода из строя сепаратора или повреждения пластин.</summary>
+    <content type="text">Короткое замыкание в ячейке происходит, когда между ее положительными и отрицательными пластинами образуется проводящий путь, обычно из-за осыпавшегося материала, выхода из строя сепаратора или повреждения пластин.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли отремонтировать треснувший корпус аккумулятора?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-cracked-battery-case-be-repaired/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-cracked-battery-case-be-repaired/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Треснувший корпус свинцово-кислотного аккумулятора не следует латать для дальнейшего использования: прекратите его зарядку, локализуйте утечку кислоты и отправьте аккумулятор на переработку.</summary>
+    <content type="text">Треснувший корпус свинцово-кислотного аккумулятора не следует латать для дальнейшего использования: прекратите его зарядку, локализуйте утечку кислоты и отправьте аккумулятор на переработку.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему крышки аккумулятора иногда протекают кислотой?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-battery-caps-sometimes-leak-acid/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-battery-caps-sometimes-leak-acid/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Крышки аккумулятора протекают, когда ячейки переполнены, перезаряжены, наклонены или оснащены неплотно прилегающими или поврежденными крышками, что позволяет электролиту выходить вместе с выделяющимся газом.</summary>
+    <content type="text">Крышки аккумулятора протекают, когда ячейки переполнены, перезаряжены, наклонены или оснащены неплотно прилегающими или поврежденными крышками, что позволяет электролиту выходить вместе с выделяющимся газом.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как проверить уровень электролита, не открывая герметичную батарею?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Вы не можете увидеть электролит в герметичной батарее, поэтому его состояние проверяют электрическими методами: по напряжению покоя, с помощью теста на проводимость или нагрузочного теста, а также путем осмотра.</summary>
+    <content type="text">Вы не можете увидеть электролит в герметичной батарее, поэтому его состояние проверяют электрическими методами: по напряжению покоя, с помощью теста на проводимость или нагрузочного теста, а также путем осмотра.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что происходит, если уровень электролита в аккумуляторе слишком низкий?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-happens-if-battery-electrolyte-level-is-too-low/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-happens-if-battery-electrolyte-level-is-too-low/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Низкий уровень электролита открывает верхние части пластин для контакта с воздухом, что вызывает коррозию, сульфатацию и необратимую потерю емкости, а также может привести к перегреву аккумулятора.</summary>
+    <content type="text">Низкий уровень электролита открывает верхние части пластин для контакта с воздухом, что вызывает коррозию, сульфатацию и необратимую потерю емкости, а также может привести к перегреву аккумулятора.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли перелить воду в свинцово-кислотный аккумулятор?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-be-overfilled-with-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-be-overfilled-with-water/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Да. Заполнение обслуживаемого свинцово-кислотного аккумулятора выше отметки уровня разбавляет электролит и может привести к вытеканию кислоты из крышек во время зарядки.</summary>
+    <content type="text">Да. Заполнение обслуживаемого свинцово-кислотного аккумулятора выше отметки уровня разбавляет электролит и может привести к вытеканию кислоты из крышек во время зарядки.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему свинцово-кислотный аккумулятор теряет емкость в жаркую погоду?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Тепло кратковременно повышает выходную мощность свинцово-кислотного аккумулятора, а затем неуклонно снижает полезную емкость из-за ускоренного саморазряда, потери воды и коррозии пластин.</summary>
+    <content type="text">Тепло кратковременно повышает выходную мощность свинцово-кислотного аккумулятора, а затем неуклонно снижает полезную емкость из-за ускоренного саморазряда, потери воды и коррозии пластин.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
     <title>Как семье создать безопасную в отношении свинца рутину уборки для малышей?</title>
     <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-a-family-create-a-lead-safe-cleaning-routine-for-toddlers/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />

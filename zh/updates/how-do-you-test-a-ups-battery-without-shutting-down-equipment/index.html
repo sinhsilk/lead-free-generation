@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>如何在不关闭设备的情况下测试 UPS 电池？ | Lead-Free Generation Organization</title>
+<meta name="description" content="在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。 测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — 最新动态" href="/zh/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — 最新动态 (JSON)" href="/zh/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — 最新动态 (Atom)" href="/zh/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/zh/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/zh/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="如何在不关闭设备的情况下测试 UPS 电池？ | Lead-Free Generation Organization">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。 测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-23">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="儿童铅中毒">
+<meta property="article:tag" content="儿童铅中毒">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何在不关闭设备的情况下测试 UPS 电池？ | Lead-Free Generation Organization">
+<meta name="twitter:description" content="在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。 测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — 让铅远离儿童的血液">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "让铅远离儿童的血液", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "一般咨询", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/zh/contact/", "availableLanguage": ["en", "vi"]}, "description": "一个由 RIDES 托管的项目，RIDES 是现有的越南法律实体，该项目正致力于注册为独立的国际非营利组织——通过再生铅酸电池而非熔炼它们，让铅远离儿童的血液。尚未注册为独立的非营利组织。", "knowsAbout": ["儿童铅中毒", "铅酸电池再生", "非正规电池回收"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/zh/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article", "headline": "如何在不关闭设备的情况下测试 UPS 电池？", "name": "如何在不关闭设备的情况下测试 UPS 电池？", "description": "在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。 测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-share.png", "contentUrl": "https://leadfreegeneration.org/assets/og-share.png", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-share.png", "inLanguage": "zh-CN", "articleSection": "儿童铅中毒", "keywords": "儿童铅中毒", "wordCount": 1723, "timeRequired": "PT5M", "citation": ["Midtronics, MDX-600 Series Battery Conductance and Electrical System Analyzers (2019) — non-invasive conductance testing of stationary batteries. https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf", "Eaton, The Easy Capacity Test and the Eaton 9395 UPS (2009) — full load and battery discharge testing without a load bank or facility downtime. https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf", "Schneider Electric, What is the expected life of my APC UPS VRLA battery? (2026) — three-to-five-year expected life and replacement guidance. https://www.se.com/us/en/faqs/FA158934/?year=2026", "US Environmental Protection Agency, Used Household Batteries (2024) — safe handling and recycling of spent batteries. https://www.epa.gov/recycle/used-household-batteries"], "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#webpage", "dateModified": "2026-12-23", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "name": "如何在不关闭设备的情况下测试 UPS 电池？ | Lead-Free Generation Organization", "description": "在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。 测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://leadfreegeneration.org/zh/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-share.png", "contentUrl": "https://leadfreegeneration.org/assets/og-share.png", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — 让铅远离儿童的血液", "name": "Lead-Free Generation Organization — 让铅远离儿童的血液"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#breadcrumb", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "name": "如何在不关闭设备的情况下测试 UPS 电池？", "inLanguage": "zh-CN", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://leadfreegeneration.org/zh/", "url": "https://leadfreegeneration.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "最新动态", "item": "https://leadfreegeneration.org/zh/updates/", "url": "https://leadfreegeneration.org/zh/updates/"}, {"@type": "ListItem", "position": 3, "name": "如何在不关闭设备的情况下测试 UPS 电池？", "item": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "url": "https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">跳至导航</a>
+<a class="skip-link" href="#main">跳至正文</a>
+<a class="skip-link" href="#site-footer">跳至页脚</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">一项致力于终结儿童铅中毒的国际倡议 · 正在全球寻求国家合作伙伴</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>语言 <span class="u-lang-code">ZH</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="en" hreflang="en">English</a><a href="/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a><a href="/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="hi" hreflang="hi">हिन्दी</a><a href="/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="es" hreflang="es">Español</a><a href="/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/zh/" aria-label="Lead-Free Generation Organization 让铅远离儿童的血液——首页">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Lead-Free Generation Organization 标志">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">让铅远离儿童的血液</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="主导航">
+      <a href="/zh/about/">关于我们</a><div class="has-sub"><a href="/zh/what-we-do/">我们的工作</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="“我们的工作”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div></div><div class="has-sub"><a href="/zh/academy/">学院</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="学院 子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div></div><div class="has-sub"><a href="/zh/network/">网络</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="网络子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="has-sub"><a href="/zh/get-involved/">参与我们</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="“参与我们”子菜单"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+      <a class="cta" href="/zh/get-involved/"><span class="cta-full">参与我们</span><span class="cta-short">支持我们</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="菜单">
+    <form class="header-search" role="search" aria-label="搜索本站" action="/zh/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索页面与文章" aria-label="搜索本站" inputmode="search" autocorrect="off"><button type="submit">搜索</button></form>
+    <a href="/zh/about/">关于我们</a><div class="mm-row"><a href="/zh/what-we-do/">我们的工作</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="“我们的工作”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></div><div class="mm-row"><a href="/zh/academy/">学院</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="学院 子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/zh/academy/">学院</a><a href="/zh/academy/catalog/">课程目录</a><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a><a href="/zh/academy/bat/">BAT — 铅电池生命周期、安全回收与职业安全</a><a href="/zh/academy/wst/">WST — 废物管理、EPR 与地方环境政策</a><a href="/zh/academy/gis/">GIS — 数据、GIS 与环境暴露监测</a><a href="/zh/academy/res/">RES — 科学研究、写作与证据传播</a><a href="/zh/academy/npo/">NPO — 非营利领导、伦理筹款与项目管理</a><a href="/zh/academy/esg/">ESG — ESG、可持续发展报告与气候治理</a><a href="/zh/academy/car/">CAR — 碳、气候与能源</a><a href="/zh/academy/env/">ENV — 环境、污染控制与公共卫生</a><a href="/zh/academy/ene/">ENE — 能源、气候韧性与建成环境</a><a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a><a href="/zh/academy/library/">图书馆</a><a href="/zh/learn/">开放课程</a><a href="/zh/toolkit/">免费工具包</a><a href="/zh/learn/exam/">在线考试与证书</a><a href="/zh/verify/">验证证书</a><a href="/zh/academy/practitioner/">从业者级别</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/regulations/">规章</a><a href="/zh/academy/help/">帮助与常见问题</a><a href="/zh/academy/dashboard/">我的学习面板</a></div><div class="mm-row"><a href="/zh/network/">网络</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="网络子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/zh/network/affiliates/">项目联结组织</a><a href="/zh/network/">网络</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/what-we-do/country-partnerships/">国家合作伙伴关系</a><a href="/zh/what-we-do/regeneration-network/">再生网络</a><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a><a href="/zh/academy/cohorts/">学习组与社区</a><a href="/zh/get-involved/partner/">成为国家合作伙伴</a><a href="/zh/contact/">联系我们</a></div><a href="/zh/updates/" class="nav-articles" aria-current="true">文章 / 最新动态</a><a href="/zh/evidence/">证据</a><a href="/zh/where-we-work/">我们在哪里开展工作</a><a href="/zh/transparency/">透明度</a><div class="mm-row"><a href="/zh/get-involved/">参与我们</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="“参与我们”子菜单"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/zh/get-involved/partner/">合作伙伴</a><a href="/zh/get-involved/funder/">资助方</a><a href="/zh/get-involved/knowledge/">知识</a></div><a href="/zh/donate/">资助讨论</a><a href="/zh/contact/">联系我们</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="面包屑导航"><ol><li><a href="/zh/">首页</a></li><li class="crumb-mid"><a href="/zh/updates/">最新动态</a></li><li><span aria-current="page">如何在不关闭设备的情况下测试 UPS 电池？</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">文章</p><h1>如何在不关闭设备的情况下测试 UPS 电池？</h1><p class="lede">在负载保持通电的状态下，使用 UPS 自检、阻抗或电导检测以及监控趋势；将完整的放电测试留到计划好的窗口期进行。</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">阅读约 5 分钟</p>
+<nav class="toc" aria-label="目录"><h2>目录</h2><ul><li><a href="#第一层-ups-自带的自检">第一层：UPS 自带的自检</a></li><li><a href="#第二层-阻抗和电导趋势分析">第二层：阻抗和电导趋势分析</a></li><li><a href="#第三层-外观检查和充电器检测">第三层：外观检查和充电器检测</a></li><li><a href="#在不中断负载的情况下进行放电测试">在不中断负载的情况下进行放电测试</a></li><li><a href="#结论">结论</a></li><li><a href="#sources">来源</a></li></ul></nav>
+<p>测试 UPS 电池和保护负载安全是两个背道而驰的目标：证明运行时间的唯一测试是实际放电，但没有人希望通过停掉受保护的设备来发现电池已经报废。实际的解决方案是采用分层常规方法。在一切保持通电的情况下，频繁的非破坏性检测可以捕获大多数劣化情况，而极少进行且有目的地进行的受控放电测试则可以在风险可控时确认电池容量。<a href="/updates/backup-batteries-fail-silently/">备用电池会无声无息地失效</a>解释了为什么未经测试的备用电源是一场赌博。</p>
+<h2 id="第一层-ups-自带的自检" tabindex="-1">第一层：UPS 自带的自检</h2>
+<p>大多数 UPS 设备都可以运行简短的自检，这些自检可以按计划自动运行，也可以通过前操作面板或管理软件按需手动运行。设备会将负载短暂切换到电池，或在内部给电池加载几秒钟，并检查电压是否能维持。在此期间，设备将保持通电状态，如果测试失败，则会触发更换电池报警。启用计划自检，确保报警能传达给人员，而不是记录在无声的日志中，并记录测试结果和日期。需要明确其局限性：几秒钟的测试只能证明电池没有发生严重故障，但无法测量还剩下多少分钟的运行时间。老化电池可能会通过自检，但在实际停电时仍会过早崩溃。</p>
+<h2 id="第二层-阻抗和电导趋势分析" tabindex="-1">第二层：阻抗和电导趋势分析</h2>
+<p>电池阻抗或电导测试仪通过施加微弱的信号来测量内阻，而无需对电池进行放电，因此，合格的人员可以在 UPS 正常运行时按照 UPS 和测试仪手册对其进行测试。<a href="/zh/updates/how-does-a-conductance-battery-tester-work/">电导电池测试仪是如何工作的？</a>解释了其工作原理。这种测试的价值在于趋势分析：在安装或首次维护时记录每个单体电池的读数、浮充电压和温度，然后将后续读数与该基准及相邻单体电池进行比较。即使总电池组电压看起来正常，如果某个单体电池的电阻明显高于其基准值或相邻电池，则说明其正在劣化。Midtronics 的电导分析仪文档描述了这种针对固定电池的非侵入式方法 (Midtronics, 2019)。一些较大的 UPS 安装和电池监控系统正是通过自动化实现这一过程，持续记录单体电池的电压、阻抗和温度，并在出现漂移时发出报警——在预算允许的情况下，这是最强大的不停机方案。</p>
+<h2 id="第三层-外观检查和充电器检测" tabindex="-1">第三层：外观检查和充电器检测</h2>
+<p>肉眼和记录可以发现电子系统忽略的问题。应定期检查电池外壳有无鼓包、泄漏、腐蚀、连接松动或发热以及排气孔堵塞，并确认室温是否合理，因为高温是 UPS 电池老化的主要加速器。检查 UPS 报告的浮充充电是否正常，报警和事件日志中没有重复出现电池故障，且电池的使用年限在制造商的预期寿命内——Schneider Electric 将典型的 APC UPS 电池寿命定为 三到五年，并建议在大约 五年 前进行更换 (Schneider Electric, 2026)。仅将运行时间估算作为大致参考，因为许多估算值是计算得出的，而不是实测得出的。</p>
+<h2 id="在不中断负载的情况下进行放电测试" tabindex="-1">在不中断负载的情况下进行放电测试</h2>
+<p>当容量必须被证明时，应进行计划，而不是临时起意。保持设备通电的选择包括：在对电池进行放电测试时将负载转移到维护旁路或第二台 UPS；每次测试冗余配置中的一个电池组；或者使用具有内置容量测试功能的 UPS，该功能可在内部循环电能；Eaton 为其 9395 UPS 记录了这样一种测试，在不使用负载箱的情况下，并且在大多数情况下不需要停用设施，即可进行满载和电池放电测试 (Eaton, 2009)。<a href="/zh/updates/how-is-a-lead-acid-battery-capacity-test-done/">如何进行铅酸电池容量测试？</a>描述了放电测试和终止电压标准。实例计算（包含假设条件）：如果电池组的额定负载支持时间为 30 分钟，而在此负载下的受控测试在 21 分钟后达到终止电压，则它提供了约 70% 的额定运行时间，因此应当计划更换，而不是纠结。绝不要简单地拔掉正在运行的关键设备上的 UPS 插头来进行“测试”：如果电池虚弱，测试就会变成停电事故。同样地，旨在通过故意放电来重新获取电池容量的运行时间校准也应该是有计划、低频率的，并且只有在对负载有明确预案的情况下才能进行，因为测试后电池会处于部分放电状态。</p>
+<p>即使在断开市电的情况下，UPS 电池组也可能会产生危险的短路电流，并且在较大的系统中可能会产生危险的直流电压。内部测试、打开外壳以及将测试仪连接到单体电池的操作，属于应由配备绝缘工具并遵循制造商程序的合格服务人员进行的工作。保持电池直立，保持区域通风，如果单体电池出现鼓包、泄漏、发热或散发出臭鸡蛋气味，请停止操作，按照手册指示关闭系统，并致电服务人员。废弃电池应通过零售商或收集点回收，绝不能混入生活垃圾中 (US Environmental Protection Agency, 2024)。</p>
+<h2 id="结论" tabindex="-1">结论</h2>
+<p>您可以在不关闭任何设备的情况下了解很多信息：计划自检、与基准对比的阻抗或电导趋势分析、外观检查、温度和年限记录以及报警监控。将最具决定性的放电测试留到有旁路、冗余或内置测试功能的计划窗口期进行——绝不要让意外停电成为第一次真正的测试。</p>
+<h2 id="sources" tabindex="-1">来源</h2>
+<ul>
+<li>Midtronics, <em>MDX-600 Series Battery Conductance and Electrical System Analyzers</em> (2019) — non-invasive conductance testing of stationary batteries. <a href="https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf" type="application/pdf">https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf</a></li>
+<li>Eaton, <em>The Easy Capacity Test and the Eaton 9395 UPS</em> (2009) — full load and battery discharge testing without a load bank or facility downtime. <a href="https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf" type="application/pdf">https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf</a></li>
+<li>Schneider Electric, <em>What is the expected life of my APC UPS VRLA battery?</em> (2026) — three-to-five-year expected life and replacement guidance. <a href="https://www.se.com/us/en/faqs/FA158934/?year=2026">https://www.se.com/us/en/faqs/FA158934/?year=2026</a></li>
+<li>US Environmental Protection Agency, <em>Used Household Batteries</em> (2024) — safe handling and recycling of spent batteries. <a href="https://www.epa.gov/recycle/used-household-batteries">https://www.epa.gov/recycle/used-household-batteries</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>您的国家可能是下一个。</h2>
+      <p>申请面向任何国家已建立的组织。请告诉我们您在哪里、您已经在做什么——我们力求回复每一份认真的咨询。</p>
+    </div><a class="btn" href="/zh/get-involved/">参与我们</a></div><div class="related"><h2>阅读更多</h2><ul><li><a href="/zh/updates/what-is-a-load-test-for-a-car-battery/">汽车电池负载测试是什么？ →</a> <span class="reading-time">(阅读约 4 分钟)</span></li><li><a href="/zh/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/">什么是表面电荷，电池在电压测试前应静置多久？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/how-should-offices-schools-and-hospitals-dispose-of-ups-battery-banks-at-replacement-time/">办公室、学校和医院在更换时应如何处置 UPS 电池组？ →</a> <span class="reading-time">(阅读约 5 分钟)</span></li><li><a href="/zh/updates/">最新动态 →</a></li><li><a href="/zh/sources/">全部资料来源 →</a></li></ul></div><nav class="related article-pager" aria-label="文章导航"><ul><li><a rel="prev" href="/zh/updates/why-do-ups-batteries-fail-even-when-rarely-used/">← 上一篇文章: 为什么 UPS 电池即使很少使用也会失效？</a> <span class="reading-time">(阅读约 4 分钟)</span></li><li><a rel="next" href="/zh/updates/when-should-ups-lead-acid-batteries-be-replaced/">下一篇文章: UPS铅酸蓄电池应该何时更换？ →</a> <span class="reading-time">(阅读约 4 分钟)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-23">最近更新：2026年12月23日。</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Lead-Free Generation Organization 标志">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">让铅远离儿童的血液</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">一项正在全球寻求独立国家合作伙伴的国际倡议。</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">探索</h2>
+      <ul>
+        <li><a href="/zh/about/">关于我们</a></li>
+        <li><a href="/zh/what-we-do/">我们的工作</a></li>
+        <li><a href="/zh/academy/">学院</a></li>
+        <li><a href="/zh/network/">网络</a></li>
+        <li><a href="/zh/network/affiliates/">项目联结组织</a></li>
+        <li><a href="/zh/updates/">文章 / 最新动态</a></li>
+        <li><a href="/zh/evidence/">证据</a></li>
+        <li><a href="/zh/where-we-work/">我们在哪里开展工作</a></li>
+        <li><a href="/zh/transparency/">透明度</a></li>
+        <li><a href="/zh/donate/">资助讨论</a></li>
+        <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
+        <li><a href="/zh/sitemap/">网站地图</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">项目</h2>
+      <ul>
+        <li><a href="/zh/what-we-do/regeneration-network/">再生网络</a></li>
+        <li><a href="/zh/what-we-do/testing-child-health/">儿童健康（第二阶段）</a></li>
+        <li><a href="/zh/what-we-do/country-partnerships/">国家伙伴</a></li>
+        <li><a href="/zh/safeguarding/">儿童保护</a></li>
+        <li><a href="/zh/get-involved/">参与我们</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">联系方式</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/zh/press/">媒体</a></li>
+        <li><a href="/zh/press/republish/">可转载文章</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">本页面数字的资料来源</p><ul><li>见文章末尾的<a href="#sources">来源列表</a>。</li></ul><p class="src-more"><a href="/zh/sources/">全部资料来源 →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/zh/privacy/">隐私政策</a></li>
+      <li><a href="/zh/terms/">使用条款</a></li>
+      <li><a href="/zh/accessibility/">无障碍声明</a></li>
+      <li><a href="/zh/sitemap/">网站地图</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization。本页面内容可注明出处后分享。</p>
+    本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Chinese">
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">每月一期，人工管理。我们只保存您的电子邮件地址和语言；随时退订，我们即删除您的地址。我们绝不分享。首期将在我们的法律实体成立后发送——尚未承诺具体日期。</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/zh/feed.xml">RSS</a></p>
+    
+    <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
+    <p id="languages" tabindex="-1"><strong>语言:</strong> <a href="/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="zh-CN" hreflang="zh-CN" aria-current="true" class="u-white-bold">中文</a> · <a href="/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="hi" hreflang="hi">हिन्दी</a> · <a href="/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="es" hreflang="es">Español</a> · <a href="/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.zh.aebbec72.js"></script>
+</body>
+</html>

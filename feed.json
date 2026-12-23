@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Updates",
   "home_page_url": "https://leadfreegeneration.org/updates/",
   "feed_url": "https://leadfreegeneration.org/feed.json",
-  "description": "Six hundred fifty plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
+  "description": "Seven hundred one plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
   "language": "en",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -19,8 +19,1058 @@
       "id": "https://leadfreegeneration.org/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/",
       "url": "https://leadfreegeneration.org/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/",
       "title": "Help verified lead health figures reach international newspapers and journals",
-      "summary": "An open invitation to members and community: introduce volunteers who can carry verified lead and child-health figures into international newspapers and journals.",
-      "content_text": "An open invitation to members and community: introduce volunteers who can carry verified lead and child-health figures into international newspapers and journals.",
+      "summary": "Good evidence deserves to travel. Please help us find and introduce volunteers who can carry verified figures on lead and children’s health into international newspapers, magazines and health newsletters — openly, accurately and with their sources attached.",
+      "content_text": "Good evidence deserves to travel. Please help us find and introduce volunteers who can carry verified figures on lead and children’s health into international newspapers, magazines and health newsletters — openly, accurately and with their sources attached.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/",
+      "url": "https://leadfreegeneration.org/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/",
+      "title": "Can battery acid burn through clothing and skin quickly?",
+      "summary": "Yes. Battery acid can soak through ordinary clothing, destroy fibres and burn skin underneath, so contaminated clothing must come off at once.",
+      "content_text": "Yes. Battery acid can soak through ordinary clothing, destroy fibres and burn skin underneath, so contaminated clothing must come off at once.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-neutralize-battery-acid-safely-at-home/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-neutralize-battery-acid-safely-at-home/",
+      "title": "How do you neutralize battery acid safely at home?",
+      "summary": "Only a small spill should be tackled at home: contain it, absorb it, add bicarbonate gradually, then collect the residue as hazardous waste.",
+      "content_text": "Only a small spill should be tackled at home: contain it, absorb it, add bicarbonate gradually, then collect the residue as hazardous waste.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-should-you-do-if-battery-acid-spills-on-concrete/",
+      "url": "https://leadfreegeneration.org/updates/what-should-you-do-if-battery-acid-spills-on-concrete/",
+      "title": "What should you do if battery acid spills on concrete?",
+      "summary": "Keep people away, protect drains, contain and absorb the acid, neutralise only the residue carefully, and collect everything as hazardous waste.",
+      "content_text": "Keep people away, protect drains, contain and absorb the acid, neutralise only the residue carefully, and collect everything as hazardous waste.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/",
+      "url": "https://leadfreegeneration.org/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/",
+      "title": "What should you do if a lead-acid battery is hot to the touch?",
+      "summary": "Stop charging or using it, keep sparks away, let it cool untouched in ventilated air, and have it tested before any further use.",
+      "content_text": "Stop charging or using it, keep sparks away, let it cool untouched in ventilated air, and have it tested before any further use.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/",
+      "title": "What is the built-in hydrometer eye on a car battery, and can you trust it?",
+      "summary": "The little green eye is a one-cell hydrometer: useful as a first glance at charge, but never proof that the whole battery is healthy.",
+      "content_text": "The little green eye is a one-cell hydrometer: useful as a first glance at charge, but never proof that the whole battery is healthy.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-thermal-runaway-in-a-vrla-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-thermal-runaway-in-a-vrla-battery/",
+      "title": "What is thermal runaway in a VRLA battery?",
+      "summary": "Thermal runaway is a self-feeding heat loop on charge: heat raises charging current, that current makes more heat, and the battery can vent or bulge.",
+      "content_text": "Thermal runaway is a self-feeding heat loop on charge: heat raises charging current, that current makes more heat, and the battery can vent or bulge.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-24v-battery-bank-charge-unevenly/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-24v-battery-bank-charge-unevenly/",
+      "title": "Why does a 24V battery bank charge unevenly?",
+      "summary": "Because the charger sees only total voltage. Differences in age, resistance, temperature, cables or connections make one 12V half fill before the other.",
+      "content_text": "Because the charger sees only total voltage. Differences in age, resistance, temperature, cables or connections make one 12V half fill before the other.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/",
+      "url": "https://leadfreegeneration.org/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/",
+      "title": "How do battery balancers work in a lead-acid bank?",
+      "summary": "A balancer watches the midpoint between series batteries and draws current from the fuller one during charging, so both halves converge in charge.",
+      "content_text": "A balancer watches the midpoint between series batteries and draws current from the fuller one during charging, so both halves converge in charge.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/",
+      "url": "https://leadfreegeneration.org/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/",
+      "title": "Can you replace only one battery in a 48V lead-acid bank?",
+      "summary": "Usually no. In a 48V series bank one new battery beside three aged ones is overcharged while the old units stay undercharged, so replace the set.",
+      "content_text": "Usually no. In a 48V series bank one new battery beside three aged ones is overcharged while the old units stay undercharged, so replace the set.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/",
+      "title": "How do you choose the right cable size for a lead-acid battery bank?",
+      "summary": "Size battery cables for the current they must carry and the voltage they may drop — at 12 volts, the second limit usually decides.",
+      "content_text": "Size battery cables for the current they must carry and the voltage they may drop — at 12 volts, the second limit usually decides.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-test-each-battery-in-a-series-bank/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-test-each-battery-in-a-series-bank/",
+      "title": "How do you test each battery in a series bank?",
+      "summary": "Fully charge and rest the bank, then measure every battery on its own terminals and check each flooded cell, comparing readings side by side.",
+      "content_text": "Fully charge and rest the bank, then measure every battery on its own terminals and check each flooded cell, comparing readings side by side.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/",
+      "url": "https://leadfreegeneration.org/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/",
+      "title": "Can one weak battery ruin a whole golf cart battery pack?",
+      "summary": "Yes. One weak battery limits the whole series pack, forces the others to work harder, and can shorten the life of every battery beside it.",
+      "content_text": "Yes. One weak battery limits the whole series pack, forces the others to work harder, and can shorten the life of every battery beside it.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-golf-cart-batteries-need-regular-watering/",
+      "url": "https://leadfreegeneration.org/updates/why-do-golf-cart-batteries-need-regular-watering/",
+      "title": "Why do golf cart batteries need regular watering?",
+      "summary": "Flooded golf cart batteries lose water as gas on every charge, so levels must be checked and topped up with distilled water after charging.",
+      "content_text": "Flooded golf cart batteries lose water as gas on every charge, so levels must be checked and topped up with distilled water after charging.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/",
+      "title": "How do you charge lead-acid batteries on a boat safely?",
+      "summary": "Charge boat batteries with the right marine charger, ventilation for hydrogen, secured terminals, and no sparks, fuel vapour or loose cables nearby.",
+      "content_text": "Charge boat batteries with the right marine charger, ventilation for hydrogen, secured terminals, and no sparks, fuel vapour or loose cables nearby.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/",
+      "title": "What is the difference between marine starting and deep-cycle batteries?",
+      "summary": "A marine starting battery cranks the engine in short bursts; a deep-cycle battery runs lights, electronics and trolling motors for hours.",
+      "content_text": "A marine starting battery cranks the engine in short bursts; a deep-cycle battery runs lights, electronics and trolling motors for hours.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/",
+      "url": "https://leadfreegeneration.org/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/",
+      "title": "What size deep-cycle battery does a fishing boat need?",
+      "summary": "Add up the ampere-hours your trolling motor and electronics use per trip, then choose a battery at least twice that size to stay near half discharge.",
+      "content_text": "Add up the ampere-hours your trolling motor and electronics use per trip, then choose a battery at least twice that size to stay near half discharge.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/",
+      "title": "How do you maintain a boat lead-acid battery in storage?",
+      "summary": "Charge it fully, disconnect the boat's loads, keep it cool, dry and ventilated, and check and top it up on a schedule so it never sits discharged.",
+      "content_text": "Charge it fully, disconnect the boat's loads, keep it cool, dry and ventilated, and check and top it up on a schedule so it never sits discharged.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-motorcycle-battery-die-over-winter/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-motorcycle-battery-die-over-winter/",
+      "title": "Why does a motorcycle battery die over winter?",
+      "summary": "It is rarely cold alone: self-discharge, standby drains and parking partly charged empty a small battery, then sulfation does lasting damage.",
+      "content_text": "It is rarely cold alone: self-discharge, standby drains and parking partly charged empty a small battery, then sulfation does lasting damage.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/",
+      "title": "What size charger is safe for a motorcycle lead-acid battery?",
+      "summary": "Size the charger to the battery: about one tenth of its ampere-hour capacity in amps, with the correct voltage profile for flooded, AGM or gel type.",
+      "content_text": "Size the charger to the battery: about one tenth of its ampere-hour capacity in amps, with the correct voltage profile for flooded, AGM or gel type.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/",
+      "url": "https://leadfreegeneration.org/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/",
+      "title": "Can a motorcycle battery be charged with a car battery charger?",
+      "summary": "Only with a low-current motorcycle mode that limits amps and voltage correctly; a fixed high-output car charger can overheat a small bike battery.",
+      "content_text": "Only with a low-current motorcycle mode that limits amps and voltage correctly; a fixed high-output car charger can overheat a small bike battery.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-electric-forklift-batteries-need-opportunity-charging/",
+      "url": "https://leadfreegeneration.org/updates/why-do-electric-forklift-batteries-need-opportunity-charging/",
+      "title": "Why do electric forklift batteries need opportunity charging?",
+      "summary": "Opportunity charging tops up a forklift battery during breaks so one battery can cover longer shifts — but only with the right battery and charger.",
+      "content_text": "Opportunity charging tops up a forklift battery during breaks so one battery can cover longer shifts — but only with the right battery and charger.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-water-forklift-batteries-safely/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-water-forklift-batteries-safely/",
+      "title": "How do you water forklift batteries safely?",
+      "summary": "Water flooded forklift batteries after a full charge, with distilled water only, eye and skin protection, and ventilation — never before charging.",
+      "content_text": "Water flooded forklift batteries after a full charge, with distilled water only, eye and skin protection, and ventilation — never before charging.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/",
+      "title": "What is a traction battery and how is it different from a starter battery?",
+      "summary": "A traction battery moves a vehicle through a working shift; a starter battery only cranks an engine, then lives near full charge.",
+      "content_text": "A traction battery moves a vehicle through a working shift; a starter battery only cranks an engine, then lives near full charge.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-old-ups-batteries-be-regenerated-for-home-backup/",
+      "url": "https://leadfreegeneration.org/updates/can-old-ups-batteries-be-regenerated-for-home-backup/",
+      "title": "Can old UPS batteries be regenerated for home backup?",
+      "summary": "Sometimes, but only after testing proves real capacity: most retired UPS batteries are worn out, and a home backup built on hope fails in the dark.",
+      "content_text": "Sometimes, but only after testing proves real capacity: most retired UPS batteries are worn out, and a home backup built on hope fails in the dark.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/when-should-ups-lead-acid-batteries-be-replaced/",
+      "url": "https://leadfreegeneration.org/updates/when-should-ups-lead-acid-batteries-be-replaced/",
+      "title": "When should UPS lead-acid batteries be replaced?",
+      "summary": "Replace UPS lead-acid batteries before age, heat or a failed test leaves them unable to carry the real load through a mains outage.",
+      "content_text": "Replace UPS lead-acid batteries before age, heat or a failed test leaves them unable to carry the real load through a mains outage.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/",
+      "title": "How do you test a UPS battery without shutting down equipment?",
+      "summary": "Use the UPS self-test, impedance or conductance checks, and monitored trends while the load stays powered; save full discharge tests for planned windows.",
+      "content_text": "Use the UPS self-test, impedance or conductance checks, and monitored trends while the load stays powered; save full discharge tests for planned windows.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-ups-batteries-fail-even-when-rarely-used/",
+      "url": "https://leadfreegeneration.org/updates/why-do-ups-batteries-fail-even-when-rarely-used/",
+      "title": "Why do UPS batteries fail even when rarely used?",
+      "summary": "Because a UPS battery ages by calendar, not by outages: years on float charge, especially in heat, corrode and dry out the cells until runtime collapses.",
+      "content_text": "Because a UPS battery ages by calendar, not by outages: years on float charge, especially in heat, corrode and dry out the cells until runtime collapses.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/",
+      "title": "What inverter size is safe for a 12V lead-acid battery?",
+      "summary": "Size it to the battery and cables, not the other way round: on one 12V battery, a few hundred to about 1,000W is the comfortable range for most homes.",
+      "content_text": "Size it to the battery and cables, not the other way round: on one 12V battery, a few hundred to about 1,000W is the comfortable range for most homes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-long-can-a-200ah-battery-run-household-lights/",
+      "url": "https://leadfreegeneration.org/updates/how-long-can-a-200ah-battery-run-household-lights/",
+      "title": "How long can a 200Ah battery run household lights?",
+      "summary": "With LED lighting, often several evenings: a 12V 200Ah battery used to half charge can run 50W of lights for roughly 20 hours through an inverter.",
+      "content_text": "With LED lighting, often several evenings: a 12V 200Ah battery used to half charge can run 50W of lights for roughly 20 hours through an inverter.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/",
+      "url": "https://leadfreegeneration.org/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/",
+      "title": "Can a lead-acid battery power a refrigerator during a blackout?",
+      "summary": "Yes, if the inverter can start the compressor and the battery holds enough usable energy; a small car battery alone will usually fall short.",
+      "content_text": "Yes, if the inverter can start the compressor and the battery holds enough usable energy; a small car battery alone will usually fall short.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/",
+      "title": "What is a low-voltage disconnect, and why does a lead-acid battery need one?",
+      "summary": "A low-voltage disconnect cuts DC loads at a preset voltage and reconnects after recharge, stopping a lead-acid battery being drained flat.",
+      "content_text": "A low-voltage disconnect cuts DC loads at a preset voltage and reconnects after recharge, stopping a lead-acid battery being drained flat.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/",
+      "title": "How do you prevent deep discharge in a home solar battery?",
+      "summary": "Size for shallow daily use, let the controller and inverter cut loads early, watch state of charge, and recharge fully as soon as the sun allows.",
+      "content_text": "Size for shallow daily use, let the controller and inverter cut loads early, watch state of charge, and recharge fully as soon as the sun allows.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/",
+      "title": "What is a tubular-plate (OPzS) lead-acid battery?",
+      "summary": "An OPzS battery is a flooded stationary cell whose positive active material sits inside woven tubes, built for decades of standby and cycling service.",
+      "content_text": "An OPzS battery is a flooded stationary cell whose positive active material sits inside woven tubes, built for decades of standby and cycling service.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-portable-generator-charge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/can-a-portable-generator-charge-a-lead-acid-battery/",
+      "title": "Can a portable generator charge a lead-acid battery?",
+      "summary": "Yes, two ways: slowly and unregulated from its DC outlet, or properly through a battery charger powered by its AC output. The second is better.",
+      "content_text": "Yes, two ways: slowly and unregulated from its DC outlet, or properly through a battery charger powered by its AC output. The second is better.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-lead-carbon-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-lead-carbon-battery/",
+      "title": "What is a lead-carbon battery?",
+      "summary": "A lead-carbon battery is a lead-acid battery with carbon added to its negative plate, built to survive the partial-charge cycling that kills ordinary ones.",
+      "content_text": "A lead-carbon battery is a lead-acid battery with carbon added to its negative plate, built to survive the partial-charge cycling that kills ordinary ones.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/",
+      "title": "What is the carbon footprint of a regenerated lead-acid battery?",
+      "summary": "One Malaysian gate-to-gate study found 199.91 kg CO2e for reviving six industrial batteries, but boundaries and assumptions drive that number.",
+      "content_text": "One Malaysian gate-to-gate study found 199.91 kg CO2e for reviving six industrial batteries, but boundaries and assumptions drive that number.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/",
+      "url": "https://leadfreegeneration.org/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/",
+      "title": "How much ventilation does a lead-acid battery room need?",
+      "summary": "Enough to keep hydrogen below one percent of the room air: that single target, not a guessed fan size, is what battery-room ventilation is for.",
+      "content_text": "Enough to keep hydrogen below one percent of the room air: that single target, not a guessed fan size, is what battery-room ventilation is for.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/",
+      "url": "https://leadfreegeneration.org/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/",
+      "title": "Can battery regeneration reduce the need for new lead mining?",
+      "summary": "Yes, at the margin: every verified extra year of service defers a replacement battery, but recycling already supplies most refined lead.",
+      "content_text": "Yes, at the margin: every verified extra year of service defers a replacement battery, but recycling already supplies most refined lead.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-regenerated-batteries-be-labelled-for-buyers/",
+      "url": "https://leadfreegeneration.org/updates/how-should-regenerated-batteries-be-labelled-for-buyers/",
+      "title": "How should regenerated batteries be labelled for buyers?",
+      "summary": "Label it clearly as regenerated, name who did the work, and print the measured capacity, test date, original rating and warranty on the battery.",
+      "content_text": "Label it clearly as regenerated, name who did the work, and print the measured capacity, test date, original rating and warranty on the battery.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/",
+      "url": "https://leadfreegeneration.org/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/",
+      "title": "What capacity should a regenerated battery reach compared with new?",
+      "summary": "There is no universal percentage for regeneration: judge measured amp-hours against the nameplate rating and the job, with the pass mark agreed first.",
+      "content_text": "There is no universal percentage for regeneration: judge measured amp-hours against the nameplate rating and the job, with the pass mark agreed first.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/",
+      "title": "Why does a regenerated battery need a capacity test before sale?",
+      "summary": "A capacity test proves how much energy a regenerated battery actually holds, so buyers pay for measured performance, not a hopeful voltage reading.",
+      "content_text": "A capacity test proves how much energy a regenerated battery actually holds, so buyers pay for measured performance, not a hopeful voltage reading.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/",
+      "url": "https://leadfreegeneration.org/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/",
+      "title": "What does the date code on a lead-acid battery mean?",
+      "summary": "The date code tells you when a battery was made or shipped, not how healthy it is — and every maker writes that code in its own way.",
+      "content_text": "The date code tells you when a battery was made or shipped, not how healthy it is — and every maker writes that code in its own way.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/",
+      "title": "How do you identify a shorted cell in a car battery?",
+      "summary": "Charge and rest the battery, check rested voltage and, on flooded types, each cell's specific gravity: one cell far below the rest points to a short.",
+      "content_text": "Charge and rest the battery, check rested voltage and, on flooded types, each cell's specific gravity: one cell far below the rest points to a short.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/",
+      "url": "https://leadfreegeneration.org/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/",
+      "title": "What causes a lead-acid battery cell to short circuit?",
+      "summary": "A cell shorts when a conductive path forms between its positive and negative plates, usually from shed material, a failed separator, or plate damage.",
+      "content_text": "A cell shorts when a conductive path forms between its positive and negative plates, usually from shed material, a failed separator, or plate damage.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-cracked-battery-case-be-repaired/",
+      "url": "https://leadfreegeneration.org/updates/can-a-cracked-battery-case-be-repaired/",
+      "title": "Can a cracked battery case be repaired?",
+      "summary": "A cracked lead-acid battery case should not be patched for continued use: stop charging it, contain any acid leak, and send the battery for recycling.",
+      "content_text": "A cracked lead-acid battery case should not be patched for continued use: stop charging it, contain any acid leak, and send the battery for recycling.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-battery-caps-sometimes-leak-acid/",
+      "url": "https://leadfreegeneration.org/updates/why-do-battery-caps-sometimes-leak-acid/",
+      "title": "Why do battery caps sometimes leak acid?",
+      "summary": "Battery caps leak acid when cells are overfilled, overcharged, tilted or fitted with loose or damaged caps, letting electrolyte escape with venting gas.",
+      "content_text": "Battery caps leak acid when cells are overfilled, overcharged, tilted or fitted with loose or damaged caps, letting electrolyte escape with venting gas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/",
+      "title": "How do you check electrolyte level without opening a sealed battery?",
+      "summary": "You cannot see the electrolyte in a sealed battery, so you check its condition electrically: rested voltage, a conductance or load test, and inspection.",
+      "content_text": "You cannot see the electrolyte in a sealed battery, so you check its condition electrically: rested voltage, a conductance or load test, and inspection.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-happens-if-battery-electrolyte-level-is-too-low/",
+      "url": "https://leadfreegeneration.org/updates/what-happens-if-battery-electrolyte-level-is-too-low/",
+      "title": "What happens if battery electrolyte level is too low?",
+      "summary": "Low electrolyte exposes the tops of the plates to air, causing corrosion, sulfation and permanent capacity loss, and it can overheat the battery.",
+      "content_text": "Low electrolyte exposes the tops of the plates to air, causing corrosion, sulfation and permanent capacity loss, and it can overheat the battery.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-lead-acid-battery-be-overfilled-with-water/",
+      "url": "https://leadfreegeneration.org/updates/can-a-lead-acid-battery-be-overfilled-with-water/",
+      "title": "Can a lead-acid battery be overfilled with water?",
+      "summary": "Yes. Filling a flooded lead-acid battery above its level mark dilutes the electrolyte and can push acid out of the caps during charging.",
+      "content_text": "Yes. Filling a flooded lead-acid battery above its level mark dilutes the electrolyte and can push acid out of the caps during charging.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-23T00:00:00+00:00",
+      "date_modified": "2026-12-23T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/",
+      "title": "Why does a lead-acid battery lose capacity in hot weather?",
+      "summary": "Heat briefly raises a lead-acid battery's output, then steadily removes usable capacity through faster self-discharge, water loss and plate corrosion.",
+      "content_text": "Heat briefly raises a lead-acid battery's output, then steadily removes usable capacity through faster self-discharge, water loss and plate corrosion.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-23T00:00:00+00:00",

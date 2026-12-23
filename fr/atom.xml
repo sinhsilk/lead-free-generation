@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="fr">
   <title>Lead-Free Generation Organization — Actualités</title>
-  <subtitle>Six cent cinquante articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.</subtitle>
+  <subtitle>Cinq cent soixante-quatre articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.</subtitle>
   <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/" />
   <link href="https://leadfreegeneration.org/fr/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/fr/atom.xml</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
@@ -21,12 +21,712 @@
     <id>https://leadfreegeneration.org/fr/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>Les bonnes preuves méritent de voyager. Aidez à trouver des bénévoles pour porter des chiffres vérifiés sur le plomb dans la presse internationale.</summary>
-    <content type="text">Les bonnes preuves méritent de voyager. Aidez à trouver des bénévoles pour porter des chiffres vérifiés sur le plomb dans la presse internationale.</content>
+    <summary>Les bonnes preuves méritent de voyager. Aidez-nous à trouver et à présenter des bénévoles capables de porter des chiffres vérifiés sur le plomb et la santé des enfants dans les journaux, magazines et bulletins de santé internationaux, en toute transparence, avec précision et avec leurs sources.</summary>
+    <content type="text">Les bonnes preuves méritent de voyager. Aidez-nous à trouver et à présenter des bénévoles capables de porter des chiffres vérifiés sur le plomb et la santé des enfants dans les journaux, magazines et bulletins de santé internationaux, en toute transparence, avec précision et avec leurs sources.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Intoxication infantile au plomb" />
   </entry>
-    <entry>
+  <entry>
+    <title>L&#x27;acide de batterie peut-il brûler rapidement à travers vêtements et peau ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui. L&#x27;acide de batterie peut traverser les vêtements ordinaires, détruire les fibres et brûler la peau dessous ; les vêtements contaminés doivent donc être retirés immédiatement.</summary>
+    <content type="text">Oui. L&#x27;acide de batterie peut traverser les vêtements ordinaires, détruire les fibres et brûler la peau dessous ; les vêtements contaminés doivent donc être retirés immédiatement.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment neutraliser l&#x27;acide de batterie en sécurité à la maison ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-neutralize-battery-acid-safely-at-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-neutralize-battery-acid-safely-at-home/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Seul un petit renversement devrait être traité à la maison : contenez-le, absorbez-le, ajoutez du bicarbonate graduellement, puis collectez le résidu comme déchet dangereux.</summary>
+    <content type="text">Seul un petit renversement devrait être traité à la maison : contenez-le, absorbez-le, ajoutez du bicarbonate graduellement, puis collectez le résidu comme déchet dangereux.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que faire si de l&#x27;acide de batterie se renverse sur du béton ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-should-you-do-if-battery-acid-spills-on-concrete/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-should-you-do-if-battery-acid-spills-on-concrete/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Éloignez les personnes, protégez les drains, contenez et absorbez l&#x27;acide, ne neutralisez que le résidu soigneusement, et collectez tout comme déchet dangereux.</summary>
+    <content type="text">Éloignez les personnes, protégez les drains, contenez et absorbez l&#x27;acide, ne neutralisez que le résidu soigneusement, et collectez tout comme déchet dangereux.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que faire si une batterie plomb-acide est chaude au toucher ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Arrêtez de la charger ou de l&#x27;utiliser, gardez les étincelles à l&#x27;écart, laissez-la refroidir sans la toucher dans l&#x27;air ventilé, et faites-la tester avant tout autre usage.</summary>
+    <content type="text">Arrêtez de la charger ou de l&#x27;utiliser, gardez les étincelles à l&#x27;écart, laissez-la refroidir sans la toucher dans l&#x27;air ventilé, et faites-la tester avant tout autre usage.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que l&#x27;œil densimètre intégré sur une batterie de voiture, et peut-on lui faire confiance ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Le petit œil vert est un densimètre d&#x27;un élément : utile comme premier coup d&#x27;œil à la charge, mais jamais la preuve que toute la batterie est saine.</summary>
+    <content type="text">Le petit œil vert est un densimètre d&#x27;un élément : utile comme premier coup d&#x27;œil à la charge, mais jamais la preuve que toute la batterie est saine.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que l&#x27;emballement thermique dans une batterie VRLA ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-thermal-runaway-in-a-vrla-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-thermal-runaway-in-a-vrla-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>L&#x27;emballement thermique est une boucle de chaleur qui s&#x27;auto-alimente en charge : la chaleur relève le courant de charge, ce courant fait plus de chaleur, et la batterie peut dégager ou gonfler.</summary>
+    <content type="text">L&#x27;emballement thermique est une boucle de chaleur qui s&#x27;auto-alimente en charge : la chaleur relève le courant de charge, ce courant fait plus de chaleur, et la batterie peut dégager ou gonfler.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi un parc de batteries 24V charge-t-il de façon inégale ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-does-a-24v-battery-bank-charge-unevenly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-does-a-24v-battery-bank-charge-unevenly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Parce que le chargeur ne voit que la tension totale. Des différences d&#x27;âge, résistance, température, câbles ou connexions font qu&#x27;une moitié 12V se remplit avant l&#x27;autre.</summary>
+    <content type="text">Parce que le chargeur ne voit que la tension totale. Des différences d&#x27;âge, résistance, température, câbles ou connexions font qu&#x27;une moitié 12V se remplit avant l&#x27;autre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment fonctionnent les équilibreurs de batterie dans un parc plomb-acide ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un équilibreur surveille le point milieu entre batteries en série et tire du courant de la plus pleine pendant la charge, afin que les deux moitiés convergent en charge.</summary>
+    <content type="text">Un équilibreur surveille le point milieu entre batteries en série et tire du courant de la plus pleine pendant la charge, afin que les deux moitiés convergent en charge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Peut-on remplacer une seule batterie dans un parc plomb-acide 48V ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Habituellement non. Dans un parc série 48V, une batterie neuve à côté de trois vieillies est surchargée pendant que les anciennes restent sous-chargées ; remplacez donc le jeu.</summary>
+    <content type="text">Habituellement non. Dans un parc série 48V, une batterie neuve à côté de trois vieillies est surchargée pendant que les anciennes restent sous-chargées ; remplacez donc le jeu.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment choisir la bonne taille de câble pour un parc de batteries plomb-acide ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensionnez les câbles de batterie pour le courant qu&#x27;ils doivent porter et la tension qu&#x27;ils peuvent perdre — à 12 volts, la seconde limite décide habituellement.</summary>
+    <content type="text">Dimensionnez les câbles de batterie pour le courant qu&#x27;ils doivent porter et la tension qu&#x27;ils peuvent perdre — à 12 volts, la seconde limite décide habituellement.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment tester chaque batterie d&#x27;un parc en série ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-test-each-battery-in-a-series-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-test-each-battery-in-a-series-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chargez complètement et laissez reposer le parc, puis mesurez chaque batterie sur ses propres bornes et vérifiez chaque élément ouvert, en comparant les lectures côte à côte.</summary>
+    <content type="text">Chargez complètement et laissez reposer le parc, puis mesurez chaque batterie sur ses propres bornes et vérifiez chaque élément ouvert, en comparant les lectures côte à côte.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Une seule batterie faible peut-elle ruiner tout un parc de voiturette de golf ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui. Une batterie faible limite tout le parc en série, force les autres à travailler plus dur, et peut raccourcir la vie de chaque batterie à côté d&#x27;elle.</summary>
+    <content type="text">Oui. Une batterie faible limite tout le parc en série, force les autres à travailler plus dur, et peut raccourcir la vie de chaque batterie à côté d&#x27;elle.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi les batteries de voiturette de golf ont-elles besoin d&#x27;un appoint d&#x27;eau régulier ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-do-golf-cart-batteries-need-regular-watering/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-do-golf-cart-batteries-need-regular-watering/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Les batteries ouvertes de voiturette de golf perdent de l&#x27;eau sous forme de gaz à chaque charge ; les niveaux doivent donc être vérifiés et complétés à l&#x27;eau distillée après la charge.</summary>
+    <content type="text">Les batteries ouvertes de voiturette de golf perdent de l&#x27;eau sous forme de gaz à chaque charge ; les niveaux doivent donc être vérifiés et complétés à l&#x27;eau distillée après la charge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment charger les batteries plomb-acide sur un bateau en sécurité ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chargez les batteries de bateau avec le bon chargeur marin, une ventilation pour l&#x27;hydrogène, des bornes fixées, et ni étincelles, vapeurs de carburant ni câbles lâches à proximité.</summary>
+    <content type="text">Chargez les batteries de bateau avec le bon chargeur marin, une ventilation pour l&#x27;hydrogène, des bornes fixées, et ni étincelles, vapeurs de carburant ni câbles lâches à proximité.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle est la différence entre les batteries marines de démarrage et à décharge poussée ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une batterie marine de démarrage lance le moteur en courtes rafales ; une batterie à décharge poussée fait fonctionner lumières, électronique et moteurs de traîne pendant des heures.</summary>
+    <content type="text">Une batterie marine de démarrage lance le moteur en courtes rafales ; une batterie à décharge poussée fait fonctionner lumières, électronique et moteurs de traîne pendant des heures.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle taille de batterie à décharge poussée faut-il à un bateau de pêche ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Additionnez les ampères-heures que votre moteur électrique et votre électronique utilisent par sortie, puis choisissez une batterie au moins deux fois cette taille pour rester près de la mi-décharge.</summary>
+    <content type="text">Additionnez les ampères-heures que votre moteur électrique et votre électronique utilisent par sortie, puis choisissez une batterie au moins deux fois cette taille pour rester près de la mi-décharge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment entretenir une batterie plomb-acide de bateau en stockage ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chargez-la complètement, débranchez les charges du bateau, gardez-la au frais, au sec et ventilée, et vérifiez-la et complétez-la selon un calendrier afin qu&#x27;elle ne reste jamais déchargée.</summary>
+    <content type="text">Chargez-la complètement, débranchez les charges du bateau, gardez-la au frais, au sec et ventilée, et vérifiez-la et complétez-la selon un calendrier afin qu&#x27;elle ne reste jamais déchargée.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi une batterie de moto meurt-elle pendant l&#x27;hiver ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-does-a-motorcycle-battery-die-over-winter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-does-a-motorcycle-battery-die-over-winter/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>C&#x27;est rarement le froid seul : autodécharge, consommations en veille et stationnement partiellement chargée vident une petite batterie, puis la sulfatation fait des dommages durables.</summary>
+    <content type="text">C&#x27;est rarement le froid seul : autodécharge, consommations en veille et stationnement partiellement chargée vident une petite batterie, puis la sulfatation fait des dommages durables.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle taille de chargeur est sûre pour une batterie plomb-acide de moto ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensionnez le chargeur selon la batterie : environ un dixième de sa capacité en ampères-heures en ampères, avec le bon profil de tension pour le type ouvert, AGM ou gel.</summary>
+    <content type="text">Dimensionnez le chargeur selon la batterie : environ un dixième de sa capacité en ampères-heures en ampères, avec le bon profil de tension pour le type ouvert, AGM ou gel.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Peut-on charger une batterie de moto avec un chargeur de batterie de voiture ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Seulement avec un mode moto à faible courant qui limite correctement ampères et tension ; un chargeur de voiture fixe à forte sortie peut surchauffer une petite batterie de moto.</summary>
+    <content type="text">Seulement avec un mode moto à faible courant qui limite correctement ampères et tension ; un chargeur de voiture fixe à forte sortie peut surchauffer une petite batterie de moto.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi les batteries de chariot élévateur électrique ont-elles besoin de la charge d&#x27;opportunité ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-do-electric-forklift-batteries-need-opportunity-charging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-do-electric-forklift-batteries-need-opportunity-charging/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>La charge d&#x27;opportunité complète une batterie de chariot élévateur pendant les pauses afin qu&#x27;une seule batterie couvre des postes plus longs — mais seulement avec la bonne batterie et le bon chargeur.</summary>
+    <content type="text">La charge d&#x27;opportunité complète une batterie de chariot élévateur pendant les pauses afin qu&#x27;une seule batterie couvre des postes plus longs — mais seulement avec la bonne batterie et le bon chargeur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment faire l&#x27;appoint d&#x27;eau des batteries de chariot élévateur en sécurité ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-water-forklift-batteries-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-water-forklift-batteries-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Faites l&#x27;appoint des batteries de chariot élévateur ouvertes après une charge complète, avec de l&#x27;eau distillée seulement, protection des yeux et de la peau, et ventilation — jamais avant la charge.</summary>
+    <content type="text">Faites l&#x27;appoint des batteries de chariot élévateur ouvertes après une charge complète, avec de l&#x27;eau distillée seulement, protection des yeux et de la peau, et ventilation — jamais avant la charge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;une batterie de traction et en quoi diffère-t-elle d&#x27;une batterie de démarrage ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une batterie de traction fait avancer un véhicule pendant un poste de travail ; une batterie de démarrage ne fait que lancer un moteur, puis vit près de la pleine charge.</summary>
+    <content type="text">Une batterie de traction fait avancer un véhicule pendant un poste de travail ; une batterie de démarrage ne fait que lancer un moteur, puis vit près de la pleine charge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Peut-on régénérer de vieilles batteries d&#x27;UPS pour le secours domestique ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-old-ups-batteries-be-regenerated-for-home-backup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-old-ups-batteries-be-regenerated-for-home-backup/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Parfois, mais seulement après que des tests ont prouvé une capacité réelle : la plupart des batteries d&#x27;UPS retirées sont usées, et un secours domestique bâti sur l&#x27;espoir échoue dans le noir.</summary>
+    <content type="text">Parfois, mais seulement après que des tests ont prouvé une capacité réelle : la plupart des batteries d&#x27;UPS retirées sont usées, et un secours domestique bâti sur l&#x27;espoir échoue dans le noir.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quand faut-il remplacer les batteries plomb-acide d&#x27;UPS ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/when-should-ups-lead-acid-batteries-be-replaced/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/when-should-ups-lead-acid-batteries-be-replaced/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Remplacez les batteries plomb-acide d&#x27;UPS avant que l&#x27;âge, la chaleur ou un test échoué les rende incapables de porter la vraie charge pendant une coupure secteur.</summary>
+    <content type="text">Remplacez les batteries plomb-acide d&#x27;UPS avant que l&#x27;âge, la chaleur ou un test échoué les rende incapables de porter la vraie charge pendant une coupure secteur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment tester une batterie d&#x27;UPS sans éteindre les équipements ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Utilisez l&#x27;autodiagnostic de l&#x27;UPS, les contrôles d&#x27;impédance ou de conductance et les tendances surveillées pendant que la charge reste alimentée ; réservez les tests de décharge complets aux fenêtres planifiées.</summary>
+    <content type="text">Utilisez l&#x27;autodiagnostic de l&#x27;UPS, les contrôles d&#x27;impédance ou de conductance et les tendances surveillées pendant que la charge reste alimentée ; réservez les tests de décharge complets aux fenêtres planifiées.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi les batteries d&#x27;onduleur (UPS) tombent-elles en panne même rarement utilisées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-do-ups-batteries-fail-even-when-rarely-used/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-do-ups-batteries-fail-even-when-rarely-used/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Parce qu&#x27;une batterie d&#x27;UPS vieillit au calendrier, pas aux coupures : des années en charge flottante, surtout dans la chaleur, corrodent et assèchent les éléments jusqu&#x27;à ce que l&#x27;autonomie s&#x27;effondre.</summary>
+    <content type="text">Parce qu&#x27;une batterie d&#x27;UPS vieillit au calendrier, pas aux coupures : des années en charge flottante, surtout dans la chaleur, corrodent et assèchent les éléments jusqu&#x27;à ce que l&#x27;autonomie s&#x27;effondre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle taille d&#x27;onduleur est sûre pour une batterie plomb-acide 12 V ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Adaptez-la à la batterie et aux câbles, et non l&#x27;inverse : sur une seule batterie 12 V, une plage de quelques centaines à environ 1,000 W est confortable pour la plupart des foyers.</summary>
+    <content type="text">Adaptez-la à la batterie et aux câbles, et non l&#x27;inverse : sur une seule batterie 12 V, une plage de quelques centaines à environ 1,000 W est confortable pour la plupart des foyers.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Combien de temps une batterie 200Ah peut-elle alimenter l&#x27;éclairage d&#x27;un foyer ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-long-can-a-200ah-battery-run-household-lights/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-long-can-a-200ah-battery-run-household-lights/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Avec un éclairage LED, souvent plusieurs soirées : une batterie 12V 200Ah utilisée jusqu&#x27;à mi-charge peut alimenter 50W d&#x27;éclairage pendant environ 20 heures via un onduleur.</summary>
+    <content type="text">Avec un éclairage LED, souvent plusieurs soirées : une batterie 12V 200Ah utilisée jusqu&#x27;à mi-charge peut alimenter 50W d&#x27;éclairage pendant environ 20 heures via un onduleur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Une batterie au plomb peut-elle alimenter un réfrigérateur pendant une coupure de courant ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui, si l&#x27;onduleur peut démarrer le compresseur et que la batterie contient suffisamment d&#x27;énergie utilisable ; une simple petite batterie de voiture sera généralement insuffisante.</summary>
+    <content type="text">Oui, si l&#x27;onduleur peut démarrer le compresseur et que la batterie contient suffisamment d&#x27;énergie utilisable ; une simple petite batterie de voiture sera généralement insuffisante.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;un protecteur de batterie contre les décharges profondes, et pourquoi une batterie au plomb en a-t-elle besoin ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un protecteur de batterie contre les décharges profondes (LVD) coupe les charges en courant continu à une tension prédéfinie et se reconnecte après la recharge, empêchant ainsi une batterie au plomb de se vider complètement.</summary>
+    <content type="text">Un protecteur de batterie contre les décharges profondes (LVD) coupe les charges en courant continu à une tension prédéfinie et se reconnecte après la recharge, empêchant ainsi une batterie au plomb de se vider complètement.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment prévenir la décharge profonde d&#x27;une batterie solaire domestique ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensionnez l&#x27;installation pour un usage quotidien peu profond, laissez le contrôleur et l&#x27;onduleur couper les charges tôt, surveillez l&#x27;état de charge et rechargez complètement dès que le soleil le permet.</summary>
+    <content type="text">Dimensionnez l&#x27;installation pour un usage quotidien peu profond, laissez le contrôleur et l&#x27;onduleur couper les charges tôt, surveillez l&#x27;état de charge et rechargez complètement dès que le soleil le permet.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;une batterie au plomb à plaques tubulaires (OPzS) ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une batterie OPzS est une cellule stationnaire à électrolyte liquide dont le matériau actif positif est logé à l&#x27;intérieur de tubes tissés, conçue pour des décennies de service en mode veille et en cyclage.</summary>
+    <content type="text">Une batterie OPzS est une cellule stationnaire à électrolyte liquide dont le matériau actif positif est logé à l&#x27;intérieur de tubes tissés, conçue pour des décennies de service en mode veille et en cyclage.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Un groupe électrogène peut-il charger une batterie au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-portable-generator-charge-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-portable-generator-charge-a-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui, de deux manières : lentement et sans régulation via sa sortie DC, ou correctement à l&#x27;aide d&#x27;un chargeur de batterie alimenté par sa sortie AC. La seconde option est la meilleure.</summary>
+    <content type="text">Oui, de deux manières : lentement et sans régulation via sa sortie DC, ou correctement à l&#x27;aide d&#x27;un chargeur de batterie alimenté par sa sortie AC. La seconde option est la meilleure.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;une batterie plomb-carbone ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-lead-carbon-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-lead-carbon-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une batterie plomb-carbone est une batterie au plomb-acide à laquelle on a ajouté du carbone à sa plaque négative, conçue pour survivre aux cycles de charge partielle qui détruisent les modèles ordinaires.</summary>
+    <content type="text">Une batterie plomb-carbone est une batterie au plomb-acide à laquelle on a ajouté du carbone à sa plaque négative, conçue pour survivre aux cycles de charge partielle qui détruisent les modèles ordinaires.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle est l&#x27;empreinte carbone d&#x27;une batterie au plomb régénérée ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une étude malaisienne de la porte à la porte a mesuré 199.91 kg CO2e pour la remise en état de six batteries industrielles, mais le périmètre d&#x27;analyse et les hypothèses déterminent directement ce chiffre.</summary>
+    <content type="text">Une étude malaisienne de la porte à la porte a mesuré 199.91 kg CO2e pour la remise en état de six batteries industrielles, mais le périmètre d&#x27;analyse et les hypothèses déterminent directement ce chiffre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>De quelle ventilation une salle de batteries au plomb a-t-elle besoin ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Assez pour maintenir l&#x27;hydrogène en dessous de un pour cent de l&#x27;air de la pièce : cet objectif unique, et non une taille de ventilateur devinée, est la raison d&#x27;être de la ventilation d&#x27;une salle de batteries.</summary>
+    <content type="text">Assez pour maintenir l&#x27;hydrogène en dessous de un pour cent de l&#x27;air de la pièce : cet objectif unique, et non une taille de ventilateur devinée, est la raison d&#x27;être de la ventilation d&#x27;une salle de batteries.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>La régénération de batteries peut-elle réduire le besoin de nouvelles mines de plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui, à la marge : chaque année de service supplémentaire vérifiée reporte le remplacement d&#x27;une batterie, mais le recyclage fournit déjà la majeure partie du plomb raffiné.</summary>
+    <content type="text">Oui, à la marge : chaque année de service supplémentaire vérifiée reporte le remplacement d&#x27;une batterie, mais le recyclage fournit déjà la majeure partie du plomb raffiné.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les batteries régénérées doivent-elles être étiquetées pour les acheteurs ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-should-regenerated-batteries-be-labelled-for-buyers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-should-regenerated-batteries-be-labelled-for-buyers/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Étiquetez-la clairement comme régénérée, nommez l&#x27;entité qui a effectué le travail, et imprimez la capacité mesurée, la date de test, la capacité nominale d&#x27;origine et la garantie sur la batterie.</summary>
+    <content type="text">Étiquetez-la clairement comme régénérée, nommez l&#x27;entité qui a effectué le travail, et imprimez la capacité mesurée, la date de test, la capacité nominale d&#x27;origine et la garantie sur la batterie.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle capacité une batterie régénérée doit-elle atteindre par rapport à une neuve ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Il n&#x27;existe pas de pourcentage universel pour la régénération : jugez les ampères-heures mesurés par rapport à la capacité nominale et à la tâche à accomplir, avec le seuil de réussite convenu au préalable.</summary>
+    <content type="text">Il n&#x27;existe pas de pourcentage universel pour la régénération : jugez les ampères-heures mesurés par rapport à la capacité nominale et à la tâche à accomplir, avec le seuil de réussite convenu au préalable.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi une batterie régénérée a-t-elle besoin d&#x27;un test de capacité avant la vente ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un test de capacité prouve la quantité d&#x27;énergie qu&#x27;une batterie régénérée contient réellement, afin que les acheteurs paient pour une performance mesurée, et non pour une lecture de tension pleine d&#x27;espoir.</summary>
+    <content type="text">Un test de capacité prouve la quantité d&#x27;énergie qu&#x27;une batterie régénérée contient réellement, afin que les acheteurs paient pour une performance mesurée, et non pour une lecture de tension pleine d&#x27;espoir.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que signifie le code de date sur une batterie au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Le code de date vous indique quand une batterie a été fabriquée ou expédiée, et non son état de santé — et chaque fabricant écrit ce code à sa propre manière.</summary>
+    <content type="text">Le code de date vous indique quand une batterie a été fabriquée ou expédiée, et non son état de santé — et chaque fabricant écrit ce code à sa propre manière.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment identifier une cellule en court-circuit dans une batterie de voiture ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chargez et laissez reposer la batterie, puis vérifiez la tension au repos et, sur les types à électrolyte liquide, la densité spécifique de chaque cellule : une cellule bien en dessous des autres indique un court-circuit.</summary>
+    <content type="text">Chargez et laissez reposer la batterie, puis vérifiez la tension au repos et, sur les types à électrolyte liquide, la densité spécifique de chaque cellule : une cellule bien en dessous des autres indique un court-circuit.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qui provoque un court-circuit dans une cellule de batterie au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Une cellule court-circuite lorsqu&#x27;un chemin conducteur se forme entre ses plaques positives et négatives, généralement à cause de matière détachée, d&#x27;un séparateur défaillant ou de dommages sur les plaques.</summary>
+    <content type="text">Une cellule court-circuite lorsqu&#x27;un chemin conducteur se forme entre ses plaques positives et négatives, généralement à cause de matière détachée, d&#x27;un séparateur défaillant ou de dommages sur les plaques.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Un bac de batterie fissuré peut-il être réparé ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-cracked-battery-case-be-repaired/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-cracked-battery-case-be-repaired/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un bac de batterie au plomb fissuré ne doit pas être réparé pour continuer à être utilisé : arrêtez la charge, contenez toute fuite d&#x27;acide et envoyez la batterie au recyclage.</summary>
+    <content type="text">Un bac de batterie au plomb fissuré ne doit pas être réparé pour continuer à être utilisé : arrêtez la charge, contenez toute fuite d&#x27;acide et envoyez la batterie au recyclage.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi les bouchons de batterie laissent-ils parfois fuir de l&#x27;acide ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-do-battery-caps-sometimes-leak-acid/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-do-battery-caps-sometimes-leak-acid/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Les bouchons de batterie laissent fuir de l&#x27;acide lorsque les cellules sont trop remplies, surchargées, inclinées ou équipées de bouchons desserrés ou endommagés, laissant l&#x27;électrolyte s&#x27;échapper avec le gaz d&#x27;évent.</summary>
+    <content type="text">Les bouchons de batterie laissent fuir de l&#x27;acide lorsque les cellules sont trop remplies, surchargées, inclinées ou équipées de bouchons desserrés ou endommagés, laissant l&#x27;électrolyte s&#x27;échapper avec le gaz d&#x27;évent.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment vérifier le niveau d&#x27;électrolyte sans ouvrir une batterie scellée ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Vous ne pouvez pas voir l&#x27;électrolyte dans une batterie scellée, vous devez donc vérifier son état par voie électrique : tension au repos, test de conductance ou de décharge, et inspection.</summary>
+    <content type="text">Vous ne pouvez pas voir l&#x27;électrolyte dans une batterie scellée, vous devez donc vérifier son état par voie électrique : tension au repos, test de conductance ou de décharge, et inspection.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que se passe-t-il si le niveau d&#x27;électrolyte de la batterie est trop bas ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-happens-if-battery-electrolyte-level-is-too-low/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-happens-if-battery-electrolyte-level-is-too-low/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un faible niveau d&#x27;électrolyte expose le haut des plaques à l&#x27;air, provoquant de la corrosion, de la sulfatation et une perte de capacité permanente, et cela peut entraîner une surchauffe de la batterie.</summary>
+    <content type="text">Un faible niveau d&#x27;électrolyte expose le haut des plaques à l&#x27;air, provoquant de la corrosion, de la sulfatation et une perte de capacité permanente, et cela peut entraîner une surchauffe de la batterie.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Une batterie au plomb peut-elle être trop remplie d&#x27;eau ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-lead-acid-battery-be-overfilled-with-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-lead-acid-battery-be-overfilled-with-water/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Oui. Remplir une batterie au plomb inondée au-dessus de son niveau de repère dilue l&#x27;électrolyte et peut expulser l&#x27;acide par les bouchons pendant la charge.</summary>
+    <content type="text">Oui. Remplir une batterie au plomb inondée au-dessus de son niveau de repère dilue l&#x27;électrolyte et peut expulser l&#x27;acide par les bouchons pendant la charge.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi une batterie au plomb perd-elle de sa capacité par temps chaud ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>La chaleur augmente brièvement la puissance de sortie d&#x27;une batterie au plomb, puis réduit progressivement sa capacité utilisable par une auto-décharge plus rapide, une perte d&#x27;eau et la corrosion des plaques.</summary>
+    <content type="text">La chaleur augmente brièvement la puissance de sortie d&#x27;une batterie au plomb, puis réduit progressivement sa capacité utilisable par une auto-décharge plus rapide, une perte d&#x27;eau et la corrosion des plaques.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
     <title>Comment une famille peut-elle créer une routine de nettoyage sûre face au plomb pour les tout-petits ?</title>
     <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-a-family-create-a-lead-safe-cleaning-routine-for-toddlers/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?</title>
+<meta name="description" content="UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें.">
+<meta name="author" content="Lead-Free Generation Organization">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#14532d">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1510">
+<link rel="canonical" href="https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="en" href="https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="zh-CN" href="https://leadfreegeneration.org/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="hi" href="https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" hreflang="x-default" href="https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<link rel="alternate" type="application/rss+xml" title="Lead-Free Generation Organization — अपडेट" href="/hi/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lead-Free Generation Organization — अपडेट (JSON)" href="/hi/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Lead-Free Generation Organization — अपडेट (Atom)" href="/hi/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=shield-green-20261217">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=shield-green-20261217">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png?v=shield-green-20261217">
+<link rel="mask-icon" type="image/svg+xml" href="/assets/mask-icon.svg?v=shield-green-20261217" color="#14532d">
+<link rel="manifest" type="application/manifest+json" href="/hi/site.webmanifest">
+<link rel="author" type="text/plain" href="/humans.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="terms-of-service" href="/terms/">
+<link rel="help" href="/faq/">
+<link rel="search" type="application/opensearchdescription+xml" title="Lead-Free Generation Organization" href="/hi/opensearch.xml">
+<link rel="me" href="https://www.wikidata.org/wiki/Q142462202">
+<link rel="me" href="https://www.linkedin.com/company/lead-free-generation">
+<link rel="me" href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/">
+<link rel="me" href="https://www.instagram.com/leadfreegeneration/">
+<link rel="me" href="https://www.threads.com/@leadfreegeneration">
+<meta name="application-name" content="Lead-Free Generation Organization">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lead-Free">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="msapplication-TileColor" content="#14532d">
+<meta name="msapplication-TileImage" content="/assets/icon-192.png?v=shield-green-20261217">
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta property="og:title" content="उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?">
+<meta property="og:site_name" content="Lead-Free Generation Organization">
+<meta property="og:description" content="UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें.">
+<meta property="og:type" content="article">
+<meta property="og:updated_time" content="2026-12-23">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:url" content="https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/">
+<meta property="og:image" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta property="og:image:secure_url" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta property="article:author" content="https://leadfreegeneration.org/about/">
+<meta property="article:section" content="बचपन में सीसा विषाक्तता">
+<meta property="article:tag" content="बचपन में सीसा विषाक्तता">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?">
+<meta name="twitter:description" content="UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें.">
+<meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-share.png">
+<meta name="twitter:image:alt" content="Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2">
+<link rel="stylesheet" type="text/css" href="/assets/site.d53ca5c6.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation Organization", "alternateName": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "logo": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "contentUrl": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217", "encodingFormat": "image/png", "width": 512, "height": 512, "caption": "Lead-Free Generation Organization", "name": "Lead-Free Generation Organization"}, "slogan": "बच्चों के खून से सीसा दूर रखना", "email": "contact@leadfreegeneration.org", "contactPoint": {"@type": "ContactPoint", "contactType": "सामान्य पूछताछ", "email": "contact@leadfreegeneration.org", "url": "https://leadfreegeneration.org/hi/contact/", "availableLanguage": ["en", "vi"]}, "description": "RIDES द्वारा संचालित एक कार्यक्रम, जो एक मौजूदा वियतनामी कानूनी इकाई है, एक स्वतंत्र अंतरराष्ट्रीय गैर-लाभकारी संगठन के रूप में पंजीकरण की दिशा में काम कर रहा है — सीसा-अम्ल बैटरियों को गलाने के बजाय पुनर्जीवित करके बच्चों के खून से सीसा दूर रखना। अभी स्वतंत्र गैर-लाभकारी संगठन के रूप में पंजीकृत नहीं है।", "knowsAbout": ["बचपन में सीसा विषाक्तता", "सीसा-अम्ल बैटरी पुनर्जीवन", "अनौपचारिक बैटरी पुनर्चक्रण"], "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/people/Lead-Free-Generation/61597414261992/", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "@id": "https://leadfreegeneration.org/#founder", "name": "Prof Duong Van Sinh", "jobTitle": "Founder, Lead-Free Generation Organization", "url": "https://leadfreegeneration.org/hi/about/", "affiliation": {"@id": "https://leadfreegeneration.org/#organization"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "contentUrl": "https://leadfreegeneration.org/assets/founder-prof-duong-van-sinh-canonical.jpg", "encodingFormat": "image/jpeg", "width": 800, "height": 1070, "caption": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization", "name": "Prof Duong Van Sinh, Founder, Lead-Free Generation Organization"}, "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0000-7223-0188", "url": "https://orcid.org/0009-0000-7223-0188"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141891728", "url": "https://www.wikidata.org/wiki/Q141891728"}]}, "foundingDate": "2026", "identifier": [{"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142462202", "url": "https://www.wikidata.org/wiki/Q142462202"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article", "headline": "उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?", "name": "उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?", "description": "UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें.", "url": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "mainEntityOfPage": {"@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#webpage"}, "image": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-share.png", "contentUrl": "https://leadfreegeneration.org/assets/og-share.png", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना", "name": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना"}, "thumbnailUrl": "https://leadfreegeneration.org/assets/og-share.png", "inLanguage": "hi", "articleSection": "बचपन में सीसा विषाक्तता", "keywords": "बचपन में सीसा विषाक्तता", "wordCount": 1079, "timeRequired": "PT5M", "citation": ["Midtronics, MDX-600 Series Battery Conductance and Electrical System Analyzers (2019) — non-invasive conductance testing of stationary batteries. https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf", "Eaton, The Easy Capacity Test and the Eaton 9395 UPS (2009) — full load and battery discharge testing without a load bank or facility downtime. https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf", "Schneider Electric, What is the expected life of my APC UPS VRLA battery? (2026) — three-to-five-year expected life and replacement guidance. https://www.se.com/us/en/faqs/FA158934/?year=2026", "US Environmental Protection Agency, Used Household Batteries (2024) — safe handling and recycling of spent batteries. https://www.epa.gov/recycle/used-household-batteries"], "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "isAccessibleForFree": true, "isPartOf": {"@id": "https://leadfreegeneration.org/hi/#website"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026, "translationOfWork": {"@id": "https://leadfreegeneration.org/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#webpage", "dateModified": "2026-12-23", "url": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "name": "उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?", "description": "UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें.", "inLanguage": "hi", "isPartOf": {"@id": "https://leadfreegeneration.org/hi/#website"}, "about": {"@id": "https://leadfreegeneration.org/#organization"}, "publisher": {"@id": "https://leadfreegeneration.org/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://leadfreegeneration.org/assets/og-share.png", "contentUrl": "https://leadfreegeneration.org/assets/og-share.png", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना", "name": "Lead-Free Generation Organization — बच्चों के खून से सीसा दूर रखना"}, "breadcrumb": {"@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#breadcrumb"}, "mainEntity": {"@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#article"}, "copyrightHolder": {"@id": "https://leadfreegeneration.org/#organization"}, "copyrightYear": 2026}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/#breadcrumb", "url": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "name": "उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?", "inLanguage": "hi", "numberOfItems": 3, "itemListOrder": "https://schema.org/ItemListOrderAscending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://leadfreegeneration.org/hi/", "url": "https://leadfreegeneration.org/hi/"}, {"@type": "ListItem", "position": 2, "name": "अपडेट", "item": "https://leadfreegeneration.org/hi/updates/", "url": "https://leadfreegeneration.org/hi/updates/"}, {"@type": "ListItem", "position": 3, "name": "उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?", "item": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/", "url": "https://leadfreegeneration.org/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/"}]}</script></head>
+<body>
+<a class="skip-link" href="#site-nav">नेविगेशन पर जाएँ</a>
+<a class="skip-link" href="#main">सामग्री पर जाएँ</a>
+<a class="skip-link" href="#site-footer">फ़ुटर पर जाएँ</a>
+
+<div class="util">
+  <div class="util-in">
+    <a class="u-mail" href="mailto:contact@leadfreegeneration.org"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@leadfreegeneration.org</a>
+    <span class="u-note">बच्चों में सीसा विषाक्तता समाप्त करने की एक अंतरराष्ट्रीय पहल · दुनिया भर में देश साझेदारों की तलाश</span>
+    <span class="u-right">
+      <a class="u-domain" href="https://leadfreegeneration.org">leadfreegeneration.org</a>
+      <details class="u-lang-wrap"><summary class="u-lang" aria-haspopup="true" aria-expanded="false" aria-controls="u-lang-menu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>भाषाएँ <span class="u-lang-code">HI</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="u-lang-menu" id="u-lang-menu"><a href="/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="en" hreflang="en">English</a><a href="/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a><a href="/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="es" hreflang="es">Español</a><a href="/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="fr" hreflang="fr">Français</a><a href="/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ar" hreflang="ar">العربية</a><a href="/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="bn" hreflang="bn">বাংলা</a><a href="/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ru" hreflang="ru">Русский</a><a href="/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ur" hreflang="ur">اردو</a><a href="/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
+    </span>
+    
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/hi/" aria-label="Lead-Free Generation Organization बच्चों के खून से सीसा दूर रखना — होम">
+      <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="eager" decoding="async" alt="Lead-Free Generation Organization का लोगो">
+      <span class="brand-text"><span class="b-name">Lead-Free Generation Organization</span><span class="b-tag">बच्चों के खून से सीसा दूर रखना</span></span>
+    </a>
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="मुख्य">
+      <a href="/hi/about/">हमारे बारे में</a><div class="has-sub"><a href="/hi/what-we-do/">हम क्या करते हैं</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="हम क्या करते हैं सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-what-we-do"><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></div></div><div class="has-sub"><a href="/hi/academy/">अकादमी</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-academy" aria-label="अकादमी सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-academy"><a href="/hi/academy/">अकादमी</a><a href="/hi/academy/catalog/">कैटलॉग</a><a href="/hi/academy/chd/">CHD — बाल स्वास्थ्य और सीसा विषाक्तता रोकथाम</a><a href="/hi/academy/edu/">EDU — सामुदायिक शिक्षा और सीसा-सुरक्षित विद्यालय</a><a href="/hi/academy/bat/">BAT — सीसा बैटरी जीवन चक्र, सुरक्षित पुनर्चक्रण और व्यावसायिक सुरक्षा</a><a href="/hi/academy/wst/">WST — अपशिष्ट प्रबंधन, EPR और स्थानीय पर्यावरण नीति</a><a href="/hi/academy/gis/">GIS — डेटा, GIS और पर्यावरणीय संपर्क निगरानी</a><a href="/hi/academy/res/">RES — वैज्ञानिक अनुसंधान, लेखन और साक्ष्य संचार</a><a href="/hi/academy/npo/">NPO — गैर-लाभकारी नेतृत्व, नैतिक धन-संग्रह और कार्यक्रम प्रबंधन</a><a href="/hi/academy/esg/">ESG — ESG, स्थिरता रिपोर्टिंग और जलवायु शासन</a><a href="/hi/academy/car/">CAR — कार्बन, जलवायु और ऊर्जा</a><a href="/hi/academy/env/">ENV — पर्यावरण, प्रदूषण नियंत्रण और सार्वजनिक स्वास्थ्य</a><a href="/hi/academy/ene/">ENE — ऊर्जा, जलवायु लचीलापन और निर्मित पर्यावरण</a><a href="/hi/academy/pathways/lead-safe-schools/">सीसा-सुरक्षित विद्यालय मार्ग</a><a href="/hi/academy/library/">पुस्तकालय</a><a href="/hi/learn/">खुले पाठ्यक्रम</a><a href="/hi/toolkit/">मुफ़्त टूलकिट</a><a href="/hi/learn/exam/">ऑनलाइन परीक्षा और प्रमाणपत्र</a><a href="/hi/verify/">प्रमाणपत्र सत्यापित करें</a><a href="/hi/academy/practitioner/">व्यवसायी स्तर</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/regulations/">नियम</a><a href="/hi/academy/help/">सहायता और सामान्य प्रश्न</a><a href="/hi/academy/dashboard/">मेरा डैशबोर्ड</a></div></div><div class="has-sub"><a href="/hi/network/">नेटवर्क</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-network" aria-label="नेटवर्क सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-network"><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a><a href="/hi/network/">नेटवर्क</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारियाँ</a><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/get-involved/partner/">देश साझेदार बनें</a><a href="/hi/contact/">संपर्क</a></div></div><a href="/hi/updates/" class="nav-articles" aria-current="true">लेख / अपडेट</a><a href="/hi/evidence/">प्रमाण</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/transparency/">पारदर्शिता</a><div class="has-sub"><a href="/hi/get-involved/">शामिल हों</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="शामिल हों सबमेनू"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></button><div class="submenu" id="sub-get-involved"><a href="/hi/get-involved/partner/">साझेदार</a><a href="/hi/get-involved/funder/">फंडर</a><a href="/hi/get-involved/knowledge/">ज्ञान</a></div></div><a href="/hi/donate/">वित्तपोषण चर्चा</a><a href="/hi/contact/">संपर्क</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" role="search" aria-label="साइट खोजें" action="/hi/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="पृष्ठ और लेख खोजें" aria-label="साइट खोजें" inputmode="search" autocorrect="off"><button type="submit">खोजें</button></form>
+      <a class="cta" href="/hi/get-involved/"><span class="cta-full">शामिल हों</span><span class="cta-short">समर्थन करें</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="मेनू खोलें">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="मेनू">
+    <form class="header-search" role="search" aria-label="साइट खोजें" action="/hi/search/" method="get"><input type="search" name="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="पृष्ठ और लेख खोजें" aria-label="साइट खोजें" inputmode="search" autocorrect="off"><button type="submit">खोजें</button></form>
+    <a href="/hi/about/">हमारे बारे में</a><div class="mm-row"><a href="/hi/what-we-do/">हम क्या करते हैं</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="हम क्या करते हैं सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></div><div class="mm-row"><a href="/hi/academy/">अकादमी</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-academy" aria-label="अकादमी सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-academy"><a href="/hi/academy/">अकादमी</a><a href="/hi/academy/catalog/">कैटलॉग</a><a href="/hi/academy/chd/">CHD — बाल स्वास्थ्य और सीसा विषाक्तता रोकथाम</a><a href="/hi/academy/edu/">EDU — सामुदायिक शिक्षा और सीसा-सुरक्षित विद्यालय</a><a href="/hi/academy/bat/">BAT — सीसा बैटरी जीवन चक्र, सुरक्षित पुनर्चक्रण और व्यावसायिक सुरक्षा</a><a href="/hi/academy/wst/">WST — अपशिष्ट प्रबंधन, EPR और स्थानीय पर्यावरण नीति</a><a href="/hi/academy/gis/">GIS — डेटा, GIS और पर्यावरणीय संपर्क निगरानी</a><a href="/hi/academy/res/">RES — वैज्ञानिक अनुसंधान, लेखन और साक्ष्य संचार</a><a href="/hi/academy/npo/">NPO — गैर-लाभकारी नेतृत्व, नैतिक धन-संग्रह और कार्यक्रम प्रबंधन</a><a href="/hi/academy/esg/">ESG — ESG, स्थिरता रिपोर्टिंग और जलवायु शासन</a><a href="/hi/academy/car/">CAR — कार्बन, जलवायु और ऊर्जा</a><a href="/hi/academy/env/">ENV — पर्यावरण, प्रदूषण नियंत्रण और सार्वजनिक स्वास्थ्य</a><a href="/hi/academy/ene/">ENE — ऊर्जा, जलवायु लचीलापन और निर्मित पर्यावरण</a><a href="/hi/academy/pathways/lead-safe-schools/">सीसा-सुरक्षित विद्यालय मार्ग</a><a href="/hi/academy/library/">पुस्तकालय</a><a href="/hi/learn/">खुले पाठ्यक्रम</a><a href="/hi/toolkit/">मुफ़्त टूलकिट</a><a href="/hi/learn/exam/">ऑनलाइन परीक्षा और प्रमाणपत्र</a><a href="/hi/verify/">प्रमाणपत्र सत्यापित करें</a><a href="/hi/academy/practitioner/">व्यवसायी स्तर</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/regulations/">नियम</a><a href="/hi/academy/help/">सहायता और सामान्य प्रश्न</a><a href="/hi/academy/dashboard/">मेरा डैशबोर्ड</a></div><div class="mm-row"><a href="/hi/network/">नेटवर्क</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-network" aria-label="नेटवर्क सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-network"><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a><a href="/hi/network/">नेटवर्क</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/what-we-do/country-partnerships/">देश साझेदारियाँ</a><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a><a href="/hi/academy/partners/">साझेदार: विद्यालय, प्रांत और उद्यम</a><a href="/hi/academy/cohorts/">कोहोर्ट और समुदाय</a><a href="/hi/get-involved/partner/">देश साझेदार बनें</a><a href="/hi/contact/">संपर्क</a></div><a href="/hi/updates/" class="nav-articles" aria-current="true">लेख / अपडेट</a><a href="/hi/evidence/">प्रमाण</a><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a><a href="/hi/transparency/">पारदर्शिता</a><div class="mm-row"><a href="/hi/get-involved/">शामिल हों</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="शामिल हों सबमेनू"><span class="chev"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m5 9 7 7 7-7"/></svg></span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/hi/get-involved/partner/">साझेदार</a><a href="/hi/get-involved/funder/">फंडर</a><a href="/hi/get-involved/knowledge/">ज्ञान</a></div><a href="/hi/donate/">वित्तपोषण चर्चा</a><a href="/hi/contact/">संपर्क</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<nav class="crumbs wrap" aria-label="ब्रेडक्रंब"><ol><li><a href="/hi/">होम</a></li><li class="crumb-mid"><a href="/hi/updates/">अपडेट</a></li><li><span aria-current="page">उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">लेख</p><h1>उपकरणों को बंद किए बिना UPS बैटरी का परीक्षण कैसे करें?</h1><p class="lede">UPS सेल्फ-टेस्ट, इम्पीडेंस (impedance) या कंडक्टेंस (conductance) जांच, और लोड चालू रहने के दौरान मॉनिटर किए गए ट्रेंड्स का उपयोग करें; पूर्ण डिस्चार्ज टेस्ट को केवल योजनाबद्ध समय (planned windows) के लिए सुरक्षित रखें।</p></div></div><div class="wrap page-body">
+  <div class="reveal">
+<p class="eyebrow">पढ़ने में 5 मिनट</p>
+<nav class="toc" aria-label="विषय-सूची"><h2>विषय-सूची</h2><ul><li><a href="#पहला-स्तर-ups-का-अपना-सेल्फ-टेस्ट">पहला स्तर: UPS का अपना सेल्फ-टेस्ट</a></li><li><a href="#दूसरा-स्तर-इम्पीडेंस-और-कंडक्टेंस-ट्रेंडिंग">दूसरा स्तर: इम्पीडेंस और कंडक्टेंस ट्रेंडिंग</a></li><li><a href="#तीसरा-स्तर-निरीक्षण-और-चार्जर-जांच">तीसरा स्तर: निरीक्षण और चार्जर जांच</a></li><li><a href="#डिस्चार्ज-टेस्ट-लोड-गिराए-बिना-किया-गया">डिस्चार्ज टेस्ट, लोड गिराए बिना किया गया</a></li><li><a href="#निष्कर्ष">निष्कर्ष</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+<p>UPS बैटरी का परीक्षण करना और लोड की सुरक्षा करना, दोनों विपरीत दिशाओं में काम करते हैं: रनटाइम (runtime) को साबित करने वाला एकमात्र परीक्षण वास्तविक डिस्चार्ज है, फिर भी कोई भी उस उपकरण को गिराकर मृत बैटरी का पता नहीं लगाना चाहता जिसकी वह सुरक्षा करता है। व्यावहारिक उत्तर एक स्तरित दिनचर्या (layered routine) है। बार-बार किए जाने वाले गैर-विघटनकारी (non-disruptive) चेक, सब कुछ चालू रहने के दौरान अधिकांश गिरावट को पकड़ लेते हैं, और एक नियंत्रित डिस्चार्ज टेस्ट, जो कभी-कभार और जानबूझकर किया जाता है, तब क्षमता की पुष्टि करता है जब जोखिम को प्रबंधित किया जा सके। <a href="/updates/backup-batteries-fail-silently/">बैकअप बैटरियां चुपचाप विफल हो जाती हैं</a> यह बताता है कि बिना परीक्षण वाली बैकअप पावर एक जुआ क्यों है।</p>
+<h2 id="पहला-स्तर-ups-का-अपना-सेल्फ-टेस्ट" tabindex="-1">पहला स्तर: UPS का अपना सेल्फ-टेस्ट</h2>
+<p>अधिकांश UPS यूनिट एक संक्षिप्त सेल्फ-टेस्ट चला सकती हैं, जो स्वचालित रूप से एक शेड्यूल पर या फ्रंट पैनल या मैनेजमेंट सॉफ्टवेयर से मांग पर चलता है। यूनिट कुछ सेकंड के लिए लोड को बैटरी पर स्थानांतरित करती है या आंतरिक रूप से बैटरी को लोड करती है और जांचती है कि क्या वोल्टेज बना रहता है। इस दौरान उपकरण चालू रहता है, और टेस्ट विफल होने पर &#x27;बैटरी बदलें&#x27; (replace-battery) का अलार्म बजता है। शेड्यूल्ड सेल्फ-टेस्ट सक्षम करें, सुनिश्चित करें कि अलार्म किसी शांत लॉग के बजाय किसी व्यक्ति तक पहुंचे, और परिणामों को तारीखों के साथ रिकॉर्ड करें। इसकी सीमा को समझें: कुछ सेकंड का टेस्ट यह साबित करता है कि बैटरी पूरी तरह विफल नहीं हुई है, लेकिन यह यह नहीं मापता कि कितने मिनट का रनटाइम शेष है। एक पुरानी बैटरी सेल्फ-टेस्ट पास कर सकती है और फिर भी वास्तविक आउटेज (outage) के दौरान जल्दी विफल हो सकती है।</p>
+<h2 id="दूसरा-स्तर-इम्पीडेंस-और-कंडक्टेंस-ट्रेंडिंग" tabindex="-1">दूसरा स्तर: इम्पीडेंस और कंडक्टेंस ट्रेंडिंग</h2>
+<p>एक बैटरी इम्पीडेंस या कंडक्टेंस टेस्टर बैटरी को डिस्चार्ज किए बिना एक छोटा सिग्नल लागू करता है और आंतरिक प्रतिरोध (internal resistance) को मापता है, इसलिए इसका उपयोग तब किया जा सकता है जब UPS सेवा में हो, बशर्ते इसे UPS और टेस्टर मैनुअल का पालन करने वाले एक योग्य व्यक्ति द्वारा किया जाए। <a href="/hi/updates/how-does-a-conductance-battery-tester-work/">कंडक्टेंस बैटरी टेस्टर कैसे काम करता है?</a> सिद्धांत को समझाता है। असली मूल्य ट्रेंडिंग (trending) में है: इंस्टालेशन या पहली सर्विस के समय प्रत्येक बैटरी ब्लॉक की रीडिंग, फ्लोट वोल्टेज और तापमान रिकॉर्ड करें, फिर बाद की रीडिंग की तुलना उस बेसलाइन और अन्य समान ब्लॉकों से करें। जिस ब्लॉक का प्रतिरोध अपने बेसलाइन या अपने पड़ोसियों से काफी ऊपर बढ़ जाता है, वह खराब हो रहा है, भले ही कुल स्ट्रिंग वोल्टेज सामान्य दिखे। Midtronics के कंडक्टेंस एनालाइजर दस्तावेज़ स्टेशनरी बैटरियों के लिए इस गैर-आक्रामक (non-invasive) दृष्टिकोण का वर्णन करते हैं (Midtronics, 2019)। कुछ बड़े UPS इंस्टालेशन और बैटरी मॉनिटरिंग सिस्टम ठीक यही काम स्वचालित रूप से करते हैं, जो ब्लॉक वोल्टेज, इम्पीडेंस और तापमान को लगातार लॉग करते हैं और विचलन (drift) होने पर अलार्म देते हैं — यह बजट के अनुसार सबसे मजबूत &#x27;नो-शटडाउन&#x27; विकल्प है।</p>
+<h2 id="तीसरा-स्तर-निरीक्षण-और-चार्जर-जांच" tabindex="-1">तीसरा स्तर: निरीक्षण और चार्जर जांच</h2>
+<p>आंखें और रिकॉर्ड वह पकड़ सकते हैं जो इलेक्ट्रॉनिक्स मिस कर देते हैं। एक शेड्यूल के अनुसार, फूले हुए केस, रिसाव (leaks), जंग (corrosion), ढीले या गर्म कनेक्शन और ब्लॉक किए गए वेंट्स के लिए निरीक्षण करें, और पुष्टि करें कि कमरे का तापमान उचित है, क्योंकि गर्मी UPS बैटरी के पुराने होने का मुख्य त्वरक (accelerator) है। जांचें कि UPS सही फ्लोट चार्जिंग रिपोर्ट कर रहा है, कि अलार्म और इवेंट लॉग में कोई बार-बार होने वाली बैटरी खराबी न दिखे, और बैटरी की उम्र निर्माता द्वारा अपेक्षित जीवन के भीतर हो — Schneider Electric विशिष्ट APC UPS बैटरी जीवन को तीन से पांच वर्ष बताता है और लगभग पांच वर्ष से पहले बदलने की सलाह देता है (Schneider Electric, 2026)। रनटाइम अनुमानों को केवल एक मोटे संकेतक के रूप में ट्रैक करें, क्योंकि कई अनुमानित होते हैं न कि मापे गए।</p>
+<h2 id="डिस्चार्ज-टेस्ट-लोड-गिराए-बिना-किया-गया" tabindex="-1">डिस्चार्ज टेस्ट, लोड गिराए बिना किया गया</h2>
+<p>जब क्षमता को साबित करना आवश्यक हो, तो तात्कालिक निर्णय लेने के बजाय योजना बनाएं। विकल्प जो उपकरणों को चालू रखते हैं उनमें शामिल हैं: बैटरी का डिस्चार्ज टेस्ट करते समय लोड को मेंटेनेंस बाईपास या दूसरे UPS पर स्थानांतरित करना, एक समय में रिडंडेंट व्यवस्था की एक स्ट्रिंग का परीक्षण करना, या ऐसे UPS का उपयोग करना जिसमें इन-बिल्ट कैपेसिटी-टेस्ट फंक्शन हो जो आंतरिक रूप से पावर को रीसर्कुलेट करता है; Eaton ने अपने 9395 UPS के लिए ऐसे टेस्ट का दस्तावेजीकरण किया है, जो बिना लोड बैंक के और अधिकांश मामलों में बिना सुविधा के डाउनटाइम के, पूर्ण लोड और बैटरी डिस्चार्ज टेस्ट करता है (Eaton, 2009)। <a href="/hi/updates/how-is-a-lead-acid-battery-capacity-test-done/">लेड-एसिड बैटरी कैपेसिटी टेस्ट कैसे किया जाता है?</a> डिस्चार्ज टेस्टिंग और एंड-वोल्टेज मानदंडों का वर्णन करता है। मान्य उदाहरण, बताए गए अनुमानों के साथ: यदि एक बैटरी स्ट्रिंग को 30 मिनट के लिए अपने लोड को संभालने के लिए रेट किया गया है और उस लोड पर एक नियंत्रित टेस्ट 21 मिनट के बाद एंड वोल्टेज तक पहुँच जाता है, तो इसने रेटेड रनटाइम का लगभग 70% प्रदान किया, इसलिए बहस करने के बजाय रिप्लेसमेंट की योजना बनाई जानी चाहिए। लाइव क्रिटिकल उपकरणों पर &quot;टेस्ट&quot; के रूप में कभी भी सीधे UPS प्लग न निकालें: यदि बैटरी कमजोर है, तो टेस्ट ही आउटेज बन जाएगा। रनटाइम कैलिब्रेशन, जो क्षमता को फिर से सीखने के लिए जानबूझकर बैटरी को डिस्चार्ज करता है, उसे भी शेड्यूल किया जाना चाहिए, यह कम बार होना चाहिए और केवल लोड के लिए योजना के साथ किया जाना चाहिए, क्योंकि यह बैटरी को बाद में आंशिक रूप से डिस्चार्ज छोड़ देता है।</p>
+<p>UPS बैटरी स्ट्रिंग्स खतरनाक शॉर्ट-सर्किट करंट दे सकती हैं और बड़े सिस्टम में, मेंस (mains) डिस्कनेक्ट होने पर भी खतरनाक DC वोल्टेज दे सकती हैं। आंतरिक परीक्षण, केस खोलना और बैटरी ब्लॉकों से टेस्टर जोड़ना इंसुलेटेड टूल्स और निर्माता की प्रक्रिया के साथ योग्य सर्विस कर्मियों का काम है। बैटरियों को सीधा रखें, क्षेत्र में वेंटिलेशन रखें, और यदि कोई ब्लॉक फूला हुआ, लीक हो रहा है, गर्म है या सड़े हुए अंडों जैसी गंध आ रही है, तो रुकें, मैनुअल के निर्देशानुसार स्विच ऑफ करें और सर्विस के लिए कॉल करें। निकाली गई बैटरियों को रिटेलर या कलेक्शन रिसाइक्लिंग के माध्यम से वापस भेजा जाना चाहिए, कभी भी घरेलू कचरे में नहीं (US Environmental Protection Agency, 2024)।</p>
+<h2 id="निष्कर्ष" tabindex="-1">निष्कर्ष</h2>
+<p>आप बिना कुछ भी बंद किए बहुत कुछ सीख सकते हैं: शेड्यूल्ड सेल्फ-टेस्ट, बेसलाइन के मुकाबले इम्पीडेंस या कंडक्टेंस ट्रेंडिंग, निरीक्षण, तापमान और आयु रिकॉर्ड, और अलार्म मॉनिटरिंग। निर्णायक डिस्चार्ज टेस्ट को बाईपास, रिडंडेंसी या इन-बिल्ट टेस्ट फंक्शन के साथ एक योजनाबद्ध विंडो के लिए सुरक्षित रखें — और कभी भी किसी अनियोजित आउटेज को पहला वास्तविक टेस्ट न बनने दें।</p>
+<h2 id="sources" tabindex="-1">Sources</h2>
+<ul>
+<li>Midtronics, <em>MDX-600 Series Battery Conductance and Electrical System Analyzers</em> (2019) — non-invasive conductance testing of stationary batteries. <a href="https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf" type="application/pdf">https://www.midtronics.com/wp-content/uploads/2019/06/MDX-600Series_Brochure_EN.pdf</a></li>
+<li>Eaton, <em>The Easy Capacity Test and the Eaton 9395 UPS</em> (2009) — full load and battery discharge testing without a load bank or facility downtime. <a href="https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf" type="application/pdf">https://bps-eaton.hu/docs/easycapacitytestappnoteemeaplcyeohbgj.pdf</a></li>
+<li>Schneider Electric, <em>What is the expected life of my APC UPS VRLA battery?</em> (2026) — three-to-five-year expected life and replacement guidance. <a href="https://www.se.com/us/en/faqs/FA158934/?year=2026">https://www.se.com/us/en/faqs/FA158934/?year=2026</a></li>
+<li>US Environmental Protection Agency, <em>Used Household Batteries</em> (2024) — safe handling and recycling of spent batteries. <a href="https://www.epa.gov/recycle/used-household-batteries">https://www.epa.gov/recycle/used-household-batteries</a></li>
+</ul>
+<div class="programme-note author-byline">
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
+</div>
+  </div>
+</div><div class="wrap end-cta"><div class="cta-band reveal"><div>
+      <h2>अगला आपका देश हो सकता है।</h2>
+      <p>किसी भी देश के स्थापित संगठनों से आवेदन खुले हैं। हमें बताएँ आप कहाँ हैं और आप पहले से क्या करते हैं — हम हर गंभीर पूछताछ का जवाब देने का लक्ष्य रखते हैं।</p>
+    </div><a class="btn" href="/hi/get-involved/">शामिल हों</a></div><div class="related"><h2>और पढ़ें</h2><ul><li><a href="/hi/updates/what-is-a-load-test-for-a-car-battery/">कार बैटरी का लोड परीक्षण क्या है? →</a> <span class="reading-time">(पढ़ने में 5 मिनट)</span></li><li><a href="/hi/updates/what-is-surface-charge-and-how-long-should-a-battery-rest-before-a-voltage-test/">सतह आवेश क्या है और वोल्टेज परीक्षण से पहले बैटरी को कितनी देर आराम करना चाहिए? →</a> <span class="reading-time">(पढ़ने में 6 मिनट)</span></li><li><a href="/hi/updates/how-should-offices-schools-and-hospitals-dispose-of-ups-battery-banks-at-replacement-time/">कार्यालय, स्कूल और अस्पताल बदलते समय UPS बैटरी बैंक का निपटान कैसे करें? →</a> <span class="reading-time">(पढ़ने में 5 मिनट)</span></li><li><a href="/hi/updates/">अपडेट →</a></li><li><a href="/hi/sources/">सभी स्रोत →</a></li></ul></div><nav class="related article-pager" aria-label="लेख नेविगेशन"><ul><li><a rel="prev" href="/hi/updates/why-do-ups-batteries-fail-even-when-rarely-used/">← पिछला लेख: कम उपयोग किए जाने पर भी UPS बैटरियां क्यों खराब हो जाती हैं?</a> <span class="reading-time">(पढ़ने में 6 मिनट)</span></li><li><a rel="next" href="/hi/updates/when-should-ups-lead-acid-batteries-be-replaced/">अगला लेख: UPS लेड-एसिड बैटरी को कब बदलना चाहिए? →</a> <span class="reading-time">(पढ़ने में 6 मिनट)</span></li></ul></nav>
+    <p class="last-updated"><time datetime="2026-12-23">अंतिम अद्यतन: 23 दिसंबर 2026.</time></p></div>
+</main>
+
+<footer id="site-footer" tabindex="-1"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row">
+        <img src="/assets/logo.svg?v=shield-green-20261217" width="40" height="40" loading="lazy" decoding="async" alt="Lead-Free Generation Organization का लोगो">
+        <div>
+          <p class="foot-brand">Lead-Free Generation <span>Organization</span></p>
+          <p class="foot-tagline">बच्चों के खून से सीसा दूर रखना</p>
+        </div>
+      </div>
+      <p class="u-mt12-w340">दुनिया भर में स्वतंत्र देश साझेदारों की तलाश में एक अंतरराष्ट्रीय पहल।</p>
+    </div>
+    <nav aria-labelledby="foot-explore-h">
+      <h2 class="foot-h" id="foot-explore-h">खोजें</h2>
+      <ul>
+        <li><a href="/hi/about/">हमारे बारे में</a></li>
+        <li><a href="/hi/what-we-do/">हम क्या करते हैं</a></li>
+        <li><a href="/hi/academy/">अकादमी</a></li>
+        <li><a href="/hi/network/">नेटवर्क</a></li>
+        <li><a href="/hi/network/affiliates/">कार्यक्रम सहयोगी संगठन</a></li>
+        <li><a href="/hi/updates/">लेख / अपडेट</a></li>
+        <li><a href="/hi/evidence/">प्रमाण</a></li>
+        <li><a href="/hi/where-we-work/">हम कहाँ काम करते हैं</a></li>
+        <li><a href="/hi/transparency/">पारदर्शिता</a></li>
+        <li><a href="/hi/donate/">वित्तपोषण चर्चा</a></li>
+        <li><a href="/hi/faq/">सामान्य प्रश्न</a></li>
+        <li><a href="/hi/careers/">करियर</a></li>
+        <li><a href="/hi/sitemap/">साइटमैप</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-programmes-h">
+      <h2 class="foot-h" id="foot-programmes-h">कार्यक्रम</h2>
+      <ul>
+        <li><a href="/hi/what-we-do/regeneration-network/">पुनर्जनन नेटवर्क</a></li>
+        <li><a href="/hi/what-we-do/testing-child-health/">बाल स्वास्थ्य (चरण 2)</a></li>
+        <li><a href="/hi/what-we-do/country-partnerships/">देश साझेदारी</a></li>
+        <li><a href="/hi/safeguarding/">बाल सुरक्षा</a></li>
+        <li><a href="/hi/get-involved/">शामिल हों</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="foot-h">संपर्क</h2>
+      <ul>
+        <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
+        <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a></li>
+        <li><a href="/hi/press/">प्रेस</a></li>
+        <li><a href="/hi/press/republish/">पुनः प्रकाशन के लिए लेख</a></li>
+        <li><a href="https://www.linkedin.com/company/lead-free-generation" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Lead-Free-Generation/61597414261992/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/leadfreegeneration/" target="_blank" rel="noopener">Instagram @leadfreegeneration</a></li>
+        <li><a href="https://www.threads.com/@leadfreegeneration" target="_blank" rel="noopener">Threads @leadfreegeneration</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-sources"><p class="u-white-bold-mb10">इस पृष्ठ के आँकड़ों के स्रोत</p><ul><li>लेख के अंत में <a href="#sources">स्रोतों की सूची</a> देखें।</li></ul><p class="src-more"><a href="/hi/sources/">सभी स्रोत →</a></p></div>
+  <div class="foot-legal">
+    <ul>
+      <li><a href="/hi/privacy/">गोपनीयता</a></li>
+      <li><a href="/hi/terms/">उपयोग की शर्तें</a></li>
+      <li><a href="/hi/accessibility/">सुगम्यता</a></li>
+      <li><a href="/hi/sitemap/">साइटमैप</a></li>
+    </ul>
+    <p class="u-mb8">© 2026 Lead-Free Generation Organization। इस पृष्ठ की सामग्री श्रेय के साथ साझा की जा सकती है।</p>
+    इस साइट के चित्र इस पहल के लिए बनाए गए मूल जलरंग-शैली के कलाकृतियाँ हैं; ये अस्थायी चित्र हैं — पहली क्षेत्र यात्रा के बाद इन्हें असली तस्वीरों से बदल दिया जाएगा — और इनमें कोई असली बच्चा, स्थल या घटना नहीं दिखाई गई है। “लक्ष्य” लेबल वाले आँकड़े उद्देश्य हैं, परिणाम नहीं।
+  </div>
+  <div class="foot-newsletter" id="newsletter" tabindex="-1">
+    <p id="newsletter-heading"><strong>न्यूज़लेटर के लिए साइन अप करें</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="intent" value="newsletter">
+      <input type="hidden" name="Preferred language" value="Hindi">
+      <label for="nl-email">आपका ईमेल</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" autocorrect="off">
+      <button type="submit">सब्सक्राइब करें</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>धन्यवाद — आपकी सदस्यता का अनुरोध भेज दिया गया है।</p>
+    <p class="form-note">महीने में एक अंक, हाथ से संभाला जाता है। हम केवल आपका ईमेल पता और भाषा संग्रहीत करते हैं; कभी भी सदस्यता समाप्त करें और हम आपका पता हटा देंगे। हम इसे कभी साझा नहीं करते हैं। पहला अंक हमारी कानूनी इकाई बनने के बाद भेजा जाएगा — अभी कोई तिथि का वादा नहीं है।</p>
+  </div>
+  <div class="foot-final">
+    <p><a class="to-top" href="#main">ऊपर जाएँ ↑</a> · <a href="/hi/feed.xml">RSS</a></p>
+    
+    <p>RIDES द्वारा संचालित एक कार्यक्रम। अभी किसी भी देश में एक स्वतंत्र गैर-लाभकारी संगठन के रूप में पंजीकृत नहीं है। <a href="/hi/transparency/">वर्तमान स्थिति के लिए पारदर्शिता देखें।</a></p>
+    <p id="languages" tabindex="-1"><strong>भाषाएँ:</strong> <a href="/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="en" hreflang="en">English</a> · <a href="/zh/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="zh-CN" hreflang="zh-CN">中文</a> · <a href="/hi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="hi" hreflang="hi" aria-current="true" class="u-white-bold">हिन्दी</a> · <a href="/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="es" hreflang="es">Español</a> · <a href="/fr/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="fr" hreflang="fr">Français</a> · <a href="/ar/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ar" hreflang="ar">العربية</a> · <a href="/bn/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="bn" hreflang="bn">বাংলা</a> · <a href="/pt/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="pt-BR" hreflang="pt-BR">Português</a> · <a href="/ru/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ru" hreflang="ru">Русский</a> · <a href="/ur/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="ur" hreflang="ur">اردو</a> · <a href="/id/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="id" hreflang="id">Bahasa Indonesia</a> · <a href="/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" lang="vi" hreflang="vi">Tiếng Việt</a></p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="/assets/site.hi.3bd7ad06.js"></script>
+</body>
+</html>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="es">
   <title>Lead-Free Generation Organization — Novedades</title>
-  <subtitle>Seiscientos cincuenta artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</subtitle>
+  <subtitle>Quinientos sesenta y cuatro artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</subtitle>
   <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/" />
   <link href="https://leadfreegeneration.org/es/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/es/atom.xml</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
@@ -21,12 +21,712 @@
     <id>https://leadfreegeneration.org/es/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>La buena evidencia merece viajar. Ayude a encontrar voluntarios que lleven cifras verificadas sobre plomo a la prensa internacional.</summary>
-    <content type="text">La buena evidencia merece viajar. Ayude a encontrar voluntarios que lleven cifras verificadas sobre plomo a la prensa internacional.</content>
+    <summary>La buena evidencia merece viajar. Ayúdenos a encontrar y presentar a voluntarios que puedan llevar cifras verificadas sobre el plomo y la salud infantil a periódicos, revistas y boletines de salud internacionales, con transparencia, precisión y sus fuentes adjuntas.</summary>
+    <content type="text">La buena evidencia merece viajar. Ayúdenos a encontrar y presentar a voluntarios que puedan llevar cifras verificadas sobre el plomo y la salud infantil a periódicos, revistas y boletines de salud internacionales, con transparencia, precisión y sus fuentes adjuntas.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Envenenamiento infantil por plomo" />
   </entry>
-    <entry>
+  <entry>
+    <title>¿Puede el ácido de batería quemar rápidamente a través de la ropa y la piel?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí. El ácido de batería puede empapar a través de la ropa ordinaria, destruir fibras y quemar la piel debajo, así que la ropa contaminada debe quitarse de inmediato.</summary>
+    <content type="text">Sí. El ácido de batería puede empapar a través de la ropa ordinaria, destruir fibras y quemar la piel debajo, así que la ropa contaminada debe quitarse de inmediato.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se neutraliza el ácido de batería con seguridad en casa?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-neutralize-battery-acid-safely-at-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-neutralize-battery-acid-safely-at-home/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Solo un derrame pequeño debería abordarse en casa: conténgalo, absórbalo, añada bicarbonato gradualmente y luego recoja el residuo como residuo peligroso.</summary>
+    <content type="text">Solo un derrame pequeño debería abordarse en casa: conténgalo, absórbalo, añada bicarbonato gradualmente y luego recoja el residuo como residuo peligroso.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué debería hacer si el ácido de batería se derrama sobre hormigón?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-should-you-do-if-battery-acid-spills-on-concrete/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-should-you-do-if-battery-acid-spills-on-concrete/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Mantenga a las personas lejos, proteja los desagües, contenga y absorba el ácido, neutralice solo el residuo con cuidado y recoja todo como residuo peligroso.</summary>
+    <content type="text">Mantenga a las personas lejos, proteja los desagües, contenga y absorba el ácido, neutralice solo el residuo con cuidado y recoja todo como residuo peligroso.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué debería hacer si una batería de plomo-ácido está caliente al tacto?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Deje de cargarla o usarla, mantenga lejos las chispas, déjela enfriar sin tocarla en aire ventilado y hágala probar antes de cualquier uso posterior.</summary>
+    <content type="text">Deje de cargarla o usarla, mantenga lejos las chispas, déjela enfriar sin tocarla en aire ventilado y hágala probar antes de cualquier uso posterior.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es el ojo hidrómetro incorporado en una batería de coche y puede confiar en él?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>El pequeño ojo verde es un hidrómetro de una celda: útil como primer vistazo a la carga, pero nunca prueba de que toda la batería esté sana.</summary>
+    <content type="text">El pequeño ojo verde es un hidrómetro de una celda: útil como primer vistazo a la carga, pero nunca prueba de que toda la batería esté sana.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es la fuga térmica en una batería VRLA?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-thermal-runaway-in-a-vrla-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-thermal-runaway-in-a-vrla-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>La fuga térmica es un bucle de calor que se autoalimenta en carga: el calor eleva la corriente de carga, esa corriente produce más calor y la batería puede ventilar o abultarse.</summary>
+    <content type="text">La fuga térmica es un bucle de calor que se autoalimenta en carga: el calor eleva la corriente de carga, esa corriente produce más calor y la batería puede ventilar o abultarse.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué carga desigualmente un banco de baterías de 24V?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-does-a-24v-battery-bank-charge-unevenly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-does-a-24v-battery-bank-charge-unevenly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Porque el cargador ve solo la tensión total. Diferencias en edad, resistencia, temperatura, cables o conexiones hacen que una mitad de 12V se llene antes que la otra.</summary>
+    <content type="text">Porque el cargador ve solo la tensión total. Diferencias en edad, resistencia, temperatura, cables o conexiones hacen que una mitad de 12V se llene antes que la otra.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo funcionan los equilibradores de batería en un banco de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un equilibrador vigila el punto medio entre baterías en serie y extrae corriente de la más llena durante la carga, para que ambas mitades converjan en carga.</summary>
+    <content type="text">Un equilibrador vigila el punto medio entre baterías en serie y extrae corriente de la más llena durante la carga, para que ambas mitades converjan en carga.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede reemplazarse solo una batería en un banco de plomo-ácido de 48V?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Normalmente no. En un banco en serie de 48V una batería nueva junto a tres envejecidas se sobrecarga mientras las unidades viejas permanecen insuficientemente cargadas, así que reemplace el conjunto.</summary>
+    <content type="text">Normalmente no. En un banco en serie de 48V una batería nueva junto a tres envejecidas se sobrecarga mientras las unidades viejas permanecen insuficientemente cargadas, así que reemplace el conjunto.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se elige el tamaño correcto de cable para un banco de baterías de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensione los cables de batería para la corriente que deben llevar y la tensión que pueden perder: a 12 voltios, el segundo límite suele decidir.</summary>
+    <content type="text">Dimensione los cables de batería para la corriente que deben llevar y la tensión que pueden perder: a 12 voltios, el segundo límite suele decidir.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se prueba cada batería en un banco en serie?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-test-each-battery-in-a-series-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-test-each-battery-in-a-series-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Cargue por completo y deje reposar el banco, luego mida cada batería en sus propios terminales y compruebe cada celda inundada, comparando las lecturas lado a lado.</summary>
+    <content type="text">Cargue por completo y deje reposar el banco, luego mida cada batería en sus propios terminales y compruebe cada celda inundada, comparando las lecturas lado a lado.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede una batería débil arruinar todo un paquete de baterías de carrito de golf?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí. Una batería débil limita todo el paquete en serie, obliga a las demás a trabajar más duro y puede acortar la vida de cada batería a su lado.</summary>
+    <content type="text">Sí. Una batería débil limita todo el paquete en serie, obliga a las demás a trabajar más duro y puede acortar la vida de cada batería a su lado.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué necesitan riego regular las baterías de carritos de golf?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-do-golf-cart-batteries-need-regular-watering/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-do-golf-cart-batteries-need-regular-watering/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Las baterías inundadas de carritos de golf pierden agua como gas en cada carga, así que los niveles deben comprobarse y rellenarse con agua destilada tras cargar.</summary>
+    <content type="text">Las baterías inundadas de carritos de golf pierden agua como gas en cada carga, así que los niveles deben comprobarse y rellenarse con agua destilada tras cargar.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se cargan las baterías de plomo-ácido en un barco con seguridad?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Cargue las baterías del barco con el cargador marino correcto, ventilación para el hidrógeno, terminales asegurados y sin chispas, vapor de combustible ni cables sueltos cerca.</summary>
+    <content type="text">Cargue las baterías del barco con el cargador marino correcto, ventilación para el hidrógeno, terminales asegurados y sin chispas, vapor de combustible ni cables sueltos cerca.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuál es la diferencia entre baterías marinas de arranque y de ciclo profundo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una batería marina de arranque hace girar el motor en ráfagas cortas; una batería de ciclo profundo hace funcionar luces, electrónica y motores de pesca por curricán durante horas.</summary>
+    <content type="text">Una batería marina de arranque hace girar el motor en ráfagas cortas; una batería de ciclo profundo hace funcionar luces, electrónica y motores de pesca por curricán durante horas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué tamaño de batería de ciclo profundo necesita un barco de pesca?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sume los amperios-hora que su motor de pesca por curricán y su electrónica usan por salida, luego elija una batería al menos el doble de grande para mantenerse cerca de media descarga.</summary>
+    <content type="text">Sume los amperios-hora que su motor de pesca por curricán y su electrónica usan por salida, luego elija una batería al menos el doble de grande para mantenerse cerca de media descarga.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se mantiene una batería de plomo-ácido de barco en almacenamiento?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Cárguela por completo, desconecte las cargas del barco, manténgala fresca, seca y ventilada y compruébela y rellénela según un calendario para que nunca permanezca descargada.</summary>
+    <content type="text">Cárguela por completo, desconecte las cargas del barco, manténgala fresca, seca y ventilada y compruébela y rellénela según un calendario para que nunca permanezca descargada.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué muere una batería de motocicleta durante el invierno?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-does-a-motorcycle-battery-die-over-winter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-does-a-motorcycle-battery-die-over-winter/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Rara vez es solo el frío: la autodescarga, los consumos en espera y aparcar parcialmente cargada vacían una batería pequeña, y luego la sulfatación causa daño duradero.</summary>
+    <content type="text">Rara vez es solo el frío: la autodescarga, los consumos en espera y aparcar parcialmente cargada vacían una batería pequeña, y luego la sulfatación causa daño duradero.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué tamaño de cargador es seguro para una batería de plomo-ácido de motocicleta?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensione el cargador según la batería: aproximadamente un décimo de su capacidad en amperios-hora en amperios, con el perfil de tensión correcto para el tipo inundado, AGM o gel.</summary>
+    <content type="text">Dimensione el cargador según la batería: aproximadamente un décimo de su capacidad en amperios-hora en amperios, con el perfil de tensión correcto para el tipo inundado, AGM o gel.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede cargarse una batería de motocicleta con un cargador de batería de coche?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Solo con un modo de motocicleta de baja corriente que limite correctamente amperios y tensión; un cargador de coche fijo de alta salida puede sobrecalentar una pequeña batería de moto.</summary>
+    <content type="text">Solo con un modo de motocicleta de baja corriente que limite correctamente amperios y tensión; un cargador de coche fijo de alta salida puede sobrecalentar una pequeña batería de moto.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué necesitan carga de oportunidad las baterías de carretillas elevadoras eléctricas?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-do-electric-forklift-batteries-need-opportunity-charging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-do-electric-forklift-batteries-need-opportunity-charging/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>La carga de oportunidad rellena una batería de carretilla elevadora durante los descansos para que una batería pueda cubrir turnos más largos, pero solo con la batería y el cargador correctos.</summary>
+    <content type="text">La carga de oportunidad rellena una batería de carretilla elevadora durante los descansos para que una batería pueda cubrir turnos más largos, pero solo con la batería y el cargador correctos.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se riegan las baterías de carretilla elevadora con seguridad?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-water-forklift-batteries-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-water-forklift-batteries-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Riegue las baterías inundadas de carretilla elevadora tras una carga completa, solo con agua destilada, protección ocular y cutánea y ventilación, nunca antes de cargar.</summary>
+    <content type="text">Riegue las baterías inundadas de carretilla elevadora tras una carga completa, solo con agua destilada, protección ocular y cutánea y ventilación, nunca antes de cargar.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es una batería de tracción y en qué se diferencia de una batería de arranque?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una batería de tracción mueve un vehículo durante un turno de trabajo; una batería de arranque solo hace girar un motor y luego vive cerca de la carga completa.</summary>
+    <content type="text">Una batería de tracción mueve un vehículo durante un turno de trabajo; una batería de arranque solo hace girar un motor y luego vive cerca de la carga completa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Pueden regenerarse baterías viejas de SAI para reserva doméstica?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-old-ups-batteries-be-regenerated-for-home-backup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-old-ups-batteries-be-regenerated-for-home-backup/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>A veces, pero solo después de que las pruebas demuestren capacidad real: la mayoría de las baterías retiradas de SAI están agotadas, y una reserva doméstica construida sobre la esperanza falla en la oscuridad.</summary>
+    <content type="text">A veces, pero solo después de que las pruebas demuestren capacidad real: la mayoría de las baterías retiradas de SAI están agotadas, y una reserva doméstica construida sobre la esperanza falla en la oscuridad.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuándo deben reemplazarse las baterías de plomo-ácido de los SAI?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/when-should-ups-lead-acid-batteries-be-replaced/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/when-should-ups-lead-acid-batteries-be-replaced/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Reemplace las baterías de plomo-ácido de los SAI antes de que la edad, el calor o una prueba fallida las deje incapaces de llevar la carga real durante un corte de red.</summary>
+    <content type="text">Reemplace las baterías de plomo-ácido de los SAI antes de que la edad, el calor o una prueba fallida las deje incapaces de llevar la carga real durante un corte de red.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se prueba una batería de SAI sin apagar los equipos?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Use la autoprueba del SAI, comprobaciones de impedancia o conductancia y tendencias supervisadas mientras la carga sigue alimentada; reserve las pruebas de descarga completa para ventanas planificadas.</summary>
+    <content type="text">Use la autoprueba del SAI, comprobaciones de impedancia o conductancia y tendencias supervisadas mientras la carga sigue alimentada; reserve las pruebas de descarga completa para ventanas planificadas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué fallan las baterías de los SAI aunque rara vez se usen?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-do-ups-batteries-fail-even-when-rarely-used/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-do-ups-batteries-fail-even-when-rarely-used/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Porque una batería de SAI envejece por calendario, no por cortes: años en carga flotante, especialmente con calor, corroen y secan las celdas hasta que la autonomía se derrumba.</summary>
+    <content type="text">Porque una batería de SAI envejece por calendario, no por cortes: años en carga flotante, especialmente con calor, corroen y secan las celdas hasta que la autonomía se derrumba.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué tamaño de inversor es seguro para una batería de plomo-ácido de 12V?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensiónelo según la batería y los cables, no al revés: en una batería de 12V, unos pocos cientos hasta unos 1,000W es el rango cómodo para la mayoría de los hogares.</summary>
+    <content type="text">Dimensiónelo según la batería y los cables, no al revés: en una batería de 12V, unos pocos cientos hasta unos 1,000W es el rango cómodo para la mayoría de los hogares.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuánto tiempo puede una batería de 200Ah alimentar las luces de una casa?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-long-can-a-200ah-battery-run-household-lights/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-long-can-a-200ah-battery-run-household-lights/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Con iluminación LED, a menudo varias tardes: una batería de 12V y 200Ah usada hasta media carga puede alimentar 50W de luces durante unas 20 horas a través de un inversor.</summary>
+    <content type="text">Con iluminación LED, a menudo varias tardes: una batería de 12V y 200Ah usada hasta media carga puede alimentar 50W de luces durante unas 20 horas a través de un inversor.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede una batería de plomo-ácido alimentar un frigorífico durante un apagón?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí, si el inversor puede arrancar el compresor y la batería guarda suficiente energía útil; una pequeña batería de coche por sí sola normalmente se quedará corta.</summary>
+    <content type="text">Sí, si el inversor puede arrancar el compresor y la batería guarda suficiente energía útil; una pequeña batería de coche por sí sola normalmente se quedará corta.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es una desconexión por baja tensión y por qué la necesita una batería de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una desconexión por baja tensión corta las cargas de corriente continua a una tensión preestablecida y reconecta tras la recarga, impidiendo que una batería de plomo-ácido se drene por completo.</summary>
+    <content type="text">Una desconexión por baja tensión corta las cargas de corriente continua a una tensión preestablecida y reconecta tras la recarga, impidiendo que una batería de plomo-ácido se drene por completo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se evita la descarga profunda en una batería solar doméstica?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Dimensione para un uso diario superficial, deje que el controlador y el inversor corten las cargas pronto, vigile el estado de carga y recargue por completo en cuanto el sol lo permita.</summary>
+    <content type="text">Dimensione para un uso diario superficial, deje que el controlador y el inversor corten las cargas pronto, vigile el estado de carga y recargue por completo en cuanto el sol lo permita.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es una batería de plomo-ácido de placa tubular (OPzS)?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una batería OPzS es una celda estacionaria inundada cuyo material activo positivo se encuentra dentro de tubos tejidos, construida para décadas de servicio en reserva y ciclado.</summary>
+    <content type="text">Una batería OPzS es una celda estacionaria inundada cuyo material activo positivo se encuentra dentro de tubos tejidos, construida para décadas de servicio en reserva y ciclado.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede un generador portátil cargar una batería de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-a-portable-generator-charge-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-a-portable-generator-charge-a-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí, de dos maneras: lentamente y sin regulación desde su salida de corriente continua, o correctamente mediante un cargador de baterías alimentado por su salida de corriente alterna. La segunda es mejor.</summary>
+    <content type="text">Sí, de dos maneras: lentamente y sin regulación desde su salida de corriente continua, o correctamente mediante un cargador de baterías alimentado por su salida de corriente alterna. La segunda es mejor.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es una batería de plomo-carbono?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-a-lead-carbon-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-a-lead-carbon-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una batería de plomo-carbono es una batería de plomo-ácido con carbono añadido a su placa negativa, construida para sobrevivir al ciclado con carga parcial que mata a las ordinarias.</summary>
+    <content type="text">Una batería de plomo-carbono es una batería de plomo-ácido con carbono añadido a su placa negativa, construida para sobrevivir al ciclado con carga parcial que mata a las ordinarias.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuál es la huella de carbono de una batería de plomo-ácido regenerada?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un estudio malasio de puerta a puerta halló 199.91 kg CO2e por revivir seis baterías industriales, pero los límites y los supuestos determinan esa cifra.</summary>
+    <content type="text">Un estudio malasio de puerta a puerta halló 199.91 kg CO2e por revivir seis baterías industriales, pero los límites y los supuestos determinan esa cifra.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuánta ventilación necesita una sala de baterías de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>La suficiente para mantener el hidrógeno por debajo del uno por ciento del aire de la sala: ese único objetivo, y no un tamaño de ventilador adivinado, es la razón de ser de la ventilación de una sala de baterías.</summary>
+    <content type="text">La suficiente para mantener el hidrógeno por debajo del uno por ciento del aire de la sala: ese único objetivo, y no un tamaño de ventilador adivinado, es la razón de ser de la ventilación de una sala de baterías.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la regeneración de baterías reducir la necesidad de extraer nuevo plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí, en el margen: cada año adicional de servicio verificado aplaza la sustitución de una batería, pero el reciclaje ya suministra la mayor parte del plomo refinado.</summary>
+    <content type="text">Sí, en el margen: cada año adicional de servicio verificado aplaza la sustitución de una batería, pero el reciclaje ya suministra la mayor parte del plomo refinado.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo deben etiquetarse las baterías regeneradas para los compradores?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-should-regenerated-batteries-be-labelled-for-buyers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-should-regenerated-batteries-be-labelled-for-buyers/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Etiquétela claramente como regenerada, indique quién realizó el trabajo e imprima en la batería la capacidad medida, la fecha de la prueba, la clasificación original y la garantía.</summary>
+    <content type="text">Etiquétela claramente como regenerada, indique quién realizó el trabajo e imprima en la batería la capacidad medida, la fecha de la prueba, la clasificación original y la garantía.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué capacidad debe alcanzar una batería regenerada en comparación con una nueva?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>No existe un porcentaje universal para la regeneración: hay que juzgar los amperios-hora medidos frente a la capacidad nominal y el trabajo previsto, con el criterio de aceptación acordado de antemano.</summary>
+    <content type="text">No existe un porcentaje universal para la regeneración: hay que juzgar los amperios-hora medidos frente a la capacidad nominal y el trabajo previsto, con el criterio de aceptación acordado de antemano.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué necesita una batería regenerada una prueba de capacidad antes de la venta?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una prueba de capacidad demuestra cuánta energía almacena realmente una batería regenerada, para que los compradores paguen por un rendimiento medido y no por una lectura de voltaje optimista.</summary>
+    <content type="text">Una prueba de capacidad demuestra cuánta energía almacena realmente una batería regenerada, para que los compradores paguen por un rendimiento medido y no por una lectura de voltaje optimista.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué significa el código de fecha de una batería de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>El código de fecha le indica cuándo se fabricó o envió una batería, no su estado de salud, y cada fabricante escribe ese código a su manera.</summary>
+    <content type="text">El código de fecha le indica cuándo se fabricó o envió una batería, no su estado de salud, y cada fabricante escribe ese código a su manera.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo identificar una celda en cortocircuito en una batería de automóvil?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Cargue y deje reposar la batería, compruebe el voltaje en reposo y, en los tipos inundados, la densidad relativa de cada celda: una celda muy por debajo de las demás indica un cortocircuito.</summary>
+    <content type="text">Cargue y deje reposar la batería, compruebe el voltaje en reposo y, en los tipos inundados, la densidad relativa de cada celda: una celda muy por debajo de las demás indica un cortocircuito.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué causa un cortocircuito en una celda de batería de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una celda entra en cortocircuito cuando se forma un camino conductor entre sus placas positiva y negativa, generalmente debido al desprendimiento de material, un separador defectuoso o daños en las placas.</summary>
+    <content type="text">Una celda entra en cortocircuito cuando se forma un camino conductor entre sus placas positiva y negativa, generalmente debido al desprendimiento de material, un separador defectuoso o daños en las placas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Se puede reparar la carcasa de una batería agrietada?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-a-cracked-battery-case-be-repaired/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-a-cracked-battery-case-be-repaired/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Una carcasa de batería de plomo-ácido agrietada no debe parchearse para su uso continuado: deje de cargarla, contenga cualquier fuga de ácido y envíe la batería para su reciclaje.</summary>
+    <content type="text">Una carcasa de batería de plomo-ácido agrietada no debe parchearse para su uso continuado: deje de cargarla, contenga cualquier fuga de ácido y envíe la batería para su reciclaje.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué los tapones de las baterías a veces presentan fugas de ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-do-battery-caps-sometimes-leak-acid/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-do-battery-caps-sometimes-leak-acid/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Los tapones de las baterías presentan fugas de ácido cuando los vasos se llenan en exceso, se sobrecargan, se inclinan o tienen tapones flojos o dañados, lo que permite que el electrolito escape junto con los gases de ventilación.</summary>
+    <content type="text">Los tapones de las baterías presentan fugas de ácido cuando los vasos se llenan en exceso, se sobrecargan, se inclinan o tienen tapones flojos o dañados, lo que permite que el electrolito escape junto con los gases de ventilación.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se comprueba el nivel de electrolito sin abrir una batería sellada?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>No se puede ver el electrolito en una batería sellada, por lo que su estado se comprueba eléctricamente: voltaje en reposo, una prueba de conductancia o de carga, e inspección.</summary>
+    <content type="text">No se puede ver el electrolito en una batería sellada, por lo que su estado se comprueba eléctricamente: voltaje en reposo, una prueba de conductancia o de carga, e inspección.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué ocurre si el nivel de electrolito de la batería es demasiado bajo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-happens-if-battery-electrolyte-level-is-too-low/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-happens-if-battery-electrolyte-level-is-too-low/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Un nivel bajo de electrolito expone la parte superior de las placas al aire, lo que provoca corrosión, sulfatación y pérdida permanente de capacidad, además de poder sobrecalentar la batería.</summary>
+    <content type="text">Un nivel bajo de electrolito expone la parte superior de las placas al aire, lo que provoca corrosión, sulfatación y pérdida permanente de capacidad, además de poder sobrecalentar la batería.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Se puede llenar en exceso con agua una batería de plomo-ácido?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-a-lead-acid-battery-be-overfilled-with-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-a-lead-acid-battery-be-overfilled-with-water/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sí. Llenar una batería de plomo-ácido inundada por encima de su marca de nivel diluye el electrolito y puede expulsar ácido a través de los tapones durante la carga.</summary>
+    <content type="text">Sí. Llenar una batería de plomo-ácido inundada por encima de su marca de nivel diluye el electrolito y puede expulsar ácido a través de los tapones durante la carga.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué pierde capacidad una batería de plomo-ácido cuando hace calor?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>El calor aumenta brevemente el rendimiento de una batería de plomo-ácido, pero luego reduce progresivamente su capacidad útil mediante una autodescarga más rápida, pérdida de agua y corrosión de las placas.</summary>
+    <content type="text">El calor aumenta brevemente el rendimiento de una batería de plomo-ácido, pero luego reduce progresivamente su capacidad útil mediante una autodescarga más rápida, pérdida de agua y corrosión de las placas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
     <title>¿Cómo puede una familia crear una rutina de limpieza segura frente al plomo para niños pequeños?</title>
     <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-can-a-family-create-a-lead-safe-cleaning-routine-for-toddlers/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="vi">
   <title>Lead-Free Generation Organization — Cập nhật</title>
-  <subtitle>Sáu trăm năm mươi bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
+  <subtitle>Năm trăm sáu mươi bốn bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
   <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/" />
   <link href="https://leadfreegeneration.org/vi/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/vi/atom.xml</id>
@@ -21,8 +21,708 @@
     <id>https://leadfreegeneration.org/vi/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
-    <summary>Lời mời tới thành viên và cộng đồng: giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí quốc tế.</summary>
-    <content type="text">Lời mời tới thành viên và cộng đồng: giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí quốc tế.</content>
+    <summary>Bằng chứng tốt xứng đáng được đi xa. Xin hãy cùng tìm kiếm và giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí và bản tin y tế quốc tế — công khai, chính xác và kèm nguồn rõ ràng.</summary>
+    <content type="text">Bằng chứng tốt xứng đáng được đi xa. Xin hãy cùng tìm kiếm và giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí và bản tin y tế quốc tế — công khai, chính xác và kèm nguồn rõ ràng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Axít ắc-quy có thể ăn mòn quần áo và da một cách nhanh chóng không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-battery-acid-burn-through-clothing-and-skin-quickly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có. Axít ắc-quy có thể thấm qua quần áo thông thường, phá hủy các sợi vải và gây bỏng vùng da bên dưới, vì vậy phải cởi bỏ ngay lập tức quần áo bị dính hóa chất.</summary>
+    <content type="text">Có. Axít ắc-quy có thể thấm qua quần áo thông thường, phá hủy các sợi vải và gây bỏng vùng da bên dưới, vì vậy phải cởi bỏ ngay lập tức quần áo bị dính hóa chất.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để trung hòa axit ắc-quy một cách an toàn tại nhà?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-neutralize-battery-acid-safely-at-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-neutralize-battery-acid-safely-at-home/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chỉ nên xử lý sự cố tràn dung dịch nhỏ tại nhà: khoanh vùng, thấm hút, cho từ từ bicarbonate vào, sau đó thu gom cặn như chất thải nguy hại.</summary>
+    <content type="text">Chỉ nên xử lý sự cố tràn dung dịch nhỏ tại nhà: khoanh vùng, thấm hút, cho từ từ bicarbonate vào, sau đó thu gom cặn như chất thải nguy hại.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bạn nên làm gì nếu axit ắc-quy tràn ra sàn bê tông?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-should-you-do-if-battery-acid-spills-on-concrete/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-should-you-do-if-battery-acid-spills-on-concrete/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Đảm bảo mọi người đứng cách xa, bảo vệ các miệng thoát nước, quây chặn và thấm hút axit, cẩn trọng trung hòa phần cặn còn lại, và thu gom tất cả như chất thải nguy hại.</summary>
+    <content type="text">Đảm bảo mọi người đứng cách xa, bảo vệ các miệng thoát nước, quây chặn và thấm hút axit, cẩn trọng trung hòa phần cặn còn lại, và thu gom tất cả như chất thải nguy hại.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bạn nên làm gì nếu ắc-quy axit-chì nóng khi chạm vào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-should-you-do-if-a-lead-acid-battery-is-hot-to-the-touch/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Ngừng sạc hoặc sử dụng ắc-quy, tránh xa các tia lửa, để ắc-quy nguội tự nhiên ở nơi thoáng khí và mang đi kiểm tra trước khi sử dụng lại.</summary>
+    <content type="text">Ngừng sạc hoặc sử dụng ắc-quy, tránh xa các tia lửa, để ắc-quy nguội tự nhiên ở nơi thoáng khí và mang đi kiểm tra trước khi sử dụng lại.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tỷ trọng kế tích hợp (mắt thần) trên ắc quy ô tô là gì và bạn có nên tin tưởng nó không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-the-built-in-hydrometer-eye-on-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Mắt thần màu xanh lá nhỏ là một tỷ trọng kế một ngăn: hữu ích để kiểm tra nhanh mức sạc, nhưng không bao giờ là bằng chứng cho thấy toàn bộ bình ắc quy còn khỏe mạnh.</summary>
+    <content type="text">Mắt thần màu xanh lá nhỏ là một tỷ trọng kế một ngăn: hữu ích để kiểm tra nhanh mức sạc, nhưng không bao giờ là bằng chứng cho thấy toàn bộ bình ắc quy còn khỏe mạnh.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Hiện tượng quá nhiệt (thermal runaway) trong ắc quy VRLA là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-thermal-runaway-in-a-vrla-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-thermal-runaway-in-a-vrla-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Quá nhiệt là một vòng lặp nhiệt tự duy trì trong quá trình sạc: nhiệt độ làm tăng dòng sạc, dòng sạc đó tạo ra nhiều nhiệt hơn, và ắc quy có thể xì khí hoặc phồng rộp.</summary>
+    <content type="text">Quá nhiệt là một vòng lặp nhiệt tự duy trì trong quá trình sạc: nhiệt độ làm tăng dòng sạc, dòng sạc đó tạo ra nhiều nhiệt hơn, và ắc quy có thể xì khí hoặc phồng rộp.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao một ngân hàng ắc quy 24V lại sạc không đều?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-does-a-24v-battery-bank-charge-unevenly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-does-a-24v-battery-bank-charge-unevenly/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Bởi vì bộ sạc chỉ nhận biết điện áp tổng. Sự khác biệt về tuổi thọ, điện trở, nhiệt độ, cáp hoặc kết nối khiến một nửa 12V đầy trước nửa còn lại.</summary>
+    <content type="text">Bởi vì bộ sạc chỉ nhận biết điện áp tổng. Sự khác biệt về tuổi thọ, điện trở, nhiệt độ, cáp hoặc kết nối khiến một nửa 12V đầy trước nửa còn lại.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Thiết bị cân bằng bình ắc quy hoạt động như thế nào trong một dàn ắc quy axit-chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-battery-balancers-work-in-a-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Thiết bị cân bằng theo dõi điểm giữa giữa các bình ắc quy mắc nối tiếp và rút dòng điện từ bình đầy hơn trong quá trình sạc, để mức sạc của cả hai nửa dàn hội tụ lại với nhau.</summary>
+    <content type="text">Thiết bị cân bằng theo dõi điểm giữa giữa các bình ắc quy mắc nối tiếp và rút dòng điện từ bình đầy hơn trong quá trình sạc, để mức sạc của cả hai nửa dàn hội tụ lại với nhau.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bạn có thể thay thế chỉ một bình ắc quy trong một bộ ắc quy 48V không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-you-replace-only-one-battery-in-a-48v-lead-acid-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Thường là không. Trong một bộ 48V mắc nối tiếp, một bình mới bên cạnh ba bình cũ sẽ bị sạc quá mức trong khi các bình cũ vẫn thiếu điện, vì vậy hãy thay thế cả bộ.</summary>
+    <content type="text">Thường là không. Trong một bộ 48V mắc nối tiếp, một bình mới bên cạnh ba bình cũ sẽ bị sạc quá mức trong khi các bình cũ vẫn thiếu điện, vì vậy hãy thay thế cả bộ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để chọn kích thước cáp phù hợp cho một giàn ắc-quy a-xít chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-choose-cable-size-for-a-lead-acid-battery-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Kích thước cáp ắc-quy phải dựa trên dòng điện mà chúng phải tải và độ sụt áp có thể xảy ra — ở mức 12 volt, giới hạn thứ hai thường là yếu tố quyết định.</summary>
+    <content type="text">Kích thước cáp ắc-quy phải dựa trên dòng điện mà chúng phải tải và độ sụt áp có thể xảy ra — ở mức 12 volt, giới hạn thứ hai thường là yếu tố quyết định.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để kiểm tra từng ắc quy trong một dãy nối tiếp?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-test-each-battery-in-a-series-bank/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-test-each-battery-in-a-series-bank/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sạc đầy và để dãy ắc quy nghỉ, sau đó đo từng ắc quy ở các cực riêng của chúng và kiểm tra từng hộc bình dung dịch, so sánh các kết quả đọc được cạnh nhau.</summary>
+    <content type="text">Sạc đầy và để dãy ắc quy nghỉ, sau đó đo từng ắc quy ở các cực riêng của chúng và kiểm tra từng hộc bình dung dịch, so sánh các kết quả đọc được cạnh nhau.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Một bình ắc quy yếu có làm hỏng cả bộ bình của xe golf không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-one-weak-battery-ruin-a-whole-golf-cart-battery-pack/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có. Một bình yếu sẽ giới hạn toàn bộ chuỗi nối tiếp, buộc các bình khác phải làm việc vất vả hơn và có thể rút ngắn tuổi thọ của mọi bình ở bên cạnh nó.</summary>
+    <content type="text">Có. Một bình yếu sẽ giới hạn toàn bộ chuỗi nối tiếp, buộc các bình khác phải làm việc vất vả hơn và có thể rút ngắn tuổi thọ của mọi bình ở bên cạnh nó.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao ắc quy xe golf cần được châm nước thường xuyên?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-do-golf-cart-batteries-need-regular-watering/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-do-golf-cart-batteries-need-regular-watering/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Ắc quy xe golf hở (loại ngập dịch) bị mất nước dưới dạng khí trong mỗi lần sạc, vì vậy cần kiểm tra mực nước và châm bổ sung nước cất sau khi sạc.</summary>
+    <content type="text">Ắc quy xe golf hở (loại ngập dịch) bị mất nước dưới dạng khí trong mỗi lần sạc, vì vậy cần kiểm tra mực nước và châm bổ sung nước cất sau khi sạc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để sạc ắc quy axit-chì trên tàu thuyền một cách an toàn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-charge-lead-acid-batteries-on-a-boat-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sạc ắc quy trên thuyền bằng bộ sạc chuyên dụng cho hàng hải phù hợp, đảm bảo thông gió thoát khí hydro, cố định các cọc bình, tránh xa tia lửa, hơi nhiên liệu và các dây cáp lỏng lẻo ở khu vực lân cận.</summary>
+    <content type="text">Sạc ắc quy trên thuyền bằng bộ sạc chuyên dụng cho hàng hải phù hợp, đảm bảo thông gió thoát khí hydro, cố định các cọc bình, tránh xa tia lửa, hơi nhiên liệu và các dây cáp lỏng lẻo ở khu vực lân cận.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Sự khác biệt giữa ắc quy khởi động hàng hải và ắc quy chu kỳ sâu là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-the-difference-between-marine-starting-and-deep-cycle-batteries/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Một bình ắc quy khởi động hàng hải quay động cơ trong các đợt ngắn; một bình ắc quy chu kỳ sâu vận hành đèn, thiết bị điện tử và động cơ lai trong nhiều giờ.</summary>
+    <content type="text">Một bình ắc quy khởi động hàng hải quay động cơ trong các đợt ngắn; một bình ắc quy chu kỳ sâu vận hành đèn, thiết bị điện tử và động cơ lai trong nhiều giờ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tàu câu cá cần ắc-quy chu kỳ sâu cỡ nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-size-deep-cycle-battery-does-a-fishing-boat-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Cộng tổng số ampe-giờ mà động cơ gắn trolling và các thiết bị điện tử tiêu thụ trong mỗi chuyến đi, sau đó chọn một ắc-quy có dung tích lớn gấp ít nhất hai lần để giữ mức phóng điện quanh ngưỡng một nửa.</summary>
+    <content type="text">Cộng tổng số ampe-giờ mà động cơ gắn trolling và các thiết bị điện tử tiêu thụ trong mỗi chuyến đi, sau đó chọn một ắc-quy có dung tích lớn gấp ít nhất hai lần để giữ mức phóng điện quanh ngưỡng một nửa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để bảo dưỡng ắc-quy axit-chì trên tàu thuyền khi cất giữ?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-maintain-a-boat-lead-acid-battery-in-storage/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sạc đầy, ngắt các phụ tải trên tàu, giữ ắc-quy ở nơi mát mẻ, khô ráo và thông thoáng, đồng thời kiểm tra và nạp bổ sung theo lịch trình để ắc-quy không bao giờ rơi vào trạng thái cạn điện.</summary>
+    <content type="text">Sạc đầy, ngắt các phụ tải trên tàu, giữ ắc-quy ở nơi mát mẻ, khô ráo và thông thoáng, đồng thời kiểm tra và nạp bổ sung theo lịch trình để ắc-quy không bao giờ rơi vào trạng thái cạn điện.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao ắc-quy xe máy lại chết qua mùa đông?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-does-a-motorcycle-battery-die-over-winter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-does-a-motorcycle-battery-die-over-winter/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Hiếm khi chỉ do lạnh: tự phóng điện, dòng tiêu thụ chờ và việc đỗ xe khi chưa sạc đầy làm cạn một bình ắc-quy nhỏ, rồi sunfat hóa gây hư hại lâu dài.</summary>
+    <content type="text">Hiếm khi chỉ do lạnh: tự phóng điện, dòng tiêu thụ chờ và việc đỗ xe khi chưa sạc đầy làm cạn một bình ắc-quy nhỏ, rồi sunfat hóa gây hư hại lâu dài.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Kích thước bộ sạc nào an toàn cho ắc-quy axit-chì của xe máy?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-size-charger-is-safe-for-a-motorcycle-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chọn kích thước bộ sạc phù hợp với ắc-quy: khoảng một phần mười dung lượng ampe-giờ tính bằng ampe, với cấu hình điện áp chính xác cho loại hở khí, AGM hoặc gel.</summary>
+    <content type="text">Chọn kích thước bộ sạc phù hợp với ắc-quy: khoảng một phần mười dung lượng ampe-giờ tính bằng ampe, với cấu hình điện áp chính xác cho loại hở khí, AGM hoặc gel.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có thể sạc ắc quy xe máy bằng bộ sạc ắc quy ô tô không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-motorcycle-battery-be-charged-with-a-car-battery-charger/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Chỉ khi có chế độ dành cho xe máy dòng điện thấp giúp giới hạn ampe và điện áp một cách chính xác; bộ sạc ô tô có công suất cao cố định có thể làm quá nhiệt một bình ắc quy xe máy nhỏ.</summary>
+    <content type="text">Chỉ khi có chế độ dành cho xe máy dòng điện thấp giúp giới hạn ampe và điện áp một cách chính xác; bộ sạc ô tô có công suất cao cố định có thể làm quá nhiệt một bình ắc quy xe máy nhỏ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao ắc quy xe nâng điện cần sạc cơ hội?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-do-electric-forklift-batteries-need-opportunity-charging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-do-electric-forklift-batteries-need-opportunity-charging/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sạc cơ hội nạp thêm điện cho ắc quy xe nâng trong các giờ nghỉ để một bình ắc quy có thể hoạt động trong ca làm việc dài hơn — nhưng chỉ khi có đúng loại ắc quy và bộ sạc.</summary>
+    <content type="text">Sạc cơ hội nạp thêm điện cho ắc quy xe nâng trong các giờ nghỉ để một bình ắc quy có thể hoạt động trong ca làm việc dài hơn — nhưng chỉ khi có đúng loại ắc quy và bộ sạc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để châm nước bình ắc quy xe nâng một cách an toàn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-water-forklift-batteries-safely/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-water-forklift-batteries-safely/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Châm nước cho bình ắc quy xe nâng loại ngập dịch sau khi đã sạc đầy, chỉ dùng nước cất, trang bị thiết bị bảo vệ mắt và da cùng hệ thống thông gió — tuyệt đối không châm trước khi sạc.</summary>
+    <content type="text">Châm nước cho bình ắc quy xe nâng loại ngập dịch sau khi đã sạc đầy, chỉ dùng nước cất, trang bị thiết bị bảo vệ mắt và da cùng hệ thống thông gió — tuyệt đối không châm trước khi sạc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Pin ắc quy công nghiệp dẫn động khác gì so với pin ắc quy khởi động?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-traction-battery-and-how-is-it-different-from-a-starter-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Pin ắc quy dẫn động giúp xe di chuyển trong suốt một ca làm việc; pin ắc quy khởi động chỉ làm nhiệm vụ khởi động động cơ, sau đó duy trì ở mức gần đầy.</summary>
+    <content type="text">Pin ắc quy dẫn động giúp xe di chuyển trong suốt một ca làm việc; pin ắc quy khởi động chỉ làm nhiệm vụ khởi động động cơ, sau đó duy trì ở mức gần đầy.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có thể tái sinh ắc quy UPS cũ để làm nguồn dự phòng cho gia đình không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-old-ups-batteries-be-regenerated-for-home-backup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-old-ups-batteries-be-regenerated-for-home-backup/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Đôi khi có thể, nhưng chỉ sau khi thử nghiệm chứng minh được dung lượng thực tế: hầu hết các bình ắc quy UPS đã loại bỏ đều đã bị mòn, và hệ thống dự phòng gia đình được xây dựng trên sự hy vọng sẽ thất bại trong bóng tối.</summary>
+    <content type="text">Đôi khi có thể, nhưng chỉ sau khi thử nghiệm chứng minh được dung lượng thực tế: hầu hết các bình ắc quy UPS đã loại bỏ đều đã bị mòn, và hệ thống dự phòng gia đình được xây dựng trên sự hy vọng sẽ thất bại trong bóng tối.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Khi nào nên thay thế ắc-quy axit-chì của bộ lưu điện (UPS)?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/when-should-ups-lead-acid-batteries-be-replaced/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/when-should-ups-lead-acid-batteries-be-replaced/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Hãy thay thế ắc-quy axit-chì của UPS trước khi tuổi thọ, nhiệt độ hoặc bài kiểm tra thất bại khiến chúng không thể chịu được tải thực tế trong sự cố mất điện lưới.</summary>
+    <content type="text">Hãy thay thế ắc-quy axit-chì của UPS trước khi tuổi thọ, nhiệt độ hoặc bài kiểm tra thất bại khiến chúng không thể chịu được tải thực tế trong sự cố mất điện lưới.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để kiểm tra ắc-quy UPS mà không cần tắt thiết bị?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-test-a-ups-battery-without-shutting-down-equipment/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sử dụng tính năng tự kiểm tra của UPS, kiểm tra điện trở kháng hoặc độ dẫn điện, và theo dõi xu hướng trong khi tải vẫn được cấp điện; hãy để dành các bài kiểm tra phóng điện toàn phần cho các khung thời gian đã lên lịch.</summary>
+    <content type="text">Sử dụng tính năng tự kiểm tra của UPS, kiểm tra điện trở kháng hoặc độ dẫn điện, và theo dõi xu hướng trong khi tải vẫn được cấp điện; hãy để dành các bài kiểm tra phóng điện toàn phần cho các khung thời gian đã lên lịch.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao pin UPS bị hỏng ngay cả khi ít khi được sử dụng?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-do-ups-batteries-fail-even-when-rarely-used/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-do-ups-batteries-fail-even-when-rarely-used/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Bởi vì pin UPS lão hóa theo thời gian, chứ không phải theo số lần mất điện: nhiều năm ở chế độ sạc thả nổi, đặc biệt là trong môi trường nhiệt độ cao, sẽ làm ăn mòn và cạn kiệt các ngăn pin cho đến khi thời gian chạy sụt giảm nghiêm trọng.</summary>
+    <content type="text">Bởi vì pin UPS lão hóa theo thời gian, chứ không phải theo số lần mất điện: nhiều năm ở chế độ sạc thả nổi, đặc biệt là trong môi trường nhiệt độ cao, sẽ làm ăn mòn và cạn kiệt các ngăn pin cho đến khi thời gian chạy sụt giảm nghiêm trọng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Kích thước biến tần nào là an toàn cho ắc-quy axít-chì 12V?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-inverter-size-is-safe-for-a-12v-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Hãy chọn kích thước dựa trên ắc-quy và cáp, chứ không phải ngược lại: trên một bình ắc-quy 12V, mức công suất thoải mái cho hầu hết các gia đình là từ vài trăm đến khoảng 1,000W.</summary>
+    <content type="text">Hãy chọn kích thước dựa trên ắc-quy và cáp, chứ không phải ngược lại: trên một bình ắc-quy 12V, mức công suất thoải mái cho hầu hết các gia đình là từ vài trăm đến khoảng 1,000W.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Một bình ắc-qui 200Ah có thể thắp sáng đèn gia đình trong bao lâu?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-long-can-a-200ah-battery-run-household-lights/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-long-can-a-200ah-battery-run-household-lights/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Với hệ thống chiếu sáng LED, thường là vài buổi tối: một bình ắc-qui 12V 200Ah được sử dụng đến nửa dung lượng có thể chạy 50W đèn trong khoảng 20 giờ thông qua một bộ kích điện (inverter).</summary>
+    <content type="text">Với hệ thống chiếu sáng LED, thường là vài buổi tối: một bình ắc-qui 12V 200Ah được sử dụng đến nửa dung lượng có thể chạy 50W đèn trong khoảng 20 giờ thông qua một bộ kích điện (inverter).</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có thể dùng ắc quy a-xít chì để chạy tủ lạnh trong lúc mất điện không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-lead-acid-battery-power-a-refrigerator-during-a-blackout/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có, nếu bộ kích điện có thể khởi động máy nén và ắc quy tích đủ năng lượng khả dụng; bản thân một bình ắc quy ô tô nhỏ thường sẽ không đáp ứng đủ.</summary>
+    <content type="text">Có, nếu bộ kích điện có thể khởi động máy nén và ắc quy tích đủ năng lượng khả dụng; bản thân một bình ắc quy ô tô nhỏ thường sẽ không đáp ứng đủ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Ngắt kết nối điện áp thấp là gì và tại sao ắc quy axit-chì cần thiết bị này?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-low-voltage-disconnect-and-why-does-a-lead-acid-battery-need-one/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Thiết bị ngắt kết nối điện áp thấp sẽ ngắt các tải dòng điện một chiều ở một mức điện áp đặt trước và kết nối lại sau khi sạc, ngăn chặn tình trạng ắc quy axit-chì bị xả kiệt.</summary>
+    <content type="text">Thiết bị ngắt kết nối điện áp thấp sẽ ngắt các tải dòng điện một chiều ở một mức điện áp đặt trước và kết nối lại sau khi sạc, ngăn chặn tình trạng ắc quy axit-chì bị xả kiệt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để phòng tránh tình trạng phóng điện sâu trong pin năng lượng mặt trời gia đình?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-prevent-deep-discharge-in-a-home-solar-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Hãy tính toán dung lượng cho việc sử dụng hàng ngày ở mức nông, để bộ điều khiển và bộ nghịch lưu ngắt tải sớm, theo dõi trạng thái sạc và sạc đầy ngay khi có đủ ánh nắng.</summary>
+    <content type="text">Hãy tính toán dung lượng cho việc sử dụng hàng ngày ở mức nông, để bộ điều khiển và bộ nghịch lưu ngắt tải sớm, theo dõi trạng thái sạc và sạc đầy ngay khi có đủ ánh nắng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Ắc quy chì-axit bản cực ống (OPzS) là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-tubular-plate-opzs-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Ắc quy OPzS là loại bình ắc quy cố định ngập dung dịch có chất hoạt tính cực dương nằm bên trong các ống dệt, được thiết kế để vận hành dự phòng và chu kỳ xả-nạp trong nhiều thập kỷ.</summary>
+    <content type="text">Ắc quy OPzS là loại bình ắc quy cố định ngập dung dịch có chất hoạt tính cực dương nằm bên trong các ống dệt, được thiết kế để vận hành dự phòng và chu kỳ xả-nạp trong nhiều thập kỷ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Máy phát điện di động có thể sạc ắc quy chì-axit không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-portable-generator-charge-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-portable-generator-charge-a-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có, theo hai cách: chậm và không điều tiết từ ổ cắm DC, hoặc đúng cách thông qua bộ sạc ắc quy được cấp điện từ đầu ra AC. Cách thứ hai tốt hơn.</summary>
+    <content type="text">Có, theo hai cách: chậm và không điều tiết từ ổ cắm DC, hoặc đúng cách thông qua bộ sạc ắc quy được cấp điện từ đầu ra AC. Cách thứ hai tốt hơn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Pin chì-carbon là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-lead-carbon-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-lead-carbon-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Pin chì-carbon là một loại ắc quy axit-chì có thêm carbon vào bản cực âm, được chế tạo để chịu được chu kỳ sạc một phần vốn làm hỏng các loại ắc quy thông thường.</summary>
+    <content type="text">Pin chì-carbon là một loại ắc quy axit-chì có thêm carbon vào bản cực âm, được chế tạo để chịu được chu kỳ sạc một phần vốn làm hỏng các loại ắc quy thông thường.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Dấu chân carbon của một ắc quy axit-chì được phục hồi là bao nhiêu?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-the-carbon-footprint-of-a-regenerated-lead-acid-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Một nghiên cứu từ cổng đến cổng tại Malaysia cho thấy con số 199.91 kg CO2e để làm sống lại sáu ắc quy công nghiệp, nhưng các ranh giới và giả định mới là yếu tố quyết định con số đó.</summary>
+    <content type="text">Một nghiên cứu từ cổng đến cổng tại Malaysia cho thấy con số 199.91 kg CO2e để làm sống lại sáu ắc quy công nghiệp, nhưng các ranh giới và giả định mới là yếu tố quyết định con số đó.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Phòng ắc quy axit-chì cần thông gió như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-much-ventilation-does-a-lead-acid-battery-room-need/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Đủ để giữ lượng hydro dưới mức một phần trăm không khí trong phòng: mục tiêu duy nhất đó, chứ không phải một công suất quạt phỏng đoán, mới là mục đích của việc thông gió phòng ắc quy.</summary>
+    <content type="text">Đủ để giữ lượng hydro dưới mức một phần trăm không khí trong phòng: mục tiêu duy nhất đó, chứ không phải một công suất quạt phỏng đoán, mới là mục đích của việc thông gió phòng ắc quy.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Việc tái sinh ắc quy có thể làm giảm nhu cầu khai thác chì mới không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-battery-regeneration-reduce-the-need-for-new-lead-mining/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có, ở mức độ biên: mỗi năm sử dụng thêm đã được xác thực sẽ hoãn việc thay thế ắc quy, nhưng việc tái chế đã cung cấp phần lớn chì tinh luyện.</summary>
+    <content type="text">Có, ở mức độ biên: mỗi năm sử dụng thêm đã được xác thực sẽ hoãn việc thay thế ắc quy, nhưng việc tái chế đã cung cấp phần lớn chì tinh luyện.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bình ắc quy được phục hồi cần được dán nhãn thế nào cho người mua?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-regenerated-batteries-be-labelled-for-buyers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-regenerated-batteries-be-labelled-for-buyers/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Hãy dán nhãn rõ ràng là ắc quy được phục hồi, nêu tên đơn vị thực hiện, đồng thời in dung lượng đã đo được, ngày kiểm tra, thông số ban đầu và chế độ bảo hành lên ắc quy.</summary>
+    <content type="text">Hãy dán nhãn rõ ràng là ắc quy được phục hồi, nêu tên đơn vị thực hiện, đồng thời in dung lượng đã đo được, ngày kiểm tra, thông số ban đầu và chế độ bảo hành lên ắc quy.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Dung lượng của ắc quy sau khi phục hồi cần đạt bao nhiêu so với ắc quy mới?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-capacity-should-a-regenerated-battery-reach-compared-with-new/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Không có một tỷ lệ phần trăm chung cho việc phục hồi: hãy đánh giá số ampe-giờ đo được dựa trên thông số định mức trên nhãn và yêu cầu công việc, với tiêu chí đạt được thỏa thuận trước.</summary>
+    <content type="text">Không có một tỷ lệ phần trăm chung cho việc phục hồi: hãy đánh giá số ampe-giờ đo được dựa trên thông số định mức trên nhãn và yêu cầu công việc, với tiêu chí đạt được thỏa thuận trước.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao một ắc quy được phục hồi cần phải kiểm tra dung lượng trước khi bán?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-does-a-regenerated-battery-need-a-capacity-test-before-sale/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Một bài kiểm tra dung lượng chứng minh lượng năng lượng mà một bình ắc quy được phục hồi thực sự lưu trữ, do đó người mua trả tiền cho hiệu suất đã đo lường, chứ không phải một số đo điện áp mang tính hy vọng.</summary>
+    <content type="text">Một bài kiểm tra dung lượng chứng minh lượng năng lượng mà một bình ắc quy được phục hồi thực sự lưu trữ, do đó người mua trả tiền cho hiệu suất đã đo lường, chứ không phải một số đo điện áp mang tính hy vọng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Mã ngày tháng trên bình ắc quy chì-axit có ý nghĩa gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-does-the-date-code-on-a-lead-acid-battery-mean/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Mã ngày tháng cho bạn biết thời điểm bình ắc quy được sản xuất hoặc xuất xưởng, chứ không phải tình trạng sức khỏe của nó — và mỗi nhà sản xuất đều ghi mã đó theo cách riêng của mình.</summary>
+    <content type="text">Mã ngày tháng cho bạn biết thời điểm bình ắc quy được sản xuất hoặc xuất xưởng, chứ không phải tình trạng sức khỏe của nó — và mỗi nhà sản xuất đều ghi mã đó theo cách riêng của mình.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để nhận biết một hộc bình bị đoản mạch trong ắc-quy ô tô?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-identify-a-shorted-cell-in-a-car-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Sạc và để ắc-quy nghỉ, sau đó kiểm tra điện áp ở trạng thái nghỉ và với loại bình dung dịch, kiểm tra tỷ trọng của từng hộc: một hộc thấp hơn hẳn các hộc còn lại cho thấy có hiện tượng đoản mạch.</summary>
+    <content type="text">Sạc và để ắc-quy nghỉ, sau đó kiểm tra điện áp ở trạng thái nghỉ và với loại bình dung dịch, kiểm tra tỷ trọng của từng hộc: một hộc thấp hơn hẳn các hộc còn lại cho thấy có hiện tượng đoản mạch.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Nguyên nhân nào khiến một ngăn của ắc-quy a-xít chì bị đoản mạch?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-causes-a-lead-acid-battery-cell-to-short-circuit/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Một ngăn ắc-quy bị đoản mạch khi một đường dẫn điện hình thành giữa các tấm cực dương và cực âm của nó, thường là do vật liệu rơi rụng, bộ phân cách bị hỏng hoặc tấm cực bị hư hại.</summary>
+    <content type="text">Một ngăn ắc-quy bị đoản mạch khi một đường dẫn điện hình thành giữa các tấm cực dương và cực âm của nó, thường là do vật liệu rơi rụng, bộ phân cách bị hỏng hoặc tấm cực bị hư hại.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có thể sửa chữa một vỏ bình ắc quy bị nứt không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-cracked-battery-case-be-repaired/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-cracked-battery-case-be-repaired/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Không nên vá vỏ bình ắc quy axit-chì bị nứt để tiếp tục sử dụng: hãy ngừng sạc, chứa kín mọi chất rò rỉ axit và đem bình ắc quy đi tái chế.</summary>
+    <content type="text">Không nên vá vỏ bình ắc quy axit-chì bị nứt để tiếp tục sử dụng: hãy ngừng sạc, chứa kín mọi chất rò rỉ axit và đem bình ắc quy đi tái chế.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao nắp bình ắc quy đôi khi bị rò rỉ axit?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-do-battery-caps-sometimes-leak-acid/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-do-battery-caps-sometimes-leak-acid/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Nắp bình ắc quy bị rò rỉ axit khi các hộc bình bị đổ quá đầy, sạc quá mức, bị nghiêng hoặc được lắp nắp bị lỏng hoặc hư hỏng, khiến dung dịch điện phân thoát ra ngoài theo khí thoát.</summary>
+    <content type="text">Nắp bình ắc quy bị rò rỉ axit khi các hộc bình bị đổ quá đầy, sạc quá mức, bị nghiêng hoặc được lắp nắp bị lỏng hoặc hư hỏng, khiến dung dịch điện phân thoát ra ngoài theo khí thoát.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào để kiểm tra mực dung dịch điện phân mà không cần mở một ắc-quy kín khí?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-you-check-electrolyte-level-without-opening-a-sealed-battery/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Bạn không thể nhìn thấy dung dịch điện phân trong ắc-quy kín khí, vì vậy bạn cần kiểm tra tình trạng của nó bằng các phương pháp điện: điện áp nghỉ, kiểm tra độ dẫn điện hoặc kiểm tra tải, và quan sát trực quan.</summary>
+    <content type="text">Bạn không thể nhìn thấy dung dịch điện phân trong ắc-quy kín khí, vì vậy bạn cần kiểm tra tình trạng của nó bằng các phương pháp điện: điện áp nghỉ, kiểm tra độ dẫn điện hoặc kiểm tra tải, và quan sát trực quan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chuyện gì xảy ra nếu mức dung dịch điện phân của ắc-quy quá thấp?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-happens-if-battery-electrolyte-level-is-too-low/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-happens-if-battery-electrolyte-level-is-too-low/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Mức dung dịch thấp làm lộ các phần đỉnh bản cực ra không khí, gây ăn mòn, sunfat hóa và suy giảm dung lượng vĩnh viễn, đồng thời có thể làm ắc-quy quá nhiệt.</summary>
+    <content type="text">Mức dung dịch thấp làm lộ các phần đỉnh bản cực ra không khí, gây ăn mòn, sunfat hóa và suy giảm dung lượng vĩnh viễn, đồng thời có thể làm ắc-quy quá nhiệt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có thể đổ quá nhiều nước vào ắc-quy a-xít chì được không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-lead-acid-battery-be-overfilled-with-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-lead-acid-battery-be-overfilled-with-water/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Có. Việc châm nước cho ắc-quy a-xít chì ngập dịch vượt quá vạch mức sẽ làm loãng chất điện phân và có thể đẩy a-xít trào ra khỏi các nút đậy trong quá trình sạc.</summary>
+    <content type="text">Có. Việc châm nước cho ắc-quy a-xít chì ngập dịch vượt quá vạch mức sẽ làm loãng chất điện phân và có thể đẩy a-xít trào ra khỏi các nút đậy trong quá trình sạc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao ắc-quy chì-axit bị giảm dung lượng trong thời tiết nắng nóng?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-does-a-lead-acid-battery-lose-capacity-in-hot-weather/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Nhiệt độ làm tăng công suất của ắc-quy chì-axit trong thời gian ngắn, sau đó làm giảm đều đặn dung lượng có thể sử dụng thông qua quá trình tự phóng điện nhanh hơn, mất nước và ăn mòn bản cực.</summary>
+    <content type="text">Nhiệt độ làm tăng công suất của ắc-quy chì-axit trong thời gian ngắn, sau đó làm giảm đều đặn dung lượng có thể sử dụng thông qua quá trình tự phóng điện nhanh hơn, mất nước và ăn mòn bản cực.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>
