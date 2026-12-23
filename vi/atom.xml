@@ -5,13 +5,27 @@
   <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/" />
   <link href="https://leadfreegeneration.org/vi/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/vi/atom.xml</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Ngộ độc chì ở trẻ em" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Cùng đưa số liệu y tế đã kiểm chứng về chì lên báo và tạp chí quốc tế</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary>Lời mời tới thành viên và cộng đồng: giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí quốc tế.</summary>
+    <content type="text">Lời mời tới thành viên và cộng đồng: giới thiệu tình nguyện viên đưa số liệu đã kiểm chứng về chì và sức khỏe trẻ em lên báo, tạp chí quốc tế.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
   <entry>
     <title>Gia đình tạo thói quen vệ sinh an toàn chì cho trẻ nhỏ như thế nào?</title>
     <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-a-family-create-a-lead-safe-cleaning-routine-for-toddlers/" />
