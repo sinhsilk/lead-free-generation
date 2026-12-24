@@ -1,17 +1,1011 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="id">
   <title>Lead-Free Generation Organization — Pembaruan</title>
-  <subtitle>Lima ratus enam puluh empat artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.</subtitle>
+  <subtitle>Tujuh ratus tujuh puluh dua artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.</subtitle>
   <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/" />
   <link href="https://leadfreegeneration.org/id/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/id/atom.xml</id>
-  <updated>2026-12-23T00:00:00+00:00</updated>
+  <updated>2026-12-24T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Keracunan timbal pada anak" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Bagaimana pemerintah daerah dapat bermitra dengan Lead-Free Generation Organization?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-local-government-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-local-government-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pemerintah daerah dapat bermitra dalam hal sekolah yang aman dari timbal, informasi publik, kebijakan dan data limbah serta baterai, sesuai dengan kewenangan hukum dan anggaran yang dimilikinya.</summary>
+    <content type="text">Pemerintah daerah dapat bermitra dalam hal sekolah yang aman dari timbal, informasi publik, kebijakan dan data limbah serta baterai, sesuai dengan kewenangan hukum dan anggaran yang dimilikinya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana rumah sakit atau klinik dapat bermitra dengan Lead-Free Generation Organization?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Rumah sakit dan klinik dapat bermitra dalam edukasi klinisi, materi konseling, dan jalur rujukan; pengujian dan perawatan tetap menjadi tanggung jawab fasilitas kesehatan.</summary>
+    <content type="text">Rumah sakit dan klinik dapat bermitra dalam edukasi klinisi, materi konseling, dan jalur rujukan; pengujian dan perawatan tetap menjadi tanggung jawab fasilitas kesehatan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana universitas dapat bermitra dengan Lead-Free Generation Organization?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-a-university-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-a-university-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Universitas dapat bermitra melalui pengajaran, proyek mahasiswa, penelitian, dan jalur Academy, dimulai dengan satu kegiatan yang ditentukan dan kontak yang ditunjuk.</summary>
+    <content type="text">Universitas dapat bermitra melalui pengajaran, proyek mahasiswa, penelitian, dan jalur Academy, dimulai dengan satu kegiatan yang ditentukan dan kontak yang ditunjuk.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam peralatan masak enamel?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-enamel-cookware/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-enamel-cookware/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Peralatan masak enamel dapat mengandung timbal pada beberapa enamel berwarna, terutama pada barang lama, barang yang rusak, atau barang yang tidak teregulasi; enamel modern yang utuh memiliki risiko lebih rendah.</summary>
+    <content type="text">Peralatan masak enamel dapat mengandung timbal pada beberapa enamel berwarna, terutama pada barang lama, barang yang rusak, atau barang yang tidak teregulasi; enamel modern yang utuh memiliki risiko lebih rendah.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana konsumen dapat mengidentifikasi tembikar berlapis glasir timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-consumers-identify-lead-glazed-pottery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-consumers-identify-lead-glazed-pottery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Timbal dalam glasir tidak dapat dilihat, namun asal-usul, hasil akhir, keausan, dan pelabelan dapat mengidentifikasi tembikar yang mencurigakan; hanya uji pelindian laboratorium yang dapat memastikan keamanan pangan.</summary>
+    <content type="text">Timbal dalam glasir tidak dapat dilihat, namun asal-usul, hasil akhir, keausan, dan pelabelan dapat mengidentifikasi tembikar yang mencurigakan; hanya uji pelindian laboratorium yang dapat memastikan keamanan pangan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam tembikar tradisional dari Vietnam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-traditional-pottery-from-vietnam/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-traditional-pottery-from-vietnam/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Tidak ada kumpulan data terverifikasi yang melabeli tembikar tradisional Vietnam sebagai kategori yang mengandung timbal; risikonya bergantung pada glasir, pembakaran, dan penggunaan, per potong.</summary>
+    <content type="text">Tidak ada kumpulan data terverifikasi yang melabeli tembikar tradisional Vietnam sebagai kategori yang mengandung timbal; risikonya bergantung pada glasir, pembakaran, dan penggunaan, per potong.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah timbal dalam pakan dan hijauan ternak meracuni hewan ternak — dan mencapai susu serta daging?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya — ternak diracuni oleh timbal dari pakan, hijauan, tanah, dan puing-puing pertanian setiap tahun, dan karena timbal berpindah ke dalam susu dan jaringan tubuh, hukum pakan menetapkan kadar maksimum untuk pakan maupun pangan.</summary>
+    <content type="text">Ya — ternak diracuni oleh timbal dari pakan, hijauan, tanah, dan puing-puing pertanian setiap tahun, dan karena timbal berpindah ke dalam susu dan jaringan tubuh, hukum pakan menetapkan kadar maksimum untuk pakan maupun pangan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana museum dan kolektor harus menangani benda dan barang antik berbahan timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Perlakukan benda berbahan timbal sebagai bahan berbahaya dalam skala kecil: gunakan sarung tangan, jangan makan di dekatnya, kendalikan debu korosi putih, beri label dan simpan secara terpisah, serta jauhkan dari jangkauan anak-anak.</summary>
+    <content type="text">Perlakukan benda berbahan timbal sebagai bahan berbahaya dalam skala kecil: gunakan sarung tangan, jangan makan di dekatnya, kendalikan debu korosi putih, beri label dan simpan secara terpisah, serta jauhkan dari jangkauan anak-anak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah timbal terdapat pada pernak-pernik dan hiasan liburan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pernak-pernik dan hiasan liburan dapat mengandung timbal dalam cat lama, kertas logam, dan dekorasi antik; hiasan modern yang diatur ketat lebih aman bagi anak-anak.</summary>
+    <content type="text">Pernak-pernik dan hiasan liburan dapat mengandung timbal dalam cat lama, kertas logam, dan dekorasi antik; hiasan modern yang diatur ketat lebih aman bagi anak-anak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal pada ritsleting tas ransel dan gantungan logam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-backpack-zippers-and-metal-charms/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-backpack-zippers-and-metal-charms/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ritsleting, penarik ritsleting, dan gantungan logam pada tas ransel dapat mengandung timbal pada produk yang tidak diatur, dan anak kecil lebih sering memasukkan penarik ritsleting ke dalam mulut daripada yang diperkirakan orang dewasa.</summary>
+    <content type="text">Ritsleting, penarik ritsleting, dan gantungan logam pada tas ransel dapat mengandung timbal pada produk yang tidak diatur, dan anak kecil lebih sering memasukkan penarik ritsleting ke dalam mulut daripada yang diperkirakan orang dewasa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah timbal ditemukan pada seragam sekolah dengan kancing logam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Timbal dapat ditemukan pada kancing jepret, kancing biasa, dan hiasan logam pada seragam, terutama pada produk impor tanpa merek; pakaian anak-anak yang diatur secara resmi harus memenuhi batas kandungan timbal.</summary>
+    <content type="text">Timbal dapat ditemukan pada kancing jepret, kancing biasa, dan hiasan logam pada seragam, terutama pada produk impor tanpa merek; pakaian anak-anak yang diatur secara resmi harus memenuhi batas kandungan timbal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam perhiasan anak-anak?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-children-s-jewellery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-children-s-jewellery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Perhiasan anak-anak diakui sebagai risiko timbal jika produk tersebut murah, impor, atau tanpa merek; produk yang diatur menghadapi batasan timbal yang ketat.</summary>
+    <content type="text">Perhiasan anak-anak diakui sebagai risiko timbal jika produk tersebut murah, impor, atau tanpa merek; produk yang diatur menghadapi batasan timbal yang ketat.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah perhiasan antik mengandung timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-antique-jewellery-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-antique-jewellery-contain-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya: perhiasan antik dapat mengandung timbal dalam paduan logam dan solder, dan karena dibuat sebelum adanya batasan modern, perhiasan ini harus dijauhkan dari mulut anak-anak.</summary>
+    <content type="text">Ya: perhiasan antik dapat mengandung timbal dalam paduan logam dan solder, dan karena dibuat sebelum adanya batasan modern, perhiasan ini harus dijauhkan dari mulut anak-anak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam kereta model dan figur miniatur?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-model-trains-and-miniature-figures/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-model-trains-and-miniature-figures/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Kereta model dan figur miniatur lama dapat mengandung timbal dalam logam cor dan cat lama; produk anak-anak modern sudah diatur.</summary>
+    <content type="text">Kereta model dan figur miniatur lama dapat mengandung timbal dalam logam cor dan cat lama; produk anak-anak modern sudah diatur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah corong instrumen musik tiup logam yang aus memaparkan pemain pada timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya — ketika lapisan pelindung pada corong logam aus, timbal dalam paduan logam di bawahnya menjadi dapat diakses oleh mulut pemain; sebuah studi tahun 2026 menemukan lapisan pelindung yang cacat pada lima dari 51 corong yang diperiksa di dua ruang band sekolah.</summary>
+    <content type="text">Ya — ketika lapisan pelindung pada corong logam aus, timbal dalam paduan logam di bawahnya menjadi dapat diakses oleh mulut pemain; sebuah studi tahun 2026 menemukan lapisan pelindung yang cacat pada lima dari 51 corong yang diperiksa di dua ruang band sekolah.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam makanan hewan peliharaan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-pet-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-pet-food/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Timbal telah terukur dalam makanan hewan peliharaan komersial, terkadang di atas tingkat toleransi maksimum yang digunakan oleh regulator; satu studi di satu pasar adalah peringatan untuk menuntut pengujian, bukan vonis terhadap setiap merek.</summary>
+    <content type="text">Timbal telah terukur dalam makanan hewan peliharaan komersial, terkadang di atas tingkat toleransi maksimum yang digunakan oleh regulator; satu studi di satu pasar adalah peringatan untuk menuntut pengujian, bukan vonis terhadap setiap merek.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah timbal dalam biosolid yang disebarkan di lahan pertanian mencapai tanaman pangan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya, bisa — itulah sebabnya regulator membatasi konsentrasi timbal dalam biosolid dan jumlah total yang boleh dimuat ke suatu lahan; risikonya bergantung pada penegakan batasan tersebut dan kondisi tanah.</summary>
+    <content type="text">Ya, bisa — itulah sebabnya regulator membatasi konsentrasi timbal dalam biosolid dan jumlah total yang boleh dimuat ke suatu lahan; risikonya bergantung pada penegakan batasan tersebut dan kondisi tanah.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah ganja mengakumulasi timbal dari tanah dan pupuk?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya — ganja adalah tanaman yang dikenal sebagai pengakumulasi logam, dan sebuah survei besar di Amerika Serikat menemukan kadar timbal darah yang lebih tinggi pada orang yang menggunakan ganja tanpa tembakau; itu adalah sebuah asosiasi, bukan bukti mengenai produk tertentu.</summary>
+    <content type="text">Ya — ganja adalah tanaman yang dikenal sebagai pengakumulasi logam, dan sebuah survei besar di Amerika Serikat menemukan kadar timbal darah yang lebih tinggi pada orang yang menggunakan ganja tanpa tembakau; itu adalah sebuah asosiasi, bukan bukti mengenai produk tertentu.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah timbal luntur dari botol kristal antik?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-leach-from-antique-glass-decanters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-lead-leach-from-antique-glass-decanters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya: botol kristal antik, terutama kristal timbal, dapat melunturkan timbal ke dalam minuman keras dan anggur yang disimpan di dalamnya; penyimpanan jangka panjang adalah risiko utama yang harus dihindari.</summary>
+    <content type="text">Ya: botol kristal antik, terutama kristal timbal, dapat melunturkan timbal ke dalam minuman keras dan anggur yang disimpan di dalamnya; penyimpanan jangka panjang adalah risiko utama yang harus dihindari.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam cuka yang disimpan di wadah berlapis glasir timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya: cuka bersifat sangat asam, dan menyimpannya di dalam tembikar berlapis glasir timbal dapat melarutkan timbal ke dalam cuka selama berhari-hari hingga berminggu-minggu kontak.</summary>
+    <content type="text">Ya: cuka bersifat sangat asam, dan menyimpannya di dalam tembikar berlapis glasir timbal dapat melarutkan timbal ke dalam cuka selama berhari-hari hingga berminggu-minggu kontak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam kecap asin?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-soy-sauce/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-soy-sauce/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Kecap asin tidak dibuat dengan timbal dan bukan merupakan sumber timbal yang diakui; risiko sebenarnya terletak pada wadah penyimpanannya, terutama glasir timbal atau kristal.</summary>
+    <content type="text">Kecap asin tidak dibuat dengan timbal dan bukan merupakan sumber timbal yang diakui; risiko sebenarnya terletak pada wadah penyimpanannya, terutama glasir timbal atau kristal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam mi instan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-instant-noodles/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-instant-noodles/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Mi instan dapat mengandung jejak timbal dari gandum dan bumbu rempah, dan satu kejadian menakutkan yang terkenal di India pada 2015 menunjukkan betapa hasil pengujian dapat diperdebatkan — hal itu tidak menunjukkan bahwa mi instan secara umum merupakan bahaya timbal.</summary>
+    <content type="text">Mi instan dapat mengandung jejak timbal dari gandum dan bumbu rempah, dan satu kejadian menakutkan yang terkenal di India pada 2015 menunjukkan betapa hasil pengujian dapat diperdebatkan — hal itu tidak menunjukkan bahwa mi instan secara umum merupakan bahaya timbal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam tuna kaleng?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-canned-tuna/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-canned-tuna/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Timbal dalam tuna kaleng biasanya rendah dan bukan logam yang menjadi dasar saran resmi — merkuri adalah penyebabnya — meskipun kaleng dengan solder timbal yang lama dulu pernah menambah asupan timbal secara terukur.</summary>
+    <content type="text">Timbal dalam tuna kaleng biasanya rendah dan bukan logam yang menjadi dasar saran resmi — merkuri adalah penyebabnya — meskipun kaleng dengan solder timbal yang lama dulu pernah menambah asupan timbal secara terukur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam kerang-kerangan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-shellfish/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-shellfish/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Bivalvia seperti kerang biru, kerang dara, dan tiram menyaring volume air yang besar dan membawa lebih banyak timbal daripada daging ikan, namun di pasar yang teregulasi, kadar yang terukur biasanya jauh di bawah batas hukum — area panen adalah faktor penentunya.</summary>
+    <content type="text">Bivalvia seperti kerang biru, kerang dara, dan tiram menyaring volume air yang besar dan membawa lebih banyak timbal daripada daging ikan, namun di pasar yang teregulasi, kadar yang terukur biasanya jauh di bawah batas hukum — area panen adalah faktor penentunya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam camilan rumput laut?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-seaweed-snacks/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-seaweed-snacks/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Rumput laut secara alami memekatkan logam dari air laut, sehingga timbal biasanya dapat terdeteksi dalam camilan rumput laut — pertanyaannya yang sebenarnya adalah berapa banyak, spesies apa, dan seberapa sering seorang anak memakannya.</summary>
+    <content type="text">Rumput laut secara alami memekatkan logam dari air laut, sehingga timbal biasanya dapat terdeteksi dalam camilan rumput laut — pertanyaannya yang sebenarnya adalah berapa banyak, spesies apa, dan seberapa sering seorang anak memakannya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam suplemen herbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-herbal-supplements/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-herbal-supplements/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Suplemen herbal dapat mengandung timbal yang diserap dari tanah atau yang masuk selama proses pengolahan, dan karena dikonsumsi setiap hari dalam bentuk konsentrat, konsentrasi kecil dapat terakumulasi — namun pengujian juga menemukan banyak produk yang tidak terdeteksi mengandung timbal sama sekali.</summary>
+    <content type="text">Suplemen herbal dapat mengandung timbal yang diserap dari tanah atau yang masuk selama proses pengolahan, dan karena dikonsumsi setiap hari dalam bentuk konsentrat, konsentrasi kecil dapat terakumulasi — namun pengujian juga menemukan banyak produk yang tidak terdeteksi mengandung timbal sama sekali.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam obat ayurveda?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-ayurvedic-medicine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-ayurvedic-medicine/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Beberapa produk ayurveda mengandung timbal — dalam satu tradisi karena memang dirancang demikian, dalam tradisi lain karena kontaminasi — dan kasus keracunan pada anak-anak serta wanita hamil telah terdokumentasi, sementara banyak produk yang diuji tidak mengandung logam beracun yang terdeteksi sama sekali.</summary>
+    <content type="text">Beberapa produk ayurveda mengandung timbal — dalam satu tradisi karena memang dirancang demikian, dalam tradisi lain karena kontaminasi — dan kasus keracunan pada anak-anak serta wanita hamil telah terdokumentasi, sementara banyak produk yang diuji tidak mengandung logam beracun yang terdeteksi sama sekali.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana konsumen dapat mengurangi risiko timbal dari rempah-rempah?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-consumers-reduce-lead-risk-from-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-consumers-reduce-lead-risk-from-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Anda tidak dapat melihat, mencium, atau memasak timbal keluar dari rempah-rempah, tetapi Anda dapat memilih rantai pasokan di mana kontaminasi dan penipuan warna kecil kemungkinannya terjadi — dan pilihan tersebut sangat penting bagi anak-anak.</summary>
+    <content type="text">Anda tidak dapat melihat, mencium, atau memasak timbal keluar dari rempah-rempah, tetapi Anda dapat memilih rantai pasokan di mana kontaminasi dan penipuan warna kecil kemungkinannya terjadi — dan pilihan tersebut sangat penting bagi anak-anak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam rempah-rempah impor?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-imported-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-imported-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Beberapa rempah impor mengandung timbal yang berbahaya, biasanya melalui penipuan peningkatan warna atau pemrosesan yang tercemar — tetapi &quot;impor&quot; itu sendiri bukanlah bahayanya, dan sebagian besar rempah di kebanyakan dapur tidak meracuni siapa pun.</summary>
+    <content type="text">Beberapa rempah impor mengandung timbal yang berbahaya, biasanya melalui penipuan peningkatan warna atau pemrosesan yang tercemar — tetapi &quot;impor&quot; itu sendiri bukanlah bahayanya, dan sebagian besar rempah di kebanyakan dapur tidak meracuni siapa pun.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam bubuk cabai?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-chili-powder/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-chili-powder/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Bubuk cabai dapat mengandung sedikit timbal dari tanah dan pengolahan, dan beberapa sampel dalam investigasi di AS memiliki kadar yang jauh lebih tinggi — tetapi itu adalah masalah rantai pasokan pada produk tertentu, bukan bukti bahwa setiap stoples cabai itu berbahaya.</summary>
+    <content type="text">Bubuk cabai dapat mengandung sedikit timbal dari tanah dan pengolahan, dan beberapa sampel dalam investigasi di AS memiliki kadar yang jauh lebih tinggi — tetapi itu adalah masalah rantai pasokan pada produk tertentu, bukan bukti bahwa setiap stoples cabai itu berbahaya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah ada timbal dalam kunyit?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/is-there-lead-in-turmeric/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/is-there-lead-in-turmeric/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Kunyit dapat membawa jejak timbal dari tanah, tetapi kasus yang serius berasal dari pigmen timbal kromat yang sengaja ditambahkan untuk membuat rimpang yang kusam tampak kuning cerah — sebuah masalah penipuan dalam beberapa rantai pasokan, bukan sifat dari kunyit itu sendiri.</summary>
+    <content type="text">Kunyit dapat membawa jejak timbal dari tanah, tetapi kasus yang serius berasal dari pigmen timbal kromat yang sengaja ditambahkan untuk membuat rimpang yang kusam tampak kuning cerah — sebuah masalah penipuan dalam beberapa rantai pasokan, bukan sifat dari kunyit itu sendiri.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Data apa yang harus dipublikasikan negara mengenai pengumpulan baterai bekas?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-data-should-countries-publish-on-used-battery-collection/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-data-should-countries-publish-on-used-battery-collection/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Cukup bagi pihak luar untuk menyusun kembali tingkat pengumpulan: baterai yang dipasarkan, estimasi limbah yang dihasilkan, tonase yang dikumpulkan berdasarkan kategori dan wilayah, ke mana baterai tersebut didaur ulang, ekspor, hasil pemulihan — ditambah dengan metode dan asumsi di balik setiap angka.</summary>
+    <content type="text">Cukup bagi pihak luar untuk menyusun kembali tingkat pengumpulan: baterai yang dipasarkan, estimasi limbah yang dihasilkan, tonase yang dikumpulkan berdasarkan kategori dan wilayah, ke mana baterai tersebut didaur ulang, ekspor, hasil pemulihan — ditambah dengan metode dan asumsi di balik setiap angka.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana pemerintah dapat mengukur apakah pengumpulan baterai sudah berjalan dengan baik?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-governments-measure-whether-battery-collection-is-working/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-governments-measure-whether-battery-collection-is-working/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Dengan membandingkan apa yang dikumpulkan dengan apa yang seharusnya tersedia untuk dikumpulkan, memverifikasi ke mana baterai yang dikumpulkan sebenarnya pergi, dan memeriksa tempat-tempat yang seharusnya kosong dalam sistem yang baik: tempat pembuangan akhir, tempat pembuangan sampah, dan lokasi peleburan informal.</summary>
+    <content type="text">Dengan membandingkan apa yang dikumpulkan dengan apa yang seharusnya tersedia untuk dikumpulkan, memverifikasi ke mana baterai yang dikumpulkan sebenarnya pergi, dan memeriksa tempat-tempat yang seharusnya kosong dalam sistem yang baik: tempat pembuangan akhir, tempat pembuangan sampah, dan lokasi peleburan informal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa itu program penatalayanan baterai timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-a-lead-battery-stewardship-programme/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-a-lead-battery-stewardship-programme/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Program penatalayanan baterai timbal adalah sebuah sistem yang terorganisir — biasanya dijalankan oleh produsen di bawah undang-undang tanggung jawab produsen yang diperluas — yang mendanai dan mengelola pengumpulan, pengangkutan, dan daur ulang baterai timbal bekas agar sampai ke pendaur ulang berlisensi alih-alih ke tempat pembuangan sampah atau bengkel informal.</summary>
+    <content type="text">Program penatalayanan baterai timbal adalah sebuah sistem yang terorganisir — biasanya dijalankan oleh produsen di bawah undang-undang tanggung jawab produsen yang diperluas — yang mendanai dan mengelola pengumpulan, pengangkutan, dan daur ulang baterai timbal bekas agar sampai ke pendaur ulang berlisensi alih-alih ke tempat pembuangan sampah atau bengkel informal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana produsen baterai dapat merancang baterai timbal-asam agar lebih tahan lama?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Produsen memperpanjang masa pakai timbal-asam dengan mengatasi mode kegagalan yang telah diketahui: kisi positif yang lebih tebal dan tahan korosi, aditif karbon pada pelat negatif, separator yang lebih baik dan manajemen elektrolit, serta desain yang disesuaikan dengan cara baterai tersebut akan diisi daya.</summary>
+    <content type="text">Produsen memperpanjang masa pakai timbal-asam dengan mengatasi mode kegagalan yang telah diketahui: kisi positif yang lebih tebal dan tahan korosi, aditif karbon pada pelat negatif, separator yang lebih baik dan manajemen elektrolit, serta desain yang disesuaikan dengan cara baterai tersebut akan diisi daya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa kegunaan masa depan yang masih akan dimiliki baterai timbal-asam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-future-uses-will-lead-acid-batteries-still-have/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-future-uses-will-lead-acid-batteries-still-have/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Meskipun kendaraan listrik terus berkembang, baterai timbal-asam tetap memiliki peran yang tahan lama: untuk menyalakan kendaraan konvensional dan hibrida, daya tambahan pada banyak EV, cadangan standby untuk telekomunikasi dan pusat data, tenaga penggerak industri, serta penyimpanan biaya rendah di mana berat tidak menjadi masalah.</summary>
+    <content type="text">Meskipun kendaraan listrik terus berkembang, baterai timbal-asam tetap memiliki peran yang tahan lama: untuk menyalakan kendaraan konvensional dan hibrida, daya tambahan pada banyak EV, cadangan standby untuk telekomunikasi dan pusat data, tenaga penggerak industri, serta penyimpanan biaya rendah di mana berat tidak menjadi masalah.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Akankah kendaraan listrik mengakhiri permintaan baterai timbal-asam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ini adalah sebuah penilaian, bukan prakiraan yang disajikan sebagai fakta: kendaraan listrik akan menyusutkan pasar baterai starter seiring berjalannya waktu, namun perputaran armada berjalan lambat, banyak kendaraan listrik masih membawa baterai tambahan timbal, dan penggunaan industri berada di luar pasar mobil sama sekali.</summary>
+    <content type="text">Ini adalah sebuah penilaian, bukan prakiraan yang disajikan sebagai fakta: kendaraan listrik akan menyusutkan pasar baterai starter seiring berjalannya waktu, namun perputaran armada berjalan lambat, banyak kendaraan listrik masih membawa baterai tambahan timbal, dan penggunaan industri berada di luar pasar mobil sama sekali.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah baterai natrium-ion menggantikan baterai starter asam-timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ini adalah sebuah penilaian, bukan fakta yang sudah pasti: sel natrium-ion sudah dapat memberikan arus tingkat starter dalam pengujian dan produk awal, tetapi penyesuaian tegangan, perilaku pengisian daya, biaya, dan masa pakai yang terbukti masih menentukan apakah mereka akan menggantikan asam-timbal dalam skala besar.</summary>
+    <content type="text">Ini adalah sebuah penilaian, bukan fakta yang sudah pasti: sel natrium-ion sudah dapat memberikan arus tingkat starter dalam pengujian dan produk awal, tetapi penyesuaian tegangan, perilaku pengisian daya, biaya, dan masa pakai yang terbukti masih menentukan apakah mereka akan menggantikan asam-timbal dalam skala besar.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Mengapa permintaan timbal tetap tinggi meskipun ada baterai litium?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Karena baterai litium dan baterai timbal sebagian besar melakukan tugas yang berbeda: litium menyokong kendaraan listrik dan elektronik portabel, sementara timbal masih menyalakan hampir setiap kendaraan konvensional dan mendukung sistem daya di seluruh dunia — sehingga total penggunaan timbal masih sekitar 13.0 juta ton pada 2024.</summary>
+    <content type="text">Karena baterai litium dan baterai timbal sebagian besar melakukan tugas yang berbeda: litium menyokong kendaraan listrik dan elektronik portabel, sementara timbal masih menyalakan hampir setiap kendaraan konvensional dan mendukung sistem daya di seluruh dunia — sehingga total penggunaan timbal masih sekitar 13.0 juta ton pada 2024.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Negara mana yang menghasilkan timbal daur ulang terbanyak?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/which-countries-produce-the-most-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/which-countries-produce-the-most-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>China menghasilkan timbal daur ulang terbanyak, diikuti oleh Amerika Serikat dan India — tetapi tidak ada tabel publik gratis yang memisahkan hasil olahan setiap negara menjadi primer dan sekunder, sehingga peringkat ini menggabungkan total ILZSG dengan tabel kilang USGS dan menyatakan batasannya.</summary>
+    <content type="text">China menghasilkan timbal daur ulang terbanyak, diikuti oleh Amerika Serikat dan India — tetapi tidak ada tabel publik gratis yang memisahkan hasil olahan setiap negara menjadi primer dan sekunder, sehingga peringkat ini menggabungkan total ILZSG dengan tabel kilang USGS dan menyatakan batasannya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Berapa banyak timbal yang ditambang setiap tahun dibandingkan dengan timbal daur ulang?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Daur ulang kini memasok sekitar dua kali lipat jumlah timbal dari penambangan: pada 2024 sekitar 4.6 juta ton ditambang, sementara sekitar dua pertiga dari 13.0 juta ton timbal murni yang diproduksi berasal dari bahan daur ulang.</summary>
+    <content type="text">Daur ulang kini memasok sekitar dua kali lipat jumlah timbal dari penambangan: pada 2024 sekitar 4.6 juta ton ditambang, sementara sekitar dua pertiga dari 13.0 juta ton timbal murni yang diproduksi berasal dari bahan daur ulang.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa itu timbal sekunder dan mengapa hal ini penting bagi pasokan?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Timbal sekunder adalah timbal yang diperoleh kembali dari produk bekas — sebagian besar adalah baterai timbal-asam bekas — dan saat ini memasok sebagian besar timbal murni di dunia, sehingga pengumpulan baterai secara efektif merupakan penambangan timbal di atas permukaan tanah.</summary>
+    <content type="text">Timbal sekunder adalah timbal yang diperoleh kembali dari produk bekas — sebagian besar adalah baterai timbal-asam bekas — dan saat ini memasok sebagian besar timbal murni di dunia, sehingga pengumpulan baterai secara efektif merupakan penambangan timbal di atas permukaan tanah.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana bengkel kecil dapat menyimpan baterai bekas tanpa mencemari tanah?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Sebuah bengkel kecil melindungi tanahnya dengan empat kebiasaan: menjaga baterai tetap utuh dan tegak, di atas permukaan bertepi yang kedap air dan terlindung, jauh dari saluran pembuangan, dengan unit yang bocor ditampung secara terpisah dan dikumpulkan secara rutin.</summary>
+    <content type="text">Sebuah bengkel kecil melindungi tanahnya dengan empat kebiasaan: menjaga baterai tetap utuh dan tegak, di atas permukaan bertepi yang kedap air dan terlindung, jauh dari saluran pembuangan, dengan unit yang bocor ditampung secara terpisah dan dikumpulkan secara rutin.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa yang harus diperiksa pengepul barang bekas sebelum membeli baterai bekas?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Sebelum membeli baterai bekas, seorang pengepul barang bekas harus memeriksa identitas dan dokumen, kondisi fisik, apakah baterai tersebut dikosongkan atau rusak, kapasitas penyimpanan yang aman, dan pembeli lanjutan yang berlisensi — karena membeli baterai berarti membeli tanggung jawab atas baterai tersebut.</summary>
+    <content type="text">Sebelum membeli baterai bekas, seorang pengepul barang bekas harus memeriksa identitas dan dokumen, kondisi fisik, apakah baterai tersebut dikosongkan atau rusak, kapasitas penyimpanan yang aman, dan pembeli lanjutan yang berlisensi — karena membeli baterai berarti membeli tanggung jawab atas baterai tersebut.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana kota dapat menghentikan pembuangan baterai di sungai dan lahan kosong?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Kota-kota menghentikan pembuangan baterai dengan membuat pengembalian secara sah lebih mudah daripada membuang sampah — pengembalian gratis, deposit, pengumpulan yang nyaman — dan dengan menggabungkan pembersihan cepat dengan penegakan hukum yang terlihat di titik-titik panas yang diketahui.</summary>
+    <content type="text">Kota-kota menghentikan pembuangan baterai dengan membuat pengembalian secara sah lebih mudah daripada membuang sampah — pengembalian gratis, deposit, pengumpulan yang nyaman — dan dengan menggabungkan pembersihan cepat dengan penegakan hukum yang terlihat di titik-titik panas yang diketahui.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa sanksi yang berlaku untuk pembuangan baterai timbal-asam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-penalties-apply-to-dumping-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-penalties-apply-to-dumping-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Tidak ada satu sanksi tunggal di seluruh dunia untuk pembuangan baterai timbal-asam: denda berkisar dari puluhan dolar per baterai berdasarkan beberapa hukum setempat hingga sanksi limbah berbahaya tingkat kejahatan berat jika pembuangan dilakukan dalam skala besar atau dengan sengaja.</summary>
+    <content type="text">Tidak ada satu sanksi tunggal di seluruh dunia untuk pembuangan baterai timbal-asam: denda berkisar dari puluhan dolar per baterai berdasarkan beberapa hukum setempat hingga sanksi limbah berbahaya tingkat kejahatan berat jika pembuangan dilakukan dalam skala besar atau dengan sengaja.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana pengiriman baterai ilegal terdeteksi?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-are-illegal-shipments-of-used-batteries-detected/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-are-illegal-shipments-of-used-batteries-detected/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pengiriman baterai ilegal biasanya tertangkap melalui dokumen yang tidak sesuai dengan muatan, penargetan bea cukai berbasis risiko, inspeksi fisik, dan operasi penegakan hukum bersama — jarang sekali hanya karena kebetulan.</summary>
+    <content type="text">Pengiriman baterai ilegal biasanya tertangkap melalui dokumen yang tidak sesuai dengan muatan, penargetan bea cukai berbasis risiko, inspeksi fisik, dan operasi penegakan hukum bersama — jarang sekali hanya karena kebetulan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bisakah baterai bekas diekspor untuk regenerasi alih-alih daur ulang?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Terkadang bisa, tetapi menyebut sebuah pengiriman sebagai regenerasi tidak menghapusnya dari kontrol limbah — yang terpenting adalah apakah baterai tersebut benar-benar produk fungsional untuk penggunaan kembali atau limbah yang dikirim untuk operasi pemulihan.</summary>
+    <content type="text">Terkadang bisa, tetapi menyebut sebuah pengiriman sebagai regenerasi tidak menghapusnya dari kontrol limbah — yang terpenting adalah apakah baterai tersebut benar-benar produk fungsional untuk penggunaan kembali atau limbah yang dikirim untuk operasi pemulihan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apakah Konvensi Basel itu dan bagaimana cara mengontrol limbah baterai?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Konvensi Basel adalah perjanjian global yang mengontrol pergerakan lintas batas limbah berbahaya, dan memperlakukan limbah baterai timbal-asam sebagai limbah berbahaya terdaftar yang hanya dapat dipindahkan dengan persetujuan tertulis sebelumnya.</summary>
+    <content type="text">Konvensi Basel adalah perjanjian global yang mengontrol pergerakan lintas batas limbah berbahaya, dan memperlakukan limbah baterai timbal-asam sebagai limbah berbahaya terdaftar yang hanya dapat dipindahkan dengan persetujuan tertulis sebelumnya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Mengapa beberapa negara melarang ekspor baterai asam timbal bekas?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Negara-negara melarang atau membatasi ekspor baterai asam timbal bekas karena baterai limbah yang dikirim ke tempat tanpa daur ulang berlisensi tidak akan hilang — ia menjadi polusi timbal dan paparan pekerja di tempat lain.</summary>
+    <content type="text">Negara-negara melarang atau membatasi ekspor baterai asam timbal bekas karena baterai limbah yang dikirim ke tempat tanpa daur ulang berlisensi tidak akan hilang — ia menjadi polusi timbal dan paparan pekerja di tempat lain.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana sistem deposit-return bekerja untuk baterai mobil?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-deposit-return-systems-work-for-car-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-do-deposit-return-systems-work-for-car-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Sistem deposit-return mengenakan jumlah uang jaminan yang dapat dikembalikan pada baterai mobil baru dan membayarkannya kembali saat baterai bekas diserahkan, sehingga baterai lama memiliki nilai tunai alih-alih menjadi limbah yang dibuang sembarangan.</summary>
+    <content type="text">Sistem deposit-return mengenakan jumlah uang jaminan yang dapat dikembalikan pada baterai mobil baru dan membayarkannya kembali saat baterai bekas diserahkan, sehingga baterai lama memiliki nilai tunai alih-alih menjadi limbah yang dibuang sembarangan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Haruskah deposit baterai dapat dikembalikan di pengecer mana pun?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/should-battery-deposits-be-refundable-at-any-retailer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/should-battery-deposits-be-refundable-at-any-retailer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Membuat deposit dapat dikembalikan di pengecer mana pun akan meningkatkan tingkat pengembalian dan keadilan, tetapi hal ini memerlukan sistem kliring di balik meja kasir agar toko yang mengembalikan uang bukanlah toko yang memungutnya.</summary>
+    <content type="text">Membuat deposit dapat dikembalikan di pengecer mana pun akan meningkatkan tingkat pengembalian dan keadilan, tetapi hal ini memerlukan sistem kliring di balik meja kasir agar toko yang mengembalikan uang bukanlah toko yang memungutnya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana biaya EPR mengubah harga baterai bagi konsumen?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-epr-fees-change-battery-prices-for-consumers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-do-epr-fees-change-battery-prices-for-consumers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Biaya tanggung jawab produsen yang diperluas dikenakan kepada produser, bukan pembeli, tetapi biaya tersebut masuk ke dalam harga baterai sebagaimana biaya produksi lainnya — terlihat di beberapa tempat, tidak terlihat di tempat lain, dan sebagian dikompensasi oleh nilai baterai lama.</summary>
+    <content type="text">Biaya tanggung jawab produsen yang diperluas dikenakan kepada produser, bukan pembeli, tetapi biaya tersebut masuk ke dalam harga baterai sebagaimana biaya produksi lainnya — terlihat di beberapa tempat, tidak terlihat di tempat lain, dan sebagian dikompensasi oleh nilai baterai lama.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa itu rantai pengawasan untuk timbal daur ulang?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-chain-of-custody-for-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-chain-of-custody-for-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Rantai pengawasan adalah urutan serah terima yang terdokumentasi dan tidak terputus yang memungkinkan satu batch timbal daur ulang dapat ditelusuri dari baterai bekas hingga menjadi logam jadi — dan menunjukkan di mana rantai tersebut terputus.</summary>
+    <content type="text">Rantai pengawasan adalah urutan serah terima yang terdokumentasi dan tidak terputus yang memungkinkan satu batch timbal daur ulang dapat ditelusuri dari baterai bekas hingga menjadi logam jadi — dan menunjukkan di mana rantai tersebut terputus.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana pembeli dapat melacak timbal daur ulang kembali ke sumbernya?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pembeli melacak timbal daur ulang dengan menghubungkan setiap batch ke fasilitas yang teridentifikasi dan catatan yang telah direkonsiliasi — berat, dokumen transportasi, dan log produksi yang sesuai dengan aliran fisik, bukan sekadar dokumen kertas.</summary>
+    <content type="text">Pembeli melacak timbal daur ulang dengan menghubungkan setiap batch ke fasilitas yang teridentifikasi dan catatan yang telah direkonsiliasi — berat, dokumen transportasi, dan log produksi yang sesuai dengan aliran fisik, bukan sekadar dokumen kertas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa itu uji tuntas dalam rantai pasok timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-due-diligence-in-the-lead-supply-chain/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-due-diligence-in-the-lead-supply-chain/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Uji tuntas dalam rantai pasok timbal berarti seorang pembeli secara sistematis mengidentifikasi dari mana timbalnya berasal, bahaya apa yang mungkin ditimbulkan oleh rantai tersebut, dan apa yang dilakukannya untuk mengatasinya — alih-alih hanya menerima jaminan dari pemasok.</summary>
+    <content type="text">Uji tuntas dalam rantai pasok timbal berarti seorang pembeli secara sistematis mengidentifikasi dari mana timbalnya berasal, bahaya apa yang mungkin ditimbulkan oleh rantai tersebut, dan apa yang dilakukannya untuk mengatasinya — alih-alih hanya menerima jaminan dari pemasok.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana paspor baterai UE memengaruhi baterai timbal-asam?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Paspor tersebut membagi baterai timbal-asam menjadi dua: unit industri besar di atas 2 kWh masuk dalam cakupan mulai Februari 2027, sementara baterai starter mobil biasa tidak — tetapi keduanya menghadapi kewajiban pelabelan dan konten daur ulang yang lebih luas.</summary>
+    <content type="text">Paspor tersebut membagi baterai timbal-asam menjadi dua: unit industri besar di atas 2 kWh masuk dalam cakupan mulai Februari 2027, sementara baterai starter mobil biasa tidak — tetapi keduanya menghadapi kewajiban pelabelan dan konten daur ulang yang lebih luas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa itu paspor baterai dan apakah baterai timbal-asam akan membutuhkannya?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Paspor baterai adalah catatan digital yang terhubung ke setiap baterai melalui kode QR; berdasarkan hukum Uni Eropa, beberapa baterai timbal-asam akan membutuhkannya, namun baterai mobil biasa tidak.</summary>
+    <content type="text">Paspor baterai adalah catatan digital yang terhubung ke setiap baterai melalui kode QR; berdasarkan hukum Uni Eropa, beberapa baterai timbal-asam akan membutuhkannya, namun baterai mobil biasa tidak.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Dapatkah pekerja membawa timbal pulang dari pabrik daur ulang melalui pakaian mereka?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ya — debu timbal mengendap pada pakaian kerja, sepatu, kulit dan rambut, terbawa di dalam mobil, dan dapat meracuni anak-anak di rumah yang tidak pernah memasuki pabrik tersebut.</summary>
+    <content type="text">Ya — debu timbal mengendap pada pakaian kerja, sepatu, kulit dan rambut, terbawa di dalam mobil, dan dapat meracuni anak-anak di rumah yang tidak pernah memasuki pabrik tersebut.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Seberapa sering pekerja daur ulang baterai harus menjalani tes timbal dalam darah?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Tidak ada interval tunggal di seluruh dunia: frekuensi pengujian ditetapkan oleh peraturan nasional dan oleh hasil pekerja itu sendiri, sehingga jawaban yang jujur membandingkan jadwal nyata daripada menyebutkan satu angka.</summary>
+    <content type="text">Tidak ada interval tunggal di seluruh dunia: frekuensi pengujian ditetapkan oleh peraturan nasional dan oleh hasil pekerja itu sendiri, sehingga jawaban yang jujur membandingkan jadwal nyata daripada menyebutkan satu angka.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Peralatan pelindung apa yang dibutuhkan pekerja daur ulang baterai?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-protective-equipment-do-battery-recycling-workers-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-protective-equipment-do-battery-recycling-workers-need/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pekerja daur ulang baterai membutuhkan perlindungan pernapasan, pakaian kerja tahan timbal, sarung tangan dan pelindung mata — yang disediakan, dibersihkan dan diganti oleh pemberi kerja, serta didukung oleh fasilitas ventilasi dan higiene.</summary>
+    <content type="text">Pekerja daur ulang baterai membutuhkan perlindungan pernapasan, pakaian kerja tahan timbal, sarung tangan dan pelindung mata — yang disediakan, dibersihkan dan diganti oleh pemberi kerja, serta didukung oleh fasilitas ventilasi dan higiene.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana debu timbal dikendalikan di dalam pabrik daur ulang baterai?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Debu timbal di dalam pabrik daur ulang baterai dikendalikan dengan menutup prosesnya, melakukan ventilasi, membersihkan tanpa menimbulkan debu, dan memisahkan area bersih dan kotor bagi pekerja.</summary>
+    <content type="text">Debu timbal di dalam pabrik daur ulang baterai dikendalikan dengan menutup prosesnya, melakukan ventilasi, membersihkan tanpa menimbulkan debu, dan memisahkan area bersih dan kotor bagi pekerja.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Emisi udara apa yang dihasilkan dari peleburan timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-air-emissions-come-from-lead-smelters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-air-emissions-come-from-lead-smelters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Peleburan timbal dapat mengeluarkan partikel dan asap yang mengandung timbal, sulfur dioksida, senyawa logam lainnya, dan gas pembakaran — itulah sebabnya industri ini termasuk dalam sumber industri yang paling ketat pengawasannya.</summary>
+    <content type="text">Peleburan timbal dapat mengeluarkan partikel dan asap yang mengandung timbal, sulfur dioksida, senyawa logam lainnya, dan gas pembakaran — itulah sebabnya industri ini termasuk dalam sumber industri yang paling ketat pengawasannya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana regulator memeriksa pabrik daur ulang timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-do-regulators-inspect-lead-recycling-plants/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-do-regulators-inspect-lead-recycling-plants/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Regulator memeriksa pabrik daur ulang timbal dengan meninjau catatan, menelusuri proses, memeriksa kontrol emisi dan air limbah, serta melakukan pengambilan sampel jika bukti memerlukannya.</summary>
+    <content type="text">Regulator memeriksa pabrik daur ulang timbal dengan meninjau catatan, menelusuri proses, memeriksa kontrol emisi dan air limbah, serta melakukan pengambilan sampel jika bukti memerlukannya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Lisensi apa yang harus dimiliki oleh pendaur ulang baterai timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-licences-should-a-lead-battery-recycler-hold/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-licences-should-a-lead-battery-recycler-hold/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Seorang pendaur ulang baterai timbal yang sah harus memiliki lisensi untuk penanganan limbah berbahaya, emisi udara, air limbah, perlindungan pekerja dan transportasi — serta harus dapat menunjukkan dokumen-dokumennya.</summary>
+    <content type="text">Seorang pendaur ulang baterai timbal yang sah harus memiliki lisensi untuk penanganan limbah berbahaya, emisi udara, air limbah, perlindungan pekerja dan transportasi — serta harus dapat menunjukkan dokumen-dokumennya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Bagaimana pendaur ulang baterai informal dapat dimasukkan ke dalam sistem formal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Formalisasi berhasil ketika pengumpulan baterai utuh untuk pendaur ulang berlisensi memberikan bayaran yang lebih baik dan lebih andal daripada membongkar dan melelehkannya secara informal, didukung oleh tanggung jawab produsen dan penegakan hukum.</summary>
+    <content type="text">Formalisasi berhasil ketika pengumpulan baterai utuh untuk pendaur ulang berlisensi memberikan bayaran yang lebih baik dan lebih andal daripada membongkar dan melelehkannya secara informal, didukung oleh tanggung jawab produsen dan penegakan hukum.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Mengapa daur ulang baterai informal berbahaya bagi anak-anak di sekitarnya?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Daur ulang informal melepaskan debu dan uap timbal di tempat tinggal keluarga, dan anak-anak kecil menyerap lebih banyak timbal tersebut, dengan efek pada otak yang sedang berkembang yang tidak dapat dipulihkan.</summary>
+    <content type="text">Daur ulang informal melepaskan debu dan uap timbal di tempat tinggal keluarga, dan anak-anak kecil menyerap lebih banyak timbal tersebut, dengan efek pada otak yang sedang berkembang yang tidak dapat dipulihkan.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa yang terjadi pada pelindung timbal saat mencapai akhir masa pakainya?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Pelindung timbal yang sudah tidak digunakan harus dinilai, dijauhkan dari limbah biasa, dan baiknya didaur ulang menjadi produk timbal baru atau dibuang melalui jalur limbah berbahaya yang resmi.</summary>
+    <content type="text">Pelindung timbal yang sudah tidak digunakan harus dinilai, dijauhkan dari limbah biasa, dan baiknya didaur ulang menjadi produk timbal baru atau dibuang melalui jalur limbah berbahaya yang resmi.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Ke mana timbal daur ulang pergi setelah daur ulang baterai?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/where-does-recycled-lead-go-after-battery-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/where-does-recycled-lead-go-after-battery-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Sebagian besar timbal daur ulang langsung kembali menjadi baterai asam-timbal baru, dengan porsi yang lebih kecil digunakan untuk pelindung (shielding), lembaran, kabel, dan penggunaan industri lainnya.</summary>
+    <content type="text">Sebagian besar timbal daur ulang langsung kembali menjadi baterai asam-timbal baru, dengan porsi yang lebih kecil digunakan untuk pelindung (shielding), lembaran, kabel, dan penggunaan industri lainnya.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Berapa banyak kandungan timbal, plastik, dan asam dalam baterai timbal-asam berdasarkan beratnya?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Dalam baterai mobil pada umumnya, timbal mencakup kira-kira tiga perlima dari beratnya, asam kira-kira tiga persepuluh, dan wadah plastik kira-kira satu persepuluh — tetapi pembagian pastinya bervariasi tergantung jenis baterai.</summary>
+    <content type="text">Dalam baterai mobil pada umumnya, timbal mencakup kira-kira tiga perlima dari beratnya, asam kira-kira tiga persepuluh, dan wadah plastik kira-kira satu persepuluh — tetapi pembagian pastinya bervariasi tergantung jenis baterai.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
+  <entry>
+    <title>Apa yang terjadi di dalam pabrik daur ulang baterai timbal?</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/what-happens-inside-a-lead-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/what-happens-inside-a-lead-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Sebuah pabrik formal membongkar baterai bekas dalam kondisi terkendali, memisahkan timbal, plastik, dan asam, lalu melebur dan memurnikan timbal agar dapat digunakan kembali.</summary>
+    <content type="text">Sebuah pabrik formal membongkar baterai bekas dalam kondisi terkendali, memisahkan timbal, plastik, dan asam, lalu melebur dan memurnikan timbal agar dapat digunakan kembali.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
   <entry>
     <title>Bantu data kesehatan timbal yang terverifikasi menjangkau surat kabar dan jurnal internasional</title>
     <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/" />

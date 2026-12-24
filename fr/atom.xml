@@ -1,17 +1,1011 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="fr">
   <title>Lead-Free Generation Organization — Actualités</title>
-  <subtitle>Cinq cent soixante-quatre articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.</subtitle>
+  <subtitle>Sept cent soixante-douze articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.</subtitle>
   <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/" />
   <link href="https://leadfreegeneration.org/fr/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/fr/atom.xml</id>
-  <updated>2026-12-23T00:00:00+00:00</updated>
+  <updated>2026-12-24T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Intoxication infantile au plomb" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Comment les gouvernements locaux peuvent-ils s&#x27;associer à l&#x27;organisation Lead-Free Generation ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-local-government-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-local-government-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les gouvernements locaux peuvent s&#x27;associer pour des écoles sans plomb, l&#x27;information publique, les politiques et les données relatives aux déchets et aux batteries, dans le cadre de leur propre autorité légale et de leurs budgets.</summary>
+    <content type="text">Les gouvernements locaux peuvent s&#x27;associer pour des écoles sans plomb, l&#x27;information publique, les politiques et les données relatives aux déchets et aux batteries, dans le cadre de leur propre autorité légale et de leurs budgets.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment un hôpital ou une clinique peut-il s&#x27;associer à l&#x27;organisation Lead-Free Generation ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les hôpitaux et les cliniques peuvent s&#x27;associer pour l&#x27;éducation des cliniciens, le matériel de conseil et les parcours d&#x27;orientation ; les tests et les traitements restent du ressort des établissements de santé.</summary>
+    <content type="text">Les hôpitaux et les cliniques peuvent s&#x27;associer pour l&#x27;éducation des cliniciens, le matériel de conseil et les parcours d&#x27;orientation ; les tests et les traitements restent du ressort des établissements de santé.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment une université peut-elle s&#x27;associer à l&#x27;organisation Lead-Free Generation ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-a-university-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-a-university-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Une université peut s&#x27;associer par le biais de l&#x27;enseignement, de projets étudiants, de la recherche et des parcours de l&#x27;Academy, en commençant par une activité définie et des contacts nommés.</summary>
+    <content type="text">Une université peut s&#x27;associer par le biais de l&#x27;enseignement, de projets étudiants, de la recherche et des parcours de l&#x27;Academy, en commençant par une activité définie et des contacts nommés.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les ustensiles de cuisine en émail ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-enamel-cookware/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-enamel-cookware/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les ustensiles de cuisine en émail peuvent contenir du plomb dans certains émaux colorés, en particulier les pièces anciennes, endommagées ou non réglementées ; l&#x27;émail moderne intact présente un risque moindre.</summary>
+    <content type="text">Les ustensiles de cuisine en émail peuvent contenir du plomb dans certains émaux colorés, en particulier les pièces anciennes, endommagées ou non réglementées ; l&#x27;émail moderne intact présente un risque moindre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les consommateurs peuvent-ils identifier la poterie émaillée au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-consumers-identify-lead-glazed-pottery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-consumers-identify-lead-glazed-pottery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le plomb dans un émail est invisible, mais l&#x27;origine, la finition, l&#x27;usure et l&#x27;étiquetage permettent d&#x27;identifier la poterie suspecte ; seuls les tests de lixiviation en laboratoire confirment la sécurité alimentaire.</summary>
+    <content type="text">Le plomb dans un émail est invisible, mais l&#x27;origine, la finition, l&#x27;usure et l&#x27;étiquetage permettent d&#x27;identifier la poterie suspecte ; seuls les tests de lixiviation en laboratoire confirment la sécurité alimentaire.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans la poterie traditionnelle du Vietnam ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-traditional-pottery-from-vietnam/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-traditional-pottery-from-vietnam/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Aucun ensemble de données vérifiées ne classe la poterie traditionnelle vietnamienne comme une catégorie contenant du plomb ; le risque dépend de l&#x27;émail, de la cuisson et de l&#x27;utilisation, pièce par pièce.</summary>
+    <content type="text">Aucun ensemble de données vérifiées ne classe la poterie traditionnelle vietnamienne comme une catégorie contenant du plomb ; le risque dépend de l&#x27;émail, de la cuisson et de l&#x27;utilisation, pièce par pièce.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le plomb dans l&#x27;alimentation et le fourrage du bétail peut-il empoisonner le bétail — et atteindre le lait et la viande ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui — le bétail est empoisonné par le plomb présent dans l&#x27;alimentation, le fourrage et le sol, et le plomb passe dans le lait et les tissus, c&#x27;est pourquoi les lois sur l&#x27;alimentation animale et humaine fixent des niveaux maximaux.</summary>
+    <content type="text">Oui — le bétail est empoisonné par le plomb présent dans l&#x27;alimentation, le fourrage et le sol, et le plomb passe dans le lait et les tissus, c&#x27;est pourquoi les lois sur l&#x27;alimentation animale et humaine fixent des niveaux maximaux.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les musées et les collectionneurs doivent-ils gérer les objets et les antiquités en plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Considérez les objets en plomb comme des dangers en miniature : portez des gants, ne mangez pas à proximité, contrôlez la poussière de corrosion blanche, étiquetez et stockez séparément, et tenez-les hors de portée des enfants.</summary>
+    <content type="text">Considérez les objets en plomb comme des dangers en miniature : portez des gants, ne mangez pas à proximité, contrôlez la poussière de corrosion blanche, étiquetez et stockez séparément, et tenez-les hors de portée des enfants.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le plomb peut-il être présent dans les guirlandes et les décorations de fête ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les guirlandes et les décorations de fête peuvent contenir du plomb dans les vieilles peintures, les feuilles métalliques et les décorations vintage ; les décorations modernes réglementées sont plus sûres pour les enfants.</summary>
+    <content type="text">Les guirlandes et les décorations de fête peuvent contenir du plomb dans les vieilles peintures, les feuilles métalliques et les décorations vintage ; les décorations modernes réglementées sont plus sûres pour les enfants.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les fermetures éclair et les breloques de sacs à dos ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-backpack-zippers-and-metal-charms/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-backpack-zippers-and-metal-charms/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les fermetures éclair, les tirettes et les breloques métalliques des sacs à dos peuvent contenir du plomb dans les produits non réglementés, et les jeunes enfants portent les tirettes à la bouche plus que les adultes ne le pensent.</summary>
+    <content type="text">Les fermetures éclair, les tirettes et les breloques métalliques des sacs à dos peuvent contenir du plomb dans les produits non réglementés, et les jeunes enfants portent les tirettes à la bouche plus que les adultes ne le pensent.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le plomb peut-il se trouver dans les uniformes scolaires avec des pressions métalliques ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le plomb peut être présent dans les pressions, les boutons et les garnitures métalliques des uniformes, en particulier dans les importations sans marque ; les vêtements pour enfants réglementés doivent respecter les limites de plomb.</summary>
+    <content type="text">Le plomb peut être présent dans les pressions, les boutons et les garnitures métalliques des uniformes, en particulier dans les importations sans marque ; les vêtements pour enfants réglementés doivent respecter les limites de plomb.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les bijoux pour enfants ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-children-s-jewellery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-children-s-jewellery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les bijoux pour enfants constituent un risque de plomb reconnu lorsqu&#x27;ils sont bon marché, importés ou sans marque ; les produits réglementés sont soumis à des limites strictes de plomb.</summary>
+    <content type="text">Les bijoux pour enfants constituent un risque de plomb reconnu lorsqu&#x27;ils sont bon marché, importés ou sans marque ; les produits réglementés sont soumis à des limites strictes de plomb.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Les bijoux anciens peuvent-ils contenir du plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-antique-jewellery-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-antique-jewellery-contain-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui : les bijoux anciens peuvent contenir du plomb dans les alliages et la soudure, et parce qu&#x27;ils sont antérieurs aux limites modernes, ils doivent être tenus hors de portée de la bouche des enfants.</summary>
+    <content type="text">Oui : les bijoux anciens peuvent contenir du plomb dans les alliages et la soudure, et parce qu&#x27;ils sont antérieurs aux limites modernes, ils doivent être tenus hors de portée de la bouche des enfants.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les trains miniatures et les figurines ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-model-trains-and-miniature-figures/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-model-trains-and-miniature-figures/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les anciens trains miniatures et les figurines peuvent contenir du plomb dans le métal moulé et l&#x27;ancienne peinture ; les produits modernes pour enfants sont réglementés.</summary>
+    <content type="text">Les anciens trains miniatures et les figurines peuvent contenir du plomb dans le métal moulé et l&#x27;ancienne peinture ; les produits modernes pour enfants sont réglementés.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>L&#x27;embouchure d&#x27;un instrument en cuivre usée peut-elle exposer un musicien au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui — un placage usé peut exposer le plomb contenu dans une embouchure en cuivre ; une étude de 2026 a révélé des défauts de placage sur cinq des 51 embouchures examinées.</summary>
+    <content type="text">Oui — un placage usé peut exposer le plomb contenu dans une embouchure en cuivre ; une étude de 2026 a révélé des défauts de placage sur cinq des 51 embouchures examinées.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans la nourriture pour animaux ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-pet-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-pet-food/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Du plomb a été mesuré dans la nourriture commerciale pour animaux, parfois au-dessus du maximum tolérable — un avertissement demandant des tests, et non un verdict sur chaque marque.</summary>
+    <content type="text">Du plomb a été mesuré dans la nourriture commerciale pour animaux, parfois au-dessus du maximum tolérable — un avertissement demandant des tests, et non un verdict sur chaque marque.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le plomb contenu dans les biosolides épandus sur les terres agricoles peut-il atteindre les cultures alimentaires ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui — le plomb contenu dans les biosolides peut atteindre les cultures alimentaires, c&#x27;est pourquoi les régulateurs plafonnent sa concentration et la quantité totale épandue sur un champ.</summary>
+    <content type="text">Oui — le plomb contenu dans les biosolides peut atteindre les cultures alimentaires, c&#x27;est pourquoi les régulateurs plafonnent sa concentration et la quantité totale épandue sur un champ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le cannabis peut-il accumuler le plomb provenant du sol et des engrais ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui — le cannabis est une plante connue pour accumuler les métaux, et une vaste enquête aux États-Unis a révélé un taux de plomb sanguin plus élevé chez les personnes consommant de la marijuana sans tabac ; il s&#x27;agit d&#x27;une association, et non d&#x27;une preuve concernant un produit spécifique.</summary>
+    <content type="text">Oui — le cannabis est une plante connue pour accumuler les métaux, et une vaste enquête aux États-Unis a révélé un taux de plomb sanguin plus élevé chez les personnes consommant de la marijuana sans tabac ; il s&#x27;agit d&#x27;une association, et non d&#x27;une preuve concernant un produit spécifique.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Le plomb peut-il lixivier à partir de carafe en verre antique ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-lead-leach-from-antique-glass-decanters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-lead-leach-from-antique-glass-decanters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui : les carafes antiques, en particulier le cristal de plomb, peuvent libérer du plomb dans les alcools et les vins qu&#x27;elles contiennent ; un stockage prolongé est le principal risque à éviter.</summary>
+    <content type="text">Oui : les carafes antiques, en particulier le cristal de plomb, peuvent libérer du plomb dans les alcools et les vins qu&#x27;elles contiennent ; un stockage prolongé est le principal risque à éviter.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans le vinaigre conservé dans des récipients à glaçure au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui : le vinaigre est fortement acide, et le conserver dans de la poterie à glaçure au plomb peut provoquer la lixiviation du plomb dans le vinaigre après plusieurs jours ou semaines de contact.</summary>
+    <content type="text">Oui : le vinaigre est fortement acide, et le conserver dans de la poterie à glaçure au plomb peut provoquer la lixiviation du plomb dans le vinaigre après plusieurs jours ou semaines de contact.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans la sauce soja ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-soy-sauce/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-soy-sauce/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La sauce soja n&#x27;est pas fabriquée avec du plomb et n&#x27;est pas une source de plomb reconnue ; le véritable risque provient du récipient dans lequel elle est conservée, en particulier les glaçures au plomb ou le cristal.</summary>
+    <content type="text">La sauce soja n&#x27;est pas fabriquée avec du plomb et n&#x27;est pas une source de plomb reconnue ; le véritable risque provient du récipient dans lequel elle est conservée, en particulier les glaçures au plomb ou le cristal.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les nouilles instantanées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-instant-noodles/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-instant-noodles/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les nouilles instantanées peuvent contenir des traces de plomb provenant du blé et des épices d&#x27;assaisonnement, et une célèbre alerte survenue en 2015 en Inde a montré à quel point des tests contestés peuvent prêter à confusion — elle n&#x27;a pas démontré que les nouilles instantanées constituent généralement un danger lié au plomb.</summary>
+    <content type="text">Les nouilles instantanées peuvent contenir des traces de plomb provenant du blé et des épices d&#x27;assaisonnement, et une célèbre alerte survenue en 2015 en Inde a montré à quel point des tests contestés peuvent prêter à confusion — elle n&#x27;a pas démontré que les nouilles instantanées constituent généralement un danger lié au plomb.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans le thon en conserve ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-canned-tuna/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-canned-tuna/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le taux de plomb dans le thon en conserve est généralement bas et ce n&#x27;est pas le métal qui motive les recommandations officielles — c&#x27;est le mercure —, bien que les anciennes boîtes soudées au plomb aient autrefois contribué de manière mesurable à l&#x27;apport en plomb.</summary>
+    <content type="text">Le taux de plomb dans le thon en conserve est généralement bas et ce n&#x27;est pas le métal qui motive les recommandations officielles — c&#x27;est le mercure —, bien que les anciennes boîtes soudées au plomb aient autrefois contribué de manière mesurable à l&#x27;apport en plomb.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les crustacés et mollusques ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-shellfish/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-shellfish/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les bivalves tels que les moules, les palourdes et les huîtres filtrent de grands volumes d&#x27;eau et contiennent plus de plomb que la chair de poisson, pourtant sur les marchés réglementés, les niveaux mesurés sont généralement bien inférieurs aux limites légales — la zone de récolte est le facteur déterminant.</summary>
+    <content type="text">Les bivalves tels que les moules, les palourdes et les huîtres filtrent de grands volumes d&#x27;eau et contiennent plus de plomb que la chair de poisson, pourtant sur les marchés réglementés, les niveaux mesurés sont généralement bien inférieurs aux limites légales — la zone de récolte est le facteur déterminant.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les collations aux algues ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-seaweed-snacks/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-seaweed-snacks/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les algues concentrent naturellement les métaux présents dans l&#x27;eau de mer ; le plomb est donc généralement détectable dans les collations aux algues. Les vraies questions sont de savoir en quelle quantité, dans quelles espèces, et à quelle fréquence un enfant en consomme.</summary>
+    <content type="text">Les algues concentrent naturellement les métaux présents dans l&#x27;eau de mer ; le plomb est donc généralement détectable dans les collations aux algues. Les vraies questions sont de savoir en quelle quantité, dans quelles espèces, et à quelle fréquence un enfant en consomme.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les compléments à base de plantes ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-herbal-supplements/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-herbal-supplements/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les compléments à base de plantes peuvent contenir du plomb absorbé par le sol ou introduit lors de la transformation. Comme ils sont pris quotidiennement sous forme concentrée, de faibles concentrations peuvent s&#x27;accumuler — mais des tests révèlent également de nombreux produits où aucune trace n&#x27;est détectée.</summary>
+    <content type="text">Les compléments à base de plantes peuvent contenir du plomb absorbé par le sol ou introduit lors de la transformation. Comme ils sont pris quotidiennement sous forme concentrée, de faibles concentrations peuvent s&#x27;accumuler — mais des tests révèlent également de nombreux produits où aucune trace n&#x27;est détectée.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans la médecine ayurvédique ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-ayurvedic-medicine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-ayurvedic-medicine/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Certains produits ayurvédiques contiennent du plomb — de manière intentionnelle dans une tradition, par contamination dans d&#x27;autres — et des cas d&#x27;empoisonnement chez les enfants et les femmes enceintes sont documentés, tandis que de nombreux produits testés ne contenaient aucun métal toxique détectable.</summary>
+    <content type="text">Certains produits ayurvédiques contiennent du plomb — de manière intentionnelle dans une tradition, par contamination dans d&#x27;autres — et des cas d&#x27;empoisonnement chez les enfants et les femmes enceintes sont documentés, tandis que de nombreux produits testés ne contenaient aucun métal toxique détectable.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les consommateurs peuvent-ils réduire les risques liés au plomb dans les épices ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-consumers-reduce-lead-risk-from-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-consumers-reduce-lead-risk-from-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>On ne peut ni voir, ni sentir, ni éliminer le plomb des épices par la cuisson, mais on peut choisir des chaînes d&#x27;approvisionnement où la contamination et la fraude sur la couleur sont peu probables — et ce choix est crucial pour les enfants.</summary>
+    <content type="text">On ne peut ni voir, ni sentir, ni éliminer le plomb des épices par la cuisson, mais on peut choisir des chaînes d&#x27;approvisionnement où la contamination et la fraude sur la couleur sont peu probables — et ce choix est crucial pour les enfants.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans les épices importées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-imported-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-imported-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Certaines épices importées ont transporté du plomb dangereux, généralement par fraude visant à rehausser la couleur ou par un traitement pollué — mais « importé » en soi n&#x27;est pas le danger, et la plupart des épices dans la plupart des cuisines n&#x27;empoisonnent personne.</summary>
+    <content type="text">Certaines épices importées ont transporté du plomb dangereux, généralement par fraude visant à rehausser la couleur ou par un traitement pollué — mais « importé » en soi n&#x27;est pas le danger, et la plupart des épices dans la plupart des cuisines n&#x27;empoisonnent personne.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans la poudre de piment ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-chili-powder/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-chili-powder/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La poudre de piment peut contenir des traces de plomb provenant du sol et de la transformation, et certains échantillons lors d&#x27;enquêtes aux États-Unis ont présenté des taux bien plus élevés — mais il s&#x27;agit d&#x27;un problème de chaîne d&#x27;approvisionnement pour des produits particuliers, et non de la preuve que chaque pot de piment est dangereux.</summary>
+    <content type="text">La poudre de piment peut contenir des traces de plomb provenant du sol et de la transformation, et certains échantillons lors d&#x27;enquêtes aux États-Unis ont présenté des taux bien plus élevés — mais il s&#x27;agit d&#x27;un problème de chaîne d&#x27;approvisionnement pour des produits particuliers, et non de la preuve que chaque pot de piment est dangereux.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Y a-t-il du plomb dans le curcuma ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/is-there-lead-in-turmeric/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/is-there-lead-in-turmeric/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le curcuma peut transporter des traces de plomb provenant du sol, mais les cas graves proviennent de pigment de chromate de plomb délibérément ajouté pour donner une couleur jaune vif à des racines ternes — un problème de fraude dans certaines chaînes d&#x27;approvisionnement, et non une propriété du curcuma lui-même.</summary>
+    <content type="text">Le curcuma peut transporter des traces de plomb provenant du sol, mais les cas graves proviennent de pigment de chromate de plomb délibérément ajouté pour donner une couleur jaune vif à des racines ternes — un problème de fraude dans certaines chaînes d&#x27;approvisionnement, et non une propriété du curcuma lui-même.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelles données les pays devraient-ils publier sur la collecte des batteries usagées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-data-should-countries-publish-on-used-battery-collection/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-data-should-countries-publish-on-used-battery-collection/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>De quoi permettre à un tiers de reconstituer le taux de collecte : batteries mises sur le marché, déchets estimés générés, tonnes collectées par catégorie et par région, lieux de recyclage, exportations, résultats de valorisation — ainsi que la méthode et les hypothèses sous-tendant chaque chiffre.</summary>
+    <content type="text">De quoi permettre à un tiers de reconstituer le taux de collecte : batteries mises sur le marché, déchets estimés générés, tonnes collectées par catégorie et par région, lieux de recyclage, exportations, résultats de valorisation — ainsi que la méthode et les hypothèses sous-tendant chaque chiffre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les gouvernements peuvent-ils mesurer l&#x27;efficacité de la collecte des batteries ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-governments-measure-whether-battery-collection-is-working/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-governments-measure-whether-battery-collection-is-working/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>En comparant ce qui est collecté à ce qui devrait être disponible pour la collecte, en vérifiant où vont réellement les batteries collectées et en contrôlant les endroits qu&#x27;un bon système devrait laisser vides : les décharges, les dépotoirs et les sites de fusion informels.</summary>
+    <content type="text">En comparant ce qui est collecté à ce qui devrait être disponible pour la collecte, en vérifiant où vont réellement les batteries collectées et en contrôlant les endroits qu&#x27;un bon système devrait laisser vides : les décharges, les dépotoirs et les sites de fusion informels.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;un programme de gestion responsable des batteries au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-lead-battery-stewardship-programme/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-lead-battery-stewardship-programme/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Un programme de gestion responsable des batteries au plomb est un système organisé — généralement géré par les producteurs en vertu de la loi sur la responsabilité élargie du producteur — qui finance et gère la collecte, le transport et le recyclage des batteries au plomb usagées afin qu&#x27;elles parviennent à des recycleurs agréés plutôt qu&#x27;à des décharges ou à des ateliers informels.</summary>
+    <content type="text">Un programme de gestion responsable des batteries au plomb est un système organisé — généralement géré par les producteurs en vertu de la loi sur la responsabilité élargie du producteur — qui finance et gère la collecte, le transport et le recyclage des batteries au plomb usagées afin qu&#x27;elles parviennent à des recycleurs agréés plutôt qu&#x27;à des décharges ou à des ateliers informels.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les fabricants de batteries peuvent-ils concevoir des batteries au plomb pour qu&#x27;elles durent plus longtemps ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les fabricants prolongent la durée de vie du plomb-acide en s&#x27;attaquant à ses modes de défaillance connus : grilles positives plus épaisses et résistantes à la corrosion, additifs de carbone dans la plaque négative, meilleurs séparateurs et gestion de l&#x27;électrolyte, ainsi que des conceptions adaptées à la manière dont la batterie sera réellement chargée.</summary>
+    <content type="text">Les fabricants prolongent la durée de vie du plomb-acide en s&#x27;attaquant à ses modes de défaillance connus : grilles positives plus épaisses et résistantes à la corrosion, additifs de carbone dans la plaque négative, meilleurs séparateurs et gestion de l&#x27;électrolyte, ainsi que des conceptions adaptées à la manière dont la batterie sera réellement chargée.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quels futurs usages les batteries au plomb auront-elles encore ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-future-uses-will-lead-acid-batteries-still-have/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-future-uses-will-lead-acid-batteries-still-have/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Alors même que les véhicules électriques se développent, les batteries au plomb conservent des rôles durables : le démarrage des véhicules conventionnels et hybrides, l&#x27;alimentation auxiliaire dans de nombreux véhicules électriques, l&#x27;alimentation de secours pour les télécommunications et les centres de données, la force motrice industrielle et le stockage à bas coût où le poids importe peu.</summary>
+    <content type="text">Alors même que les véhicules électriques se développent, les batteries au plomb conservent des rôles durables : le démarrage des véhicules conventionnels et hybrides, l&#x27;alimentation auxiliaire dans de nombreux véhicules électriques, l&#x27;alimentation de secours pour les télécommunications et les centres de données, la force motrice industrielle et le stockage à bas coût où le poids importe peu.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Les véhicules électriques mettront-ils fin à la demande de batteries au plomb-acide ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ceci est une évaluation, et non une prévision présentée comme un fait : les véhicules électriques réduiront le marché des batteries de démarreur au fil du temps, mais le renouvellement du parc est lent, de nombreux VE transportent encore une batterie auxiliaire au plomb, et les usages industriels se situent entièrement en dehors du marché automobile.</summary>
+    <content type="text">Ceci est une évaluation, et non une prévision présentée comme un fait : les véhicules électriques réduiront le marché des batteries de démarreur au fil du temps, mais le renouvellement du parc est lent, de nombreux VE transportent encore une batterie auxiliaire au plomb, et les usages industriels se situent entièrement en dehors du marché automobile.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Les batteries sodium-ion peuvent-elles remplacer les batteries de démarrage au plomb-acide ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Il s&#x27;agit d&#x27;une évaluation et non d&#x27;une certitude établie : les cellules sodium-ion peuvent déjà délivrer un courant de type démarrage lors de tests et dans de premiers produits, mais l&#x27;adaptation de la tension, le comportement de charge, le coût et la durée de vie prouvée déterminent encore si elles remplaceront le plomb-acide à grande échelle.</summary>
+    <content type="text">Il s&#x27;agit d&#x27;une évaluation et non d&#x27;une certitude établie : les cellules sodium-ion peuvent déjà délivrer un courant de type démarrage lors de tests et dans de premiers produits, mais l&#x27;adaptation de la tension, le comportement de charge, le coût et la durée de vie prouvée déterminent encore si elles remplaceront le plomb-acide à grande échelle.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi la demande de plomb reste-t-elle élevée malgré les batteries au lithium ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Parce que les batteries au lithium et les batteries au plomb remplissent généralement des fonctions différentes : le lithium alimente les véhicules électriques et l&#x27;électronique portable, tandis que le plomb démarre encore presque tous les véhicules conventionnels et soutient les systèmes d&#x27;alimentation de secours dans le monde entier — de sorte que l&#x27;utilisation totale de plomb s&#x27;élevait encore à environ 13.0 millions de tonnes en 2024.</summary>
+    <content type="text">Parce que les batteries au lithium et les batteries au plomb remplissent généralement des fonctions différentes : le lithium alimente les véhicules électriques et l&#x27;électronique portable, tandis que le plomb démarre encore presque tous les véhicules conventionnels et soutient les systèmes d&#x27;alimentation de secours dans le monde entier — de sorte que l&#x27;utilisation totale de plomb s&#x27;élevait encore à environ 13.0 millions de tonnes en 2024.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quels sont les pays qui produisent le plus de plomb recyclé ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/which-countries-produce-the-most-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/which-countries-produce-the-most-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La Chine produit la plus grande quantité de plomb recyclé, suivie par les États-Unis et l&#x27;Inde — mais aucun tableau public gratuit ne ventile la production raffinée de chaque pays entre primaire et secondaire, de sorte que ce classement combine les totaux de l&#x27;ILZSG avec le tableau des raffineries de l&#x27;USGS et en expose les limites.</summary>
+    <content type="text">La Chine produit la plus grande quantité de plomb recyclé, suivie par les États-Unis et l&#x27;Inde — mais aucun tableau public gratuit ne ventile la production raffinée de chaque pays entre primaire et secondaire, de sorte que ce classement combine les totaux de l&#x27;ILZSG avec le tableau des raffineries de l&#x27;USGS et en expose les limites.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle quantité de plomb est extraite chaque année par rapport au plomb recyclé ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le recyclage fournit désormais environ deux fois plus de plomb que l&#x27;extraction minière : en 2024, environ 4.6 millions de tonnes ont été extraites, tandis qu&#x27;environ les deux tiers des 13.0 millions de tonnes de plomb raffiné produites provenaient de matériaux recyclés.</summary>
+    <content type="text">Le recyclage fournit désormais environ deux fois plus de plomb que l&#x27;extraction minière : en 2024, environ 4.6 millions de tonnes ont été extraites, tandis qu&#x27;environ les deux tiers des 13.0 millions de tonnes de plomb raffiné produites provenaient de matériaux recyclés.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que le plomb secondaire et pourquoi est-il crucial pour l&#x27;approvisionnement ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le plomb secondaire est le plomb récupéré à partir de produits usagés — principalement des batteries au plomb usagées — et il fournit aujourd&#x27;hui la majeure partie du plomb affiné dans le monde. La collecte des batteries équivaut donc à une exploitation minière de surface.</summary>
+    <content type="text">Le plomb secondaire est le plomb récupéré à partir de produits usagés — principalement des batteries au plomb usagées — et il fournit aujourd&#x27;hui la majeure partie du plomb affiné dans le monde. La collecte des batteries équivaut donc à une exploitation minière de surface.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les petits ateliers peuvent-ils stocker les batteries usagées sans contaminer le sol ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Un petit atelier protège son sol grâce à quatre habitudes : maintenir les batteries intactes et droites, sur une surface imperméable munie d&#x27;une bordure et sous abri, à l&#x27;écart des bouches d&#x27;égout, en isolant séparément les unités qui fuient et en assurant une collecte régulière.</summary>
+    <content type="text">Un petit atelier protège son sol grâce à quatre habitudes : maintenir les batteries intactes et droites, sur une surface imperméable munie d&#x27;une bordure et sous abri, à l&#x27;écart des bouches d&#x27;égout, en isolant séparément les unités qui fuient et en assurant une collecte régulière.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que doit vérifier un ferrailleur avant d&#x27;acheter une batterie usagée ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Avant d&#x27;acheter une batterie usagée, un ferrailleur doit vérifier l&#x27;identité et les documents, l&#x27;état physique, si elle est vidangée ou endommagée, la capacité de stockage sécurisée et l&#x27;existence d&#x27;un acheteur ultérieur autorisé — car acheter la batterie, c&#x27;est en acheter la responsabilité.</summary>
+    <content type="text">Avant d&#x27;acheter une batterie usagée, un ferrailleur doit vérifier l&#x27;identité et les documents, l&#x27;état physique, si elle est vidangée ou endommagée, la capacité de stockage sécurisée et l&#x27;existence d&#x27;un acheteur ultérieur autorisé — car acheter la batterie, c&#x27;est en acheter la responsabilité.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les villes peuvent-elles mettre fin au dépôt sauvage de batteries dans les rivières et les terrains vagues ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les villes mettent fin au dépôt sauvage de batteries en rendant le retour légal plus facile que l&#x27;abandon — reprise gratuite, consignes, collecte pratique — et en combinant un nettoyage rapide avec une application visible de la loi dans les zones à haut risque connues.</summary>
+    <content type="text">Les villes mettent fin au dépôt sauvage de batteries en rendant le retour légal plus facile que l&#x27;abandon — reprise gratuite, consignes, collecte pratique — et en combinant un nettoyage rapide avec une application visible de la loi dans les zones à haut risque connues.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelles sont les sanctions applicables en cas d&#x27;abandon de batteries au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-penalties-apply-to-dumping-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-penalties-apply-to-dumping-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Il n&#x27;existe pas de sanction unique au niveau mondial pour l&#x27;abandon d&#x27;une batterie au plomb : les amendes vont de quelques dizaines de dollars par batterie en vertu de certaines législations locales jusqu&#x27;à des peines criminelles pour déchets dangereux lorsque l&#x27;abandon est massif ou intentionnel.</summary>
+    <content type="text">Il n&#x27;existe pas de sanction unique au niveau mondial pour l&#x27;abandon d&#x27;une batterie au plomb : les amendes vont de quelques dizaines de dollars par batterie en vertu de certaines législations locales jusqu&#x27;à des peines criminelles pour déchets dangereux lorsque l&#x27;abandon est massif ou intentionnel.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment repère-t-on les expéditions illégales de batteries usagées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-are-illegal-shipments-of-used-batteries-detected/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-are-illegal-shipments-of-used-batteries-detected/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les expéditions illégales de batteries sont généralement interceptées grâce à des documents non conformes à la cargaison, au ciblage douanier fondé sur les risques, aux inspections physiques et à des opérations de contrôle conjointes — et rarement par le seul fruit du hasard.</summary>
+    <content type="text">Les expéditions illégales de batteries sont généralement interceptées grâce à des documents non conformes à la cargaison, au ciblage douanier fondé sur les risques, aux inspections physiques et à des opérations de contrôle conjointes — et rarement par le seul fruit du hasard.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Peut-on exporter des batteries usagées pour les régénérer au lieu de les recycler ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Parfois, mais qualifier un chargement de régénération ne l&#x27;exclut pas pour autant des contrôles sur les déchets : ce qui importe, c&#x27;est de savoir s&#x27;il s&#x27;agit véritablement de produits fonctionnels destinés à la réutilisation ou de déchets envoyés pour une opération de valorisation.</summary>
+    <content type="text">Parfois, mais qualifier un chargement de régénération ne l&#x27;exclut pas pour autant des contrôles sur les déchets : ce qui importe, c&#x27;est de savoir s&#x27;il s&#x27;agit véritablement de produits fonctionnels destinés à la réutilisation ou de déchets envoyés pour une opération de valorisation.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que la Convention de Bâle et comment réglemente-t-elle les déchets de batteries ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La Convention de Bâle est le traité mondial qui encadre les mouvements transfrontières de déchets dangereux ; elle considère les batteries au plomb usagées comme des déchets dangereux répertoriés dont le transport est soumis à un consentement écrit préalable.</summary>
+    <content type="text">La Convention de Bâle est le traité mondial qui encadre les mouvements transfrontières de déchets dangereux ; elle considère les batteries au plomb usagées comme des déchets dangereux répertoriés dont le transport est soumis à un consentement écrit préalable.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi certains pays interdisent-ils l&#x27;exportation des batteries au plomb-acide usagées ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les pays interdisent ou restreignent l&#x27;exportation des batteries au plomb-acide usagées parce qu&#x27;une batterie usagée expédiée vers un lieu dépourvu de recyclage agréé ne disparaît pas : elle devient une source de pollution au plomb et d&#x27;exposition pour les travailleurs ailleurs.</summary>
+    <content type="text">Les pays interdisent ou restreignent l&#x27;exportation des batteries au plomb-acide usagées parce qu&#x27;une batterie usagée expédiée vers un lieu dépourvu de recyclage agréé ne disparaît pas : elle devient une source de pollution au plomb et d&#x27;exposition pour les travailleurs ailleurs.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment fonctionnent les systèmes de consigne pour les batteries de voiture ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-deposit-return-systems-work-for-car-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-deposit-return-systems-work-for-car-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Un système de consigne facture un montant remboursable sur une nouvelle batterie de voiture et le restitue lorsqu&#x27;une batterie usagée est rendue, de sorte que l&#x27;ancienne batterie a une valeur financière au lieu de devenir un déchet abandonné.</summary>
+    <content type="text">Un système de consigne facture un montant remboursable sur une nouvelle batterie de voiture et le restitue lorsqu&#x27;une batterie usagée est rendue, de sorte que l&#x27;ancienne batterie a une valeur financière au lieu de devenir un déchet abandonné.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Les consignes de batteries devraient-elles être remboursables chez n&#x27;importe quel revendeur ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/should-battery-deposits-be-refundable-at-any-retailer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/should-battery-deposits-be-refundable-at-any-retailer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Rendre les consignes remboursables chez n&#x27;importe quel revendeur permettrait d&#x27;augmenter les taux de retour et l&#x27;équité, mais cela nécessite un système de compensation en arrière-guichet pour que le magasin qui rembourse l&#x27;argent ne soit pas celui qui l&#x27;a collecté.</summary>
+    <content type="text">Rendre les consignes remboursables chez n&#x27;importe quel revendeur permettrait d&#x27;augmenter les taux de retour et l&#x27;équité, mais cela nécessite un système de compensation en arrière-guichet pour que le magasin qui rembourse l&#x27;argent ne soit pas celui qui l&#x27;a collecté.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les frais de REP modifient-ils le prix des batteries pour les consommateurs ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-epr-fees-change-battery-prices-for-consumers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-epr-fees-change-battery-prices-for-consumers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les frais liés à la responsabilité élargie du producteur sont facturés aux producteurs, et non aux acheteurs, mais ils s&#x27;intègrent dans le prix d&#x27;une batterie comme tout coût de production — de manière visible à certains endroits, invisible à d&#x27;autres, et en partie compensés par la valeur de l&#x27;ancienne batterie.</summary>
+    <content type="text">Les frais liés à la responsabilité élargie du producteur sont facturés aux producteurs, et non aux acheteurs, mais ils s&#x27;intègrent dans le prix d&#x27;une batterie comme tout coût de production — de manière visible à certains endroits, invisible à d&#x27;autres, et en partie compensés par la valeur de l&#x27;ancienne batterie.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que la chaîne de contrôle pour le plomb recyclé ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-chain-of-custody-for-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-chain-of-custody-for-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La chaîne de contrôle est la séquence documentée et ininterrompue de transferts qui permet de suivre un lot de plomb recyclé, des batteries usagées jusqu&#x27;au métal fini, et qui met en évidence les ruptures de cette chaîne.</summary>
+    <content type="text">La chaîne de contrôle est la séquence documentée et ininterrompue de transferts qui permet de suivre un lot de plomb recyclé, des batteries usagées jusqu&#x27;au métal fini, et qui met en évidence les ruptures de cette chaîne.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les acheteurs peuvent-ils retracer le plomb recyclé jusqu&#x27;à sa source ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les acheteurs retracent le plomb recyclé en associant chaque lot à des installations nommées et à des dossiers rapprochés — poids, documents de transport et registres de production qui correspondent au flux physique, et non à de simples formalités administratives.</summary>
+    <content type="text">Les acheteurs retracent le plomb recyclé en associant chaque lot à des installations nommées et à des dossiers rapprochés — poids, documents de transport et registres de production qui correspondent au flux physique, et non à de simples formalités administratives.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce que la diligence raisonnable dans la chaîne d&#x27;approvisionnement en plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-due-diligence-in-the-lead-supply-chain/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-due-diligence-in-the-lead-supply-chain/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La diligence raisonnable dans la chaîne d&#x27;approvisionnement en plomb signifie qu&#x27;un acheteur identifie systématiquement d&#x27;où provient son plomb, quels préjudices cette chaîne peut causer et ce qu&#x27;il fait pour y remédier, plutôt que de se contenter de la simple garantie d&#x27;un fournisseur.</summary>
+    <content type="text">La diligence raisonnable dans la chaîne d&#x27;approvisionnement en plomb signifie qu&#x27;un acheteur identifie systématiquement d&#x27;où provient son plomb, quels préjudices cette chaîne peut causer et ce qu&#x27;il fait pour y remédier, plutôt que de se contenter de la simple garantie d&#x27;un fournisseur.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quel est l&#x27;impact du passeport de batterie de l&#x27;UE sur les batteries au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le passeport divise les batteries au plomb en deux catégories : les grandes unités industrielles de plus de 2 kWh sont concernées à partir de février 2027, tandis que les batteries de démarrage automobiles ordinaires en sont exclues — mais toutes deux font face à des obligations élargies en matière d&#x27;étiquetage et de contenu recyclé.</summary>
+    <content type="text">Le passeport divise les batteries au plomb en deux catégories : les grandes unités industrielles de plus de 2 kWh sont concernées à partir de février 2027, tandis que les batteries de démarrage automobiles ordinaires en sont exclues — mais toutes deux font face à des obligations élargies en matière d&#x27;étiquetage et de contenu recyclé.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Qu&#x27;est-ce qu&#x27;un passeport de batterie et les batteries au plomb en auront-elles besoin ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Un passeport de batterie est un enregistrement numérique lié à une batterie individuelle par un code QR ; en vertu de la législation de l&#x27;UE, certaines batteries au plomb en auront besoin, mais pas la batterie de voiture ordinaire.</summary>
+    <content type="text">Un passeport de batterie est un enregistrement numérique lié à une batterie individuelle par un code QR ; en vertu de la législation de l&#x27;UE, certaines batteries au plomb en auront besoin, mais pas la batterie de voiture ordinaire.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Les travailleurs peuvent-ils ramener du plomb chez eux sur leurs vêtements depuis une usine de recyclage ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Oui — la poussière de plomb se dépose sur les vêtements de travail, les chaussures, la peau et les cheveux, voyage dans la voiture et peut empoisonner les enfants à la maison qui n&#x27;ont jamais mis les pieds dans l&#x27;usine.</summary>
+    <content type="text">Oui — la poussière de plomb se dépose sur les vêtements de travail, les chaussures, la peau et les cheveux, voyage dans la voiture et peut empoisonner les enfants à la maison qui n&#x27;ont jamais mis les pieds dans l&#x27;usine.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>À quelle fréquence les travailleurs du recyclage des batteries doivent-ils effectuer des tests de plombémie ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Il n&#x27;existe pas d&#x27;intervalle unique à l&#x27;échelle mondiale : la fréquence des tests est fixée par la réglementation nationale et par les résultats du travailleur lui-même. La réponse honnête consiste donc à comparer les calendriers réels plutôt qu&#x27;à avancer un chiffre unique.</summary>
+    <content type="text">Il n&#x27;existe pas d&#x27;intervalle unique à l&#x27;échelle mondiale : la fréquence des tests est fixée par la réglementation nationale et par les résultats du travailleur lui-même. La réponse honnête consiste donc à comparer les calendriers réels plutôt qu&#x27;à avancer un chiffre unique.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>De quel équipement de protection les travailleurs du recyclage des batteries ont-ils besoin ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-protective-equipment-do-battery-recycling-workers-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-protective-equipment-do-battery-recycling-workers-need/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les travailleurs du recyclage des batteries ont besoin d&#x27;une protection respiratoire, de vêtements de travail résistants au plomb, de gants et d&#x27;une protection oculaire — fournis, nettoyés et remplacés par l&#x27;employeur, et soutenus par une ventilation et des installations d&#x27;hygiène.</summary>
+    <content type="text">Les travailleurs du recyclage des batteries ont besoin d&#x27;une protection respiratoire, de vêtements de travail résistants au plomb, de gants et d&#x27;une protection oculaire — fournis, nettoyés et remplacés par l&#x27;employeur, et soutenus par une ventilation et des installations d&#x27;hygiène.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment la poussière de plomb est-elle contrôlée à l&#x27;intérieur d&#x27;une usine de recyclage de batteries ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La poussière de plomb à l&#x27;intérieur d&#x27;une usine de recyclage de batteries est contrôlée en confinant le processus, en le ventilant, en nettoyant sans soulever de poussière et en séparant les zones propres et sales des travailleurs.</summary>
+    <content type="text">La poussière de plomb à l&#x27;intérieur d&#x27;une usine de recyclage de batteries est contrôlée en confinant le processus, en le ventilant, en nettoyant sans soulever de poussière et en séparant les zones propres et sales des travailleurs.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelles sont les émissions atmosphériques des fonderies de plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-air-emissions-come-from-lead-smelters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-air-emissions-come-from-lead-smelters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les fonderies de plomb peuvent émettre des particules et des fumées contenant du plomb, du dioxyde de soufre, d&#x27;autres composés métalliques et des gaz de combustion — c&#x27;est pourquoi elles comptent parmi les sources industrielles les plus strictement réglementées.</summary>
+    <content type="text">Les fonderies de plomb peuvent émettre des particules et des fumées contenant du plomb, du dioxyde de soufre, d&#x27;autres composés métalliques et des gaz de combustion — c&#x27;est pourquoi elles comptent parmi les sources industrielles les plus strictement réglementées.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment les autorités de régulation inspectent-elles les usines de recyclage du plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-do-regulators-inspect-lead-recycling-plants/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-do-regulators-inspect-lead-recycling-plants/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Les autorités de régulation inspectent les usines de recyclage du plomb en examinant les dossiers, en parcourant le processus de fabrication, en vérifiant les contrôles des émissions et des eaux usées, et en effectuant des prélèvements lorsque les éléments probants l&#x27;exigent.</summary>
+    <content type="text">Les autorités de régulation inspectent les usines de recyclage du plomb en examinant les dossiers, en parcourant le processus de fabrication, en vérifiant les contrôles des émissions et des eaux usées, et en effectuant des prélèvements lorsque les éléments probants l&#x27;exigent.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelles licences un recycleur de batteries au plomb doit-il détenir ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-licences-should-a-lead-battery-recycler-hold/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-licences-should-a-lead-battery-recycler-hold/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Un recycleur légitime de batteries au plomb doit disposer d&#x27;autorisations pour la gestion des déchets dangereux, les émissions atmosphériques, les eaux usées, la protection des travailleurs et le transport, et doit être en mesure de présenter les documents correspondants.</summary>
+    <content type="text">Un recycleur légitime de batteries au plomb doit disposer d&#x27;autorisations pour la gestion des déchets dangereux, les émissions atmosphériques, les eaux usées, la protection des travailleurs et le transport, et doit être en mesure de présenter les documents correspondants.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Comment intégrer les recycleurs informels de batteries dans le système formel ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La formalisation fonctionne lorsque la collecte de batteries entières destinées à des recycleurs agréés s&#x27;avère plus rémunératrice et plus fiable que leur démantèlement et leur fusion de manière informelle, le tout soutenu par la responsabilité élargie des producteurs et l&#x27;application de la loi.</summary>
+    <content type="text">La formalisation fonctionne lorsque la collecte de batteries entières destinées à des recycleurs agréés s&#x27;avère plus rémunératrice et plus fiable que leur démantèlement et leur fusion de manière informelle, le tout soutenu par la responsabilité élargie des producteurs et l&#x27;application de la loi.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Pourquoi le recyclage informel des batteries est-il dangereux pour les enfants des environs ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le recyclage informel libère de la poussière et des fumées de plomb là où vivent les familles, et les jeunes enfants absorbent une plus grande quantité de ce plomb, ce qui entraîne des effets irréversibles sur leur cerveau en développement.</summary>
+    <content type="text">Le recyclage informel libère de la poussière et des fumées de plomb là où vivent les familles, et les jeunes enfants absorbent une plus grande quantité de ce plomb, ce qui entraîne des effets irréversibles sur leur cerveau en développement.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que devient le blindage en plomb lorsqu&#x27;il arrive en fin de vie ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Le blindage en plomb usagé doit être évalué, tenu à l&#x27;écart des déchets ordinaires et soit recyclé en de nouveaux produits à base de plomb, soit éliminé par les voies autorisées pour les déchets dangereux.</summary>
+    <content type="text">Le blindage en plomb usagé doit être évalué, tenu à l&#x27;écart des déchets ordinaires et soit recyclé en de nouveaux produits à base de plomb, soit éliminé par les voies autorisées pour les déchets dangereux.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Où va le plomb recyclé après le recyclage des batteries ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/where-does-recycled-lead-go-after-battery-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/where-does-recycled-lead-go-after-battery-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>La plus grande partie du plomb recyclé retourne directement dans de nouvelles batteries au plomb, tandis que des parts plus faibles sont destinées au blindage, aux tôles, aux câbles et à d&#x27;autres applications industrielles.</summary>
+    <content type="text">La plus grande partie du plomb recyclé retourne directement dans de nouvelles batteries au plomb, tandis que des parts plus faibles sont destinées au blindage, aux tôles, aux câbles et à d&#x27;autres applications industrielles.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Quelle part d&#x27;une batterie au plomb représente le plomb, le plastique et l&#x27;acide en poids ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Dans une batterie de voiture typique, le plomb représente environ les trois cinquièmes du poids, l&#x27;acide environ les trois dixièmes, et le boîtier en plastique environ un dixième — mais la répartition exacte varie selon le type de batterie.</summary>
+    <content type="text">Dans une batterie de voiture typique, le plomb représente environ les trois cinquièmes du poids, l&#x27;acide environ les trois dixièmes, et le boîtier en plastique environ un dixième — mais la répartition exacte varie selon le type de batterie.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
+  <entry>
+    <title>Que se passe-t-il à l&#x27;intérieur d&#x27;une usine de recyclage de batteries au plomb ?</title>
+    <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/what-happens-inside-a-lead-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/fr/updates/what-happens-inside-a-lead-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Une usine formelle démonte une batterie usagée dans des conditions contrôlées, sépare le plomb, le plastique et l&#x27;acide, puis fond et affine le plomb afin qu&#x27;il puisse être réutilisé.</summary>
+    <content type="text">Une usine formelle démonte une batterie usagée dans des conditions contrôlées, sépare le plomb, le plastique et l&#x27;acide, puis fond et affine le plomb afin qu&#x27;il puisse être réutilisé.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/fr/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Intoxication infantile au plomb" />
+  </entry>
   <entry>
     <title>Aidez les chiffres vérifiés sur le plomb et la santé à atteindre les journaux et revues internationaux</title>
     <link rel="alternate" type="text/html" hreflang="fr" href="https://leadfreegeneration.org/fr/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/" />

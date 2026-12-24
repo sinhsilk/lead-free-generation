@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — اپ ڈیٹس",
   "home_page_url": "https://leadfreegeneration.org/ur/updates/",
   "feed_url": "https://leadfreegeneration.org/ur/feed.json",
-  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں پانچ سو چونسٹھ وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
+  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں سات سو بہتر وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
   "language": "ur",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,1497 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
+      "title": "مقامی حکومت Lead-Free Generation Organization کے ساتھ کیسے شراکت داری کر سکتی ہے؟",
+      "summary": "مقامی حکومت اپنی قانونی حدود اور بجٹ کے اندر رہتے ہوئے لیڈ سے محفوظ اسکولوں، عوامی معلومات، فضلہ اور بیٹری کی پالیسی اور ڈیٹا پر شراکت داری کر سکتی ہے۔",
+      "content_text": "مقامی حکومت اپنی قانونی حدود اور بجٹ کے اندر رہتے ہوئے لیڈ سے محفوظ اسکولوں، عوامی معلومات، فضلہ اور بیٹری کی پالیسی اور ڈیٹا پر شراکت داری کر سکتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/",
+      "title": "ہسپتال یا کلینک Lead-Free Generation Organization کے ساتھ شراکت داری کیسے کر سکتے ہیں؟",
+      "summary": "ہسپتال اور کلینک طبی عملے کی تعلیم، مشاورت کے مواد اور ریفرل کے طریقہ کار پر شراکت داری کر سکتے ہیں؛ ٹیسٹنگ اور علاج صحت کی سہولیات کے پاس ہی رہتے ہیں۔",
+      "content_text": "ہسپتال اور کلینک طبی عملے کی تعلیم، مشاورت کے مواد اور ریفرل کے طریقہ کار پر شراکت داری کر سکتے ہیں؛ ٹیسٹنگ اور علاج صحت کی سہولیات کے پاس ہی رہتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-a-university-partner-with-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-a-university-partner-with-lead-free-generation-organization/",
+      "title": "ایک یونیورسٹی Lead-Free Generation Organization کے ساتھ شراکت داری کیسے کر سکتی ہے؟",
+      "summary": "ایک یونیورسٹی تدریس، طلباء کے پروجیکٹس، تحقیق اور اکیڈمی کے راستوں کے ذریعے شراکت داری کر سکتی ہے، جس کی شروعات ایک متعین سرگرمی اور نامزد رابطوں سے ہوتی ہے۔",
+      "content_text": "ایک یونیورسٹی تدریس، طلباء کے پروجیکٹس، تحقیق اور اکیڈمی کے راستوں کے ذریعے شراکت داری کر سکتی ہے، جس کی شروعات ایک متعین سرگرمی اور نامزد رابطوں سے ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-enamel-cookware/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-enamel-cookware/",
+      "title": "کیا اینمل (Enamel) کے برتنوں میں سیسہ (Lead) ہوتا ہے؟",
+      "summary": "اینمل کے برتنوں میں کچھ رنگین اینمل میں سیسہ ہو سکتا ہے، خاص طور پر پرانے، خراب شدہ یا غیر ریگولیٹڈ برتنوں میں؛ برقرار جدید اینمل میں خطرہ کم ہوتا ہے۔",
+      "content_text": "اینمل کے برتنوں میں کچھ رنگین اینمل میں سیسہ ہو سکتا ہے، خاص طور پر پرانے، خراب شدہ یا غیر ریگولیٹڈ برتنوں میں؛ برقرار جدید اینمل میں خطرہ کم ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-consumers-identify-lead-glazed-pottery/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-consumers-identify-lead-glazed-pottery/",
+      "title": "صارفین سیسے والی چمکدار مٹی کے برتنوں کی شناخت کیسے کر سکتے ہیں؟",
+      "summary": "گلیز (چمک) میں موجود سیسہ نظر نہیں آتا، لیکن اصل، فنش، ٹوٹ پھوٹ اور لیبلنگ سے مشکوک برتنوں کی شناخت کی جا سکتی ہے؛ صرف لیبارٹری میں لیچنگ ٹیسٹ ہی خوراک کے لیے ان کی حفاظت کی تصدیق کر سکتے ہیں۔",
+      "content_text": "گلیز (چمک) میں موجود سیسہ نظر نہیں آتا، لیکن اصل، فنش، ٹوٹ پھوٹ اور لیبلنگ سے مشکوک برتنوں کی شناخت کی جا سکتی ہے؛ صرف لیبارٹری میں لیچنگ ٹیسٹ ہی خوراک کے لیے ان کی حفاظت کی تصدیق کر سکتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-traditional-pottery-from-vietnam/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-traditional-pottery-from-vietnam/",
+      "title": "کیا ویتنام کے روایتی برتنوں میں سیسہ (lead) موجود ہے؟",
+      "summary": "کوئی بھی تصدیق شدہ ڈیٹا سیٹ ویتنامی روایتی برتنوں کو سیسہ رکھنے والی کیٹیگری کے طور پر لیبل نہیں کرتا؛ خطرہ گلیز، پکانے کے عمل (firing) اور استعمال پر منحصر ہے، ہر ٹکڑے کے لحاظ سے۔",
+      "content_text": "کوئی بھی تصدیق شدہ ڈیٹا سیٹ ویتنامی روایتی برتنوں کو سیسہ رکھنے والی کیٹیگری کے طور پر لیبل نہیں کرتا؛ خطرہ گلیز، پکانے کے عمل (firing) اور استعمال پر منحصر ہے، ہر ٹکڑے کے لحاظ سے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/",
+      "title": "کیا مویشیوں کے چارے اور خوراک میں موجود سیسہ (lead) جانوروں کو زہر آلود کر سکتا ہے — اور دودھ اور گوشت تک پہنچ سکتا ہے؟",
+      "summary": "جی ہاں — مویشی ہر سال چارے، خوراک، مٹی اور کھیت کے ملبے سے سیسے کے ذریعے زہر آلود ہوتے ہیں، اور چونکہ سیسہ دودھ اور بافتوں (tissues) میں منتقل ہو جاتا ہے، اس لیے فیڈ کے قوانین خوراک اور چارے دونوں کے لیے زیادہ سے زیادہ سطحیں مقرر کرتے ہیں۔",
+      "content_text": "جی ہاں — مویشی ہر سال چارے، خوراک، مٹی اور کھیت کے ملبے سے سیسے کے ذریعے زہر آلود ہوتے ہیں، اور چونکہ سیسہ دودھ اور بافتوں (tissues) میں منتقل ہو جاتا ہے، اس لیے فیڈ کے قوانین خوراک اور چارے دونوں کے لیے زیادہ سے زیادہ سطحیں مقرر کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/",
+      "title": "عجائب گھروں اور نوادرات جمع کرنے والوں کو سیسے (lead) کی اشیاء اور قدیم نوادرات کے ساتھ کیسے پیش آنا چاہیے؟",
+      "summary": "سیسے کی اشیاء کو چھوٹے پیمانے پر خطرناک مواد سمجھیں: دستانے پہنیں، قریب کھانا نہ کھائیں، سفید زنگ آلود دھول کو کنٹرول کریں، انہیں الگ سے لیبل لگا کر ذخیرہ کریں، اور بچوں کو انہیں چھونے سے دور رکھیں۔",
+      "content_text": "سیسے کی اشیاء کو چھوٹے پیمانے پر خطرناک مواد سمجھیں: دستانے پہنیں، قریب کھانا نہ کھائیں، سفید زنگ آلود دھول کو کنٹرول کریں، انہیں الگ سے لیبل لگا کر ذخیرہ کریں، اور بچوں کو انہیں چھونے سے دور رکھیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/",
+      "title": "کیا چھٹیوں کی سجاوٹ اور ٹنسل میں سیسہ (lead) موجود ہو سکتا ہے؟",
+      "summary": "چھٹیوں کی ٹنسل اور سجاوٹی اشیاء پرانے پینٹ، دھاتی ورق اور ونٹیج سجاوٹ میں سیسہ رکھ سکتی ہیں؛ جدید ریگولیٹڈ سجاوٹی اشیاء بچوں کے لیے زیادہ محفوظ ہیں۔",
+      "content_text": "چھٹیوں کی ٹنسل اور سجاوٹی اشیاء پرانے پینٹ، دھاتی ورق اور ونٹیج سجاوٹ میں سیسہ رکھ سکتی ہیں؛ جدید ریگولیٹڈ سجاوٹی اشیاء بچوں کے لیے زیادہ محفوظ ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-backpack-zippers-and-metal-charms/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-backpack-zippers-and-metal-charms/",
+      "title": "کیا بیگ کی زپ اور دھاتی تعویذوں میں سیسہ (lead) ہوتا ہے؟",
+      "summary": "غیر ریگولیٹڈ مصنوعات میں بیگ کی زپ، پل اور دھاتی تعویذوں میں سیسہ ہو سکتا ہے، اور چھوٹے بچے بڑوں کی توقع سے کہیں زیادہ زپ پل کو منہ میں ڈالتے ہیں۔",
+      "content_text": "غیر ریگولیٹڈ مصنوعات میں بیگ کی زپ، پل اور دھاتی تعویذوں میں سیسہ ہو سکتا ہے، اور چھوٹے بچے بڑوں کی توقع سے کہیں زیادہ زپ پل کو منہ میں ڈالتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/",
+      "title": "کیا اسکول کی وردیوں کے دھاتی بٹنوں میں سیسہ (lead) پایا جا سکتا ہے؟",
+      "summary": "سیسہ وردیوں کے دھاتی بٹنوں، کاجوں اور آرائشی حصوں میں پایا جا سکتا ہے، خاص طور پر غیر برانڈڈ درآمدی اشیاء میں؛ بچوں کے لیے تیار کردہ ریگولیٹڈ ملبوسات کو سیسے کی مقررہ حد کے مطابق ہونا چاہیے۔",
+      "content_text": "سیسہ وردیوں کے دھاتی بٹنوں، کاجوں اور آرائشی حصوں میں پایا جا سکتا ہے، خاص طور پر غیر برانڈڈ درآمدی اشیاء میں؛ بچوں کے لیے تیار کردہ ریگولیٹڈ ملبوسات کو سیسے کی مقررہ حد کے مطابق ہونا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-children-s-jewellery/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-children-s-jewellery/",
+      "title": "کیا بچوں کے زیورات میں سیسہ (lead) موجود ہوتا ہے؟",
+      "summary": "بچوں کے زیورات، جب وہ سستے، درآمد شدہ یا بغیر برانڈ کے ہوں، سیسے کے خطرے کا ایک تسلیم شدہ ذریعہ ہیں؛ ضابطہ اخلاق کے تحت تیار کردہ مصنوعات پر سیسے کی سخت حدیں لاگو ہوتی ہیں۔",
+      "content_text": "بچوں کے زیورات، جب وہ سستے، درآمد شدہ یا بغیر برانڈ کے ہوں، سیسے کے خطرے کا ایک تسلیم شدہ ذریعہ ہیں؛ ضابطہ اخلاق کے تحت تیار کردہ مصنوعات پر سیسے کی سخت حدیں لاگو ہوتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-antique-jewellery-contain-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-antique-jewellery-contain-lead/",
+      "title": "کیا قدیم زیورات میں سیسہ (lead) ہو سکتا ہے؟",
+      "summary": "جی ہاں: قدیم زیورات میں بھرت (alloys) اور ٹانکے (solder) کی صورت میں سیسہ موجود ہو سکتا ہے، اور چونکہ یہ جدید معیارات کے نفاذ سے پہلے کے ہیں، اس لیے انہیں بچوں کے منہ سے دور رکھنا ضروری ہے۔",
+      "content_text": "جی ہاں: قدیم زیورات میں بھرت (alloys) اور ٹانکے (solder) کی صورت میں سیسہ موجود ہو سکتا ہے، اور چونکہ یہ جدید معیارات کے نفاذ سے پہلے کے ہیں، اس لیے انہیں بچوں کے منہ سے دور رکھنا ضروری ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-model-trains-and-miniature-figures/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-model-trains-and-miniature-figures/",
+      "title": "کیا ماڈل ٹرینوں اور چھوٹے مجسموں میں سیسہ (lead) موجود ہوتا ہے؟",
+      "summary": "پرانی ماڈل ٹرینیں اور چھوٹے مجسمے ڈھلائی والی دھات اور پرانے پینٹ میں سیسہ رکھ سکتے ہیں؛ بچوں کی جدید مصنوعات ضوابط کے تابع ہیں۔",
+      "content_text": "پرانی ماڈل ٹرینیں اور چھوٹے مجسمے ڈھلائی والی دھات اور پرانے پینٹ میں سیسہ رکھ سکتے ہیں؛ بچوں کی جدید مصنوعات ضوابط کے تابع ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/",
+      "title": "کیا پیتل کے ساز کا گھسا ہوا ماؤتھ پیس کھلاڑی کو سیسے (lead) سے متاثر کر سکتا ہے؟",
+      "summary": "جی ہاں — جب پیتل کے ماؤتھ پیس پر چڑھی ہوئی تہہ (plating) گھس جاتی ہے، تو اس کے نیچے موجود دھاتی مرکب میں شامل سیسہ کھلاڑی کے منہ تک پہنچ سکتا ہے؛ 2026 کی ایک تحقیق میں اسکول کے دو بینڈ رومز میں جانچے گئے 51 میں سے پانچ ماؤتھ پیسز پر ناقص تہہ پائی گئی۔",
+      "content_text": "جی ہاں — جب پیتل کے ماؤتھ پیس پر چڑھی ہوئی تہہ (plating) گھس جاتی ہے، تو اس کے نیچے موجود دھاتی مرکب میں شامل سیسہ کھلاڑی کے منہ تک پہنچ سکتا ہے؛ 2026 کی ایک تحقیق میں اسکول کے دو بینڈ رومز میں جانچے گئے 51 میں سے پانچ ماؤتھ پیسز پر ناقص تہہ پائی گئی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-pet-food/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-pet-food/",
+      "title": "کیا پالتو جانوروں کی خوراک میں سیسہ (lead) موجود ہے؟",
+      "summary": "تجارتی پالتو خوراک میں سیسہ پایا گیا ہے، جو بعض اوقات ریگولیٹرز کی جانب سے مقرر کردہ زیادہ سے زیادہ قابل برداشت سطح سے بھی تجاوز کر جاتا ہے؛ ایک مارکیٹ میں ہونے والی ایک تحقیق ٹیسٹنگ کا مطالبہ کرنے کے لیے ایک انتباہ ہے، نہ کہ ہر برانڈ کے بارے میں کوئی حتمی فیصلہ۔",
+      "content_text": "تجارتی پالتو خوراک میں سیسہ پایا گیا ہے، جو بعض اوقات ریگولیٹرز کی جانب سے مقرر کردہ زیادہ سے زیادہ قابل برداشت سطح سے بھی تجاوز کر جاتا ہے؛ ایک مارکیٹ میں ہونے والی ایک تحقیق ٹیسٹنگ کا مطالبہ کرنے کے لیے ایک انتباہ ہے، نہ کہ ہر برانڈ کے بارے میں کوئی حتمی فیصلہ۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/",
+      "title": "کیا زرعی زمین پر پھیلائے جانے والے بائیو سولڈز (biosolids) میں موجود سیسہ (lead) غذائی فصلوں تک پہنچ سکتا ہے؟",
+      "summary": "جی ہاں، یہ پہنچ سکتا ہے — اسی لیے ریگولیٹرز بائیو سولڈز میں سیسے کے ارتکاز اور کھیت میں ڈالے جانے والی کل مقدار پر حد مقرر کرتے ہیں؛ اس کا انحصار ان حدود پر عمل درآمد اور مٹی کے حالات پر ہوتا ہے۔",
+      "content_text": "جی ہاں، یہ پہنچ سکتا ہے — اسی لیے ریگولیٹرز بائیو سولڈز میں سیسے کے ارتکاز اور کھیت میں ڈالے جانے والی کل مقدار پر حد مقرر کرتے ہیں؛ اس کا انحصار ان حدود پر عمل درآمد اور مٹی کے حالات پر ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/",
+      "title": "کیا بھنگ مٹی اور کھاد سے سیسہ (lead) جذب کر سکتی ہے؟",
+      "summary": "جی ہاں — بھنگ ایک ایسی پودا ہے جو دھاتوں کو جذب کرنے کے لیے جانا جاتا ہے، اور ریاستہائے متحدہ کے ایک بڑے سروے میں ان لوگوں کے خون میں سیسے کی سطح زیادہ پائی گئی جنہوں نے تمباکو کے بغیر ماریجوانا (بھنگ) کا استعمال کیا؛ یہ ایک تعلق ہے، نہ کہ کسی ایک پروڈکٹ کے بارے میں حتمی ثبوت۔",
+      "content_text": "جی ہاں — بھنگ ایک ایسی پودا ہے جو دھاتوں کو جذب کرنے کے لیے جانا جاتا ہے، اور ریاستہائے متحدہ کے ایک بڑے سروے میں ان لوگوں کے خون میں سیسے کی سطح زیادہ پائی گئی جنہوں نے تمباکو کے بغیر ماریجوانا (بھنگ) کا استعمال کیا؛ یہ ایک تعلق ہے، نہ کہ کسی ایک پروڈکٹ کے بارے میں حتمی ثبوت۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-leach-from-antique-glass-decanters/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-leach-from-antique-glass-decanters/",
+      "title": "کیا قدیم شیشے کے ڈیکنٹرز (decanters) سے سیسہ (lead) خارج ہو سکتا ہے؟",
+      "summary": "جی ہاں: قدیم ڈیکنٹرز، خاص طور پر لیڈ کرسٹل، ان میں رکھی ہوئی شراب اور دیگر مشروبات میں سیسہ خارج کر سکتے ہیں؛ طویل عرصے تک ذخیرہ کرنا وہ بنیادی خطرہ ہے جس سے بچنا چاہیے۔",
+      "content_text": "جی ہاں: قدیم ڈیکنٹرز، خاص طور پر لیڈ کرسٹل، ان میں رکھی ہوئی شراب اور دیگر مشروبات میں سیسہ خارج کر سکتے ہیں؛ طویل عرصے تک ذخیرہ کرنا وہ بنیادی خطرہ ہے جس سے بچنا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/",
+      "title": "کیا سیسے (lead) والے برتنوں میں ذخیرہ شدہ سرکے میں سیسہ موجود ہوتا ہے؟",
+      "summary": "جی ہاں: سرکہ انتہائی تیزابی ہوتا ہے، اور اسے سیسے کی پالش والے برتنوں میں رکھنے سے دنوں اور ہفتوں کے رابطے کے دوران سیسہ سرکے میں شامل ہو سکتا ہے۔",
+      "content_text": "جی ہاں: سرکہ انتہائی تیزابی ہوتا ہے، اور اسے سیسے کی پالش والے برتنوں میں رکھنے سے دنوں اور ہفتوں کے رابطے کے دوران سیسہ سرکے میں شامل ہو سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-soy-sauce/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-soy-sauce/",
+      "title": "کیا سویا ساس میں سیسہ (lead) ہوتا ہے؟",
+      "summary": "سویا ساس سیسے سے نہیں بنتی اور یہ سیسے کا کوئی تسلیم شدہ ذریعہ نہیں ہے؛ اصل خطرہ اس برتن میں ہے جس میں اسے ذخیرہ کیا جاتا ہے، خاص طور پر سیسے والی پالش (lead glaze) یا کرسٹل۔",
+      "content_text": "سویا ساس سیسے سے نہیں بنتی اور یہ سیسے کا کوئی تسلیم شدہ ذریعہ نہیں ہے؛ اصل خطرہ اس برتن میں ہے جس میں اسے ذخیرہ کیا جاتا ہے، خاص طور پر سیسے والی پالش (lead glaze) یا کرسٹل۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-instant-noodles/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-instant-noodles/",
+      "title": "کیا انسٹنٹ نوڈلز میں سیسہ موجود ہے؟",
+      "summary": "انسٹنٹ نوڈلز گندم اور مصالحہ جات سے سیسہ کی معمولی مقدار لے سکتے ہیں، اور بھارت میں 2015 کے ایک مشہور واقعے نے دکھایا کہ ٹیسٹنگ کتنی متنازع ہو سکتی ہے — اس واقعے نے یہ ثابت نہیں کیا کہ انسٹنٹ نوڈلز عام طور پر سیسہ کا خطرہ ہیں۔",
+      "content_text": "انسٹنٹ نوڈلز گندم اور مصالحہ جات سے سیسہ کی معمولی مقدار لے سکتے ہیں، اور بھارت میں 2015 کے ایک مشہور واقعے نے دکھایا کہ ٹیسٹنگ کتنی متنازع ہو سکتی ہے — اس واقعے نے یہ ثابت نہیں کیا کہ انسٹنٹ نوڈلز عام طور پر سیسہ کا خطرہ ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-canned-tuna/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-canned-tuna/",
+      "title": "کیا ڈبہ بند ٹونا میں سیسہ (lead) ہے؟",
+      "summary": "ڈبہ بند ٹونا میں سیسہ عام طور پر کم ہوتا ہے اور یہ وہ دھات نہیں ہے جو سرکاری مشوروں کی بنیاد بنتی ہے — بلکہ پارے (mercury) کی وجہ سے ایسا ہے — اگرچہ پرانے سیسہ کے سولڈر والے ڈبوں نے کبھی کبھار سیسہ کی مقدار میں اضافہ کیا تھا۔",
+      "content_text": "ڈبہ بند ٹونا میں سیسہ عام طور پر کم ہوتا ہے اور یہ وہ دھات نہیں ہے جو سرکاری مشوروں کی بنیاد بنتی ہے — بلکہ پارے (mercury) کی وجہ سے ایسا ہے — اگرچہ پرانے سیسہ کے سولڈر والے ڈبوں نے کبھی کبھار سیسہ کی مقدار میں اضافہ کیا تھا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-shellfish/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-shellfish/",
+      "title": "کیا شیل فش (shellfish) میں سیسہ موجود ہے؟",
+      "summary": "بائی ویلوز (bivalves) جیسے کہ مسلز، کلیمز اور آیسٹرز پانی کی بڑی مقدار کو فلٹر کرتے ہیں اور مچھلی کے گوشت کے مقابلے میں زیادہ سیسہ رکھتے ہیں، تاہم ریگولیٹڈ مارکیٹوں میں پیمائش کردہ سطح عام طور پر قانونی حدود سے کافی نیچے ہوتی ہے — فصل کا علاقہ (harvest area) ہی فیصلہ کن عنصر ہے۔",
+      "content_text": "بائی ویلوز (bivalves) جیسے کہ مسلز، کلیمز اور آیسٹرز پانی کی بڑی مقدار کو فلٹر کرتے ہیں اور مچھلی کے گوشت کے مقابلے میں زیادہ سیسہ رکھتے ہیں، تاہم ریگولیٹڈ مارکیٹوں میں پیمائش کردہ سطح عام طور پر قانونی حدود سے کافی نیچے ہوتی ہے — فصل کا علاقہ (harvest area) ہی فیصلہ کن عنصر ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-seaweed-snacks/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-seaweed-snacks/",
+      "title": "کیا سمندری جڑی بوٹیوں (seaweed) کے اسنیکس میں سیسہ موجود ہے؟",
+      "summary": "سمندری جڑی بوٹیاں قدرتی طور پر سمندر کے پانی سے دھاتوں کو اپنے اندر مرکوز کر لیتی ہیں، اس لیے سمندری جڑی بوٹیوں کے اسنیکس میں عام طور پر سیسہ (lead) قابلِ تشخیص ہوتا ہے — اصل سوال یہ ہے کہ کتنا، کون سی قسم، اور بچہ انہیں کتنی بار کھاتا ہے۔",
+      "content_text": "سمندری جڑی بوٹیاں قدرتی طور پر سمندر کے پانی سے دھاتوں کو اپنے اندر مرکوز کر لیتی ہیں، اس لیے سمندری جڑی بوٹیوں کے اسنیکس میں عام طور پر سیسہ (lead) قابلِ تشخیص ہوتا ہے — اصل سوال یہ ہے کہ کتنا، کون سی قسم، اور بچہ انہیں کتنی بار کھاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-herbal-supplements/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-herbal-supplements/",
+      "title": "کیا جڑی بوٹیوں والے سپلیمنٹس میں سیسہ موجود ہے؟",
+      "summary": "جڑی بوٹیوں والے سپلیمنٹس میں مٹی سے جذب شدہ یا پروسیسنگ کے دوران شامل ہونے والا سیسہ موجود ہو سکتا ہے، اور چونکہ انہیں روزانہ مرتکز شکل میں لیا جاتا ہے، اس لیے چھوٹی مقداریں بھی جمع ہو کر زیادہ ہو سکتی ہیں — لیکن ٹیسٹنگ سے بہت سے ایسے پروڈکٹس بھی ملتے ہیں جن میں کچھ بھی نہیں پایا گیا۔",
+      "content_text": "جڑی بوٹیوں والے سپلیمنٹس میں مٹی سے جذب شدہ یا پروسیسنگ کے دوران شامل ہونے والا سیسہ موجود ہو سکتا ہے، اور چونکہ انہیں روزانہ مرتکز شکل میں لیا جاتا ہے، اس لیے چھوٹی مقداریں بھی جمع ہو کر زیادہ ہو سکتی ہیں — لیکن ٹیسٹنگ سے بہت سے ایسے پروڈکٹس بھی ملتے ہیں جن میں کچھ بھی نہیں پایا گیا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-ayurvedic-medicine/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-ayurvedic-medicine/",
+      "title": "کیا آیورویدک ادویات میں سیسہ (lead) موجود ہوتا ہے؟",
+      "summary": "کچھ آیورویدک مصنوعات میں سیسہ پایا جاتا ہے — ایک روایت میں جان بوجھ کر، جبکہ دوسری صورتوں میں آلودگی کی وجہ سے — اور بچوں اور حاملہ خواتین میں زہر خورانی کے واقعات دستاویزی شکل میں موجود ہیں، جبکہ ٹیسٹ کی گئی بہت سی مصنوعات میں کوئی بھی زہریلی دھات نہیں پائی گئی۔",
+      "content_text": "کچھ آیورویدک مصنوعات میں سیسہ پایا جاتا ہے — ایک روایت میں جان بوجھ کر، جبکہ دوسری صورتوں میں آلودگی کی وجہ سے — اور بچوں اور حاملہ خواتین میں زہر خورانی کے واقعات دستاویزی شکل میں موجود ہیں، جبکہ ٹیسٹ کی گئی بہت سی مصنوعات میں کوئی بھی زہریلی دھات نہیں پائی گئی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-consumers-reduce-lead-risk-from-spices/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-consumers-reduce-lead-risk-from-spices/",
+      "title": "صارفین مصالحات سے سیسہ (lead) کے خطرے کو کیسے کم کر سکتے ہیں؟",
+      "summary": "آپ مصالحے میں موجود سیسہ کو دیکھ، سونگھ یا پکا کر ختم نہیں کر سکتے، لیکن آپ ایسی سپلائی چینز کا انتخاب کر سکتے ہیں جہاں آلودگی اور رنگ میں ملاوٹ کا امکان کم ہو — اور یہ انتخاب بچوں کے لیے سب سے زیادہ اہمیت رکھتا ہے۔",
+      "content_text": "آپ مصالحے میں موجود سیسہ کو دیکھ، سونگھ یا پکا کر ختم نہیں کر سکتے، لیکن آپ ایسی سپلائی چینز کا انتخاب کر سکتے ہیں جہاں آلودگی اور رنگ میں ملاوٹ کا امکان کم ہو — اور یہ انتخاب بچوں کے لیے سب سے زیادہ اہمیت رکھتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-imported-spices/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-imported-spices/",
+      "title": "کیا درآمد شدہ مسالوں میں سیسہ (lead) موجود ہے؟",
+      "summary": "کچھ درآمد شدہ مسالوں میں خطرناک مقدار میں سیسہ پایا گیا ہے، جو عام طور پر رنگ بڑھانے کے دھوکے یا آلودہ پروسیسنگ کے ذریعے آتا ہے — لیکن \"درآمد شدہ\" ہونا بذاتِ خود خطرہ نہیں ہے، اور زیادہ تر کچن میں موجود مسالے کسی کو زہر نہیں دے رہے ہوتے۔",
+      "content_text": "کچھ درآمد شدہ مسالوں میں خطرناک مقدار میں سیسہ پایا گیا ہے، جو عام طور پر رنگ بڑھانے کے دھوکے یا آلودہ پروسیسنگ کے ذریعے آتا ہے — لیکن \"درآمد شدہ\" ہونا بذاتِ خود خطرہ نہیں ہے، اور زیادہ تر کچن میں موجود مسالے کسی کو زہر نہیں دے رہے ہوتے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-chili-powder/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-chili-powder/",
+      "title": "کیا مرچ پاؤڈر میں سیسہ موجود ہے؟",
+      "summary": "مرچ پاؤڈر میں مٹی اور پروسیسنگ سے سیسہ کی معمولی مقدار موجود ہو سکتی ہے، اور امریکی تحقیقات میں کچھ نمونوں میں اس کی سطح بہت زیادہ پائی گئی ہے — لیکن یہ کسی خاص پروڈکٹ کی سپلائی چین کا مسئلہ ہے، نہ کہ اس بات کا ثبوت کہ مرچ کا ہر جار خطرناک ہے۔",
+      "content_text": "مرچ پاؤڈر میں مٹی اور پروسیسنگ سے سیسہ کی معمولی مقدار موجود ہو سکتی ہے، اور امریکی تحقیقات میں کچھ نمونوں میں اس کی سطح بہت زیادہ پائی گئی ہے — لیکن یہ کسی خاص پروڈکٹ کی سپلائی چین کا مسئلہ ہے، نہ کہ اس بات کا ثبوت کہ مرچ کا ہر جار خطرناک ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-turmeric/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-turmeric/",
+      "title": "کیا ہلدی میں سیسہ (lead) ہوتا ہے؟",
+      "summary": "ہلدی مٹی سے سیسے کی معمولی مقدار جذب کر سکتی ہے، لیکن سنگین کیسز اس لیڈ کرومیٹ پگمنٹ (رنگ) کی وجہ سے ہوتے ہیں جو جان بوجھ کر پھیکی جڑوں کو شوخ پیلا بنانے کے لیے ملایا جاتا ہے — یہ سپلائی چین میں دھوکہ دہی کا مسئلہ ہے، نہ کہ ہلدی کی اپنی کوئی خاصیت۔",
+      "content_text": "ہلدی مٹی سے سیسے کی معمولی مقدار جذب کر سکتی ہے، لیکن سنگین کیسز اس لیڈ کرومیٹ پگمنٹ (رنگ) کی وجہ سے ہوتے ہیں جو جان بوجھ کر پھیکی جڑوں کو شوخ پیلا بنانے کے لیے ملایا جاتا ہے — یہ سپلائی چین میں دھوکہ دہی کا مسئلہ ہے، نہ کہ ہلدی کی اپنی کوئی خاصیت۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-data-should-countries-publish-on-used-battery-collection/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-data-should-countries-publish-on-used-battery-collection/",
+      "title": "استعمال شدہ بیٹریوں کی وصولی پر ممالک کو کیا ڈیٹا شائع کرنا چاہیے؟",
+      "summary": "اتنا ڈیٹا جو کسی بیرونی شخص کے لیے وصولی کی شرح (collection rate) کو دوبارہ سے ترتیب دینا ممکن بنا دے: مارکیٹ میں رکھی گئی بیٹریوں کی تعداد، پیدا ہونے والے تخمینی فضلے کی مقدار، زمرے اور خطے کے لحاظ سے جمع کی گئی ٹن، وہ مقامات جہاں انہیں ری سائیکل کیا گیا، برآمدات، ریکوری کے نتائج — نیز ہر عدد کے پیچھے موجود طریقہ کار اور مفروضے۔",
+      "content_text": "اتنا ڈیٹا جو کسی بیرونی شخص کے لیے وصولی کی شرح (collection rate) کو دوبارہ سے ترتیب دینا ممکن بنا دے: مارکیٹ میں رکھی گئی بیٹریوں کی تعداد، پیدا ہونے والے تخمینی فضلے کی مقدار، زمرے اور خطے کے لحاظ سے جمع کی گئی ٹن، وہ مقامات جہاں انہیں ری سائیکل کیا گیا، برآمدات، ریکوری کے نتائج — نیز ہر عدد کے پیچھے موجود طریقہ کار اور مفروضے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-governments-measure-whether-battery-collection-is-working/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-governments-measure-whether-battery-collection-is-working/",
+      "title": "حکومتیں یہ کیسے ناپ سکتی ہیں کہ بیٹریوں کی جمع آوری کا نظام کام کر رہا ہے؟",
+      "summary": "اس بات کا موازنہ کر کے کہ کتنی بیٹریوں کو جمع کیا گیا ہے اور کتنی جمع کرنے کے لیے دستیاب ہونی چاہیے تھیں، اس بات کی تصدیق کر کے کہ جمع شدہ بیٹریوں کا اصل رخ کہاں ہے، اور ان مقامات کی جانچ کر کے جہاں ایک اچھا نظام کو خالی چھوڑ دینا چاہیے: یعنی لینڈ فلز (landfills)، کچرے کے ڈھیر اور غیر رسمی پگھلانے کے مقامات۔",
+      "content_text": "اس بات کا موازنہ کر کے کہ کتنی بیٹریوں کو جمع کیا گیا ہے اور کتنی جمع کرنے کے لیے دستیاب ہونی چاہیے تھیں، اس بات کی تصدیق کر کے کہ جمع شدہ بیٹریوں کا اصل رخ کہاں ہے، اور ان مقامات کی جانچ کر کے جہاں ایک اچھا نظام کو خالی چھوڑ دینا چاہیے: یعنی لینڈ فلز (landfills)، کچرے کے ڈھیر اور غیر رسمی پگھلانے کے مقامات۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-battery-stewardship-programme/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-battery-stewardship-programme/",
+      "title": "لیڈ بیٹری اسٹوارڈشپ پروگرام کیا ہے؟",
+      "summary": "لیڈ بیٹری اسٹوارڈشپ پروگرام ایک منظم نظام ہے — جو عام طور پر 'ایکسٹینڈڈ پروڈیوسر ریسپانسبلٹی' (EPR) قانون کے تحت پیدا کارنے (producers) کے ذریعے چلایا جاتا ہے — جو استعمال شدہ لیڈ بیٹریوں کی جمع کرنے، نقل و حمل اور ری سائیکلنگ کے عمل کے لیے فنڈز فراہم کرتا ہے اور اس کا انتظام کرتا ہے تاکہ وہ کچرے کے ڈھیروں یا غیر رسمی ورکشاپوں کے بجائے لائسنس یافتہ ری سائکلرز تک پہنچ سکیں۔",
+      "content_text": "لیڈ بیٹری اسٹوارڈشپ پروگرام ایک منظم نظام ہے — جو عام طور پر 'ایکسٹینڈڈ پروڈیوسر ریسپانسبلٹی' (EPR) قانون کے تحت پیدا کارنے (producers) کے ذریعے چلایا جاتا ہے — جو استعمال شدہ لیڈ بیٹریوں کی جمع کرنے، نقل و حمل اور ری سائیکلنگ کے عمل کے لیے فنڈز فراہم کرتا ہے اور اس کا انتظام کرتا ہے تاکہ وہ کچرے کے ڈھیروں یا غیر رسمی ورکشاپوں کے بجائے لائسنس یافتہ ری سائکلرز تک پہنچ سکیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/",
+      "title": "بیٹری بنانے والے لیڈ ایسڈ بیٹریوں کو زیادہ دیر تک چلنے کے لیے کیسے ڈیزائن کر سکتے ہیں؟",
+      "summary": "بیٹری بنانے والے لیڈ ایسڈ بیٹری کی زندگی بڑھانے کے لیے اس کے ناکامی کے معلوم طریقوں پر قابو پاتے ہیں: موٹی اور زنگ کے خلاف مزاحمت رکھنے والی پوزیٹو گرڈز، نیگیٹو پلیٹ میں کاربن کے اجزاء، بہتر سیپریٹرز اور الیکٹرولائٹ کا انتظام، اور ایسے ڈیزائن جو اس طریقے سے مطابقت رکھتے ہوں جس سے بیٹری کو اصل میں چارج کیا جائے گا۔",
+      "content_text": "بیٹری بنانے والے لیڈ ایسڈ بیٹری کی زندگی بڑھانے کے لیے اس کے ناکامی کے معلوم طریقوں پر قابو پاتے ہیں: موٹی اور زنگ کے خلاف مزاحمت رکھنے والی پوزیٹو گرڈز، نیگیٹو پلیٹ میں کاربن کے اجزاء، بہتر سیپریٹرز اور الیکٹرولائٹ کا انتظام، اور ایسے ڈیزائن جو اس طریقے سے مطابقت رکھتے ہوں جس سے بیٹری کو اصل میں چارج کیا جائے گا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-future-uses-will-lead-acid-batteries-still-have/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-future-uses-will-lead-acid-batteries-still-have/",
+      "title": "لیڈ ایسڈ بیٹریوں کے مستقبل میں کیا استعمالات باقی رہیں گے؟",
+      "summary": "الیکٹرک گاڑیوں کے بڑھتے ہوئے رجحان کے باوجود، لیڈ ایسڈ بیٹریوں کے پائیدار کردار برقرار ہیں: روایتی اور ہائبرڈ گاڑیوں کو اسٹارٹ کرنا، بہت سی EVs میں معاون طاقت (auxiliary power)، ٹیلی کام اور ڈیٹا سینٹرز کے لیے اسٹینڈ بائی بیک اپ، صنعتی موٹیو پاور، اور کم لاگت والا اسٹوریج جہاں وزن اہمیت نہیں رکھتا۔",
+      "content_text": "الیکٹرک گاڑیوں کے بڑھتے ہوئے رجحان کے باوجود، لیڈ ایسڈ بیٹریوں کے پائیدار کردار برقرار ہیں: روایتی اور ہائبرڈ گاڑیوں کو اسٹارٹ کرنا، بہت سی EVs میں معاون طاقت (auxiliary power)، ٹیلی کام اور ڈیٹا سینٹرز کے لیے اسٹینڈ بائی بیک اپ، صنعتی موٹیو پاور، اور کم لاگت والا اسٹوریج جہاں وزن اہمیت نہیں رکھتا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/",
+      "title": "کیا الیکٹرک گاڑیاں لیڈ-ایسڈ بیٹریوں کی مانگ ختم کر دیں گی؟",
+      "summary": "یہ ایک تخمینہ ہے، نہ کہ حقیقت کے طور پر پیش کردہ کوئی پیش گوئی: الیکٹرک گاڑیاں وقت کے ساتھ ساتھ اسٹارٹر-بیٹری کی مارکیٹ کو سکڑ دیں گی، لیکن فلیٹ (گاڑیوں کی تعداد) کی تبدیلی سست ہے، بہت سی ای وی (EVs) اب بھی لیڈ کی معاون بیٹری رکھتی ہیں، اور صنعتی استعمال کار مارکیٹ سے بالکل الگ ہے۔",
+      "content_text": "یہ ایک تخمینہ ہے، نہ کہ حقیقت کے طور پر پیش کردہ کوئی پیش گوئی: الیکٹرک گاڑیاں وقت کے ساتھ ساتھ اسٹارٹر-بیٹری کی مارکیٹ کو سکڑ دیں گی، لیکن فلیٹ (گاڑیوں کی تعداد) کی تبدیلی سست ہے، بہت سی ای وی (EVs) اب بھی لیڈ کی معاون بیٹری رکھتی ہیں، اور صنعتی استعمال کار مارکیٹ سے بالکل الگ ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/",
+      "title": "کیا سوڈیم آئن بیٹریاں لیڈ ایسڈ اسٹارٹر بیٹریاں تبدیل کر سکتی ہیں؟",
+      "summary": "یہ ایک جائزہ ہے، کوئی طے شدہ حقیقت نہیں: سوڈیم آئن سیلز تجربات اور ابتدائی مصنوعات میں اسٹارٹر لیول کا کرنٹ فراہم کرنے کی صلاحیت رکھتے ہیں، لیکن وولٹیج کا ملاپ، چارجنگ کا طرز عمل، قیمت اور ثابت شدہ سروس لائف اب بھی یہ فیصلہ کرتی ہے کہ آیا وہ بڑے پیمانے پر لیڈ ایسڈ کی جگہ لے سکیں گے یا نہیں۔",
+      "content_text": "یہ ایک جائزہ ہے، کوئی طے شدہ حقیقت نہیں: سوڈیم آئن سیلز تجربات اور ابتدائی مصنوعات میں اسٹارٹر لیول کا کرنٹ فراہم کرنے کی صلاحیت رکھتے ہیں، لیکن وولٹیج کا ملاپ، چارجنگ کا طرز عمل، قیمت اور ثابت شدہ سروس لائف اب بھی یہ فیصلہ کرتی ہے کہ آیا وہ بڑے پیمانے پر لیڈ ایسڈ کی جگہ لے سکیں گے یا نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/",
+      "title": "لیتھیم بیٹریوں کے باوجود سیسہ (lead) کی طلب زیادہ کیوں ہے؟",
+      "summary": "کیونکہ لیتھیم بیٹریوں اور سیسہ (lead) کی بیٹریوں کے کام زیادہ تر مختلف ہوتے ہیں: لیتھیم الیکٹرک گاڑیوں اور پورٹیبل الیکٹرانکس کو طاقت فراہم کرتی ہے، جبکہ سیسہ اب بھی دنیا بھر میں تقریباً ہر روایتی گاڑی کو اسٹارٹ کرنے اور پاور سسٹم کو بیک اپ دینے کے لیے استعمال ہوتا ہے — اس لیے 2024 میں سیسہ کا کل استعمال اب بھی تقریباً 13.0 ملین ٹن تھا۔",
+      "content_text": "کیونکہ لیتھیم بیٹریوں اور سیسہ (lead) کی بیٹریوں کے کام زیادہ تر مختلف ہوتے ہیں: لیتھیم الیکٹرک گاڑیوں اور پورٹیبل الیکٹرانکس کو طاقت فراہم کرتی ہے، جبکہ سیسہ اب بھی دنیا بھر میں تقریباً ہر روایتی گاڑی کو اسٹارٹ کرنے اور پاور سسٹم کو بیک اپ دینے کے لیے استعمال ہوتا ہے — اس لیے 2024 میں سیسہ کا کل استعمال اب بھی تقریباً 13.0 ملین ٹن تھا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/which-countries-produce-the-most-recycled-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/which-countries-produce-the-most-recycled-lead/",
+      "title": "کون سے ممالک سب سے زیادہ ری سائیکل شدہ سیسہ (lead) پیدا کرتے ہیں؟",
+      "summary": "چین سب سے زیادہ ری سائیکل شدہ سیسہ پیدا کرتا ہے، جس کے بعد امریکہ اور بھارت کا نمبر آتا ہے — لیکن کوئی بھی مفت عوامی ٹیبل ہر ملک کی ریفائن شدہ پیداوار کو پرائمری (primary) اور سیکنڈری (secondary) میں تقسیم نہیں کرتا، اس لیے یہ درجہ بندی ILZSG کے مجموعی اعداد و شمار کو USGS کی ریفائنری ٹیبل کے ساتھ ملا کر بنائی گئی ہے اور اس کی حدود کو واضح کرتی ہے۔",
+      "content_text": "چین سب سے زیادہ ری سائیکل شدہ سیسہ پیدا کرتا ہے، جس کے بعد امریکہ اور بھارت کا نمبر آتا ہے — لیکن کوئی بھی مفت عوامی ٹیبل ہر ملک کی ریفائن شدہ پیداوار کو پرائمری (primary) اور سیکنڈری (secondary) میں تقسیم نہیں کرتا، اس لیے یہ درجہ بندی ILZSG کے مجموعی اعداد و شمار کو USGS کی ریفائنری ٹیبل کے ساتھ ملا کر بنائی گئی ہے اور اس کی حدود کو واضح کرتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/",
+      "title": "ہر سال ری سائیکل شدہ سیسے کے مقابلے میں کتنا سیسہ نکالا جاتا ہے؟",
+      "summary": "ری سائیکلنگ اب کان کنی کے مقابلے میں تقریباً دوگنا سیسہ فراہم کر رہی ہے: 2024 میں تقریباً 4.6 ملین ٹن سیسہ نکالا گیا، جبکہ تیار شدہ 13.0 ملین ٹن ریفائنڈ سیسے کا تقریباً دو تہائی حصہ ری سائیکل شدہ مواد سے حاصل ہوا۔",
+      "content_text": "ری سائیکلنگ اب کان کنی کے مقابلے میں تقریباً دوگنا سیسہ فراہم کر رہی ہے: 2024 میں تقریباً 4.6 ملین ٹن سیسہ نکالا گیا، جبکہ تیار شدہ 13.0 ملین ٹن ریفائنڈ سیسے کا تقریباً دو تہائی حصہ ری سائیکل شدہ مواد سے حاصل ہوا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/",
+      "title": "سیکنڈری لیڈ کیا ہے اور سپلائی کے لیے یہ کیوں اہم ہے؟",
+      "summary": "سیکنڈری لیڈ وہ لیڈ ہے جو استعمال شدہ مصنوعات — جن میں بڑی اکثریت لیڈ ایسڈ بیٹریوں کی ہوتی ہے — سے حاصل کی جاتی ہے اور اب یہ دنیا کی زیادہ تر ریفائنڈ لیڈ فراہم کرتی ہے، اس لیے بیٹریوں کا مجموعہ درحقیقت زمین کے اوپر لیڈ کی کان کنی ہے۔",
+      "content_text": "سیکنڈری لیڈ وہ لیڈ ہے جو استعمال شدہ مصنوعات — جن میں بڑی اکثریت لیڈ ایسڈ بیٹریوں کی ہوتی ہے — سے حاصل کی جاتی ہے اور اب یہ دنیا کی زیادہ تر ریفائنڈ لیڈ فراہم کرتی ہے، اس لیے بیٹریوں کا مجموعہ درحقیقت زمین کے اوپر لیڈ کی کان کنی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/",
+      "title": "چھوٹے ورکشاپس استعمال شدہ بیٹریاں مٹی کو آلودہ کیے بغیر کیسے ذخیرہ کر سکتے ہیں؟",
+      "summary": "ایک چھوٹا ورکشاپ چار عادات کے ذریعے اپنی مٹی کی حفاظت کرتا ہے: بیٹریاں مکمل اور سیدھی رکھیں، انہیں ڈھانپے ہوئے ایک ایسی سطح پر رکھیں جو پانی جذب نہ کرے اور جس کے گرد حفاظتی دیوار (curb) ہو، انہیں نکاسی کے راستوں سے دور رکھیں، اور رساؤ والے یونٹس کو الگ سے محفوظ کر کے باقاعدگی سے جمع کروائیں۔",
+      "content_text": "ایک چھوٹا ورکشاپ چار عادات کے ذریعے اپنی مٹی کی حفاظت کرتا ہے: بیٹریاں مکمل اور سیدھی رکھیں، انہیں ڈھانپے ہوئے ایک ایسی سطح پر رکھیں جو پانی جذب نہ کرے اور جس کے گرد حفاظتی دیوار (curb) ہو، انہیں نکاسی کے راستوں سے دور رکھیں، اور رساؤ والے یونٹس کو الگ سے محفوظ کر کے باقاعدگی سے جمع کروائیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/",
+      "title": "ایک کباڑی کو استعمال شدہ بیٹری خریدنے سے پہلے کیا چیک کرنا چاہیے؟",
+      "summary": "استعمال شدہ بیٹری خریدنے سے پہلے، ایک کباڑی کو شناخت اور کاغذات، جسمانی حالت، یہ کہ آیا وہ خالی (drained) ہے یا خراب، محفوظ اسٹوریج کی گنجائش، اور ایک لائسنس یافتہ آگے خریدنے والے کا جائزہ لینا چاہیے — کیونکہ بیٹری خریدنے کا مطلب اس کی ذمہ داری خریدنا ہے۔",
+      "content_text": "استعمال شدہ بیٹری خریدنے سے پہلے، ایک کباڑی کو شناخت اور کاغذات، جسمانی حالت، یہ کہ آیا وہ خالی (drained) ہے یا خراب، محفوظ اسٹوریج کی گنجائش، اور ایک لائسنس یافتہ آگے خریدنے والے کا جائزہ لینا چاہیے — کیونکہ بیٹری خریدنے کا مطلب اس کی ذمہ داری خریدنا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/",
+      "title": "شہر دریاؤں اور خالی زمینوں میں بیٹریوں کو پھینکنے سے کیسے روک سکتے ہیں؟",
+      "summary": "شہر بیٹریوں کو پھینکنے کے عمل کو روکنے کے لیے قانونی واپسی کے عمل کو پھینکنے سے زیادہ آسان بنا کر — مفت واپسی، ڈیپازٹ، اور آسان جمع آوری کے ذریعے — اور معروف ہاٹ اسپاٹس پر تیز رفتار صفائی کے ساتھ ساتھ واضح نفاذ کے ذریعے یہ کام کر سکتے ہیں۔",
+      "content_text": "شہر بیٹریوں کو پھینکنے کے عمل کو روکنے کے لیے قانونی واپسی کے عمل کو پھینکنے سے زیادہ آسان بنا کر — مفت واپسی، ڈیپازٹ، اور آسان جمع آوری کے ذریعے — اور معروف ہاٹ اسپاٹس پر تیز رفتار صفائی کے ساتھ ساتھ واضح نفاذ کے ذریعے یہ کام کر سکتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-penalties-apply-to-dumping-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-penalties-apply-to-dumping-lead-acid-batteries/",
+      "title": "لیڈ ایسڈ بیٹریوں کو پھینکنے پر کیا سزائیں لاگو ہوتی ہیں؟",
+      "summary": "لیڈ ایسڈ بیٹری کو پھینکنے کے لیے دنیا بھر میں کوئی ایک یکساں سزا نہیں ہے: مقامی قوانین کے تحت جرمانے فی بیٹری چند درجن ڈالر سے لے کر، بڑے پیمانے پر یا جان بوجھ کر پھینکنے کی صورت میں سنگین نوعیت کے خطرناک فضلے کے جرائم تک ہو سکتے ہیں۔",
+      "content_text": "لیڈ ایسڈ بیٹری کو پھینکنے کے لیے دنیا بھر میں کوئی ایک یکساں سزا نہیں ہے: مقامی قوانین کے تحت جرمانے فی بیٹری چند درجن ڈالر سے لے کر، بڑے پیمانے پر یا جان بوجھ کر پھینکنے کی صورت میں سنگین نوعیت کے خطرناک فضلے کے جرائم تک ہو سکتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-are-illegal-shipments-of-used-batteries-detected/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-are-illegal-shipments-of-used-batteries-detected/",
+      "title": "غیر قانونی بیٹریوں کی کھیپ کا پتہ کیسے لگایا جاتا ہے؟",
+      "summary": "بیٹریوں کی غیر قانونی کھیپ کا پتہ عام طور پر ایسے کاغذات سے چلتا ہے جو لوڈ سے مطابقت نہیں رکھتے، کسٹمز کی خطرے پر مبنی ٹارگٹنگ، جسمانی معائنہ، اور مشترکہ نفاذ آپریشنز کے ذریعے — یہ شاذ و نادر ہی محض اتفاق سے پکڑی جاتی ہیں۔",
+      "content_text": "بیٹریوں کی غیر قانونی کھیپ کا پتہ عام طور پر ایسے کاغذات سے چلتا ہے جو لوڈ سے مطابقت نہیں رکھتے، کسٹمز کی خطرے پر مبنی ٹارگٹنگ، جسمانی معائنہ، اور مشترکہ نفاذ آپریشنز کے ذریعے — یہ شاذ و نادر ہی محض اتفاق سے پکڑی جاتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/",
+      "title": "کیا استعمال شدہ بیٹریوں کو ری سائیکلنگ کے بجائے ری جنریشن کے لیے برآمد کیا جا سکتا ہے؟",
+      "summary": "کبھی کبھار، لیکن کسی کھیپ کو ری جنریشن کا نام دینے سے وہ فضلہ (ویسٹ) کے ضوابط سے باہر نہیں ہو جاتی — اصل اہمیت اس بات کی ہے کہ آیا بیٹریاں واقعی دوبارہ استعمال کے قابل فعال مصنوعات ہیں یا وہ فضلہ ہے جسے بحالی کے عمل کے لیے بھیجا جا رہا ہے۔",
+      "content_text": "کبھی کبھار، لیکن کسی کھیپ کو ری جنریشن کا نام دینے سے وہ فضلہ (ویسٹ) کے ضوابط سے باہر نہیں ہو جاتی — اصل اہمیت اس بات کی ہے کہ آیا بیٹریاں واقعی دوبارہ استعمال کے قابل فعال مصنوعات ہیں یا وہ فضلہ ہے جسے بحالی کے عمل کے لیے بھیجا جا رہا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/",
+      "title": "بازل کنونشن کیا ہے اور یہ بیٹری کے فضلے کو کیسے کنٹرول کرتا ہے؟",
+      "summary": "بازل کنونشن وہ عالمی معاہدہ ہے جو خطرناک فضلے کی سرحد پار نقل و حرکت کو کنٹرول کرتا ہے، اور یہ استعمال شدہ لیڈ ایسڈ بیٹریوں کو فہرست میں شامل خطرناک فضلے کے طور پر دیکھتا ہے جنہیں صرف پیشگی تحریری رضامندی کے ساتھ منتقل کیا جا سکتا ہے۔",
+      "content_text": "بازل کنونشن وہ عالمی معاہدہ ہے جو خطرناک فضلے کی سرحد پار نقل و حرکت کو کنٹرول کرتا ہے، اور یہ استعمال شدہ لیڈ ایسڈ بیٹریوں کو فہرست میں شامل خطرناک فضلے کے طور پر دیکھتا ہے جنہیں صرف پیشگی تحریری رضامندی کے ساتھ منتقل کیا جا سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/",
+      "title": "کچھ ممالک استعمال شدہ لیڈ ایسڈ بیٹریوں کی برآمدات پر پابندی کیوں لگاتے ہیں؟",
+      "summary": "کچھ ممالک استعمال شدہ لیڈ ایسڈ بیٹریوں کی برآمدات پر پابندی یا پابندی لگاتے ہیں کیونکہ ایک فضلے والی بیٹری جو کسی ایسی جگہ بھیجی جائے جہاں لائسنس یافتہ ری سائیکلنگ کی سہولت نہ ہو، وہ غائب نہیں ہوتی — بلکہ وہ کہیں اور لیڈ کی آلودگی اور کارکنوں کے لیے خطرہ بن جاتی ہے۔",
+      "content_text": "کچھ ممالک استعمال شدہ لیڈ ایسڈ بیٹریوں کی برآمدات پر پابندی یا پابندی لگاتے ہیں کیونکہ ایک فضلے والی بیٹری جو کسی ایسی جگہ بھیجی جائے جہاں لائسنس یافتہ ری سائیکلنگ کی سہولت نہ ہو، وہ غائب نہیں ہوتی — بلکہ وہ کہیں اور لیڈ کی آلودگی اور کارکنوں کے لیے خطرہ بن جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-deposit-return-systems-work-for-car-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-deposit-return-systems-work-for-car-batteries/",
+      "title": "کار کی بیٹریوں کے لیے ڈپازٹ-ریٹرن سسٹم کیسے کام کرتا ہے؟",
+      "summary": "ڈپوزٹ-ریٹرن سسٹم نئی کار بیٹری پر ایک قابلِ واپسی رقم وصول کرتا ہے اور استعمال شدہ بیٹری واپس کرنے پر اسے واپس کر دیتا ہے، تاکہ پرانی بیٹری کو کچرے کے طور پر پھینکنے کے بجائے اس کی ایک نقد قیمت ہو سکے۔",
+      "content_text": "ڈپوزٹ-ریٹرن سسٹم نئی کار بیٹری پر ایک قابلِ واپسی رقم وصول کرتا ہے اور استعمال شدہ بیٹری واپس کرنے پر اسے واپس کر دیتا ہے، تاکہ پرانی بیٹری کو کچرے کے طور پر پھینکنے کے بجائے اس کی ایک نقد قیمت ہو سکے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/should-battery-deposits-be-refundable-at-any-retailer/",
+      "url": "https://leadfreegeneration.org/ur/updates/should-battery-deposits-be-refundable-at-any-retailer/",
+      "title": "کیا بیٹری ڈپازٹ کسی بھی ریٹیلر سے واپس ملنے چاہیے؟",
+      "summary": "ڈپوزٹ کو کسی بھی ریٹیلر سے واپس لینے کے قابل بنانا واپسی کی شرح اور انصاف کو بڑھائے گا، لیکن اس کے لیے کاؤنٹر کے پیچھے ایک کلیئرنگ سسٹم کی ضرورت ہے تاکہ رقم واپس کرنے والا دکان دار وہ دکان نہ ہو جس نے رقم جمع کی تھی۔",
+      "content_text": "ڈپوزٹ کو کسی بھی ریٹیلر سے واپس لینے کے قابل بنانا واپسی کی شرح اور انصاف کو بڑھائے گا، لیکن اس کے لیے کاؤنٹر کے پیچھے ایک کلیئرنگ سسٹم کی ضرورت ہے تاکہ رقم واپس کرنے والا دکان دار وہ دکان نہ ہو جس نے رقم جمع کی تھی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-epr-fees-change-battery-prices-for-consumers/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-epr-fees-change-battery-prices-for-consumers/",
+      "title": "EPR فیس بیٹری کی قیمتوں کو صارفین کے لیے کیسے تبدیل کرتی ہیں؟",
+      "summary": "ایکسٹینڈڈ پروڈیوسر ریسپانسبلٹی (EPR) فیس پروڈیوسرز سے لی جاتی ہے، خریداروں سے نہیں، لیکن یہ بیٹری کی قیمت میں اسی طرح شامل ہو جاتی ہے جیسے پیداواری لاگت کا کوئی بھی حصہ — کچھ جگہوں پر واضح طور پر، کچھ جگہوں پر پوشیدہ طور پر، اور کچھ حد تک پرانی بیٹری کی قیمت سے معاوضہ مل جاتا ہے۔",
+      "content_text": "ایکسٹینڈڈ پروڈیوسر ریسپانسبلٹی (EPR) فیس پروڈیوسرز سے لی جاتی ہے، خریداروں سے نہیں، لیکن یہ بیٹری کی قیمت میں اسی طرح شامل ہو جاتی ہے جیسے پیداواری لاگت کا کوئی بھی حصہ — کچھ جگہوں پر واضح طور پر، کچھ جگہوں پر پوشیدہ طور پر، اور کچھ حد تک پرانی بیٹری کی قیمت سے معاوضہ مل جاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-chain-of-custody-for-recycled-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-chain-of-custody-for-recycled-lead/",
+      "title": "ری سائیکل شدہ سیسے کے لیے چین آف کسٹڈی (تحویل کا تسلسل) کیا ہے؟",
+      "summary": "چین آف کسٹڈی (Chain of custody) ہینڈ اوورز (منتقلی) کا ایک دستاویزی اور بلا تعطل تسلسل ہے جو ری سائیکل شدہ سیسے کی کھیپ کو استعمال شدہ بیٹریوں سے لے کر تیار شدہ دھات تک ٹریس کرنے کی سہولت دیتا ہے — اور یہ ظاہر کرتا ہے کہ یہ سلسلہ کہاں ٹوٹتا ہے۔",
+      "content_text": "چین آف کسٹڈی (Chain of custody) ہینڈ اوورز (منتقلی) کا ایک دستاویزی اور بلا تعطل تسلسل ہے جو ری سائیکل شدہ سیسے کی کھیپ کو استعمال شدہ بیٹریوں سے لے کر تیار شدہ دھات تک ٹریس کرنے کی سہولت دیتا ہے — اور یہ ظاہر کرتا ہے کہ یہ سلسلہ کہاں ٹوٹتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/",
+      "title": "خریدار ری سائیکل شدہ سیسہ (lead) کا سراغ اس کے اصل ذریعہ تک کیسے لگا سکتے ہیں؟",
+      "summary": "خریدار ری سائیکل شدہ سیسہ کا سراغ ہر بیچ کو نامزد سہولیات اور ہم آہنگ ریکارڈز — وزن، ٹرانسپورٹ دستاویزات اور پیداواری لاگز جو صرف کاغذی کارروائی کے بجائے جسمانی بہاؤ سے مطابقت رکھتے ہوں — کے ساتھ جوڑ کر لگاتے ہیں۔",
+      "content_text": "خریدار ری سائیکل شدہ سیسہ کا سراغ ہر بیچ کو نامزد سہولیات اور ہم آہنگ ریکارڈز — وزن، ٹرانسپورٹ دستاویزات اور پیداواری لاگز جو صرف کاغذی کارروائی کے بجائے جسمانی بہاؤ سے مطابقت رکھتے ہوں — کے ساتھ جوڑ کر لگاتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-due-diligence-in-the-lead-supply-chain/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-due-diligence-in-the-lead-supply-chain/",
+      "title": "لیڈ سپلائی چین میں ڈیو ڈیلیجنس (due diligence) کیا ہے؟",
+      "summary": "لیڈ سپلائی چین میں ڈیو ڈیلیجنس کا مطلب یہ ہے کہ ایک خریدار باقاعدگی سے اس بات کی شناخت کرے کہ اس کی لیڈ کہاں سے آئی، اس چین سے کیا نقصانات پہنچ سکتے ہیں، اور وہ ان کے بارے میں کیا کرتا ہے — بجائے اس کے کہ وہ محض سپلائر کے یقین دہانی پر بھروسہ کر لے۔",
+      "content_text": "لیڈ سپلائی چین میں ڈیو ڈیلیجنس کا مطلب یہ ہے کہ ایک خریدار باقاعدگی سے اس بات کی شناخت کرے کہ اس کی لیڈ کہاں سے آئی، اس چین سے کیا نقصانات پہنچ سکتے ہیں، اور وہ ان کے بارے میں کیا کرتا ہے — بجائے اس کے کہ وہ محض سپلائر کے یقین دہانی پر بھروسہ کر لے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/",
+      "title": "یورپی یونین کا بیٹری پاسپورٹ لیڈ ایسڈ بیٹریوں کو کیسے متاثر کرتا ہے؟",
+      "summary": "پاسپورٹ لیڈ ایسڈ بیٹریوں کو دو حصوں میں تقسیم کرتا ہے: 2 kWh سے بڑی صنعتی یونٹس فروری 2027 سے اس کے دائرہ کار میں ہیں، جبکہ عام کار سٹارٹر بیٹریاں اس میں شامل نہیں ہیں — لیکن دونوں کو وسیع تر لیبلنگ اور ری سائیکل شدہ مواد کی ذمہ داریوں کا سامنا ہے۔",
+      "content_text": "پاسپورٹ لیڈ ایسڈ بیٹریوں کو دو حصوں میں تقسیم کرتا ہے: 2 kWh سے بڑی صنعتی یونٹس فروری 2027 سے اس کے دائرہ کار میں ہیں، جبکہ عام کار سٹارٹر بیٹریاں اس میں شامل نہیں ہیں — لیکن دونوں کو وسیع تر لیبلنگ اور ری سائیکل شدہ مواد کی ذمہ داریوں کا سامنا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/",
+      "title": "بیٹری پاسپورٹ کیا ہے اور کیا لیڈ ایسڈ بیٹریوں کو اس کی ضرورت ہوگی؟",
+      "summary": "بیٹری پاسپورٹ ایک ڈیجیٹل ریکارڈ ہے جو QR کوڈ کے ذریعے کسی انفرادی بیٹری سے منسلک ہوتا ہے؛ یورپی یونین کے قانون کے تحت کچھ لیڈ ایسڈ بیٹریوں کو اس کی ضرورت ہوگی جبکہ عام کار بیٹری کو نہیں ہوگی۔",
+      "content_text": "بیٹری پاسپورٹ ایک ڈیجیٹل ریکارڈ ہے جو QR کوڈ کے ذریعے کسی انفرادی بیٹری سے منسلک ہوتا ہے؛ یورپی یونین کے قانون کے تحت کچھ لیڈ ایسڈ بیٹریوں کو اس کی ضرورت ہوگی جبکہ عام کار بیٹری کو نہیں ہوگی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/",
+      "title": "کیا ورکرز ری سائیکلنگ پلانٹ سے اپنے کپڑوں پر سیسہ گھر لے جا سکتے ہیں؟",
+      "summary": "جی ہاں — سیسے کی دھول کام کے کپڑوں، جوتوں، جلد اور بالوں پر جم جاتی ہے، گاڑی میں منتقل ہوتی ہے، اور گھر میں موجود ان بچوں کو زہر آلود کر سکتی ہے جو کبھی پلانٹ میں داخل نہیں ہوئے۔",
+      "content_text": "جی ہاں — سیسے کی دھول کام کے کپڑوں، جوتوں، جلد اور بالوں پر جم جاتی ہے، گاڑی میں منتقل ہوتی ہے، اور گھر میں موجود ان بچوں کو زہر آلود کر سکتی ہے جو کبھی پلانٹ میں داخل نہیں ہوئے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/",
+      "title": "بیٹری ری سائیکلنگ کے کارکنوں کو خون کے لیڈ ٹیسٹ کتنی بار کروانے چاہئیں؟",
+      "summary": "اس کے لیے دنیا بھر میں کوئی ایک مخصوص وقفہ مقرر نہیں ہے: ٹیسٹ کرنے کی تعدد (frequency) کا تعین قومی قوانین اور کارکن کے اپنے نتائج کے مطابق کیا جاتا ہے، اس لیے ایماندارانہ جواب ایک مخصوص نمبر بتانے کے بجائے حقیقی شیڈولوں کا موازنہ کرنا ہے۔",
+      "content_text": "اس کے لیے دنیا بھر میں کوئی ایک مخصوص وقفہ مقرر نہیں ہے: ٹیسٹ کرنے کی تعدد (frequency) کا تعین قومی قوانین اور کارکن کے اپنے نتائج کے مطابق کیا جاتا ہے، اس لیے ایماندارانہ جواب ایک مخصوص نمبر بتانے کے بجائے حقیقی شیڈولوں کا موازنہ کرنا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-protective-equipment-do-battery-recycling-workers-need/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-protective-equipment-do-battery-recycling-workers-need/",
+      "title": "بیٹری ری سائیکلنگ کرنے والے کارکنوں کو حفاظتی سامان کی کیا ضرورت ہے؟",
+      "summary": "بیٹری ری سائیکلنگ کرنے والے کارکنوں کو سانس کی حفاظت، سیسہ (لیڈ) سے مزاحمت رکھنے والے کام کے کپڑے، دستانوں اور آنکھوں کی حفاظت کی ضرورت ہوتی ہے — جو کہ آجر (employer) کی طرف سے فراہم کیے جائیں، صاف کیے جائیں اور بدلے جائیں، اور جن کے ساتھ وینٹیلیشن اور صفائی ستھرائی کی سہولیات بھی موجود ہوں۔",
+      "content_text": "بیٹری ری سائیکلنگ کرنے والے کارکنوں کو سانس کی حفاظت، سیسہ (لیڈ) سے مزاحمت رکھنے والے کام کے کپڑے، دستانوں اور آنکھوں کی حفاظت کی ضرورت ہوتی ہے — جو کہ آجر (employer) کی طرف سے فراہم کیے جائیں، صاف کیے جائیں اور بدلے جائیں، اور جن کے ساتھ وینٹیلیشن اور صفائی ستھرائی کی سہولیات بھی موجود ہوں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/",
+      "title": "بیٹری ری سائیکلنگ پلانٹ کے اندر سیسے (lead) کی دھول کو کیسے کنٹرول کیا جاتا ہے؟",
+      "summary": "بیٹری ری سائیکلنگ پلانٹ کے اندر سیسے کی دھول کو عمل کو بند کرنے (enclosing)، وینٹیلیشن فراہم کرنے، دھول اڑائے بغیر صفائی کرنے، اور کارکنوں کے صاف اور گندے علاقوں کو الگ کرنے کے ذریعے کنٹرول کیا جاتا ہے۔",
+      "content_text": "بیٹری ری سائیکلنگ پلانٹ کے اندر سیسے کی دھول کو عمل کو بند کرنے (enclosing)، وینٹیلیشن فراہم کرنے، دھول اڑائے بغیر صفائی کرنے، اور کارکنوں کے صاف اور گندے علاقوں کو الگ کرنے کے ذریعے کنٹرول کیا جاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-air-emissions-come-from-lead-smelters/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-air-emissions-come-from-lead-smelters/",
+      "title": "لیڈ اسملٹرز سے ہوا میں کیا اخراج ہوتا ہے؟",
+      "summary": "لیڈ اسملٹرز لیڈ پر مشتمل ذرات اور دھوئیں، سلفر ڈائی آکسائیڈ، دیگر دھاتی مرکبات اور دہن (combustion) کے گیسیں خارج کر سکتے ہیں — یہی وجہ ہے کہ یہ سب سے زیادہ سختی سے کنٹرول کیے جانے والے صنعتی ذرائع میں شامل ہیں۔",
+      "content_text": "لیڈ اسملٹرز لیڈ پر مشتمل ذرات اور دھوئیں، سلفر ڈائی آکسائیڈ، دیگر دھاتی مرکبات اور دہن (combustion) کے گیسیں خارج کر سکتے ہیں — یہی وجہ ہے کہ یہ سب سے زیادہ سختی سے کنٹرول کیے جانے والے صنعتی ذرائع میں شامل ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-regulators-inspect-lead-recycling-plants/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-regulators-inspect-lead-recycling-plants/",
+      "title": "ریگولیٹرز لیڈ ری سائیکلنگ پلانٹس کا معائنہ کیسے کرتے ہیں؟",
+      "summary": "ریگولیٹرز ریکارڈز کا جائزہ لے کر، عمل کے دوران نگرانی کر کے، اخراج اور گندے پانی کے کنٹرولز کی جانچ کر کے، اور جہاں ثبوت کی ضرورت ہو وہاں نمونے لے کر لیڈ ری سائیکلنگ پلانٹس کا معائنہ کرتے ہیں۔",
+      "content_text": "ریگولیٹرز ریکارڈز کا جائزہ لے کر، عمل کے دوران نگرانی کر کے، اخراج اور گندے پانی کے کنٹرولز کی جانچ کر کے، اور جہاں ثبوت کی ضرورت ہو وہاں نمونے لے کر لیڈ ری سائیکلنگ پلانٹس کا معائنہ کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-licences-should-a-lead-battery-recycler-hold/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-licences-should-a-lead-battery-recycler-hold/",
+      "title": "لیڈ بیٹری ری سائیکل کرنے والے کے پاس کون سے لائسنس ہونے چاہئیں؟",
+      "summary": "ایک قانونی لیڈ بیٹری ری سائیکل کرنے والے کے پاس خطرناک فضلے (hazardous-waste) کے انتظام، فضائی اخراج، گندے پانی، کارکنوں کے تحفظ اور نقل و حمل کے لائسنس ہونے چاہئیں — اور اسے تمام کاغذی کارروائی دکھانے کے قابل ہونا چاہیے۔",
+      "content_text": "ایک قانونی لیڈ بیٹری ری سائیکل کرنے والے کے پاس خطرناک فضلے (hazardous-waste) کے انتظام، فضائی اخراج، گندے پانی، کارکنوں کے تحفظ اور نقل و حمل کے لائسنس ہونے چاہئیں — اور اسے تمام کاغذی کارروائی دکھانے کے قابل ہونا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/",
+      "title": "غیر رسمی بیٹری ری سائیکلرز کو رسمی نظام میں کیسے لایا جا سکتا ہے؟",
+      "summary": "رسمی شکل اختیار کرنا اس وقت کامیاب ہوتا ہے جب لائسنس یافتہ ری سائیکلرز کے لیے مکمل بیٹریوں کو جمع کرنا، انہیں غیر رسمی طور پر توڑنے اور پگھلانے کے مقابلے میں زیادہ بہتر اور زیادہ قابل اعتماد معاوضہ فراہم کرے، جسے پروڈیوسر کی ذمہ داری اور قانون نافذ کرنے والے اداروں کی حمایت حاصل ہو۔",
+      "content_text": "رسمی شکل اختیار کرنا اس وقت کامیاب ہوتا ہے جب لائسنس یافتہ ری سائیکلرز کے لیے مکمل بیٹریوں کو جمع کرنا، انہیں غیر رسمی طور پر توڑنے اور پگھلانے کے مقابلے میں زیادہ بہتر اور زیادہ قابل اعتماد معاوضہ فراہم کرے، جسے پروڈیوسر کی ذمہ داری اور قانون نافذ کرنے والے اداروں کی حمایت حاصل ہو۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/",
+      "title": "غیر رسمی بیٹری ری سائیکلنگ قریبی بچوں کے لیے کیوں خطرناک ہے؟",
+      "summary": "غیر رسمی ری سائیکلنگ سیسے کی دھول اور دھوئیں کو ان جگہوں پر خارج کرتی ہے جہاں خاندان رہتے ہیں، اور چھوٹے بچے اس سیسے کو زیادہ جذب کرتے ہیں، جس کے اثرات نشوونما پاتے ہوئے دماغ پر ایسے ہوتے ہیں جنہیں بدلا نہیں جا سکتا۔",
+      "content_text": "غیر رسمی ری سائیکلنگ سیسے کی دھول اور دھوئیں کو ان جگہوں پر خارج کرتی ہے جہاں خاندان رہتے ہیں، اور چھوٹے بچے اس سیسے کو زیادہ جذب کرتے ہیں، جس کے اثرات نشوونما پاتے ہوئے دماغ پر ایسے ہوتے ہیں جنہیں بدلا نہیں جا سکتا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/",
+      "title": "جب لیڈ شیلڈنگ اپنی زندگی کا اختتام (end of life) تک پہنچتی ہے تو کیا ہوتا ہے؟",
+      "summary": "استعمال سے خارج شدہ لیڈ شیلڈنگ کا جائزہ لیا جانا چاہیے، اسے عام فضلے سے دور رکھا جانا چاہیے، اور یا تو نئے لیڈ مصنوعات میں ری سائیکل کیا جانا چاہیے یا مجاز خطرناک فضلے (hazardous-waste) کے راستوں کے ذریعے ٹھکانے لگایا جانا چاہیے۔",
+      "content_text": "استعمال سے خارج شدہ لیڈ شیلڈنگ کا جائزہ لیا جانا چاہیے، اسے عام فضلے سے دور رکھا جانا چاہیے، اور یا تو نئے لیڈ مصنوعات میں ری سائیکل کیا جانا چاہیے یا مجاز خطرناک فضلے (hazardous-waste) کے راستوں کے ذریعے ٹھکانے لگایا جانا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/where-does-recycled-lead-go-after-battery-recycling/",
+      "url": "https://leadfreegeneration.org/ur/updates/where-does-recycled-lead-go-after-battery-recycling/",
+      "title": "بیٹری ری سائیکلنگ کے بعد ری سائیکل شدہ سیسہ کہاں جاتا ہے؟",
+      "summary": "زیادہ تر ری سائیکل شدہ سیسہ براہ راست نئی لیڈ ایسڈ بیٹریوں میں چلا جاتا ہے، جبکہ اس کا ایک چھوٹا حصہ شیلڈنگ، شیٹ، کیبل اور دیگر صنعتی استعمالات میں جاتا ہے۔",
+      "content_text": "زیادہ تر ری سائیکل شدہ سیسہ براہ راست نئی لیڈ ایسڈ بیٹریوں میں چلا جاتا ہے، جبکہ اس کا ایک چھوٹا حصہ شیلڈنگ، شیٹ، کیبل اور دیگر صنعتی استعمالات میں جاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/",
+      "title": "وزن کے لحاظ سے لیڈ ایسڈ بیٹری میں کتنا حصہ لیڈ، پلاسٹک اور تیزاب کا ہوتا ہے؟",
+      "summary": "ایک عام کار بیٹری میں، وزن کا تقریباً تین پانچ حصہ لیڈ، تقریباً تین دسویں حصہ تیزاب، اور تقریباً ایک دسویں حصہ پلاسٹک کا ہوتا ہے — لیکن بیٹری کی قسم کے لحاظ سے یہ تقسیم مختلف ہو سکتی ہے۔",
+      "content_text": "ایک عام کار بیٹری میں، وزن کا تقریباً تین پانچ حصہ لیڈ، تقریباً تین دسویں حصہ تیزاب، اور تقریباً ایک دسویں حصہ پلاسٹک کا ہوتا ہے — لیکن بیٹری کی قسم کے لحاظ سے یہ تقسیم مختلف ہو سکتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-happens-inside-a-lead-battery-recycling-plant/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-happens-inside-a-lead-battery-recycling-plant/",
+      "title": "لیڈ بیٹری ری سائیکلنگ پلانٹ کے اندر کیا ہوتا ہے؟",
+      "summary": "ایک باقاعدہ پلانٹ کنٹرول شدہ حالات میں استعمال شدہ بیٹری کو الگ کرتا ہے، لیڈ، پلاسٹک اور تیزاب کو علیحدہ کرتا ہے، پھر لیڈ کو پگھلاتا اور ریفائن کرتا ہے تاکہ اسے دوبارہ استعمال کیا جا سکے۔",
+      "content_text": "ایک باقاعدہ پلانٹ کنٹرول شدہ حالات میں استعمال شدہ بیٹری کو الگ کرتا ہے، لیڈ، پلاسٹک اور تیزاب کو علیحدہ کرتا ہے، پھر لیڈ کو پگھلاتا اور ریفائن کرتا ہے تاکہ اسے دوبارہ استعمال کیا جا سکے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "date_modified": "2026-12-24T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/ur/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/",
       "url": "https://leadfreegeneration.org/ur/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/",

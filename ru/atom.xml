@@ -1,17 +1,1011 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ru">
   <title>Lead-Free Generation Organization — Обновления</title>
-  <subtitle>Пятьсот шестьдесят четыре разъяснительных статей простым языком об отравлении свинцом у детей — что это такое, откуда оно берётся и что можно с этим сделать.</subtitle>
+  <subtitle>Семьсот семьдесят две разъяснительные статьи простым языком об отравлении свинцом у детей — что это такое. Мы не публикуем непроверенные новости.</subtitle>
   <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/" />
   <link href="https://leadfreegeneration.org/ru/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ru/atom.xml</id>
-  <updated>2026-12-23T00:00:00+00:00</updated>
+  <updated>2026-12-24T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Отравление свинцом в детстве" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Как местные органы власти могут сотрудничать с организацией Lead-Free Generation?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-local-government-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-local-government-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Местные органы власти могут сотрудничать в вопросах безопасности школ от свинца, информирования общественности, политики и данных в области отходов и аккумуляторов в рамках своих законных полномочий и бюджетов.</summary>
+    <content type="text">Местные органы власти могут сотрудничать в вопросах безопасности школ от свинца, информирования общественности, политики и данных в области отходов и аккумуляторов в рамках своих законных полномочий и бюджетов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как больница или клиника может стать партнером организации Lead-Free Generation?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-a-hospital-or-clinic-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Больницы и клиники могут сотрудничать в вопросах обучения врачей, подготовки материалов для консультирования и создания путей направления пациентов; тестирование и лечение остаются в ведении медицинских учреждений.</summary>
+    <content type="text">Больницы и клиники могут сотрудничать в вопросах обучения врачей, подготовки материалов для консультирования и создания путей направления пациентов; тестирование и лечение остаются в ведении медицинских учреждений.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как университет может стать партнером организации Lead-Free Generation?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-a-university-partner-with-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-a-university-partner-with-lead-free-generation-organization/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Университет может стать партнером через преподавание, студенческие проекты, исследования и пути обучения через Академию, начиная с одного определенного вида деятельности и назначенных контактных лиц.</summary>
+    <content type="text">Университет может стать партнером через преподавание, студенческие проекты, исследования и пути обучения через Академию, начиная с одного определенного вида деятельности и назначенных контактных лиц.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в эмалированной посуде?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-enamel-cookware/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-enamel-cookware/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Эмалированная посуда может содержать свинец в некоторых цветных эмалях, особенно в старых, поврежденных или нерегулируемых изделиях; цельная современная эмаль представляет меньший риск.</summary>
+    <content type="text">Эмалированная посуда может содержать свинец в некоторых цветных эмалях, особенно в старых, поврежденных или нерегулируемых изделиях; цельная современная эмаль представляет меньший риск.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как потребители могут распознать керамику с глазурью, содержащей свинец?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-consumers-identify-lead-glazed-pottery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-consumers-identify-lead-glazed-pottery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинец в глазури невозможно увидеть, но происхождение, отделка, износ и маркировка позволяют выявить подозрительную керамику; только лабораторные тесты на выщелачивание подтверждают безопасность для пищевых продуктов.</summary>
+    <content type="text">Свинец в глазури невозможно увидеть, но происхождение, отделка, износ и маркировка позволяют выявить подозрительную керамику; только лабораторные тесты на выщелачивание подтверждают безопасность для пищевых продуктов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в традиционной керамике Вьетнама?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-traditional-pottery-from-vietnam/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-traditional-pottery-from-vietnam/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Ни один проверенный набор данных не классифицирует традиционную вьетнамскую керамику как категорию, содержащую свинец; риск зависит от глазури, обжига и использования, каждого конкретного изделия.</summary>
+    <content type="text">Ни один проверенный набор данных не классифицирует традиционную вьетнамскую керамику как категорию, содержащую свинец; риск зависит от глазури, обжига и использования, каждого конкретного изделия.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли свинец в кормах и фураже отравить скот — и попасть в молоко и мясо?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-lead-in-cattle-feed-and-forage-poison-livestock-and-reach-milk-and-meat/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да — скот отравляется свинцом из кормов, фуража и почвы, а свинец переходит в молоко и ткани, поэтому законы о кормах и пищевых продуктах устанавливают максимально допустимые уровни.</summary>
+    <content type="text">Да — скот отравляется свинцом из кормов, фуража и почвы, а свинец переходит в молоко и ткани, поэтому законы о кормах и пищевых продуктах устанавливают максимально допустимые уровни.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как музеям и коллекционерам обращаться с изделиями и антиквариатом из свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-should-museums-and-collectors-handle-lead-objects-and-antiques/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Относитесь к изделиям из свинца как к миниатюрным опасным объектам: используйте перчатки, не ешьте рядом, контролируйте пыль белой коррозии, маркируйте и храните отдельно, держите подальше от детей.</summary>
+    <content type="text">Относитесь к изделиям из свинца как к миниатюрным опасным объектам: используйте перчатки, не ешьте рядом, контролируйте пыль белой коррозии, маркируйте и храните отдельно, держите подальше от детей.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли свинец содержаться в праздничной мишуре и украшениях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-lead-be-present-in-holiday-tinsel-and-ornaments/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Праздничная мишура и украшения могут содержать свинец в старой краске, металлической фольге и винтажных декорациях; современные сертифицированные украшения безопаснее для детей.</summary>
+    <content type="text">Праздничная мишура и украшения могут содержать свинец в старой краске, металлической фольге и винтажных декорациях; современные сертифицированные украшения безопаснее для детей.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в молниях рюкзаков и металлических брелоках?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-backpack-zippers-and-metal-charms/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-backpack-zippers-and-metal-charms/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Молнии, бегунки и металлические брелоки на рюкзаках могут содержать свинец в нерегулируемой продукции, а маленькие дети тянут бегунки в рот чаще, чем ожидают взрослые.</summary>
+    <content type="text">Молнии, бегунки и металлические брелоки на рюкзаках могут содержать свинец в нерегулируемой продукции, а маленькие дети тянут бегунки в рот чаще, чем ожидают взрослые.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли обнаружить свинец в школьной форме с металлическими кнопками?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-lead-be-found-in-school-uniforms-with-metal-snaps/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинец может содержаться в металлических кнопках, пуговицах и отделке формы, особенно в небрендированном импорте; регулируемая детская одежда должна соответствовать ограничениям по содержанию свинца.</summary>
+    <content type="text">Свинец может содержаться в металлических кнопках, пуговицах и отделке формы, особенно в небрендированном импорте; регулируемая детская одежда должна соответствовать ограничениям по содержанию свинца.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в детских украшениях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-children-s-jewellery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-children-s-jewellery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Детские украшения признаны источником риска содержания свинца, если они дешевые, импортные или небрендированные; регулируемые продукты имеют строгие ограничения по содержанию свинца.</summary>
+    <content type="text">Детские украшения признаны источником риска содержания свинца, если они дешевые, импортные или небрендированные; регулируемые продукты имеют строгие ограничения по содержанию свинца.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли антикварное украшение содержать свинец?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-antique-jewellery-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-antique-jewellery-contain-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да: антикварные украшения могут содержать свинец в сплавах и припое, и, поскольку они были изготовлены до введения современных ограничений, их необходимо держать подальше от рта детей.</summary>
+    <content type="text">Да: антикварные украшения могут содержать свинец в сплавах и припое, и, поскольку они были изготовлены до введения современных ограничений, их необходимо держать подальше от рта детей.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в модельных поездах и миниатюрных фигурках?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-model-trains-and-miniature-figures/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-model-trains-and-miniature-figures/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Старые модельные поезда и миниатюрные фигурки могут содержать свинец в литом металле и старой краске; современные детские товары регулируются.</summary>
+    <content type="text">Старые модельные поезда и миниатюрные фигурки могут содержать свинец в литом металле и старой краске; современные детские товары регулируются.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли изношенный мундштук медного духового инструмента подвергнуть музыканта воздействию свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-a-worn-brass-instrument-mouthpiece-expose-a-player-to-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да — когда покрытие на мундштуке из латуни стирается, свинец в лежащем в основе сплаве становится доступным для рта музыканта; исследование 2026 года выявило дефекты покрытия на пяти из 51 мундштука, проверенных в двух школьных репетиционных залах.</summary>
+    <content type="text">Да — когда покрытие на мундштуке из латуни стирается, свинец в лежащем в основе сплаве становится доступным для рта музыканта; исследование 2026 года выявило дефекты покрытия на пяти из 51 мундштука, проверенных в двух школьных репетиционных залах.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в кормах для домашних животных?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-pet-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-pet-food/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинец был обнаружен в коммерческих кормах для домашних животных, иногда в концентрациях, превышающих максимально допустимый уровень, установленный регуляторами; одно исследование на одном рынке является предупреждением о необходимости требовать проведения тестов, а не вердиктом для каждого бренда.</summary>
+    <content type="text">Свинец был обнаружен в коммерческих кормах для домашних животных, иногда в концентрациях, превышающих максимально допустимый уровень, установленный регуляторами; одно исследование на одном рынке является предупреждением о необходимости требовать проведения тестов, а не вердиктом для каждого бренда.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли свинец в биосолидах, разносимых по сельхозугодьям, попадать в продовольственные культуры?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-lead-in-biosolids-spread-on-farmland-reach-food-crops/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да, может — именно поэтому регулирующие органы устанавливают пределы концентрации свинца в биосолидах и общий объем, который может быть внесен на поле; риск зависит от соблюдения этих ограничений и от состояния почвы.</summary>
+    <content type="text">Да, может — именно поэтому регулирующие органы устанавливают пределы концентрации свинца в биосолидах и общий объем, который может быть внесен на поле; риск зависит от соблюдения этих ограничений и от состояния почвы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли каннабис накапливать свинец из почвы и удобрений?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-cannabis-accumulate-lead-from-soil-and-fertiliser/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да — каннабис является известным растением-аккумулятором металлов, и масштабное исследование в Соединенных Штатах выявило более высокий уровень свинца в крови людей, употреблявших марихуану без табака; это указывает на наличие связи, но не является доказательством применительно к любому отдельному продукту.</summary>
+    <content type="text">Да — каннабис является известным растением-аккумулятором металлов, и масштабное исследование в Соединенных Штатах выявило более высокий уровень свинца в крови людей, употреблявших марихуану без табака; это указывает на наличие связи, но не является доказательством применительно к любому отдельному продукту.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Может ли свинец вымываться из антикварных стеклянных графинов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-leach-from-antique-glass-decanters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-lead-leach-from-antique-glass-decanters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да: антикварные графины, особенно из свинцового хрусталя, могут вымывать свинец в хранящиеся в них крепкие напитки и вино; основным риском, которого следует избегать, является длительное хранение.</summary>
+    <content type="text">Да: антикварные графины, особенно из свинцового хрусталя, могут вымывать свинец в хранящиеся в них крепкие напитки и вино; основным риском, которого следует избегать, является длительное хранение.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Содержится ли свинец в уксусе, хранящемся в контейнерах с глазурованным свинцовым покрытием?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-vinegar-stored-in-lead-glazed-containers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да: уксус обладает сильной кислотностью, и его хранение в керамике с глазурью, содержащей свинец, может привести к вымыванию свинца в уксус при контакте в течение дней и недель.</summary>
+    <content type="text">Да: уксус обладает сильной кислотностью, и его хранение в керамике с глазурью, содержащей свинец, может привести к вымыванию свинца в уксус при контакте в течение дней и недель.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в соевом соусе?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-soy-sauce/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-soy-sauce/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Соевый соус не изготавливается со свинцом и не является признанным источником свинца; реальный риск представляет контейнер, в котором он хранится, особенно свинцовая глазурь или хрусталь.</summary>
+    <content type="text">Соевый соус не изготавливается со свинцом и не является признанным источником свинца; реальный риск представляет контейнер, в котором он хранится, особенно свинцовая глазурь или хрусталь.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Содержится ли свинец в растворимой лапше?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-instant-noodles/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-instant-noodles/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Растворимая лапша может содержать следовые количества свинца из пшеницы и специй для приправы, а один известный случай в Индии в 2015 году показал, насколько спорным может быть тестирование — он не доказал, что растворимая лапша в целом представляет собой опасность из-за свинца.</summary>
+    <content type="text">Растворимая лапша может содержать следовые количества свинца из пшеницы и специй для приправы, а один известный случай в Индии в 2015 году показал, насколько спорным может быть тестирование — он не доказал, что растворимая лапша в целом представляет собой опасность из-за свинца.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в консервированном тунце?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-canned-tuna/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-canned-tuna/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Содержание свинца в консервированном тунце обычно низкое, и это не тот металл, который определяет официальные рекомендации (им является ртуть), хотя банки со старой свинцовой пайки некогда вносили заметный вклад в общее поступление свинца в организм.</summary>
+    <content type="text">Содержание свинца в консервированном тунце обычно низкое, и это не тот металл, который определяет официальные рекомендации (им является ртуть), хотя банки со старой свинцовой пайки некогда вносили заметный вклад в общее поступление свинца в организм.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в моллюсках и ракообразных?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-shellfish/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-shellfish/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Двустворчатые моллюски, такие как мидии, моллюски и устрицы, фильтруют большие объемы воды и содержат больше свинца, чем рыбное филе, однако на регулируемых рынках измеренные уровни обычно значительно ниже установленных законом пределов — решающим фактором является место вылова.</summary>
+    <content type="text">Двустворчатые моллюски, такие как мидии, моллюски и устрицы, фильтруют большие объемы воды и содержат больше свинца, чем рыбное филе, однако на регулируемых рынках измеренные уровни обычно значительно ниже установленных законом пределов — решающим фактором является место вылова.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в снеках из морской капусты?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-seaweed-snacks/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-seaweed-snacks/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Морские водоросли естественным образом концентрируют металлы из морской воды, поэтому в снеках из морской капусты обычно обнаруживается свинец. Настоящие вопросы заключаются в том, сколько его там содержится, о каких видах идет речь и как часто ребенок их ест.</summary>
+    <content type="text">Морские водоросли естественным образом концентрируют металлы из морской воды, поэтому в снеках из морской капусты обычно обнаруживается свинец. Настоящие вопросы заключаются в том, сколько его там содержится, о каких видах идет речь и как часто ребенок их ест.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в травяных добавках?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-herbal-supplements/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-herbal-supplements/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Травяные добавки могут содержать свинец, поглощенный из почвы или попавший в процессе обработки, а поскольку их принимают ежедневно в концентрированном виде, даже небольшие концентрации могут накапливаться — однако тестирование также показывает, что во многих продуктах свинец не обнаружен.</summary>
+    <content type="text">Травяные добавки могут содержать свинец, поглощенный из почвы или попавший в процессе обработки, а поскольку их принимают ежедневно в концентрированном виде, даже небольшие концентрации могут накапливаться — однако тестирование также показывает, что во многих продуктах свинец не обнаружен.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в аюрведической медицине?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-ayurvedic-medicine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-ayurvedic-medicine/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Некоторые аюрведические продукты содержат свинец — в одной традиции намеренно, в других вследствие загрязнения, — и зафиксированы случаи отравления у детей и беременных женщин, в то время как во многих протестированных продуктах токсичные металлы не были обнаружены вовсе.</summary>
+    <content type="text">Некоторые аюрведические продукты содержат свинец — в одной традиции намеренно, в других вследствие загрязнения, — и зафиксированы случаи отравления у детей и беременных женщин, в то время как во многих протестированных продуктах токсичные металлы не были обнаружены вовсе.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как потребители могут снизить риск от свинца в специях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-consumers-reduce-lead-risk-from-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-consumers-reduce-lead-risk-from-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинец в специях невозможно увидеть, учуять или выварить, но вы можете выбирать цепочки поставок, где маловероятны загрязнение и подкрашивание, — и этот выбор имеет наибольшее значение для детей.</summary>
+    <content type="text">Свинец в специях невозможно увидеть, учуять или выварить, но вы можете выбирать цепочки поставок, где маловероятны загрязнение и подкрашивание, — и этот выбор имеет наибольшее значение для детей.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в импортных специях?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-imported-spices/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-imported-spices/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>В некоторых импортных специях обнаруживался опасный свинец, как правило, в результате фальсификации для усиления цвета или загрязненной обработки, однако само по себе слово «импортный» не является источником опасности, и большинство специй на большинстве кухонь никого не отравляют.</summary>
+    <content type="text">В некоторых импортных специях обнаруживался опасный свинец, как правило, в результате фальсификации для усиления цвета или загрязненной обработки, однако само по себе слово «импортный» не является источником опасности, и большинство специй на большинстве кухонь никого не отравляют.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в порошке чили?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-chili-powder/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-chili-powder/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Порошок чили может содержать следовые количества свинца из почвы и в результате обработки, а в некоторых образцах в ходе проверок в США были обнаружены гораздо более высокие уровни — однако это проблема цепочки поставок в конкретных продуктах, а не доказательство того, что каждая банка чили опасна.</summary>
+    <content type="text">Порошок чили может содержать следовые количества свинца из почвы и в результате обработки, а в некоторых образцах в ходе проверок в США были обнаружены гораздо более высокие уровни — однако это проблема цепочки поставок в конкретных продуктах, а не доказательство того, что каждая банка чили опасна.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Есть ли свинец в куркуме?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-turmeric/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-turmeric/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Куркума может содержать следовые количества свинца из почвы, но серьезные случаи связаны с хроматом свинца — пигментом, который намеренно добавляют, чтобы придать тусклым корням ярко-желтый цвет. Это проблема мошенничества в некоторых цепочках поставок, а не свойство самой куркумы.</summary>
+    <content type="text">Куркума может содержать следовые количества свинца из почвы, но серьезные случаи связаны с хроматом свинца — пигментом, который намеренно добавляют, чтобы придать тусклым корням ярко-желтый цвет. Это проблема мошенничества в некоторых цепочках поставок, а не свойство самой куркумы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какие данные страны должны публиковать по сбору использованных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-data-should-countries-publish-on-used-battery-collection/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-data-should-countries-publish-on-used-battery-collection/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Достаточно для того, чтобы посторонний человек мог заново рассчитать уровень сбора: аккумуляторы, выпущенные на рынок, расчетный объем образующихся отходов, собранные тонны по категориям и регионам, места переработки, экспорт, результаты утилизации — плюс методология и допущения, лежащие в основе каждого показателя.</summary>
+    <content type="text">Достаточно для того, чтобы посторонний человек мог заново рассчитать уровень сбора: аккумуляторы, выпущенные на рынок, расчетный объем образующихся отходов, собранные тонны по категориям и регионам, места переработки, экспорт, результаты утилизации — плюс методология и допущения, лежащие в основе каждого показателя.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как правительствам оценить эффективность сбора аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-governments-measure-whether-battery-collection-is-working/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-governments-measure-whether-battery-collection-is-working/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Сравнивая объем собранных батарей с объемом, доступным для сбора, проверяя фактический пункт назначения собранных батарей и контролируя места, которые хорошая система должна оставлять пустыми: свалки, полигоны и неформальные предприятия по плавке.</summary>
+    <content type="text">Сравнивая объем собранных батарей с объемом, доступным для сбора, проверяя фактический пункт назначения собранных батарей и контролируя места, которые хорошая система должна оставлять пустыми: свалки, полигоны и неформальные предприятия по плавке.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое программа ответственности за свинцовые аккумуляторы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-lead-battery-stewardship-programme/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-lead-battery-stewardship-programme/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Программа ответственности за свинцовые аккумуляторы — это организованная система (обычно управляемая производителями в рамках законодательства о расширенной ответственности производителя), которая финансирует и организует сбор, транспортировку и переработку отработавших свинцовых аккумуляторов, обеспечивая их попадание к лицензированным переработчикам, а не на свалки или в кустарные мастерские.</summary>
+    <content type="text">Программа ответственности за свинцовые аккумуляторы — это организованная система (обычно управляемая производителями в рамках законодательства о расширенной ответственности производителя), которая финансирует и организует сбор, транспортировку и переработку отработавших свинцовых аккумуляторов, обеспечивая их попадание к лицензированным переработчикам, а не на свалки или в кустарные мастерские.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как производители аккумуляторов могут увеличить срок службы свинцово-кислотных АКБ?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-battery-makers-design-lead-acid-batteries-to-last-longer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Производители продлевают срок службы свинцово-кислотных аккумуляторов, борясь с известными причинами их выхода из строя: за счет более толстых коррозионно-стойких положительных решеток, углеродных добавок в отрицательную пластину, улучшенных сепараторов и контроля электролита, а также конструкций, адаптированных к реальным условиям заряда.</summary>
+    <content type="text">Производители продлевают срок службы свинцово-кислотных аккумуляторов, борясь с известными причинами их выхода из строя: за счет более толстых коррозионно-стойких положительных решеток, углеродных добавок в отрицательную пластину, улучшенных сепараторов и контроля электролита, а также конструкций, адаптированных к реальным условиям заряда.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какое будущее ждет свинцово-кислотные аккумуляторы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-future-uses-will-lead-acid-batteries-still-have/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-future-uses-will-lead-acid-batteries-still-have/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Даже по мере роста популярности электромобилей свинцово-кислотные аккумуляторы сохраняют за собой устойчивые ниши: запуск двигателей обычных и гибридных автомобилей, вспомогательное питание в самых разных электромобилях, резервное питание для телекоммуникаций и центров обработки данных, тяговые промышленные нужды, а также недорогие системы хранения энергии там, где вес не имеет значения.</summary>
+    <content type="text">Даже по мере роста популярности электромобилей свинцово-кислотные аккумуляторы сохраняют за собой устойчивые ниши: запуск двигателей обычных и гибридных автомобилей, вспомогательное питание в самых разных электромобилях, резервное питание для телекоммуникаций и центров обработки данных, тяговые промышленные нужды, а также недорогие системы хранения энергии там, где вес не имеет значения.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Покончат ли электромобили со спросом на свинцово-кислотные аккумуляторы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/will-electric-vehicles-end-demand-for-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Это оценка, а не прогноз, выдаваемый за факт: со временем электромобили сократят рынок стартерных батарей, однако обновление автопарка происходит медленно, во многих электромобилях по-прежнему устанавливается вспомогательная свинцовая батарея, а промышленное применение вообще находится за пределами автомобильного рынка.</summary>
+    <content type="text">Это оценка, а не прогноз, выдаваемый за факт: со временем электромобили сократят рынок стартерных батарей, однако обновление автопарка происходит медленно, во многих электромобилях по-прежнему устанавливается вспомогательная свинцовая батарея, а промышленное применение вообще находится за пределами автомобильного рынка.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли натрий-ионные батареи заменить свинцово-кислотные стартерные батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-sodium-ion-batteries-replace-lead-acid-starter-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Это экспертная оценка, а не решенный вопрос: натрий-ионные элементы уже способны обеспечивать пусковые токи в ходе испытаний и на этапе первых продуктов, но соответствие напряжения, зарядные характеристики, стоимость и доказанный срок службы по-прежнему определяют, смогут ли они в массовом порядке заменить свинцово-кислотные аккумуляторы.</summary>
+    <content type="text">Это экспертная оценка, а не решенный вопрос: натрий-ионные элементы уже способны обеспечивать пусковые токи в ходе испытаний и на этапе первых продуктов, но соответствие напряжения, зарядные характеристики, стоимость и доказанный срок службы по-прежнему определяют, смогут ли они в массовом порядке заменить свинцово-кислотные аккумуляторы.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему спрос на свинец остается высоким вопреки распространению литиевых батарей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-does-lead-demand-remain-high-despite-lithium-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Потому что литиевые и свинцовые батареи выполняют в основном разные задачи: литий приводит в движение электромобили и питает портативную электронику, в то время как свинец по-прежнему запускает почти каждый обычный автомобиль и обеспечивает резервное питание систем по всему миру, поэтому общее потребление свинца в 2024 году все еще составило около 13.0 миллионов тонн.</summary>
+    <content type="text">Потому что литиевые и свинцовые батареи выполняют в основном разные задачи: литий приводит в движение электромобили и питает портативную электронику, в то время как свинец по-прежнему запускает почти каждый обычный автомобиль и обеспечивает резервное питание систем по всему миру, поэтому общее потребление свинца в 2024 году все еще составило около 13.0 миллионов тонн.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какие страны производят больше всего вторичного свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/which-countries-produce-the-most-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/which-countries-produce-the-most-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Китай производит больше всего вторичного свинца, за ним следуют США и Индия, но в открытом доступе нет единой бесплатной таблицы, разделяющей рафинированное производство каждой страны на первичное и вторичное, поэтому этот рейтинг объединяет данные ILZSG с таблицей НГС США по рафинированным металлам и указывает на свои ограничения.</summary>
+    <content type="text">Китай производит больше всего вторичного свинца, за ним следуют США и Индия, но в открытом доступе нет единой бесплатной таблицы, разделяющей рафинированное производство каждой страны на первичное и вторичное, поэтому этот рейтинг объединяет данные ILZSG с таблицей НГС США по рафинированным металлам и указывает на свои ограничения.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Сколько свинца добывается ежегодно по сравнению с переработанным?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-much-lead-is-mined-each-year-compared-with-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>В настоящее время переработка обеспечивает примерно в два раза больше свинца, чем добыча: в 2024 году было добыто около 4.6 миллиона тонн, в то время как примерно две трети из 13.0 миллионов тонн произведенного рафинированного свинца были получены из переработанных материалов.</summary>
+    <content type="text">В настоящее время переработка обеспечивает примерно в два раза больше свинца, чем добыча: в 2024 году было добыто около 4.6 миллиона тонн, в то время как примерно две трети из 13.0 миллионов тонн произведенного рафинированного свинца были получены из переработанных материалов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое вторичный свинец и почему он важен для поставок?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-secondary-lead-and-why-does-it-matter-for-supply/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Вторичный свинец — это свинец, извлеченный из использованных изделий, подавляющее большинство которых составляют отслужившие свой срок свинцово-кислотные аккумуляторы. В настоящее время он обеспечивает большую часть рафинированного свинца в мире, поэтому сбор аккумуляторов фактически представляет собой добычу свинца на поверхности земли.</summary>
+    <content type="text">Вторичный свинец — это свинец, извлеченный из использованных изделий, подавляющее большинство которых составляют отслужившие свой срок свинцово-кислотные аккумуляторы. В настоящее время он обеспечивает большую часть рафинированного свинца в мире, поэтому сбор аккумуляторов фактически представляет собой добычу свинца на поверхности земли.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как небольшим мастерским хранить использованные аккумуляторы без загрязнения почвы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-small-workshops-store-used-batteries-without-contaminating-soil/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Небольшая мастерская защищает почву с помощью четырех правил: хранить аккумуляторы целыми и в вертикальном положении, на водонепроницаемой поверхности с обваловкой под навесом, вдали от стоков, причем поврежденные аккумуляторы хранить отдельно в герметичной таре и регулярно вывозить.</summary>
+    <content type="text">Небольшая мастерская защищает почву с помощью четырех правил: хранить аккумуляторы целыми и в вертикальном положении, на водонепроницаемой поверхности с обваловкой под навесом, вдали от стоков, причем поврежденные аккумуляторы хранить отдельно в герметичной таре и регулярно вывозить.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что приемщик лома должен проверить перед покупкой бывшей в употреблении батареи?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-should-a-scrap-dealer-check-before-buying-a-used-battery/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Прежде чем купить использованную батарею, приемщик лома должен проверить личность продавца и документы, физическое состояние, наличие следов слива электролита или повреждений, возможность безопасного хранения и наличие лицензированного покупателя для дальнейшей перепродажи, поскольку покупка батареи означает принятие на себя ответственности за нее.</summary>
+    <content type="text">Прежде чем купить использованную батарею, приемщик лома должен проверить личность продавца и документы, физическое состояние, наличие следов слива электролита или повреждений, возможность безопасного хранения и наличие лицензированного покупателя для дальнейшей перепродажи, поскольку покупка батареи означает принятие на себя ответственности за нее.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как города могут остановить сброс аккумуляторов в реки и на пустующие земли?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-cities-stop-battery-dumping-in-rivers-and-vacant-land/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Города прекращают сброс аккумуляторов, делая законную сдачу проще, чем выбрасывание — бесплатный прием, залоговая стоимость, удобные пункты сбора — и сочетая быстрое наведение порядка с заметным контролем в известных проблемных точках.</summary>
+    <content type="text">Города прекращают сброс аккумуляторов, делая законную сдачу проще, чем выбрасывание — бесплатный прием, залоговая стоимость, удобные пункты сбора — и сочетая быстрое наведение порядка с заметным контролем в известных проблемных точках.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какие штрафы предусмотрены за выброс свинцово-кислотных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-penalties-apply-to-dumping-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-penalties-apply-to-dumping-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Единого всемирного наказания за выброс свинцово-кислотного аккумулятора не существует: штрафы варьируются от десятков долларов за батарею по некоторым местным законам до уголовной ответственности за обращение с опасными отходами в случаях крупномасштабного или умышленного сброса.</summary>
+    <content type="text">Единого всемирного наказания за выброс свинцово-кислотного аккумулятора не существует: штрафы варьируются от десятков долларов за батарею по некоторым местным законам до уголовной ответственности за обращение с опасными отходами в случаях крупномасштабного или умышленного сброса.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как выявляются незаконные партии использованных батарей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-are-illegal-shipments-of-used-batteries-detected/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-are-illegal-shipments-of-used-batteries-detected/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Незаконные партии батарей обычно обнаруживаются благодаря документам, не соответствующим грузу, таможенному профилированию рисков, физическому досмотру и совместным контрольным мероприятиям — и редко благодаря простой случайности.</summary>
+    <content type="text">Незаконные партии батарей обычно обнаруживаются благодаря документам, не соответствующим грузу, таможенному профилированию рисков, физическому досмотру и совместным контрольным мероприятиям — и редко благодаря простой случайности.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Можно ли экспортировать б/у батареи для регенерации вместо переработки?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-used-batteries-be-exported-for-regeneration-instead-of-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Иногда да, но название «регенерация» не выводит груз из-под действия правил обращения с отходами: значение имеет лишь то, являются ли батареи действительно работоспособными изделиями для повторного использования или же отходами, отправляемыми на операцию по восстановлению.</summary>
+    <content type="text">Иногда да, но название «регенерация» не выводит груз из-под действия правил обращения с отходами: значение имеет лишь то, являются ли батареи действительно работоспособными изделиями для повторного использования или же отходами, отправляемыми на операцию по восстановлению.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое Базельская конвенция и как она регулирует отходы аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-the-basel-convention-and-how-does-it-control-battery-waste/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Базельская конвенция — это глобальный договор, регулирующий трансграничные перевозки опасных отходов. Она рассматривает отработанные свинцово-кислотные аккумуляторы как опасные отходы из перечня, перемещение которых допускается только при наличии предварительного письменного согласия.</summary>
+    <content type="text">Базельская конвенция — это глобальный договор, регулирующий трансграничные перевозки опасных отходов. Она рассматривает отработанные свинцово-кислотные аккумуляторы как опасные отходы из перечня, перемещение которых допускается только при наличии предварительного письменного согласия.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему некоторые страны запрещают экспорт отработавших свинцово-кислотных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-do-some-countries-ban-exports-of-used-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Страны запрещают или ограничивают экспорт отработавших свинцово-кислотных аккумуляторов, потому что батарея, отправленная в качестве отходов в место без лицензированной переработки, не исчезает — она превращается в свинцовое загрязнение и становится угрозой для здоровья работников в другом месте.</summary>
+    <content type="text">Страны запрещают или ограничивают экспорт отработавших свинцово-кислотных аккумуляторов, потому что батарея, отправленная в качестве отходов в место без лицензированной переработки, не исчезает — она превращается в свинцовое загрязнение и становится угрозой для здоровья работников в другом месте.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как работают залоговые системы возврата автомобильных аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-deposit-return-systems-work-for-car-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-deposit-return-systems-work-for-car-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Залоговая система возврата взимает возвращаемую сумму при покупке нового автомобильного аккумулятора и выплачивает её обратно при сдаче отработавшей батареи, благодаря чему старый аккумулятор приобретает денежную ценность, а не превращается в выброшенный мусор.</summary>
+    <content type="text">Залоговая система возврата взимает возвращаемую сумму при покупке нового автомобильного аккумулятора и выплачивает её обратно при сдаче отработавшей батареи, благодаря чему старый аккумулятор приобретает денежную ценность, а не превращается в выброшенный мусор.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Должны ли залоги за батареи возвращаться в любом магазине?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/should-battery-deposits-be-refundable-at-any-retailer/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/should-battery-deposits-be-refundable-at-any-retailer/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Возврат залогов в любом магазине позволил бы повысить процент возврата и справедливость системы, но для этого за прилавком необходима клиринговая система, чтобы магазин, выдающий деньги, не был тем магазином, который их собрал.</summary>
+    <content type="text">Возврат залогов в любом магазине позволил бы повысить процент возврата и справедливость системы, но для этого за прилавком необходима клиринговая система, чтобы магазин, выдающий деньги, не был тем магазином, который их собрал.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как сборы расширенной ответственности производителей влияют на цены батарей для потребителей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-epr-fees-change-battery-prices-for-consumers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-epr-fees-change-battery-prices-for-consumers/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Сборы в рамках расширенной ответственности производителей взимаются с производителей, а не с покупателей, но они закладываются в стоимость батареи, как и любые производственные затраты: где-то явно, где-то неявно, при этом частично компенсируясь ценностью старой батареи.</summary>
+    <content type="text">Сборы в рамках расширенной ответственности производителей взимаются с производителей, а не с покупателей, но они закладываются в стоимость батареи, как и любые производственные затраты: где-то явно, где-то неявно, при этом частично компенсируясь ценностью старой батареи.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое цепочка поставок для переработанного свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-chain-of-custody-for-recycled-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-chain-of-custody-for-recycled-lead/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Цепочка поставок — это задокументированная непрерывная последовательность передач, которая позволяет проследить путь партии переработанного свинца от отслуживших свой срок батарей до готового металла, а также указывает на места сбоя этой цепочки.</summary>
+    <content type="text">Цепочка поставок — это задокументированная непрерывная последовательность передач, которая позволяет проследить путь партии переработанного свинца от отслуживших свой срок батарей до готового металла, а также указывает на места сбоя этой цепочки.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как покупатели могут проследить происхождение вторичного свинца до его источника?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-buyers-trace-recycled-lead-back-to-its-source/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Покупатели прослеживают происхождение вторичного свинца, связывая каждую партию с названными предприятиями и сверенными отчетами — весом, транспортными документами и производственными журналами, которые соответствуют физическому потоку, а не только бумажной документации.</summary>
+    <content type="text">Покупатели прослеживают происхождение вторичного свинца, связывая каждую партию с названными предприятиями и сверенными отчетами — весом, транспортными документами и производственными журналами, которые соответствуют физическому потоку, а не только бумажной документации.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое должная осмотрительность в цепочке поставок свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-due-diligence-in-the-lead-supply-chain/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-due-diligence-in-the-lead-supply-chain/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Должная осмотрительность в цепочке поставок свинца означает, что покупатель систематически выясняет, откуда поступил его свинец, какой вред может нанести эта цепочка и что предпринимается для устранения этого вреда, вместо того чтобы просто принимать на веру заверения поставщика.</summary>
+    <content type="text">Должная осмотрительность в цепочке поставок свинца означает, что покупатель систематически выясняет, откуда поступил его свинец, какой вред может нанести эта цепочка и что предпринимается для устранения этого вреда, вместо того чтобы просто принимать на веру заверения поставщика.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как паспорт батареи ЕС влияет на свинцово-кислотные аккумуляторы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-does-the-eu-battery-passport-affect-lead-acid-batteries/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Паспорт разделяет свинцово-кислотные аккумуляторы на две категории: крупные промышленные установки мощностью свыше 2 кВт·ч подпадают под его действие с февраля 2027 года, в то время как обычные автомобильные стартерные батареи — нет, однако обе категории сталкиваются с более широкими требованиями к маркировке и содержанию переработанных материалов.</summary>
+    <content type="text">Паспорт разделяет свинцово-кислотные аккумуляторы на две категории: крупные промышленные установки мощностью свыше 2 кВт·ч подпадают под его действие с февраля 2027 года, в то время как обычные автомобильные стартерные батареи — нет, однако обе категории сталкиваются с более широкими требованиями к маркировке и содержанию переработанных материалов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что такое паспорт батареи и будет ли он нужен свинцово-кислотным аккумуляторам?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-is-a-battery-passport-and-will-lead-acid-batteries-need-one/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Паспорт батареи представляет собой цифровую запись, связанную с конкретным аккумулятором с помощью QR-кода; в соответствии с законодательством ЕС он потребуется некоторым свинцово-кислотным батареям, в то время как обычным автомобильным аккумуляторам он не нужен.</summary>
+    <content type="text">Паспорт батареи представляет собой цифровую запись, связанную с конкретным аккумулятором с помощью QR-кода; в соответствии с законодательством ЕС он потребуется некоторым свинцово-кислотным батареям, в то время как обычным автомобильным аккумуляторам он не нужен.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Могут ли рабочие приносить свинец домой с предприятия по переработке на своей одежде?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/can-workers-take-lead-home-from-a-recycling-plant-on-their-clothes/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Да — свинцовая пыль оседает на рабочей одежде, обуви, коже и волосах, переносится в машине и может отравить детей дома, которые никогда не были на предприятии.</summary>
+    <content type="text">Да — свинцовая пыль оседает на рабочей одежде, обуви, коже и волосах, переносится в машине и может отравить детей дома, которые никогда не были на предприятии.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как часто работники предприятий по переработке аккумуляторов должны сдавать анализ крови на свинец?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-often-should-battery-recycling-workers-have-blood-lead-tests/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Единого всемирного интервала не существует: частота тестирования определяется национальными правилами и результатами самого работника, поэтому честный ответ заключается в сравнении реальных графиков, а не в назывании одной цифры.</summary>
+    <content type="text">Единого всемирного интервала не существует: частота тестирования определяется национальными правилами и результатами самого работника, поэтому честный ответ заключается в сравнении реальных графиков, а не в назывании одной цифры.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какое защитное оборудование необходимо работникам по переработке аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-protective-equipment-do-battery-recycling-workers-need/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-protective-equipment-do-battery-recycling-workers-need/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Работникам по переработке аккумуляторов требуются средства защиты органов дыхания, устойчивая к свинцу спецодежда, перчатки и средства защиты глаз. Всё это предоставляется, очищается и заменяется работодателем при поддержке систем вентиляции и санитарно-гигиенических помещений.</summary>
+    <content type="text">Работникам по переработке аккумуляторов требуются средства защиты органов дыхания, устойчивая к свинцу спецодежда, перчатки и средства защиты глаз. Всё это предоставляется, очищается и заменяется работодателем при поддержке систем вентиляции и санитарно-гигиенических помещений.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как контролируется свинцовая пыль внутри завода по переработке аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-is-lead-dust-controlled-inside-a-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинцовая пыль внутри завода по переработке аккумуляторов контролируется с помощью герметизации технологического процесса, вентиляции, уборки без поднятия пыли и разделения чистых и грязных зон работников.</summary>
+    <content type="text">Свинцовая пыль внутри завода по переработке аккумуляторов контролируется с помощью герметизации технологического процесса, вентиляции, уборки без поднятия пыли и разделения чистых и грязных зон работников.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какие выбросы в атмосферу производят свинцово-плавильные заводы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-air-emissions-come-from-lead-smelters/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-air-emissions-come-from-lead-smelters/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Свинцово-плавильные заводы могут выделять содержащие свинец частицы и аэрозоли, диоксид серы, соединения других металлов и продукты сгорания, именно поэтому они относятся к числу наиболее строго контролируемых промышленных объектов.</summary>
+    <content type="text">Свинцово-плавильные заводы могут выделять содержащие свинец частицы и аэрозоли, диоксид серы, соединения других металлов и продукты сгорания, именно поэтому они относятся к числу наиболее строго контролируемых промышленных объектов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как инспекторы проверяют предприятия по переработке свинца?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-regulators-inspect-lead-recycling-plants/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-do-regulators-inspect-lead-recycling-plants/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Регулирующие органы проверяют предприятия по переработке свинца путем анализа документов, обхода производственного процесса, проверки систем контроля выбросов и сточных вод, а также отбора проб там, где этого требуют доказательства.</summary>
+    <content type="text">Регулирующие органы проверяют предприятия по переработке свинца путем анализа документов, обхода производственного процесса, проверки систем контроля выбросов и сточных вод, а также отбора проб там, где этого требуют доказательства.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какие лицензии должен иметь предприятие по переработке свинцовых аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-licences-should-a-lead-battery-recycler-hold/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-licences-should-a-lead-battery-recycler-hold/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Легальное предприятие по переработке свинцовых аккумуляторов должно иметь лицензии на обращение с опасными отходами, выбросы в атмосферный воздух, сточные воды, защиту работников и транспортировку, а также иметь возможность предоставить подтверждающую документацию.</summary>
+    <content type="text">Легальное предприятие по переработке свинцовых аккумуляторов должно иметь лицензии на обращение с опасными отходами, выбросы в атмосферный воздух, сточные воды, защиту работников и транспортировку, а также иметь возможность предоставить подтверждающую документацию.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Как привлечь неформальных сборщиков аккумуляторов в официальную систему?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-can-informal-battery-recyclers-be-brought-into-the-formal-system/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Официальное оформление работает тогда, когда сбор целых аккумуляторов для лицензированных переработчиков приносит больше прибыли и является более надежным, чем их неформальная разборка и плавка, при поддержке ответственности производителей и правоприменения.</summary>
+    <content type="text">Официальное оформление работает тогда, когда сбор целых аккумуляторов для лицензированных переработчиков приносит больше прибыли и является более надежным, чем их неформальная разборка и плавка, при поддержке ответственности производителей и правоприменения.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Почему кустарная переработка аккумуляторов опасна для живущих рядом детей?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/why-is-informal-battery-recycling-dangerous-for-nearby-children/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Кустарная переработка выделяет свинцовую пыль и испарения прямо там, где живут семьи, а маленькие дети усваивают больше этого свинца, что необратимо сказывается на развитии мозга.</summary>
+    <content type="text">Кустарная переработка выделяет свинцовую пыль и испарения прямо там, где живут семьи, а маленькие дети усваивают больше этого свинца, что необратимо сказывается на развитии мозга.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что происходит со свинцовой защитой при достижении конца срока службы?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-happens-to-lead-shielding-when-it-reaches-end-of-life/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Выведенную из эксплуатации свинцовую защиту следует оценивать, не допускать ее попадания в обычные отходы и либо перерабатывать в новые свинцовые изделия, либо утилизировать через авторизованные каналы опасных отходов.</summary>
+    <content type="text">Выведенную из эксплуатации свинцовую защиту следует оценивать, не допускать ее попадания в обычные отходы и либо перерабатывать в новые свинцовые изделия, либо утилизировать через авторизованные каналы опасных отходов.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Куда поступает переработанный свинец после утилизации аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/where-does-recycled-lead-go-after-battery-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/where-does-recycled-lead-go-after-battery-recycling/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Большая часть переработанного свинца направляется напрямую на производство новых свинцово-кислотных аккумуляторов, а меньшие объемы идут на радиационную защиту, листовой прокат, кабели и другие промышленные нужды.</summary>
+    <content type="text">Большая часть переработанного свинца направляется напрямую на производство новых свинцово-кислотных аккумуляторов, а меньшие объемы идут на радиационную защиту, листовой прокат, кабели и другие промышленные нужды.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Какая доля свинца, пластика и кислоты содержится в свинцово-кислотном аккумуляторе по весу?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/how-much-of-a-lead-acid-battery-is-lead-plastic-and-acid-by-weight/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>В типичном автомобильном аккумуляторе свинец составляет примерно три пятых веса, кислота — примерно три десятых, а пластиковый корпус — примерно одну десятую, однако точное соотношение зависит от типа аккумулятора.</summary>
+    <content type="text">В типичном автомобильном аккумуляторе свинец составляет примерно три пятых веса, кислота — примерно три десятых, а пластиковый корпус — примерно одну десятую, однако точное соотношение зависит от типа аккумулятора.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
+  <entry>
+    <title>Что происходит внутри завода по переработке свинцовых аккумуляторов?</title>
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-happens-inside-a-lead-battery-recycling-plant/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ru/updates/what-happens-inside-a-lead-battery-recycling-plant/</id>
+    <published>2026-12-24T00:00:00+00:00</published>
+    <updated>2026-12-24T00:00:00+00:00</updated>
+    <summary>Официальный завод разбирает отработанный аккумулятор в контролируемых условиях, разделяет свинец, пластик и кислоту, а затем переплавляет и рафинирует свинец, чтобы его можно было использовать снова.</summary>
+    <content type="text">Официальный завод разбирает отработанный аккумулятор в контролируемых условиях, разделяет свинец, пластик и кислоту, а затем переплавляет и рафинирует свинец, чтобы его можно было использовать снова.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ru/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Отравление свинцом в детстве" />
+  </entry>
   <entry>
     <title>Помогите проверенным данным о свинце и здоровье попасть в международные газеты и журналы</title>
     <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/help-verified-lead-health-figures-reach-international-newspapers-and-journals/" />
