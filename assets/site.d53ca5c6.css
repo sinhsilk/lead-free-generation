@@ -1337,3 +1337,9 @@ footer li{margin-bottom:2px}
 .foot-sources summary{cursor:pointer;color:#fff;font-weight:700;font-size:.92rem;min-height:44px;display:flex;align-items:center;text-align:start;padding-block:var(--lfg-space-2)}
 .foot-sources li{overflow-wrap:anywhere;line-height:var(--lfg-leading)}
 .foot-grid nav ul,.foot-grid>div:last-child ul{padding-inline-start:0}
+/* footer-compact checker fix 2026-12-24 */
+.foot-sources{background:transparent;border:0;border-top:1px solid rgba(255,255,255,.16);border-radius:0;margin-bottom:0}
+footer summary:focus-visible{outline-color:#f3c98a}
+@media(max-width:640px){.foot-grid>div:last-child li:first-child{grid-column:1/-1}}
+.u-lang-menu a{display:flex;padding:0 12px}
+@media print{.foot-sources summary{color:#000}}
