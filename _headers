@@ -265,3 +265,6 @@
 /offline*
   X-Robots-Tag: noindex
 
+/assets/site.d53ca5c6.css
+  Cache-Control: public, max-age=0, must-revalidate
+

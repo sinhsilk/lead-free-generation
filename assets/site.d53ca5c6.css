@@ -1304,3 +1304,36 @@ nav.links a.nav-articles[aria-current],.mobile-menu a.nav-articles[aria-current]
 
 /* util-header2-2026-12-21: mail left, note centre, languages dropdown at header; 44px targets. */
 .util-in{flex-wrap:nowrap}.util .u-mail{flex:none;gap:6px}.util .u-note{flex:1;text-align:center;padding-inline:14px;min-width:0}.util .u-right{flex:none;align-items:center}.util .u-lang-wrap{position:relative;display:inline-flex}.util .u-lang{cursor:pointer;list-style:none}.util .u-lang::-webkit-details-marker{display:none}.util .u-lang-menu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:90;display:grid;min-width:190px;padding:8px;background:var(--green-deep,#0e3524);border:1px solid rgba(243,201,138,.55);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}.util .u-lang-menu[hidden]{display:none}.util .u-lang-menu a{display:flex;align-items:center;min-height:44px;padding-inline:12px;border-radius:9px;color:#f3c98a}.util .u-lang-menu a:hover,.util .u-lang-menu a:focus-visible{background:rgba(243,201,138,.16)}.util .u-lang-menu a[aria-current]{color:#fff;font-weight:800}@media(max-width:1024px){.util .u-note{display:none}.util .u-right{margin-inline-start:auto}}@media(max-width:640px){.util-in{padding:2px 16px;gap:10px}.util .u-mail{font-size:.78rem;min-width:0}.util .u-lang{flex:none}}
+
+/* footer-compact-2026-12-24: thầy 06:54 footer dài/rối trên điện thoại.
+   Explore 13 link một cột + link inline-flex min-height44 trong Sources
+   làm mỗi dòng cao ~57px, chữ dính/chồng. Gom 2 cột mobile, link
+   nguồn inline thật, giảm padding/gap; giữ vùng bấm 44px cho link
+   điều hướng, nguồn là văn xuôi nên bỏ min-height. */
+footer{margin-top:48px;padding-top:36px}
+.foot-grid{gap:28px}
+footer li{margin-bottom:2px}
+.foot-sources{margin-top:24px;padding:16px 0 4px}
+.foot-sources ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+.foot-sources li{font-size:.82rem;line-height:1.5;margin-bottom:6px}
+.foot-sources li a{display:inline;min-height:0}
+.foot-legal{padding-top:14px}
+.foot-newsletter{padding:14px 0}
+.foot-final{padding-top:14px}
+@media(max-width:900px){.foot-sources ul{grid-template-columns:1fr}}
+@media(max-width:640px){
+  footer{margin-top:40px;padding-top:28px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:20px 18px}
+  .foot-grid>div:first-child{grid-column:1/-1}
+  .foot-grid>div:last-child{grid-column:1/-1}
+  .foot-grid>div:last-child ul{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  footer h2.foot-h{margin-bottom:8px}
+  .foot-sources li{margin-bottom:8px}
+  .foot-legal ul{gap:4px 16px}
+}
+/* footer-compact tokens: pattern Open Props (MIT) spacing/leading,
+   doi ten --lfg-*, tu host, khong CDN/JS. */
+:root{--lfg-space-2:.5rem;--lfg-space-3:.75rem;--lfg-space-4:1rem;--lfg-leading:1.5}
+.foot-sources summary{cursor:pointer;color:#fff;font-weight:700;font-size:.92rem;min-height:44px;display:flex;align-items:center;text-align:start;padding-block:var(--lfg-space-2)}
+.foot-sources li{overflow-wrap:anywhere;line-height:var(--lfg-leading)}
+.foot-grid nav ul,.foot-grid>div:last-child ul{padding-inline-start:0}
