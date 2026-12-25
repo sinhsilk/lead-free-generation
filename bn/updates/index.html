@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="ব্রেডক্রাম্ব"><ol><li><a href="/bn/">হোম</a></li><li><span aria-current="page">আপডেট</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">আপডেট</p><h1>আপডেট</h1><p class="lede">Lead-Free Generation Organization-এর খবর — শুধু যা আমরা যাচাই করেছি।</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা নয়শো একটি ব্যাখ্যামূলক নিবন্ধ প্রকাশিত হয়েছে।</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">সব</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">অংশীদারিত্বের আমন্ত্রণ</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">সংকটের সমাধান</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">ব্যাখ্যা ও অন্যান্য দৃষ্টিভঙ্গি</button>
+ <label for="updates-month">মাস</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">সব মাস</option>
+ <option value="2026-12">ডিসেম্বর 2026</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="{total}টি ব্যাখ্যার মধ্যে {n}টি দেখানো হচ্ছে"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">শৈশবে সীসা বিষক্রিয়ার বৈশ্বিক মাত্রা</a> — বিশ্বজুড়ে 19 বছর বা তার কম বয়সী 815 মিলিয়ন পর্যন্ত শিশুর রক্তে সীসা ≥ 5 µg/dL — 3 জনের মধ্যে 1 জন; 5 µg/dL একটি রেফারেন্স মাত্রা, নিরাপত্তার সীমা নয় (WHO/IHME মডেল অনুমান, অক্টোবর 2026)। এই নিবন্ধে সংখ্যায় সমস্যার মাত্রা এবং সেই সংখ্যাগুলোর অর্থ তুলে ধরা হয়েছে। <span class="reading-time">(পড়তে 6 মিনিট)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">ব্যাটারি পুনরুজ্জীবন কীভাবে কাজ করে, সহজ ভাষায়</a> — অনেক সীসা-অ্যাসিড ব্যাটারি চার্জ ধরে রাখা বন্ধ করলেই গলিয়ে ফেলতে হয় না: সেগুলো পরীক্ষা, পুনরুদ্ধার ও আবার যাচাই করে সেবায় ফেরানো যায়। এই নিবন্ধে ব্যাখ্যা করা হয়েছে এই প্রক্রিয়া কী, কী নয়, এবং এখন পর্যন্ত আসলে কী মাপা হয়েছে (স্বাধীন যাচাই এখনও বাকি)। (ইংরেজি নিবন্ধ) <span class="reading-time">(পড়তে 5 মিনিট)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/bn/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">লিড-অ্যাসিড ব্যাটারির নেগেটিভ প্লেটে এক্সপ্যান্ডার কী কাজ করে?</a> — এক্সপ্যান্ডার সাইক্লিংয়ের সময় স্পঞ্জ লিডকে ছিদ্রযুক্ত এবং সক্রিয় রাখে; এগুলো ছাড়া নেগেটিভ প্লেটটি ঘন হয়ে যায়, সালফেটেড হয় এবং দ্রুত ধারণক্ষমতা হারায়। <span class="reading-time">(পড়তে 2 মিনিট)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/bn/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">ভালভ-নিয়ন্ত্রিত লেড-অ্যাসিড ব্যাটারিতে অক্সিজেন রিকম্বিনেশন চক্র কীভাবে কাজ করে?</a> — একটি ভিআরএলএ (VRLA) ব্যাটারিতে, পজিটিভ প্লেট থেকে অক্সিজেন নেগেটিভ প্লেটে ছড়িয়ে পড়ে এবং সেখানে পুঞ্জীভূত হয়, ফলে জল সংরক্ষিত থাকে এবং সেলটি সিল করা থাকে। <span class="reading-time">(পড়তে 2 মিনিট)</span></li>
 </ul>
- <h2>আমরা কীভাবে আপডেট প্রকাশ করি</h2>
- <p>আমরা যে প্রতিটি আপডেট প্রকাশ করব, তাতে থাকবে:</p>
- <ul>
- <li>একটি তারিখ;</li>
- <li>একজন লেখক ও তাঁর ভূমিকা;</li>
- <li>একটি ধরন — আপডেট, প্রতিবেদন বা নোট;</li>
- <li>একটি সারাংশ;</li>
- <li>এর নিজস্ব URL, <code>/updates/</code>-এর অধীনে।</li>
- </ul>
+ <h2>এই ব্যাখ্যামূলক নিবন্ধগুলো সম্পর্কে</h2>
+ <p>প্রতিটি ব্যাখ্যামূলক নিবন্ধ সহজ ভাষায় একটি বিষয় নিয়ে আলোচনা করে, শেষে তার উৎসগুলো দেওয়া থাকে।</p>
  <p>আমরা কোনো অযাচাইকৃত খবর প্রকাশ করি না। আমাদের প্রথম আপডেট সম্ভবত একটি বার্ষিক পর্যালোচনা হবে — লেখা হবে শুধু তখনই, যখন সারাংশ দেওয়ার মতো বাস্তব কাজ থাকবে।</p>
  <p>আপনি নিচের ফুটারে নিউজলেটার সাবস্ক্রিপশন তালিকায় যোগ দিতে পারেন। তালিকাটি হাতে পরিচালনা করা হয়, মাসে একটি সংখ্যা; প্রথম সংখ্যাটি আমাদের আইনি সত্তা গঠিত হওয়ার পর পাঠানো হবে। আপডেট সবার আগে এখানে প্রকাশিত হবে। অথবা <a href="/feed.xml">RSS ফিড</a> অনুসরণ করুন।</p>
- <h2>আমরা এখনও যা জানি না</h2>
- <ul>
- <li>নয়শো একটি ব্যাখ্যামূলক নিবন্ধ প্রকাশিত হয়েছে।</li>
- <li>প্রথম আপডেটের কোনো তারিখ নেই — যাচাইকৃত কিছু ভাগ করার মতো হলে এটি আসবে।</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

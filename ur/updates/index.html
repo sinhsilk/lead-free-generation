@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="بریڈ کرمب"><ol><li><a href="/ur/">ہوم</a></li><li><span aria-current="page">اپ ڈیٹس</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">اپ ڈیٹس</p><h1>اپ ڈیٹس</h1><p class="lede">Lead-Free Generation Organization کی خبریں — صرف وہی جو ہم نے تصدیق کی ہے۔</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں نو سو ایک وضاحتی مضامین شائع ہو چکے ہیں۔</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">سب</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">شراکت کی دعوتیں</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">بحران کا حل</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">وضاحتیں اور دیگر زاویے</button>
+ <label for="updates-month">مہینہ</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">تمام مہینے</option>
+ <option value="2026-12">دسمبر 2026</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="{total} وضاحتوں میں سے {n} دکھائی جا رہی ہیں"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">بچوں میں سیسے کی زہر آلودگی کا عالمی پیمانہ</a> — دنیا بھر میں 19 سال یا اس سے کم عمر 815 ملین تک بچوں کے خون میں سیسہ ≥ 5 µg/dL ہے — 3 میں سے 1؛ 5 µg/dL حوالہ جاتی سطح ہے، حفاظت کی حد نہیں (WHO/IHME ماڈل تخمینہ، اکتوبر 2026)۔ یہ مضمون مسئلے کے پیمانے کو اعداد میں بیان کرتا ہے اور یہ بھی کہ ان اعداد کا کیا مطلب ہے۔ <span class="reading-time">(مطالعہ: 6 منٹ)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">بیٹری کی تجدید کیسے کام کرتی ہے، سادہ زبان میں</a> — بہت سی لیڈ ایسڈ بیٹریوں کو چارج ختم ہوتے ہی پگھلانا ضروری نہیں: انہیں جانچا، بحال کیا اور دوبارہ جانچا جا سکتا ہے — اور خدمت میں واپس لایا جا سکتا ہے۔ یہ مضمون بتاتا ہے کہ یہ عمل کیا ہے، کیا نہیں ہے، اور اب تک درحقیقت کیا ناپا گیا ہے (آزادانہ تصدیق ابھی باقی ہے)۔ (انگریزی مضمون) <span class="reading-time">(مطالعہ: 5 منٹ)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/ur/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">سیسہ تیزابی بیٹری کی منفی پلیٹ میں ایکسپینڈرز کیا کرتے ہیں؟</a> — ایکسپینڈرز اسفنج سیسے کو سائیکلنگ کے دوران مسام دار اور فعال رکھتے ہیں؛ ان کے بغیر منفی پلیٹ گھنی ہو جاتی ہے، سلفیٹ ہو جاتی ہے اور تیزی سے گنجائش کھو دیتی ہے۔ <span class="reading-time">(مطالعہ: 2 منٹ)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/ur/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">والو ریگولیٹڈ سیسہ تیزابی بیٹری میں آکسیجن ری کمبینیشن چکر کیسے کام کرتا ہے؟</a> — VRLA بیٹری میں، مثبت پلیٹ سے آکسیجن منفی تک پھیلتی ہے اور وہاں دوبارہ مل جاتی ہے، لہٰذا پانی محفوظ رہتا ہے اور خلیہ سیل رہتا ہے۔ <span class="reading-time">(مطالعہ: 2 منٹ)</span></li>
 </ul>
- <h2>ہم اپ ڈیٹس کیسے شائع کرتے ہیں</h2>
- <p>ہماری شائع کردہ ہر اپ ڈیٹ میں یہ چیزیں ہوں گی:</p>
- <ul>
- <li>ایک تاریخ؛</li>
- <li>ایک مصنف اور ان کا کردار؛</li>
- <li>ایک قسم — اپ ڈیٹ، رپورٹ یا نوٹ؛</li>
- <li>ایک خلاصہ؛</li>
- <li>اس کا اپنا یو آر ایل، <code>/updates/</code> کے تحت۔</li>
- </ul>
+ <h2>ان وضاحتوں کے بارے میں</h2>
+ <p>ہر وضاحت سادہ زبان میں ایک موضوع پر ہے، آخر میں اس کے ماخذ درج ہیں۔</p>
  <p>ہم کوئی غیر تصدیق شدہ خبر شائع نہیں کرتے۔ ہماری پہلی اپ ڈیٹ غالباً ایک سالانہ جائزہ ہوگی — جو صرف اس وقت لکھی جائے گی جب خلاصہ کرنے کے لیے حقیقی کام موجود ہو۔</p>
  <p>آپ نیچے فوٹر میں نیوز لیٹر رکنیت کی فہرست میں شامل ہو سکتے ہیں۔ فہرست ہاتھ سے سنبھالی جاتی ہے، مہینے میں ایک شمارہ؛ پہلا شمارہ ہماری قانونی حیثیت قائم ہونے کے بعد بھیجا جائے گا۔ اپ ڈیٹس سب سے پہلے یہیں شائع ہوں گی۔ یا <a href="/feed.xml">RSS فیڈ</a> کی پیروی کریں۔</p>
- <h2>جو ہم ابھی نہیں جانتے</h2>
- <ul>
- <li>نو سو ایک وضاحتی مضامین شائع ہو چکے ہیں۔</li>
- <li>پہلی اپ ڈیٹ کی کوئی تاریخ نہیں — یہ اس وقت ظاہر ہوگی جب ہمارے پاس تصدیق شدہ کچھ شیئر کرنے کو ہوگا۔</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

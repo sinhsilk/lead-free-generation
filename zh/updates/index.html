@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="面包屑导航"><ol><li><a href="/zh/">首页</a></li><li><span aria-current="page">最新动态</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">最新动态</p><h1>最新动态</h1><p class="lede">Lead-Free Generation Organization 的消息——仅发布经过核实的内容。</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">已发布九百零一篇关于儿童铅中毒的通俗讲解文章。</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">全部</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">合作邀请</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">解决危机</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">解读与其他视角</button>
+ <label for="updates-month">月份</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">所有月份</option>
+ <option value="2026-12">2026年12月</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="正在显示 {total} 篇解读中的 {n} 篇"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">儿童铅中毒的全球规模</a> — 全球多达8.15亿名19岁及以下儿童血液铅 ≥ 5 µg/dL——每3名儿童中就有1名；5 µg/dL 是参考水平，不是安全阈值（WHO/IHME 模型估算，2026年10月）。本文以数字说明这一问题的规模，以及这些数字意味着什么。 <span class="reading-time">(阅读约 6 分钟)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">电池再生如何运作（通俗说明）</a> — 许多铅酸电池不必在停止蓄电时立即熔化回收：可以检测、修复、复检，再重新投入使用。本文说明这一过程是什么、不是什么，以及迄今实际测得的结果（独立验证仍在进行中）。（英文文章） <span class="reading-time">(阅读约 5 分钟)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/zh/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">膨胀剂在铅酸电池负极板中起什么作用？</a> — 膨胀剂使海绵铅在循环中保持多孔和活性；没有它们，负极板会致密化、硫酸盐化并迅速失去容量。 <span class="reading-time">(阅读约 2 分钟)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/zh/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">氧复合循环在阀控式铅酸电池中如何工作？</a> — 在 VRLA 电池中，正极板产生的氧扩散到负极并在那里复合，因此水得以保存，单体保持密封。 <span class="reading-time">(阅读约 2 分钟)</span></li>
 </ul>
- <h2>我们如何发布动态</h2>
- <p>我们发布的每条动态都将包含：</p>
- <ul>
- <li>一个日期；</li>
- <li>一位作者及其职务；</li>
- <li>一种类型——动态、报告或说明；</li>
- <li>一段摘要；</li>
- <li>专属网址，位于 <code>/updates/</code> 之下。</li>
- </ul>
+ <h2>关于这些讲解</h2>
+ <p>每篇讲解都用通俗语言讲述一个主题，文末列出其来源。</p>
  <p>我们不发布未经核实的消息。我们的首条动态很可能是一份年度回顾——仅在有真实工作可总结时撰写。</p>
  <p>您可以在下方页脚加入通讯订阅名单。该名单由人工管理，每月一期；首期将在我们的法律实体成立后发送。动态将首先发布在这里。或关注<a href="/feed.xml">RSS 源</a>。</p>
- <h2>我们尚不知道什么</h2>
- <ul>
- <li>已发布九百零一篇讲解文章。</li>
- <li>首条动态没有日期——当我们有经过核实的内容可分享时，它就会出现。</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="Хлебные крошки"><ol><li><a href="/ru/">Главная</a></li><li><span aria-current="page">Обновления</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">Обновления</p><h1>Обновления</h1><p class="lede">Новости от Lead-Free Generation Organization — только то, что мы проверили.</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">Опубликованы девятьсот одна разъяснительная статья простым языком об отравлении свинцом у детей.</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">Все</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">Приглашения к партнёрству</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">Решение кризиса</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">Объяснения и другие ракурсы</button>
+ <label for="updates-month">Месяц</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">Все месяцы</option>
+ <option value="2026-12">Декабрь 2026</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="Показано {n} из {total} объяснений"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">Глобальный масштаб отравления свинцом у детей</a> — До 815 миллионов детей в возрасте 19 лет и младше в мире имеют уровень свинца в крови ≥ 5 µg/dL — 1 из 3; 5 µg/dL — справочный уровень, не порог безопасности (модельная оценка WHO/IHME, октябрь 2026 года). Эта статья показывает масштаб проблемы в цифрах и то, что эти цифры означают. <span class="reading-time">(6 мин чтения)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">Как работает регенерация батарей, простым языком</a> — Многие свинцово-кислотные батареи не нужно переплавлять, как только они перестают держать заряд: их можно проверить, восстановить и проверить снова — и вернуть в работу. Эта статья объясняет, что это за процесс, чем он не является и что на самом деле измерено к настоящему времени (независимая проверка всё ещё ожидается). (Статья на английском) <span class="reading-time">(5 мин чтения)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/ru/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">Что делают расширители в отрицательной пластине свинцово-кислотного аккумулятора?</a> — Расширители держат губчатый свинец пористым и активным через циклирование; без них отрицательная пластина уплотняется, сульфатируется и быстро теряет ёмкость. <span class="reading-time">(1 мин чтения)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/ru/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">Как работает цикл рекомбинации кислорода в клапанно-регулируемом свинцово-кислотном аккумуляторе?</a> — В аккумуляторе VRLA кислород с положительной пластины диффундирует к отрицательной и рекомбинирует там, поэтому вода сохраняется и элемент остаётся герметизированным. <span class="reading-time">(2 мин чтения)</span></li>
 </ul>
- <h2>Как мы публикуем обновления</h2>
- <p>Каждое публикуемое нами обновление будет содержать:</p>
- <ul>
- <li>дату;</li>
- <li>автора и его роль;</li>
- <li>тип — обновление, отчёт или заметка;</li>
- <li>краткое содержание;</li>
- <li>собственный URL-адрес в разделе <code>/updates/</code>.</li>
- </ul>
+ <h2>Об этих объяснениях</h2>
+ <p>Каждое объяснение посвящено одной теме простым языком, с источниками в конце.</p>
  <p>Мы не публикуем непроверенные новости. Наше первое обновление, скорее всего, будет годовым обзором — написанным только тогда, когда будет реальная работа, о которой можно рассказать.</p>
  <p>Вы можете подписаться на рассылку в нижней части страницы. Список ведётся вручную, один выпуск в месяц; первый выпуск будет отправлен после создания нашего юридического лица. Новости будут публиковаться сначала здесь. Или следите за <a href="/feed.xml">RSS-лентой</a>.</p>
- <h2>Чего мы пока не знаем</h2>
- <ul>
- <li>девятьсот одна разъяснительная статья уже опубликованы.</li>
- <li>Даты первого обновления нет — оно появится, когда нам будет что поделиться из проверенного.</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

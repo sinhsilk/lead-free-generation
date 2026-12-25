@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="ब्रेडक्रंब"><ol><li><a href="/hi/">होम</a></li><li><span aria-current="page">अपडेट</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">अपडेट</p><h1>अपडेट</h1><p class="lede">Lead-Free Generation Organization की खबरें — केवल वही जो हमने सत्यापित किया है।</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">बचपन में सीसा विषाक्तता पर नौ सौ एक सरल भाषा के व्याख्यात्मक लेख प्रकाशित हो चुके हैं.</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">सभी</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">साझेदारी निमंत्रण</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">संकट का समाधान</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">व्याख्याएँ और अन्य दृष्टिकोण</button>
+ <label for="updates-month">महीना</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">सभी महीने</option>
+ <option value="2026-12">दिसंबर 2026</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="{total} व्याख्याओं में से {n} दिखाई जा रही हैं"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">बचपन में सीसा विषाक्तता का वैश्विक पैमाना</a> — दुनिया भर में 19 वर्ष और उससे कम आयु के 815 मिलियन तक बच्चों के रक्त में सीसा ≥ 5 µg/dL है — 3 में से 1; 5 µg/dL संदर्भ स्तर है, सुरक्षा सीमा नहीं (WHO/IHME मॉडल अनुमान, अक्टूबर 2026)। यह लेख समस्या के पैमाने को संख्याओं में बताता है और यह भी कि उन संख्याओं का क्या अर्थ है। <span class="reading-time">(पढ़ने में 6 मिनट)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">बैटरी पुनर्जीवन कैसे काम करता है, सरल भाषा में</a> — कई लेड-एसिड बैटरियों को चार्ज खत्म होते ही पिघलाना ज़रूरी नहीं है: उन्हें परखा, बहाल किया और फिर से जाँचा जा सकता है — और सेवा में लौटाया जा सकता है। यह लेख बताता है कि यह प्रक्रिया क्या है, क्या नहीं है, और अब तक वास्तव में क्या मापा गया है (स्वतंत्र सत्यापन अभी लंबित है)। (अंग्रेज़ी लेख) <span class="reading-time">(पढ़ने में 5 मिनट)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/hi/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">सीसा-अम्ल बैटरी की ऋणात्मक प्लेट में विस्तारक क्या करते हैं?</a> — विस्तारक स्पंज सीसे को चक्रण के माध्यम से सरंध्र और सक्रिय रखते हैं; उनके बिना ऋणात्मक प्लेट घनी होती है, सल्फेट होती है और तेज़ी से क्षमता खोती है। <span class="reading-time">(पढ़ने में 2 मिनट)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/hi/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">वाल्व-नियमित सीसा-अम्ल बैटरी में ऑक्सीजन पुनर्संयोजन चक्र कैसे कार्य करता है?</a> — VRLA बैटरी में, धनात्मक प्लेट से ऑक्सीजन ऋणात्मक तक विसरित होती है और वहाँ पुनर्संयोजित होती है, इसलिए पानी संरक्षित रहता है और सेल सील रहता है। <span class="reading-time">(पढ़ने में 2 मिनट)</span></li>
 </ul>
- <h2>हम अपडेट कैसे प्रकाशित करते हैं</h2>
- <p>हमारा हर प्रकाशित अपडेट यह सब बताएगा:</p>
- <ul>
- <li>एक तारीख;</li>
- <li>एक लेखक और उनकी भूमिका;</li>
- <li>एक प्रकार — अपडेट, रिपोर्ट या नोट;</li>
- <li>एक सारांश;</li>
- <li>अपना URL, <code>/updates/</code> के तहत।</li>
- </ul>
+ <h2>इन व्याख्याओं के बारे में</h2>
+ <p>हर व्याख्या सरल भाषा में एक विषय पर है, अंत में उसके स्रोत दिए गए हैं।</p>
  <p>हम कोई असत्यापित समाचार प्रकाशित नहीं करते। हमारा पहला अपडेट संभवतः एक वार्षिक समीक्षा होगा — जो तभी लिखा जाएगा जब सारांशित करने के लिए असली काम होगा।</p>
  <p>आप नीचे फ़ुटर में न्यूज़लेटर सदस्यता सूची में शामिल हो सकते हैं। सूची हाथ से संभाली जाती है, महीने में एक अंक; पहला अंक हमारी कानूनी इकाई बनने के बाद भेजा जाएगा। अपडेट सबसे पहले यहीं पोस्ट किए जाएँगे। या <a href="/feed.xml">RSS फ़ीड</a> का अनुसरण करें।</p>
- <h2>हम अभी क्या नहीं जानते</h2>
- <ul>
- <li>सात सौ बहत्तर व्याख्यात्मक लेख प्रकाशित हो चुके हैं.</li>
- <li>पहले अपडेट की कोई तारीख नहीं है — यह तब आता है जब हमारे पास साझा करने के लिए कोई सत्यापित चीज़ हो।</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

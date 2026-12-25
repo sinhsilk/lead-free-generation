@@ -131,6 +131,18 @@
 <nav class="crumbs wrap" aria-label="Migas de pan"><ol><li><a href="/es/">Inicio</a></li><li><span aria-current="page">Novedades</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">Novedades</p><h1>Novedades</h1><p class="lede">Noticias de Lead-Free Generation Organization: solo lo que hemos verificado.</p></div></div><div class="wrap page-body">
  <div class="reveal">
  <p class="lead">Ya se han publicado novecientos un artículos explicativos en lenguaje sencillo sobre la intoxicación por plomo en la infancia.</p>
+  <div class="updates-filters" id="updates-filters">
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">Todo</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">Invitaciones de asociación</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">Resolver la crisis</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">Explicaciones y otros enfoques</button>
+ <label for="updates-month">Mes</label>
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
+ <option value="all">Todos los meses</option>
+ <option value="2026-12">Diciembre de 2026</option>
+ </select>
+ </div>
+ <p id="updates-status" role="status" data-template="Mostrando {n} de {total} explicaciones"></p>
  <ul id="updates-list">
  <li data-topic="other" data-month="2026-12"><a href="/updates/the-global-scale-of-childhood-lead-poisoning/">La escala mundial de la intoxicación por plomo en la infancia</a> — Hasta 815 millones de niños de 19 años o menos en el mundo tienen plomo en sangre ≥ 5 µg/dL — 1 de cada 3; 5 µg/dL es un nivel de referencia, no un umbral de seguridad (estimación modelizada OMS/IHME, octubre de 2026). Este artículo expone la magnitud del problema, en cifras, y lo que esas cifras significan. <span class="reading-time">(6 min de lectura)</span></li>
  <li data-topic="other" data-month="2026-12"><a href="/updates/how-battery-regeneration-works/">Cómo funciona la regeneración de baterías, en lenguaje sencillo</a> — Muchas baterías de plomo-ácido no tienen que fundirse en cuanto dejan de mantener la carga: pueden probarse, restaurarse y comprobarse de nuevo, y volver al servicio. Este artículo explica qué es ese proceso, qué no es y qué se ha medido realmente hasta ahora (la verificación independiente sigue pendiente). (Artículo en inglés) <span class="reading-time">(5 min de lectura)</span></li>
@@ -1034,22 +1046,10 @@
 <li data-topic="other" data-month="2026-12"><a href="/es/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/">¿Qué hacen los expansores en la placa negativa de una batería de plomo-ácido?</a> — Los expansores mantienen el plomo esponjoso poroso y activo a través de los ciclos; sin ellos, la placa negativa se densifica, se sulfata y pierde capacidad rápidamente. <span class="reading-time">(2 min de lectura)</span></li>
 <li data-topic="other" data-month="2026-12"><a href="/es/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/">¿Cómo funciona el ciclo de recombinación de oxígeno en una batería de plomo-ácido regulada por válvula?</a> — En una batería VRLA, el oxígeno de la placa positiva se difunde a la negativa y se recombina allí, de modo que el agua se conserva y la celda permanece sellada. <span class="reading-time">(2 min de lectura)</span></li>
 </ul>
- <h2>Cómo publicamos las novedades</h2>
- <p>Cada novedad que publiquemos llevará:</p>
- <ul>
- <li>Una fecha;</li>
- <li>Un autor y su función;</li>
- <li>Un tipo: novedad, informe o nota;</li>
- <li>Un resumen;</li>
- <li>Su propia URL, bajo <code>/updates/</code>.</li>
- </ul>
+ <h2>Sobre estas explicaciones</h2>
+ <p>Cada explicación trata un tema en lenguaje sencillo, con sus fuentes enumeradas al final.</p>
  <p>No publicamos noticias sin verificar. Nuestra primera novedad será muy probablemente una revisión anual, escrita solo cuando haya trabajo real que resumir.</p>
  <p>Puede unirse a la lista de suscripción al boletín en el pie de página. La lista se gestiona a mano, un número al mes; el primer número se enviará cuando nuestra entidad legal esté constituida. Las novedades se publicarán primero aquí. O siga el <a href="/feed.xml">canal RSS</a>.</p>
- <h2>Lo que aún no sabemos</h2>
- <ul>
- <li>Ya se han publicado novecientos un artículos explicativos.</li>
- <li>No hay fecha para la primera novedad: aparecerá cuando tengamos algo verificado que compartir.</li>
- </ul>
  </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>
