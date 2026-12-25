@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — अपडेट",
   "home_page_url": "https://leadfreegeneration.org/hi/updates/",
   "feed_url": "https://leadfreegeneration.org/hi/feed.json",
-  "description": "बचपन में सीसा विषाक्तता पर सात सौ बहत्तर सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
+  "description": "बचपन में सीसा विषाक्तता पर नौ सौ एक सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
   "language": "hi",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "वाल्व-नियमित सीसा-अम्ल बैटरी में ऑक्सीजन पुनर्संयोजन चक्र कैसे कार्य करता है?",
+      "summary": "VRLA बैटरी में, धनात्मक प्लेट से ऑक्सीजन ऋणात्मक तक विसरित होती है और वहाँ पुनर्संयोजित होती है, इसलिए पानी संरक्षित रहता है और सेल सील रहता है।",
+      "content_text": "VRLA बैटरी में, धनात्मक प्लेट से ऑक्सीजन ऋणात्मक तक विसरित होती है और वहाँ पुनर्संयोजित होती है, इसलिए पानी संरक्षित रहता है और सेल सील रहता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "सीसा-अम्ल बैटरी की ऋणात्मक प्लेट में विस्तारक क्या करते हैं?",
+      "summary": "विस्तारक स्पंज सीसे को चक्रण के माध्यम से सरंध्र और सक्रिय रखते हैं; उनके बिना ऋणात्मक प्लेट घनी होती है, सल्फेट होती है और तेज़ी से क्षमता खोती है।",
+      "content_text": "विस्तारक स्पंज सीसे को चक्रण के माध्यम से सरंध्र और सक्रिय रखते हैं; उनके बिना ऋणात्मक प्लेट घनी होती है, सल्फेट होती है और तेज़ी से क्षमता खोती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "सीसा-अम्ल बैटरी निर्माण में प्लेट उपचार क्या है?",
+      "summary": "उपचार पेस्ट की गई प्लेटों को दिनों तक गर्म और आर्द्र रखता है ताकि क्षारीय सीसा सल्फेट क्रिस्टल बढ़ें और निर्माण से पहले पेस्ट को ग्रिड से बाँधें।",
+      "content_text": "उपचार पेस्ट की गई प्लेटों को दिनों तक गर्म और आर्द्र रखता है ताकि क्षारीय सीसा सल्फेट क्रिस्टल बढ़ें और निर्माण से पहले पेस्ट को ग्रिड से बाँधें।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "सीसा-अम्ल बैटरी निर्माण में निर्माण आवेशन क्या है?",
+      "summary": "निर्माण पहला आवेशन है: यह उपचारित पेस्ट को धनात्मक प्लेटों पर सीसा डाइऑक्साइड और ऋणात्मक पर स्पंज सीसे में परिवर्तित करता है, बैटरी की क्षमता बनाता है।",
+      "content_text": "निर्माण पहला आवेशन है: यह उपचारित पेस्ट को धनात्मक प्लेटों पर सीसा डाइऑक्साइड और ऋणात्मक पर स्पंज सीसे में परिवर्तित करता है, बैटरी की क्षमता बनाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "बैटरी प्लेटों के लिए Barton पॉट में सीसामय ऑक्साइड कैसे बनाया जाता है?",
+      "summary": "Barton पॉट सीसा पिघलाता है, इसे गर्म हवा में बूंदों में हिलाता है और उनकी सतहों को ऑक्सीकृत करता है, बैटरी पेस्ट के लिए सीसामय ऑक्साइड पाउडर उत्पादित करता है।",
+      "content_text": "Barton पॉट सीसा पिघलाता है, इसे गर्म हवा में बूंदों में हिलाता है और उनकी सतहों को ऑक्सीकृत करता है, बैटरी पेस्ट के लिए सीसामय ऑक्साइड पाउडर उत्पादित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "शुष्क-आवेशित सीसा-अम्ल बैटरी क्या है?",
+      "summary": "शुष्क-आवेशित बैटरी कारखाने में बनाई, धोई और सुखाई जाती है और बिना अम्ल भेजी जाती है; इलेक्ट्रोलाइट डालना इसे सक्रिय करता है, लंबा शेल्फ जीवन देता है।",
+      "content_text": "शुष्क-आवेशित बैटरी कारखाने में बनाई, धोई और सुखाई जाती है और बिना अम्ल भेजी जाती है; इलेक्ट्रोलाइट डालना इसे सक्रिय करता है, लंबा शेल्फ जीवन देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "सीसा-अम्ल बैटरियों में Peukert का नियम क्या है?",
+      "summary": "Peukert का नियम वर्णन करता है कि निर्वहन धारा बढ़ने पर सीसा-अम्ल बैटरी की उपयोग योग्य क्षमता कैसे गिरती है, सरल एम्पीयर-घंटा अंकगणित से परे।",
+      "content_text": "Peukert का नियम वर्णन करता है कि निर्वहन धारा बढ़ने पर सीसा-अम्ल बैटरी की उपयोग योग्य क्षमता कैसे गिरती है, सरल एम्पीयर-घंटा अंकगणित से परे।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "क्या सीसे का संपर्क मोतियाबिंद का जोखिम बढ़ा सकता है?",
+      "summary": "वृद्ध पुरुषों के अध्ययन में, हड्डी में उच्चतम संचयी सीसे वालों में निम्नतम वालों की तुलना में लगभग तीन गुना मोतियाबिंद जोखिम था।",
+      "content_text": "वृद्ध पुरुषों के अध्ययन में, हड्डी में उच्चतम संचयी सीसे वालों में निम्नतम वालों की तुलना में लगभग तीन गुना मोतियाबिंद जोखिम था।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "क्या सीसे का संपर्क पुरुषों में शुक्राणु गुणवत्ता घटा सकता है?",
+      "summary": "हाँ: ATSDR पुरुषों में सीसे के प्रजनन प्रभावों में घटी शुक्राणु संख्या, सांद्रता, गतिशीलता और जीवनक्षमता सूचीबद्ध करता है, उच्च रक्त सीसे पर सबसे स्पष्ट।",
+      "content_text": "हाँ: ATSDR पुरुषों में सीसे के प्रजनन प्रभावों में घटी शुक्राणु संख्या, सांद्रता, गतिशीलता और जीवनक्षमता सूचीबद्ध करता है, उच्च रक्त सीसे पर सबसे स्पष्ट।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "Burton रेखाएँ और सीसा शूल क्या हैं?",
+      "summary": "Burton रेखाएँ सीसा सल्फाइड से मसूड़ों पर नीली-काली रेखा हैं; सीसा शूल उच्च रक्त सीसे पर कब्ज के साथ गंभीर रुक-रुक कर होने वाला पेट दर्द है।",
+      "content_text": "Burton रेखाएँ सीसा सल्फाइड से मसूड़ों पर नीली-काली रेखा हैं; सीसा शूल उच्च रक्त सीसे पर कब्ज के साथ गंभीर रुक-रुक कर होने वाला पेट दर्द है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "क्या तंबाकू का धुआँ बच्चों को सीसे के संपर्क में ला सकता है?",
+      "summary": "हाँ: अमेरिकी सर्वेक्षण आँकड़े परोक्ष धुएँ के संपर्क को बच्चों में रक्त सीसे के उच्च स्तर से जोड़ते हैं, सबसे अधिक संपर्क वाले समूह में सबसे कम वाले की तुलना में 28% अधिक।",
+      "content_text": "हाँ: अमेरिकी सर्वेक्षण आँकड़े परोक्ष धुएँ के संपर्क को बच्चों में रक्त सीसे के उच्च स्तर से जोड़ते हैं, सबसे अधिक संपर्क वाले समूह में सबसे कम वाले की तुलना में 28% अधिक।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "सीसा वायु प्रदूषण का मानचित्र बनाने के लिए काई का उपयोग कैसे किया जाता है?",
+      "summary": "काई की जड़ें नहीं होतीं और वे हवा और बारिश से धातुएँ अवशोषित करती हैं, इसलिए हजारों स्थलों पर काई का विश्लेषण यूरोप भर में वायुमंडलीय सीसा जमाव का मानचित्र बनाता है।",
+      "content_text": "काई की जड़ें नहीं होतीं और वे हवा और बारिश से धातुएँ अवशोषित करती हैं, इसलिए हजारों स्थलों पर काई का विश्लेषण यूरोप भर में वायुमंडलीय सीसा जमाव का मानचित्र बनाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "सीसा गोली टुकड़े गंजे बाजों को कैसे विषाक्त करते हैं?",
+      "summary": "गंजे बाज सीसा गोली टुकड़ों से भरे हिरण शवों और आंत ढेरों को खाते हैं; पिन के सिर के आकार का टुकड़ा बाज को मार सकता है।",
+      "content_text": "गंजे बाज सीसा गोली टुकड़ों से भरे हिरण शवों और आंत ढेरों को खाते हैं; पिन के सिर के आकार का टुकड़ा बाज को मार सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "सीसा गोला-बारूद California condors को कैसे विषाक्त करता है?",
+      "summary": "Condors सीसा गोली टुकड़ों वाले शवों और आंत ढेरों को खाते हैं; समस्थानिक फिंगरप्रिंटिंग उनके रक्त में सीसे को गोला-बारूद से मिलाती है।",
+      "content_text": "Condors सीसा गोली टुकड़ों वाले शवों और आंत ढेरों को खाते हैं; समस्थानिक फिंगरप्रिंटिंग उनके रक्त में सीसे को गोला-बारूद से मिलाती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "East Chicago के USS Lead स्थल पर परिवारों के साथ क्या हुआ?",
+      "summary": "East Chicago के West Calumet Housing Complex के परिवार सीसा-दूषित मिट्टी पर रहते थे; 1,000 से अधिक निवासियों को स्थानांतरित किया गया और परिसर ध्वस्त कर दिया गया।",
+      "content_text": "East Chicago के West Calumet Housing Complex के परिवार सीसा-दूषित मिट्टी पर रहते थे; 1,000 से अधिक निवासियों को स्थानांतरित किया गया और परिसर ध्वस्त कर दिया गया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "Idaho के Bunker Hill सीसा स्थल पर क्या हुआ?",
+      "summary": "Bunker Hill पर, एक शताब्दी के खनन और गलाने ने Idaho की Silver Valley को दूषित किया; EPA की Superfund सफाई ने बच्चों के रक्त सीसे को आधे से अधिक घटाया है।",
+      "content_text": "Bunker Hill पर, एक शताब्दी के खनन और गलाने ने Idaho की Silver Valley को दूषित किया; EPA की Superfund सफाई ने बच्चों के रक्त सीसे को आधे से अधिक घटाया है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "New Jersey कानून सीसा सेवा लाइनों को बदलने के लिए क्या आवश्यक करता है?",
+      "summary": "New Jersey के 2021 कानून में प्रत्येक सामुदायिक जल प्रणाली को अपनी सेवा लाइनों की सूची बनाना और दस वर्षों के भीतर, जुलाई 2031 तक, सभी सीसा लाइनें बदलना आवश्यक है।",
+      "content_text": "New Jersey के 2021 कानून में प्रत्येक सामुदायिक जल प्रणाली को अपनी सेवा लाइनों की सूची बनाना और दस वर्षों के भीतर, जुलाई 2031 तक, सभी सीसा लाइनें बदलना आवश्यक है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "Michigan ने Flint के बाद अपना Lead and Copper Rule कैसे कड़ा किया?",
+      "summary": "Michigan के 2018 नियम में 20 वर्षों के भीतर पूर्ण सीसा सेवा लाइन प्रतिस्थापन आवश्यक है, आंशिक प्रतिस्थापन प्रतिबंधित है, और 2025 से कार्रवाई स्तर 12 ppb तक घटाया गया।",
+      "content_text": "Michigan के 2018 नियम में 20 वर्षों के भीतर पूर्ण सीसा सेवा लाइन प्रतिस्थापन आवश्यक है, आंशिक प्रतिस्थापन प्रतिबंधित है, और 2025 से कार्रवाई स्तर 12 ppb तक घटाया गया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "भारत ने 2016 में घरेलू पेंट में सीसा कैसे सीमित किया?",
+      "summary": "भारत के 2016 नियम 90 ppm से अधिक सीसा वाले घरेलू और सजावटी पेंट को प्रतिबंधित करते हैं, ऐसा कहने वाला लेबल आवश्यक करते हैं, और अधिकृत एजेंसियों द्वारा वार्षिक परीक्षण आवश्यक करते हैं।",
+      "content_text": "भारत के 2016 नियम 90 ppm से अधिक सीसा वाले घरेलू और सजावटी पेंट को प्रतिबंधित करते हैं, ऐसा कहने वाला लेबल आवश्यक करते हैं, और अधिकृत एजेंसियों द्वारा वार्षिक परीक्षण आवश्यक करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "ECHA ने पूरे EU में गोला-बारूद में सीसा प्रतिबंधित करने के लिए क्या प्रस्तावित किया?",
+      "summary": "ECHA ने पूरे यूरोपीय संघ में शिकार और बाहरी खेल शूटिंग के लिए अधिकांश सीसा गोला-बारूद, और मछली पकड़ने के सिंकर और चारे में सीसे को चरणबद्ध तरीके से समाप्त करने का प्रस्ताव दिया।",
+      "content_text": "ECHA ने पूरे यूरोपीय संघ में शिकार और बाहरी खेल शूटिंग के लिए अधिकांश सीसा गोला-बारूद, और मछली पकड़ने के सिंकर और चारे में सीसे को चरणबद्ध तरीके से समाप्त करने का प्रस्ताव दिया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "माता-पिता कैसे जांच सकते हैं कि कोई खिलौना सीसे के लिए वापस मंगाया गया है या नहीं?",
+      "summary": "ब्रांड और मॉडल नंबर द्वारा CPSC रिकॉल डेटाबेस खोजें, और SaferProducts.gov जांचें; मेल का मतलब है खिलौने का उपयोग बंद करें और उपाय का पालन करें।",
+      "content_text": "ब्रांड और मॉडल नंबर द्वारा CPSC रिकॉल डेटाबेस खोजें, और SaferProducts.gov जांचें; मेल का मतलब है खिलौने का उपयोग बंद करें और उपाय का पालन करें।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "घर पर आभूषण बनाने और धातु ढलाई से क्या सीसा जोखिम आते हैं?",
+      "summary": "घर पर सीसा-युक्त धातुओं को पिघलाना, ढालना, पीसना और चमकाना धुआँ और धूल पैदा करता है जो वहाँ जम जाती है जहाँ बच्चे रहते, खाते और खेलते हैं।",
+      "content_text": "घर पर सीसा-युक्त धातुओं को पिघलाना, ढालना, पीसना और चमकाना धुआँ और धूल पैदा करता है जो वहाँ जम जाती है जहाँ बच्चे रहते, खाते और खेलते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "पुरातत्वविद प्राचीन हड्डियों और दांतों में सीसा कैसे मापते हैं?",
+      "summary": "पुरातत्वविद दांत के इनेमल में सीसा सांद्रता और समस्थानिक अनुपात मापते हैं, जो दफन संदूषण के प्रति प्रतिरोधी बचपन के संपर्क का रिकॉर्ड संरक्षित रखता है।",
+      "content_text": "पुरातत्वविद दांत के इनेमल में सीसा सांद्रता और समस्थानिक अनुपात मापते हैं, जो दफन संदूषण के प्रति प्रतिरोधी बचपन के संपर्क का रिकॉर्ड संरक्षित रखता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "क्या विरासत नियमों के तहत ऐतिहासिक इमारतों पर सीसा पेंट रह सकता है?",
+      "summary": "हाँ: अमेरिका का संरक्षण मार्गदर्शन अक्षुण्ण सीसा पेंट को वहाँ रहने देता है जहाँ वह खतरा नहीं है, और सब कुछ उतारने के बजाय खराब हो चुकी सतहों का उपचार करता है।",
+      "content_text": "हाँ: अमेरिका का संरक्षण मार्गदर्शन अक्षुण्ण सीसा पेंट को वहाँ रहने देता है जहाँ वह खतरा नहीं है, और सब कुछ उतारने के बजाय खराब हो चुकी सतहों का उपचार करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "डॉक्टर सीसा संपर्क में ज़िंक प्रोटोपोर्फिरिन क्यों जांचते हैं?",
+      "summary": "सीसा उस एंज़ाइम को रोकता है जो हीम में आयरन डालता है, इसलिए इसके बजाय ज़िंक डाला जाता है; ऊँचा ज़िंक प्रोटोपोर्फिरिन महत्वपूर्ण संपर्क के सप्ताहों का संकेत देता है।",
+      "content_text": "सीसा उस एंज़ाइम को रोकता है जो हीम में आयरन डालता है, इसलिए इसके बजाय ज़िंक डाला जाता है; ऊँचा ज़िंक प्रोटोपोर्फिरिन महत्वपूर्ण संपर्क के सप्ताहों का संकेत देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "सामान्य उद्योग और निर्माण में सीसे के लिए OSHA की अनुमेय संपर्क सीमाएँ क्या हैं?",
+      "summary": "OSHA वायुजनित सीसे को सामान्य उद्योग और निर्माण दोनों में 8 घंटों में 50 माइक्रोग्राम प्रति घन मीटर तक सीमित करता है, 30 के कार्रवाई स्तर के साथ।",
+      "content_text": "OSHA वायुजनित सीसे को सामान्य उद्योग और निर्माण दोनों में 8 घंटों में 50 माइक्रोग्राम प्रति घन मीटर तक सीमित करता है, 30 के कार्रवाई स्तर के साथ।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "NIOSH ABLES के माध्यम से वयस्क रक्त सीसा स्तरों को कैसे ट्रैक करता है?",
+      "summary": "ABLES राज्य-आधारित निगरानी कार्यक्रम है: प्रयोगशालाएँ वयस्क रक्त सीसा परिणाम राज्य स्वास्थ्य विभागों को रिपोर्ट करती हैं, जो NIOSH के साथ रुझान साझा करते हैं।",
+      "content_text": "ABLES राज्य-आधारित निगरानी कार्यक्रम है: प्रयोगशालाएँ वयस्क रक्त सीसा परिणाम राज्य स्वास्थ्य विभागों को रिपोर्ट करती हैं, जो NIOSH के साथ रुझान साझा करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "सीसा संपर्क के नैदानिक प्रबंधन के लिए WHO दिशानिर्देश क्या सिफारिश करता है?",
+      "summary": "WHO का 2021 दिशानिर्देश सीसे के संपर्क में आए बच्चों और वयस्कों में स्रोत हटाने, पोषण और कीलेशन के लिए रक्त सीसा सीमाएँ निर्धारित करता है।",
+      "content_text": "WHO का 2021 दिशानिर्देश सीसे के संपर्क में आए बच्चों और वयस्कों में स्रोत हटाने, पोषण और कीलेशन के लिए रक्त सीसा सीमाएँ निर्धारित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "CDC सीसे और स्तनपान के बारे में क्या सलाह देता है?",
+      "summary": "CDC मातृ रक्त सीसा 40 माइक्रोग्राम प्रति डेसीलीटर से नीचे स्तनपान, 5 से शिशुओं की निगरानी, और 40 या अधिक पर पंप करके फेंकने की सलाह देता है।",
+      "content_text": "CDC मातृ रक्त सीसा 40 माइक्रोग्राम प्रति डेसीलीटर से नीचे स्तनपान, 5 से शिशुओं की निगरानी, और 40 या अधिक पर पंप करके फेंकने की सलाह देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/hi/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "बचपन के सीसा विषाक्तता के लिए सक्सिमर के साथ कीलेशन चिकित्सा कब उपयोग की जाती है?",
+      "summary": "WHO 10 या उससे कम आयु के बच्चे के लिए 45 माइक्रोग्राम प्रति डेसीलीटर या अधिक रक्त सीसा स्तर पर कीलेशन की सिफारिश करता है; सक्सिमर सामान्य मौखिक एजेंट है।",
+      "content_text": "WHO 10 या उससे कम आयु के बच्चे के लिए 45 माइक्रोग्राम प्रति डेसीलीटर या अधिक रक्त सीसा स्तर पर कीलेशन की सिफारिश करता है; सक्सिमर सामान्य मौखिक एजेंट है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "Lanphear के संयुक्त विश्लेषण ने सीसे और बच्चों के IQ पर विचार कैसे बदले?",
+      "summary": "Lanphear के 2005 के संयुक्त विश्लेषण ने दिखाया कि बच्चों का IQ निम्न रक्त सीसा स्तरों पर सबसे तेज़ी से गिरता है, कोई सुरक्षित सीमा नहीं पहचानी गई।",
+      "content_text": "Lanphear के 2005 के संयुक्त विश्लेषण ने दिखाया कि बच्चों का IQ निम्न रक्त सीसा स्तरों पर सबसे तेज़ी से गिरता है, कोई सुरक्षित सीमा नहीं पहचानी गई।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "पेरोव्स्काइट सौर प्रौद्योगिकी सीसे का प्रश्न क्यों उठाती है?",
+      "summary": "सबसे कुशल पेरोव्स्काइट सौर सेल सीसा हैलाइड अवशोषक का उपयोग करते हैं; यदि क्षतिग्रस्त मॉड्यूल बारिश से मिलता है, तो घुलनशील सीसा यौगिक रिस सकते हैं।",
+      "content_text": "सबसे कुशल पेरोव्स्काइट सौर सेल सीसा हैलाइड अवशोषक का उपयोग करते हैं; यदि क्षतिग्रस्त मॉड्यूल बारिश से मिलता है, तो घुलनशील सीसा यौगिक रिस सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "पुराने CRT टेलीविज़न और मॉनिटर काँच में कितना सीसा है?",
+      "summary": "एक पुराना रंगीन CRT पाउंडों सीसा रखता है, अधिकतर अपने फ़नल काँच और फ्रिट में, यही कारण है कि EPA फेंके गए CRT काँच को खतरनाक कचरे के रूप में विनियमित करता है।",
+      "content_text": "एक पुराना रंगीन CRT पाउंडों सीसा रखता है, अधिकतर अपने फ़नल काँच और फ्रिट में, यही कारण है कि EPA फेंके गए CRT काँच को खतरनाक कचरे के रूप में विनियमित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "क्या बगीचे की नली पीने के पानी में सीसा छोड़ सकती है?",
+      "summary": "हाँ: परीक्षण में कुछ PVC बगीचे की नलियों में सीसा और उनमें खड़े छोड़े गए पानी में 13 से 20 ppb सीसा पाया गया, इसलिए नली का पानी पीने का पानी नहीं है।",
+      "content_text": "हाँ: परीक्षण में कुछ PVC बगीचे की नलियों में सीसा और उनमें खड़े छोड़े गए पानी में 13 से 20 ppb सीसा पाया गया, इसलिए नली का पानी पीने का पानी नहीं है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "स्कूल के पीने के पानी में सीसे के लिए EPA 3Ts कार्यक्रम क्या है?",
+      "summary": "EPA का 3Ts — प्रशिक्षण, परीक्षण और कार्रवाई करना — एक स्वैच्छिक टूलकिट है जो स्कूलों और बाल देखभाल सुविधाओं को पीने के पानी में सीसा खोजने और ठीक करने में मदद करता है।",
+      "content_text": "EPA का 3Ts — प्रशिक्षण, परीक्षण और कार्रवाई करना — एक स्वैच्छिक टूलकिट है जो स्कूलों और बाल देखभाल सुविधाओं को पीने के पानी में सीसा खोजने और ठीक करने में मदद करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "संयुक्त राज्य अमेरिका के जल तंत्रों को अक्टूबर 2024 तक सीसा सेवा लाइनों की सूची क्यों बनानी पड़ी?",
+      "summary": "EPA के Lead and Copper Rule Revisions ने जल तंत्रों से सीसा पाइप खोजने के लिए 16 अक्टूबर 2024 तक हर सेवा लाइन की सूची बनाने की मांग की।",
+      "content_text": "EPA के Lead and Copper Rule Revisions ने जल तंत्रों से सीसा पाइप खोजने के लिए 16 अक्टूबर 2024 तक हर सेवा लाइन की सूची बनाने की मांग की।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "प्लंबिंग उत्पादों में सीसे के बारे में NSF/ANSI 61 और NSF/ANSI 372 क्या प्रमाणित करते हैं?",
+      "summary": "NSF/ANSI 372 किसी उत्पाद की भारित-औसत सीसा मात्रा को प्रमाणित करता है; NSF/ANSI 61 यह परीक्षण करता है कि उत्पाद वास्तव में पीने के पानी में क्या छोड़ता है।",
+      "content_text": "NSF/ANSI 372 किसी उत्पाद की भारित-औसत सीसा मात्रा को प्रमाणित करता है; NSF/ANSI 61 यह परीक्षण करता है कि उत्पाद वास्तव में पीने के पानी में क्या छोड़ता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "2011 से संयुक्त राज्य अमेरिका कानून के तहत प्लंबिंग के लिए सीसा-मुक्त का अर्थ क्या है?",
+      "summary": "2011 से, अमेरिकी कानून में सीसा-मुक्त प्लंबिंग का अर्थ पानी द्वारा छुई जाने वाली सतहों पर 0.25% सीसे से अधिक का भारित औसत नहीं है।",
+      "content_text": "2011 से, अमेरिकी कानून में सीसा-मुक्त प्लंबिंग का अर्थ पानी द्वारा छुई जाने वाली सतहों पर 0.25% सीसे से अधिक का भारित औसत नहीं है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "वियतनाम सजावटी पेंट के लिए कौन सी सीसा सीमा निर्धारित करता है?",
+      "summary": "वियतनाम का QCVN 08:2020/BCT पेंट में सीसे को पहले पाँच वर्षों के लिए 600 ppm तक सीमित करता है, 1 जुलाई 2027 से 90 ppm तक कड़ा होता है।",
+      "content_text": "वियतनाम का QCVN 08:2020/BCT पेंट में सीसे को पहले पाँच वर्षों के लिए 600 ppm तक सीमित करता है, 1 जुलाई 2027 से 90 ppm तक कड़ा होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "IPEN दुनिया भर में बिकने वाले सीसा पेंट की जांच कैसे करता है?",
+      "summary": "IPEN साझेदार स्थानीय दुकानों में नया पेंट खरीदते हैं और प्रयोगशालाओं में उसका कुल सीसा जांचते हैं, परिणामों की तुलना स्वास्थ्य एजेंसियों द्वारा अनुशंसित 90 ppm सीमा से करते हैं।",
+      "content_text": "IPEN साझेदार स्थानीय दुकानों में नया पेंट खरीदते हैं और प्रयोगशालाओं में उसका कुल सीसा जांचते हैं, परिणामों की तुलना स्वास्थ्य एजेंसियों द्वारा अनुशंसित 90 ppm सीमा से करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "वियतनाम के Dong Mai गाँव में सीसा पुनर्चक्रण ने बच्चों को कैसे उजागर किया?",
+      "summary": "Dong Mai में, 2011 अध्ययन में जांचे गए हर बच्चे का रक्त सीसा स्तर उच्च था, और 28% 45 माइक्रोग्राम प्रति डेसीलीटर पर या उससे ऊपर थे।",
+      "content_text": "Dong Mai में, 2011 अध्ययन में जांचे गए हर बच्चे का रक्त सीसा स्तर उच्च था, और 28% 45 माइक्रोग्राम प्रति डेसीलीटर पर या उससे ऊपर थे।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "Herculaneum, Missouri में Doe Run स्मेल्टर बंद होने से क्या बदला?",
+      "summary": "Doe Run ने संघीय सहमति डिक्री के तहत 2013 के अंत तक अपना Herculaneum सीसा स्मेल्टर बंद कर दिया, वहाँ एक सदी के बाद प्राथमिक सीसा स्मेल्टिंग समाप्त की।",
+      "content_text": "Doe Run ने संघीय सहमति डिक्री के तहत 2013 के अंत तक अपना Herculaneum सीसा स्मेल्टर बंद कर दिया, वहाँ एक सदी के बाद प्राथमिक सीसा स्मेल्टिंग समाप्त की।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "सीसा-मिलावटी अफ़ीम ने ईरान में उपयोगकर्ताओं को कैसे विषाक्त किया?",
+      "summary": "ईरान में 2016 में, वजन बढ़ाने के लिए सीसे से काटी गई अफ़ीम ने उपयोगकर्ताओं को 1,124 माइक्रोग्राम प्रति डेसीलीटर तक रक्त सीसा और गंभीर पेट दर्द के साथ छोड़ दिया।",
+      "content_text": "ईरान में 2016 में, वजन बढ़ाने के लिए सीसे से काटी गई अफ़ीम ने उपयोगकर्ताओं को 1,124 माइक्रोग्राम प्रति डेसीलीटर तक रक्त सीसा और गंभीर पेट दर्द के साथ छोड़ दिया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "कला सामग्री में सीसे के लिए LHAMA लेबलिंग नियम क्या है?",
+      "summary": "LHAMA के तहत, अमेरिका में बिकने वाली कला सामग्री को विषविज्ञानी समीक्षा और ASTM D-4236 अनुरूपता कथन चाहिए; दीर्घकालिक खतरों को लेबल किया जाना चाहिए।",
+      "content_text": "LHAMA के तहत, अमेरिका में बिकने वाली कला सामग्री को विषविज्ञानी समीक्षा और ASTM D-4236 अनुरूपता कथन चाहिए; दीर्घकालिक खतरों को लेबल किया जाना चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "अफ़ग़ान प्रेशर कुकरों ने King County में सीसे की चेतावनी क्यों उठाई?",
+      "summary": "King County ने चेतावनी दी कि कुछ आयातित अफ़ग़ान प्रेशर कुकरों से भोजन में उच्च सीसा रिसता था, और परिवारों को उनका उपयोग बंद करने की सलाह दी।",
+      "content_text": "King County ने चेतावनी दी कि कुछ आयातित अफ़ग़ान प्रेशर कुकरों से भोजन में उच्च सीसा रिसता था, और परिवारों को उनका उपयोग बंद करने की सलाह दी।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "FDA ने आयातित इमली और मैक्सिकन-शैली की कैंडी में सीसे के बारे में चेतावनी क्यों दी है?",
+      "summary": "FDA मार्गदर्शन छोटे बच्चों द्वारा अक्सर खाई जाने वाली कैंडी में सीसे की सीमा 0.1 ppm रखता है, आयातित मैक्सिकन-शैली की कैंडी में आवरण, मिर्च और नमक से सीसा आने के बाद।",
+      "content_text": "FDA मार्गदर्शन छोटे बच्चों द्वारा अक्सर खाई जाने वाली कैंडी में सीसे की सीमा 0.1 ppm रखता है, आयातित मैक्सिकन-शैली की कैंडी में आवरण, मिर्च और नमक से सीसा आने के बाद।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "टैटू स्याहियों पर EU प्रतिबंध सीसे के लिए क्या मांग करता है?",
+      "summary": "4 जनवरी 2022 से, EU REACH प्रविष्टि 75 ने टैटू स्याहियों और स्थायी मेक-अप में सीसे की सीमा भार के अनुसार 0.00007% रखी है, लगभग 0.7 ppm।",
+      "content_text": "4 जनवरी 2022 से, EU REACH प्रविष्टि 75 ने टैटू स्याहियों और स्थायी मेक-अप में सीसे की सीमा भार के अनुसार 0.00007% रखी है, लगभग 0.7 ppm।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "FDA ने बाल रंगों में लेड एसीटेट पर प्रतिबंध क्यों लगाया?",
+      "summary": "FDA ने अनुमत बाल रंग वर्णक योजकों से लेड एसीटेट हटा दिया, जिससे संयुक्त राज्य अमेरिका में बिकने वाले प्रगतिशील बाल रंगों में इसका उपयोग समाप्त हो गया।",
+      "content_text": "FDA ने अनुमत बाल रंग वर्णक योजकों से लेड एसीटेट हटा दिया, जिससे संयुक्त राज्य अमेरिका में बिकने वाले प्रगतिशील बाल रंगों में इसका उपयोग समाप्त हो गया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "वाशिंगटन राज्य कुकवेयर में सीसे को कैसे सीमित करता है?",
+      "summary": "वाशिंगटन 2026 से एल्युमीनियम और पीतल के कुकवेयर में सीसे की सीमा 90 ppm रखता है, 2027 से जानबूझकर मिलाए गए सीसे पर प्रतिबंध लगाता है, फिर बर्तनों और पैनों के लिए सीमा और कड़ी करता है।",
+      "content_text": "वाशिंगटन 2026 से एल्युमीनियम और पीतल के कुकवेयर में सीसे की सीमा 90 ppm रखता है, 2027 से जानबूझकर मिलाए गए सीसे पर प्रतिबंध लगाता है, फिर बर्तनों और पैनों के लिए सीमा और कड़ी करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "कैलिफ़ोर्निया कुकवेयर पर किस प्रकार की लेड (सीसा) चेतावनियों की मांग करता है?",
+      "summary": "कैलिफ़ोर्निया कुकवेयर में लेड पर प्रतिबंध नहीं लगाता है; 2024 से AB 1200 के तहत निर्माताओं के लिए यह अनिवार्य है कि वे लेबल और ऑनलाइन माध्यम पर जानबूझकर मिलाए गए लेड का नाम दें।",
+      "content_text": "कैलिफ़ोर्निया कुकवेयर में लेड पर प्रतिबंध नहीं लगाता है; 2024 से AB 1200 के तहत निर्माताओं के लिए यह अनिवार्य है कि वे लेबल और ऑनलाइन माध्यम पर जानबूझकर मिलाए गए लेड का नाम दें।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "आर्द्रभूमियों पर लेड शॉट (सीसे के छर्रे) पर यूरोपीय संघ के प्रतिबंध की क्या आवश्यकता है?",
+      "summary": "कमिश्रिन रेग्यूलेशन (EU) 2021/57 जलपक्षियों की सुरक्षा के लिए यूरोपीय संघ की आर्द्रभूमियों में और उससे 100 मीटर के दायरे में लेड शॉट के इस्तेमाल और उसे ले जाने पर प्रतिबंध लगाता है।",
+      "content_text": "कमिश्रिन रेग्यूलेशन (EU) 2021/57 जलपक्षियों की सुरक्षा के लिए यूरोपीय संघ की आर्द्रभूमियों में और उससे 100 मीटर के दायरे में लेड शॉट के इस्तेमाल और उसे ले जाने पर प्रतिबंध लगाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "लेड रीसाइक्लिंग में इलेक्ट्रोविनिंग क्या है?",
+      "summary": "इलेक्ट्रोविनिंग बैटरी पेस्ट या स्क्रैप से एसिड में लेड को घोलती है और इलेक्ट्रिक करंट का उपयोग करके इसे कैथोड पर शुद्ध धातु के रूप में जमा करती है।",
+      "content_text": "इलेक्ट्रोविनिंग बैटरी पेस्ट या स्क्रैप से एसिड में लेड को घोलती है और इलेक्ट्रिक करंट का उपयोग करके इसे कैथोड पर शुद्ध धातु के रूप में जमा करती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "बैटरी रीसाइक्लिंग से पहले लेड पेस्ट का डिसल्फराइजेशन कैसे किया जाता है?",
+      "summary": "डिसल्फराइजेशन, गलाने से पहले क्षार (अल्कली) के साथ बैटरी पेस्ट में मौजूद लेड सल्फेट को कार्बोनेट या ऑक्साइड में बदल देता है, जिससे सल्फर का उत्सर्जन कम होता है।",
+      "content_text": "डिसल्फराइजेशन, गलाने से पहले क्षार (अल्कली) के साथ बैटरी पेस्ट में मौजूद लेड सल्फेट को कार्बोनेट या ऑक्साइड में बदल देता है, जिससे सल्फर का उत्सर्जन कम होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "रेलवे सिग्नलिंग प्रणालियाँ लेड-एसिड स्टैंडबाय बैटरियों पर क्यों निर्भर करती हैं?",
+      "summary": "रेलवे सिग्नलिंग में लेड-एसिड स्टैंडबाय बैटरियों का उपयोग किया जाता है क्योंकि बिजली गुल होने पर सिग्नलिंग को सुरक्षित रूप से विफल (फेल सेफ) होना चाहिए, और फ्लोट सेवा सिद्ध तथा निगरानी योग्य होती है।",
+      "content_text": "रेलवे सिग्नलिंग में लेड-एसिड स्टैंडबाय बैटरियों का उपयोग किया जाता है क्योंकि बिजली गुल होने पर सिग्नलिंग को सुरक्षित रूप से विफल (फेल सेफ) होना चाहिए, और फ्लोट सेवा सिद्ध तथा निगरानी योग्य होती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "विमान की लेड-एसिड बैटरी कार की बैटरी से किस प्रकार भिन्न होती हैं?",
+      "summary": "विमान की लेड-एसिड बैटरियों को विमानन मानकों के अनुसार निर्मित, वेंटेड, परीक्षण और रखरखाव किया जाता है, जिसमें सख्त क्षमता जाँच और प्रतिस्थापन के नियम शामिल हैं।",
+      "content_text": "विमान की लेड-एसिड बैटरियों को विमानन मानकों के अनुसार निर्मित, वेंटेड, परीक्षण और रखरखाव किया जाता है, जिसमें सख्त क्षमता जाँच और प्रतिस्थापन के नियम शामिल हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "स्टार्ट-स्टॉप कार की बैटरियों में डायनेमिक चार्ज स्वीकार्यता (डायनेमिक चार्ज एक्सेप्टेंस) क्या है?",
+      "summary": "डायनेमिक चार्ज स्वीकार्यता यह मापती है कि कोई बैटरी रीजेनरेटिव ब्रेकिंग (पुनर्योजी ब्रेकिंग) के संक्षिप्त चार्ज पल्सेस को कितनी अच्छी तरह अवशोषित करती है; यह स्टार्ट-स्टॉप ईंधन बचत तय करती है।",
+      "content_text": "डायनेमिक चार्ज स्वीकार्यता यह मापती है कि कोई बैटरी रीजेनरेटिव ब्रेकिंग (पुनर्योजी ब्रेकिंग) के संक्षिप्त चार्ज पल्सेस को कितनी अच्छी तरह अवशोषित करती है; यह स्टार्ट-स्टॉप ईंधन बचत तय करती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "फ़ॉर्कलिफ्ट बैटरियों के लिए सिंगल-पॉइंट वॉटरिंग सिस्टम क्या है?",
+      "summary": "एक सिंगल-पॉइंट वॉटरिंग सिस्टम लेवल वाल्व की मदद से फ़ॉर्कलिफ्ट बैटरी के सभी सेलों को एक फिल पॉइंट से जोड़ता है, जिससे पानी डालना तेज़ और सुरक्षित हो जाता है।",
+      "content_text": "एक सिंगल-पॉइंट वॉटरिंग सिस्टम लेवल वाल्व की मदद से फ़ॉर्कलिफ्ट बैटरी के सभी सेलों को एक फिल पॉइंट से जोड़ता है, जिससे पानी डालना तेज़ और सुरक्षित हो जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "रिसाव रोकने वाले पैलेट और बंड (स्पिल कंटेनमेंट पैलेट और बंड) संगृहीत लेड-एसिड बैटरी के लिए कैसे काम करते हैं?",
+      "summary": "स्पिल पैलेट और बंड द्वितीयक रोकथाम के उपाय हैं जो लीक हो रही बैटरियों से एसिड को रोकते हैं, और निपटान होने तक इसे मिट्टी और नालियों से दूर रखते हैं।",
+      "content_text": "स्पिल पैलेट और बंड द्वितीयक रोकथाम के उपाय हैं जो लीक हो रही बैटरियों से एसिड को रोकते हैं, और निपटान होने तक इसे मिट्टी और नालियों से दूर रखते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "पनडुब्बियों पर लेड-एसिड बैटरी का उपयोग कैसे किया जाता है और वेंटिलेशन क्यों महत्वपूर्ण है?",
+      "summary": "पारंपरिक पनडुब्बियां पानी के भीतर प्रणोदन के लिए बड़े लेड-एसिड बैटरी बैंकों का उपयोग करती हैं; वेंटिलेशन इसलिए मायने रखता है क्योंकि चार्जिंग के दौरान हाइड्रोजन और एसिड मिस्ट (अम्ल धुंध) निकलती है।",
+      "content_text": "पारंपरिक पनडुब्बियां पानी के भीतर प्रणोदन के लिए बड़े लेड-एसिड बैटरी बैंकों का उपयोग करती हैं; वेंटिलेशन इसलिए मायने रखता है क्योंकि चार्जिंग के दौरान हाइड्रोजन और एसिड मिस्ट (अम्ल धुंध) निकलती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "डेटा सेंटर अभी भी बैकअप पावर के लिए लेड-एसिड बैटरी का उपयोग क्यों करते हैं?",
+      "summary": "जैसे-जैसे लिथियम-आयन विकल्प बढ़ रहे हैं, डेटा सेंटर सिद्ध विश्वसनीयता, अनुमानित विफलता, कम लागत और परिपक्व रीसाइक्लिंग के लिए लेड-एसिड यूपीएस बैटरी का उपयोग जारी रखते हैं।",
+      "content_text": "जैसे-जैसे लिथियम-आयन विकल्प बढ़ रहे हैं, डेटा सेंटर सिद्ध विश्वसनीयता, अनुमानित विफलता, कम लागत और परिपक्व रीसाइक्लिंग के लिए लेड-एसिड यूपीएस बैटरी का उपयोग जारी रखते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "बाइपोलर लेड-एसिड बैटरी क्या है?",
+      "summary": "एक बाइपोलर लेड-एसिड बैटरी साझा प्लेटों पर सेलों को एक के ऊपर एक व्यवस्थित करती है, जिनका एक चेहरा पॉजिटिव और दूसरा नेगेटिव होता है, जिससे रेजिस्टेंस और वजन कम होता है।",
+      "content_text": "एक बाइपोलर लेड-एसिड बैटरी साझा प्लेटों पर सेलों को एक के ऊपर एक व्यवस्थित करती है, जिनका एक चेहरा पॉजिटिव और दूसरा नेगेटिव होता है, जिससे रेजिस्टेंस और वजन कम होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "लेड-एसिड बैटरी सेपरेटर (विभाजक) किस चीज़ से बना होता है और यह क्यों महत्वपूर्ण है?",
+      "summary": "फ्लडेड बैटरियों में सेपरेटर माइक्रोपोरस पॉलीएथलीन से बने होते हैं या एजीएम (AGM) डिज़ाइनों में ग्लास-फाइबर मैट से, जो एसिड आयनों को गुजरने देते हुए शॉर्ट सर्किट को रोकते हैं।",
+      "content_text": "फ्लडेड बैटरियों में सेपरेटर माइक्रोपोरस पॉलीएथलीन से बने होते हैं या एजीएम (AGM) डिज़ाइनों में ग्लास-फाइबर मैट से, जो एसिड आयनों को गुजरने देते हुए शॉर्ट सर्किट को रोकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "बर्फ के क्रोड (आइस कोर) रोमन काल से लेकर पेट्रोल युग तक सीसे के प्रदूषण को कैसे दर्शाते हैं?",
+      "summary": "बर्फ के क्रोड तारीख के हिसाब से तय की गई परतों में हवा में मौजूद सीसे को सुरक्षित रखते हैं, जिससे यह पता चलता है कि रोमन काल में गलाने के काम के साथ प्रदूषण बढ़ा, फिर लेड-युक्त पेट्रोल के समय दोबारा बढ़ा, और उसके बाद इसमें गिरावट आई।",
+      "content_text": "बर्फ के क्रोड तारीख के हिसाब से तय की गई परतों में हवा में मौजूद सीसे को सुरक्षित रखते हैं, जिससे यह पता चलता है कि रोमन काल में गलाने के काम के साथ प्रदूषण बढ़ा, फिर लेड-युक्त पेट्रोल के समय दोबारा बढ़ा, और उसके बाद इसमें गिरावट आई।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "क्या नदियों और झीलों की तली में तलछट (सेडिमेंट) में सीसा जमा हो सकता है?",
+      "summary": "हाँ: सीसा कणों से बंध जाता है और नदी तथा झील की तलछट में बैठ जाता है, जो दशकों तक बना रहता है और बाढ़ या ड्रेजिंग के साथ फिर से गतिशील हो सकता है।",
+      "content_text": "हाँ: सीसा कणों से बंध जाता है और नदी तथा झील की तलछट में बैठ जाता है, जो दशकों तक बना रहता है और बाढ़ या ड्रेजिंग के साथ फिर से गतिशील हो सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-wheat-flour/",
+      "title": "क्या गेहूं के आटे में सीसा (लेड) होता है?",
+      "summary": "मिट्टी और जमाव से गेहूं के आटे में सीसे के अंश हो सकते हैं; एफडीए की निगरानी इसकी जांच करती है, और विनियमित आपूर्ति में इसका स्तर कम होता है।",
+      "content_text": "मिट्टी और जमाव से गेहूं के आटे में सीसे के अंश हो सकते हैं; एफडीए की निगरानी इसकी जांच करती है, और विनियमित आपूर्ति में इसका स्तर कम होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "मसालों और अन्य खाद्य पदार्थों के लिए कोडेक्स कौन सी सीसा सीमाएँ तय करता है?",
+      "summary": "कोडेक्स दूषित पदार्थ मानक खाद्य पदार्थों में सीसे के अधिकतम स्तर तय करता है, जिससे सरकारों और व्यापारियों को मसालों और अन्य चीज़ों के लिए एक साझा संदर्भ मिलता है।",
+      "content_text": "कोडेक्स दूषित पदार्थ मानक खाद्य पदार्थों में सीसे के अधिकतम स्तर तय करता है, जिससे सरकारों और व्यापारियों को मसालों और अन्य चीज़ों के लिए एक साझा संदर्भ मिलता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "एफडीए की 'क्लोज़र टू ज़ीरो' योजना शिशु आहार में सीसे के लिए कार्रवाई स्तर कैसे निर्धारित करती है?",
+      "summary": "एफडीए की 'क्लोज़र टू ज़ीरो' योजना ने अधिकांश शिशु आहार के लिए 10 ppb और जड़ वाली सब्जियों तथा सूखे शिशु अनाजों के लिए 20 ppb के कार्रवाई स्तर निर्धारित किए हैं।",
+      "content_text": "एफडीए की 'क्लोज़र टू ज़ीरो' योजना ने अधिकांश शिशु आहार के लिए 10 ppb और जड़ वाली सब्जियों तथा सूखे शिशु अनाजों के लिए 20 ppb के कार्रवाई स्तर निर्धारित किए हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "खाद्य पदार्थों में सीसे (lead) के लिए यूरोपीय संघ का कानून अधिकतम स्तर क्या तय करता है?",
+      "summary": "कमीशन रेगुलेशन (EU) 2023/915 खाद्य पदार्थों के लिए अलग-अलग अधिकतम सीसा स्तर तय करता है, जो तरल शिशु फार्मूला में 0.010 mg/kg से शुरू होता है।",
+      "content_text": "कमीशन रेगुलेशन (EU) 2023/915 खाद्य पदार्थों के लिए अलग-अलग अधिकतम सीसा स्तर तय करता है, जो तरल शिशु फार्मूला में 0.010 mg/kg से शुरू होता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-wine/",
+      "title": "क्या वाइन में सीसा होता है?",
+      "summary": "वाइन में मिट्टी, धूल और उपकरणों से सीसा (लेड) के सूक्ष्म अंश हो सकते हैं; यूरोपीय संघ (EU) का कानून 2022 की फसल से शुरू होने वाली वाइन में सीसे की मात्रा 0.10 mg/kg तक सीमित करता है।",
+      "content_text": "वाइन में मिट्टी, धूल और उपकरणों से सीसा (लेड) के सूक्ष्म अंश हो सकते हैं; यूरोपीय संघ (EU) का कानून 2022 की फसल से शुरू होने वाली वाइन में सीसे की मात्रा 0.10 mg/kg तक सीमित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-maple-syrup/",
+      "title": "क्या मेपल सिरप में सीसा होता है?",
+      "summary": "पुराने गैल्वेनाइज्ड बाल्टियों, सीसे से सोल्डर किए गए उपकरणों और जमाव से मेपल सिरप में सीसा आ सकता है; आधुनिक फूड-ग्रेड उपकरण स्तर को कम रखते हैं।",
+      "content_text": "पुराने गैल्वेनाइज्ड बाल्टियों, सीसे से सोल्डर किए गए उपकरणों और जमाव से मेपल सिरप में सीसा आ सकता है; आधुनिक फूड-ग्रेड उपकरण स्तर को कम रखते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "क्या खेल के मैदानों की रबर मल्च में सीसा हो सकता है?",
+      "summary": "पुनर्चक्रित टायर रबर मल्च में सीसा हो सकता है; खेल के मैदान के निर्णयों में इसके स्रोत, स्थिति, संपर्क शोध और विकल्पों पर विचार किया जाना चाहिए।",
+      "content_text": "पुनर्चक्रित टायर रबर मल्च में सीसा हो सकता है; खेल के मैदान के निर्णयों में इसके स्रोत, स्थिति, संपर्क शोध और विकल्पों पर विचार किया जाना चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "जंगली आग की राख जले हुए मोहल्लों में सीसा (लेड) के जोखिम को कैसे बदल देती है?",
+      "summary": "जले हुए भवनों की जंगली आग की राख में पेंट और घरेलू सामानों का सीसा (लेड) केंद्रित हो सकता है, इसलिए राख और मलबा सीसे से दूषित हो सकता है।",
+      "content_text": "जले हुए भवनों की जंगली आग की राख में पेंट और घरेलू सामानों का सीसा (लेड) केंद्रित हो सकता है, इसलिए राख और मलबा सीसे से दूषित हो सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "दूषित भूमि से मिट्टी की धुलाई (सॉइल वॉशिंग) लेड को कैसे हटाती है?",
+      "summary": "मिट्टी की धुलाई में लेड को निपटान के लिए एक छोटे बारीक अंश में केंद्रित करने के लिए पानी, पृथक्करण और कभी-कभी रासायनिक निष्कर्षण का उपयोग किया जाता है।",
+      "content_text": "मिट्टी की धुलाई में लेड को निपटान के लिए एक छोटे बारीक अंश में केंद्रित करने के लिए पानी, पृथक्करण और कभी-कभी रासायनिक निष्कर्षण का उपयोग किया जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "क्या पौधे फाइटोरेमेडिएशन के माध्यम से दूषित मिट्टी से लेड (सीसा) को हटा सकते हैं?",
+      "summary": "पौधे मिट्टी में लेड को स्थिर कर सकते हैं और कुछ इसे धीरे-धीरे निकालते हैं, लेकिन लेड की कम गतिशीलता के कारण फाइटोरेमेडिएशन मुख्य रूप से दीर्घकालिक रोकथाम है।",
+      "content_text": "पौधे मिट्टी में लेड को स्थिर कर सकते हैं और कुछ इसे धीरे-धीरे निकालते हैं, लेकिन लेड की कम गतिशीलता के कारण फाइटोरेमेडिएशन मुख्य रूप से दीर्घकालिक रोकथाम है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "लीड एबेटमेंट के बाद क्लीयरेंस टेस्टिंग क्या है और इसे किसे करना चाहिए?",
+      "summary": "क्लीयरेंस टेस्टिंग, एबेटमेंट फर्म से स्वतंत्र किसी प्रमाणित इंस्पेक्टर या रिस्क असेसमेंट करने वाले व्यक्ति द्वारा लीड के काम के बाद की जाने वाली स्वतंत्र डस्ट-वाइप सैंपलिंग है।",
+      "content_text": "क्लीयरेंस टेस्टिंग, एबेटमेंट फर्म से स्वतंत्र किसी प्रमाणित इंस्पेक्टर या रिस्क असेसमेंट करने वाले व्यक्ति द्वारा लीड के काम के बाद की जाने वाली स्वतंत्र डस्ट-वाइप सैंपलिंग है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "एक्सआरएफ (XRF) विश्लेषक पेंट को हटाए बिना उसमें सीसे की मात्रा कैसे मापता है?",
+      "summary": "एक एक्सआरएफ विश्लेषक पेंट पर एक्स-किरणें डालता है और सीसे के परमाणुओं से होने वाले फ्लोरोसेंस को मापता है, जिससे सेकंड से लेकर मिनटों के भीतर मौके पर ही सीसे का भार पता चल जाता है।",
+      "content_text": "एक एक्सआरएफ विश्लेषक पेंट पर एक्स-किरणें डालता है और सीसे के परमाणुओं से होने वाले फ्लोरोसेंस को मापता है, जिससे सेकंड से लेकर मिनटों के भीतर मौके पर ही सीसे का भार पता चल जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/hi/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "मेडिकेड से जुड़े बच्चों की रक्त में सीसे की जांच किस उम्र में होनी चाहिए?",
+      "summary": "मेडिकेड के तहत 12 और 24 महीने की उम्र में रक्त में सीसे की जांच कराना अनिवार्य है, साथ ही उन बच्चों के लिए 24 से 72 महीने की उम्र में एक कैच-अप टेस्ट (छूटे हुए बच्चों के लिए जांच) का नियम है जिनका कोई पिछला रिकॉर्ड नहीं है।",
+      "content_text": "मेडिकेड के तहत 12 और 24 महीने की उम्र में रक्त में सीसे की जांच कराना अनिवार्य है, साथ ही उन बच्चों के लिए 24 से 72 महीने की उम्र में एक कैच-अप टेस्ट (छूटे हुए बच्चों के लिए जांच) का नियम है जिनका कोई पिछला रिकॉर्ड नहीं है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "क्या लेड का संपर्क बच्चे की स्कूल की तैयारी और परीक्षा के अंकों को प्रभावित कर सकता है?",
+      "summary": "हाँ: बचपन में लेड के संपर्क में आना स्कूल की तैयारी, बुद्धिमत्ता (IQ) और मानकीकृत परीक्षा के अंकों में कमी से जुड़ा हुआ है, और रक्त में लेड के कम स्तर पर भी इसके प्रभाव देखे जा सकते हैं।",
+      "content_text": "हाँ: बचपन में लेड के संपर्क में आना स्कूल की तैयारी, बुद्धिमत्ता (IQ) और मानकीकृत परीक्षा के अंकों में कमी से जुड़ा हुआ है, और रक्त में लेड के कम स्तर पर भी इसके प्रभाव देखे जा सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "वयस्कों में हृदय संबंधी मृत्यु से सीसा (लेड) कैसे जुड़ा है?",
+      "summary": "बड़े समूह अध्ययन (कोहॉर्ट स्टडीज) रक्त में सीसे के कम स्तर को भी अधिक हृदय संबंधी मृत्यु दर से जोड़ते हैं, और सीसे को हृदय संबंधी जोखिम कारक के रूप में मान्यता प्राप्त है।",
+      "content_text": "बड़े समूह अध्ययन (कोहॉर्ट स्टडीज) रक्त में सीसे के कम स्तर को भी अधिक हृदय संबंधी मृत्यु दर से जोड़ते हैं, और सीसे को हृदय संबंधी जोखिम कारक के रूप में मान्यता प्राप्त है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "क्या लंबे समय तक सीसा (लेड) के संपर्क में रहने से हड्डियां कमजोर हो सकती हैं और फ्रैक्चर का जोखिम बढ़ सकता है?",
+      "summary": "सीसा जीवनभर हड्डियों में जमा होता रहता है और जीवन के बाद के चरणों में कम हड्डियों के घनत्व (बोन डेंसिटी) और फ्रैक्चर के उच्च जोखिम से जुड़ा हुआ है।",
+      "content_text": "सीसा जीवनभर हड्डियों में जमा होता रहता है और जीवन के बाद के चरणों में कम हड्डियों के घनत्व (बोन डेंसिटी) और फ्रैक्चर के उच्च जोखिम से जुड़ा हुआ है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "क्या गर्भावस्था के दौरान लेड (सीसा) के संपर्क में आने से समय से पहले जन्म का जोखिम बढ़ सकता है?",
+      "summary": "हाँ: गर्भावस्था में लेड के संपर्क में आना समय से पहले जन्म के अधिक जोखिम और भ्रूण के कम विकास से जुड़ा है, इसलिए संपर्क को शुरुआती दौर में ही कम किया जाना चाहिए।",
+      "content_text": "हाँ: गर्भावस्था में लेड के संपर्क में आना समय से पहले जन्म के अधिक जोखिम और भ्रूण के कम विकास से जुड़ा है, इसलिए संपर्क को शुरुआती दौर में ही कम किया जाना चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "बच्चों में सीसे का संपर्क ध्यान और एडीएचडी के लक्षणों को कैसे प्रभावित करता है?",
+      "summary": "बच्चों में सीसे का संपर्क ध्यान संबंधी समस्याओं, अतिसक्रियता और एडीएचडी के लक्षणों से जुड़ा हुआ है, और कम स्तर पर भी इसके प्रभावों के प्रमाण मिलते हैं।",
+      "content_text": "बच्चों में सीसे का संपर्क ध्यान संबंधी समस्याओं, अतिसक्रियता और एडीएचडी के लक्षणों से जुड़ा हुआ है, और कम स्तर पर भी इसके प्रभावों के प्रमाण मिलते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "पुराने पेंट वाले स्टील को काटते समय जहाज तोड़ने वाले श्रमिकों को लेड (सीसे) के किन जोखिमों का सामना करना पड़ता है?",
+      "summary": "जहाज तोड़ने वाले श्रमिक जो लेड-पेंट वाले स्टील को काटते हैं, वे लेड के धुएं और धूल में सांस लेते हैं, अक्सर बहुत कम सुरक्षा के साथ; ILO के दिशा-निर्देश आवश्यक नियंत्रण तय करते हैं।",
+      "content_text": "जहाज तोड़ने वाले श्रमिक जो लेड-पेंट वाले स्टील को काटते हैं, वे लेड के धुएं और धूल में सांस लेते हैं, अक्सर बहुत कम सुरक्षा के साथ; ILO के दिशा-निर्देश आवश्यक नियंत्रण तय करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "पुलों को रंगने वाले कामगारों को दोबारा रंगाई के काम के दौरान सीसे से कैसे बचाया जाता है?",
+      "summary": "OSHA का निर्माण सीसा मानक, जोखिम मूल्यांकन, रोकथाम, वेंटिलेशन, रेस्पिरेटर और रक्त सीसा निगरानी के माध्यम से पुल पेंटर्स की रक्षा करता है।",
+      "content_text": "OSHA का निर्माण सीसा मानक, जोखिम मूल्यांकन, रोकथाम, वेंटिलेशन, रेस्पिरेटर और रक्त सीसा निगरानी के माध्यम से पुल पेंटर्स की रक्षा करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "रेडिएटर रिपेयर की दुकानें कामगारों के बच्चों के लिए लेड (सीसा) के संपर्क में आने का जोखिम क्यों पैदा करती हैं?",
+      "summary": "रेडिएटर की मरम्मत के दौरान लेड सोल्डर को गर्म किया जाता है, जिससे धुआं और धूल पैदा होती है जिसे कामगार अपने कपड़ों, त्वचा और वाहनों पर घर ले जा सकते हैं, जिससे उनके बच्चे इसके संपर्क में आ जाते हैं।",
+      "content_text": "रेडिएटर की मरम्मत के दौरान लेड सोल्डर को गर्म किया जाता है, जिससे धुआं और धूल पैदा होती है जिसे कामगार अपने कपड़ों, त्वचा और वाहनों पर घर ले जा सकते हैं, जिससे उनके बच्चे इसके संपर्क में आ जाते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "क्या कार रेडिएटर कंडेनसर से बनी मूनशाइन (अवैध शराब) में मौजूद सीसा पीने वालों को जहर दे सकता है?",
+      "summary": "हाँ: जिन स्पिरिट्स को कार रेडिएटर और सीसे से टाँके (सोल्डर) गए उपकरणों के माध्यम से आसवित या संघनित किया गया है, उन्होंने पीने वालों में बार-बार गंभीर सीसा विषक्तता (लेड पॉइज़निंग) पैदा की है।",
+      "content_text": "हाँ: जिन स्पिरिट्स को कार रेडिएटर और सीसे से टाँके (सोल्डर) गए उपकरणों के माध्यम से आसवित या संघनित किया गया है, उन्होंने पीने वालों में बार-बार गंभीर सीसा विषक्तता (लेड पॉइज़निंग) पैदा की है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "Daw Tway क्या है और यह पारंपरिक दवा बच्चों को लेड (सीसा) के संपर्क में कैसे ला सकती है?",
+      "summary": "म्यांमार की एक पारंपरिक दवा, Daw Tway, में लेड की उच्च मात्रा पाई गई है और इसने शरणार्थी परिवारों के शिशुओं और बच्चों को जहर के संपर्क में ला दिया है।",
+      "content_text": "म्यांमार की एक पारंपरिक दवा, Daw Tway, में लेड की उच्च मात्रा पाई गई है और इसने शरणार्थी परिवारों के शिशुओं और बच्चों को जहर के संपर्क में ला दिया है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "अजारकॉन क्या है और यह लोक उपचार सीसे की विषाक्तता का जोखिम क्यों पैदा करता है?",
+      "summary": "अजारकॉन एक पारंपरिक नारंगी पाउडर का उपाय है जो काफी हद तक लेड टेट्रॉक्साइड है; पेट की शिकायतों के लिए बच्चों को दिए जाने पर यह गंभीर सीसे की विषाक्तता का कारण बन सकता है।",
+      "content_text": "अजारकॉन एक पारंपरिक नारंगी पाउडर का उपाय है जो काफी हद तक लेड टेट्रॉक्साइड है; पेट की शिकायतों के लिए बच्चों को दिए जाने पर यह गंभीर सीसे की विषाक्तता का कारण बन सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "गैल्वनाइज्ड लोहे के पाइप अपस्ट्रीम के लेड पाइपों से लेड क्यों जमा कर सकते हैं?",
+      "summary": "लेड पाइपों के डाउनस्ट्रीम में मौजूद गैल्वनाइज्ड पाइप जिंक कोटिंग और जंग के पैमानों में लेड को संचित कर सकते हैं, और लेड पाइप के चले जाने के बाद भी वर्षों तक इसे छोड़ते रह सकते हैं।",
+      "content_text": "लेड पाइपों के डाउनस्ट्रीम में मौजूद गैल्वनाइज्ड पाइप जिंक कोटिंग और जंग के पैमानों में लेड को संचित कर सकते हैं, और लेड पाइप के चले जाने के बाद भी वर्षों तक इसे छोड़ते रह सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "ऑर्थोफॉस्फेट संक्षारण नियंत्रण पेयजल में सीसे को कैसे कम करता है?",
+      "summary": "ऑर्थोफॉस्फेट संक्षारण नियंत्रण सीसे के पाइपों के अंदर एक सुरक्षात्मक खनिज परत बनाता है, जिससे पेयजल में घुलने वाले सीसे की मात्रा कम हो जाती है।",
+      "content_text": "ऑर्थोफॉस्फेट संक्षारण नियंत्रण सीसे के पाइपों के अंदर एक सुरक्षात्मक खनिज परत बनाता है, जिससे पेयजल में घुलने वाले सीसे की मात्रा कम हो जाती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "EPA ने 2024 में घरों के लिए मिट्टी में सीसा (लेड) की जांच के क्या स्तर अनुशंसित किए?",
+      "summary": "जनवरी 2024 में EPA ने आवासीय मिट्टी में सीसे की जांच के मार्गदर्शन को घटाकर 200 ppm कर दिया, और जहां बच्चे को सीसे के अन्य स्रोतों का भी सामना करना पड़ता है, वहां इसे 100 ppm कर दिया।",
+      "content_text": "जनवरी 2024 में EPA ने आवासीय मिट्टी में सीसे की जांच के मार्गदर्शन को घटाकर 200 ppm कर दिया, और जहां बच्चे को सीसे के अन्य स्रोतों का भी सामना करना पड़ता है, वहां इसे 100 ppm कर दिया।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "EPA के 2024 के घरों के लिए डस्ट-लेड (धूल-सीसा) जोखिम और क्लीयरेंस मानक क्या हैं?",
+      "summary": "EPA का 2024 का नियम फर्श या खिड़की की सिल्लियों की धूल में किसी भी रिपोर्ट करने योग्य सीसे को एक जोखिम मानता है और क्लीयरेंस को 5, 40 और 100 माइक्रोग्राम प्रति वर्ग फुट पर निर्धारित करता है।",
+      "content_text": "EPA का 2024 का नियम फर्श या खिड़की की सिल्लियों की धूल में किसी भी रिपोर्ट करने योग्य सीसे को एक जोखिम मानता है और क्लीयरेंस को 5, 40 और 100 माइक्रोग्राम प्रति वर्ग फुट पर निर्धारित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "अमेरिका के 2024 के लेड एंड कॉपर रूल इम्प्रूवमेंट्स में क्या बदला?",
+      "summary": "EPA के 2024 के लेड एंड कॉपर रूल इम्प्रूवमेंट्स (Lead and Copper Rule Improvements) के तहत अधिकांश प्रणालियों के लिए दस वर्षों के भीतर लेड सर्विस लाइनों को बदलना और एक्शन लेवल को घटाकर 10 ppb करना अनिवार्य कर दिया गया है।",
+      "content_text": "EPA के 2024 के लेड एंड कॉपर रूल इम्प्रूवमेंट्स (Lead and Copper Rule Improvements) के तहत अधिकांश प्रणालियों के लिए दस वर्षों के भीतर लेड सर्विस लाइनों को बदलना और एक्शन लेवल को घटाकर 10 ppb करना अनिवार्य कर दिया गया है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "यूरोपीय संघ पेयजल निर्देश 2036 के लिए कौन सी सीसा (लीड) सीमा तय करता है?",
+      "summary": "निर्देश (ईयू) 2020/2184 पेयजल में सीसे को फिलहाल 10 माइक्रोگرام प्रति लीटर पर रखता है, और 2036 से इसे कड़ा करके 5 माइक्रोگرام प्रति लीटर कर देता है।",
+      "content_text": "निर्देश (ईयू) 2020/2184 पेयजल में सीसे को फिलहाल 10 माइक्रोگرام प्रति लीटर पर रखता है, और 2036 से इसे कड़ा करके 5 माइक्रोگرام प्रति लीटर कर देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "EU ने 2023 में PVC में लेड (सीसा) को कैसे प्रतिबंधित किया?",
+      "summary": "कम्यूनिकेशन रेगुलेशन (EU) 2023/923 के तहत PVC में लेड की मात्रा को वजन के हिसाब से 0.1 प्रतिशत से नीचे सीमित कर दिया गया है, जिससे नए EU PVC उत्पादों में लेड स्टेबलाइजर्स का इस्तेमाल समाप्त हो गया है।",
+      "content_text": "कम्यूनिकेशन रेगुलेशन (EU) 2023/923 के तहत PVC में लेड की मात्रा को वजन के हिसाब से 0.1 प्रतिशत से नीचे सीमित कर दिया गया है, जिससे नए EU PVC उत्पादों में लेड स्टेबलाइजर्स का इस्तेमाल समाप्त हो गया है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "आभूषणों और उपभोक्ता वस्तुओं में लेड के लिए REACH एनेक्स XVII क्या प्रतिबंधित करता है?",
+      "summary": "REACH एनेक्स XVII की प्रविष्टि 63 आभूषणों और मुंह में जाने वाली उपभोक्ता वस्तुओं में वजन के हिसाब से 0.05 प्रतिशत से अधिक लेड पर प्रतिबंध लगाती है, जिसमें कुछ विशिष्ट छूटें शामिल हैं।",
+      "content_text": "REACH एनेक्स XVII की प्रविष्टि 63 आभूषणों और मुंह में जाने वाली उपभोक्ता वस्तुओं में वजन के हिसाब से 0.05 प्रतिशत से अधिक लेड पर प्रतिबंध लगाती है, जिसमें कुछ विशिष्ट छूटें शामिल हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "ईयू टॉय सेफ्टी डायरेक्टिव (EU Toy Safety Directive) खिलौनों से लेड के माइग्रेशन को कैसे सीमित करता है?",
+      "summary": "ईयू टॉय सेफ्टी डायरेक्टिव खिलौनों से लेड के माइग्रेशन को सूखे पदार्थ के लिए 2.0 mg/kg, तरल या चिपचिपे पदार्थ के लिए 0.5 mg/kg और खुरचकर निकाले गए पदार्थ के लिए 23 mg/kg तक सीमित करता है।",
+      "content_text": "ईयू टॉय सेफ्टी डायरेक्टिव खिलौनों से लेड के माइग्रेशन को सूखे पदार्थ के लिए 2.0 mg/kg, तरल या चिपचिपे पदार्थ के लिए 0.5 mg/kg और खुरचकर निकाले गए पदार्थ के लिए 23 mg/kg तक सीमित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "CPSIA के तहत बच्चों के उत्पादों में लेड (सीसा) के लिए संयुक्त राज्य अमेरिका की सीमाएँ क्या हैं?",
+      "summary": "CPSIA के तहत, अमेरिका के बच्चों के उत्पादों में कुल लेड 100 ppm से अधिक नहीं होना चाहिए, और उन पर पेंट या सतह के लेप (कोटिंग) की सीमा 90 ppm है।",
+      "content_text": "CPSIA के तहत, अमेरिका के बच्चों के उत्पादों में कुल लेड 100 ppm से अधिक नहीं होना चाहिए, और उन पर पेंट या सतह के लेप (कोटिंग) की सीमा 90 ppm है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "2021 में लीडकेयर II (LeadCare II) रक्त लेड परीक्षण किट वापस क्यों मंगाए गए थे?",
+      "summary": "लीडकेयर II किटों को 2021 में इसलिए वापस मंगाया गया था क्योंकि वे झूठे तौर पर कम रक्त लेड परिणाम दे सकती थीं, जिससे बच्चों और गर्भावस्था में लेड विषाक्तता का पता न चल पाने का जोखिम पैदा हो गया था।",
+      "content_text": "लीडकेयर II किटों को 2021 में इसलिए वापस मंगाया गया था क्योंकि वे झूठे तौर पर कम रक्त लेड परिणाम दे सकती थीं, जिससे बच्चों और गर्भावस्था में लेड विषाक्तता का पता न चल पाने का जोखिम पैदा हो गया था।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "2023 में दालचीनी वाली सेब की चटनी (applesauce) को वापस मंगाने की घटना ने बच्चों के भोजन में लेड (सीसा) के बारे में अभिभावकों को क्या सिखाया?",
+      "summary": "2023 में, बच्चों में लेड का स्तर अधिक पाए जाने के बाद छोटे बच्चों के लिए दालचीनी वाली सेब की चटनी के पाउच वापस मंगाए गए थे; मिलावटी दालचीनी इसका स्रोत थी।",
+      "content_text": "2023 में, बच्चों में लेड का स्तर अधिक पाए जाने के बाद छोटे बच्चों के लिए दालचीनी वाली सेब की चटनी के पाउच वापस मंगाए गए थे; मिलावटी दालचीनी इसका स्रोत थी।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "पार्टनर Lead-Free Generation Academy प्रशिक्षण सत्र की मेजबानी कैसे कर सकते हैं?",
+      "summary": "पार्टनर पहले श्रोताओं, संकाय, सुरक्षा, स्थल या ऑनलाइन व्यवस्था और प्रमाण पत्र की ईमानदार शर्तों पर सहमति बनाकर अकादमी प्रशिक्षण सत्र की मेजबानी कर सकते हैं।",
+      "content_text": "पार्टनर पहले श्रोताओं, संकाय, सुरक्षा, स्थल या ऑनलाइन व्यवस्था और प्रमाण पत्र की ईमानदार शर्तों पर सहमति बनाकर अकादमी प्रशिक्षण सत्र की मेजबानी कर सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "शिक्षार्थी अपना एकेडमी प्रमाणपत्र कैसे डाउनलोड और साझा कर सकते हैं?",
+      "summary": "शिक्षार्थी अपने प्रमाणपत्र को PDF के रूप में डाउनलोड या प्रिंट करते हैं और सत्यापन लिंक या QR कोड साझा करते हैं ताकि कोई भी लाइव रजिस्ट्री स्थिति की जांच कर सके।",
+      "content_text": "शिक्षार्थी अपने प्रमाणपत्र को PDF के रूप में डाउनलोड या प्रिंट करते हैं और सत्यापन लिंक या QR कोड साझा करते हैं ताकि कोई भी लाइव रजिस्ट्री स्थिति की जांच कर सके।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "यदि कोई शिक्षार्थी अकादमी परीक्षा में अनुत्तीर्ण हो जाए तो क्या होता है?",
+      "summary": "जो शिक्षार्थी उत्तीर्ण नहीं हो पाता है, उसे 'नॉट-येट' (अभी नहीं) परिणाम मिलता है, साथ ही समीक्षा के लिए विषय दिए जाते हैं। वह मॉक परीक्षा का उपयोग जारी रख सकता है और सात दिनों के बाद नि:शुल्क पुनः परीक्षा दे सकता है।",
+      "content_text": "जो शिक्षार्थी उत्तीर्ण नहीं हो पाता है, उसे 'नॉट-येट' (अभी नहीं) परिणाम मिलता है, साथ ही समीक्षा के लिए विषय दिए जाते हैं। वह मॉक परीक्षा का उपयोग जारी रख सकता है और सात दिनों के बाद नि:शुल्क पुनः परीक्षा दे सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "लीड-फ्री जनरेशन एकेडमी की परीक्षा में शिक्षार्थी दोबारा कैसे शामिल हो सकते हैं?",
+      "summary": "शिक्षार्थी कम से कम सात दिनों के बाद फाउंडेशन परीक्षा को दोबारा दे सकते हैं, जिसमें 30 दिनों के भीतर प्रति फैकल्टी तीन आधिकारिक प्रयास और असीमित मॉक टेस्ट की सुविधा उपलब्ध है।",
+      "content_text": "शिक्षार्थी कम से कम सात दिनों के बाद फाउंडेशन परीक्षा को दोबारा दे सकते हैं, जिसमें 30 दिनों के भीतर प्रति फैकल्टी तीन आधिकारिक प्रयास और असीमित मॉक टेस्ट की सुविधा उपलब्ध है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "उच्च अकादमी प्रमाणपत्र अभी तक क्यों नहीं खुले हैं?",
+      "summary": "उच्च अकादमी प्रमाणपत्र अभी तक इसलिए नहीं खुले हैं क्योंकि इसके लिए पहले से एक नामित मूल्यांकन बोर्ड, प्रकाशित रूब्रिक्स (मूल्यांकन मानदंड) और सुरक्षा व्यवस्था का होना आवश्यक है।",
+      "content_text": "उच्च अकादमी प्रमाणपत्र अभी तक इसलिए नहीं खुले हैं क्योंकि इसके लिए पहले से एक नामित मूल्यांकन बोर्ड, प्रकाशित रूब्रिक्स (मूल्यांकन मानदंड) और सुरक्षा व्यवस्था का होना आवश्यक है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "फाउंडेशन और प्रैक्टिशनर प्रमाणपत्रों के बीच क्या अंतर है?",
+      "summary": "फाउंडेशन ऑनलाइन परीक्षा द्वारा मूल्यांकित ज्ञान को प्रमाणित करता है; प्रैक्टिशनर पोर्टफोलियो और साक्षात्कार के माध्यम से वास्तविक अभ्यास को प्रमाणित करेगा, और यह अभी शुरू नहीं हुआ है।",
+      "content_text": "फाउंडेशन ऑनलाइन परीक्षा द्वारा मूल्यांकित ज्ञान को प्रमाणित करता है; प्रैक्टिशनर पोर्टफोलियो और साक्षात्कार के माध्यम से वास्तविक अभ्यास को प्रमाणित करेगा, और यह अभी शुरू नहीं हुआ है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "क्या नियोक्ता स्टाफ प्रशिक्षण के लिए Lead-Free Generation Academy का उपयोग कर सकते हैं?",
+      "summary": "हाँ: नियोक्ता स्टाफ प्रशिक्षण के लिए Academy के कार्यक्रमों का उपयोग कर सकते हैं, जिसमें निःशुल्क गैर-डिग्री प्रमाणपत्र शामिल हैं जिन्हें कभी भी लाइसेंस या प्रत्यायन के रूप में प्रस्तुत नहीं किया जाता है।",
+      "content_text": "हाँ: नियोक्ता स्टाफ प्रशिक्षण के लिए Academy के कार्यक्रमों का उपयोग कर सकते हैं, जिसमें निःशुल्क गैर-डिग्री प्रमाणपत्र शामिल हैं जिन्हें कभी भी लाइसेंस या प्रत्यायन के रूप में प्रस्तुत नहीं किया जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "लीड-फ्री जनरेशन एकेडमी का कोर्स पूरा करने में कितना समय लगता है?",
+      "summary": "एकेडमी की पढ़ाई स्व-गति (self-paced) से होती है, जो कुछ घंटों से लेकर कई सप्ताह तक के छोटे, मध्यम और लंबे बैंड में विभाजित है, और यह 30-मिनट की फाउंडेशन परीक्षा से अलग है।",
+      "content_text": "एकेडमी की पढ़ाई स्व-गति (self-paced) से होती है, जो कुछ घंटों से लेकर कई सप्ताह तक के छोटे, मध्यम और लंबे बैंड में विभाजित है, और यह 30-मिनट की फाउंडेशन परीक्षा से अलग है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "लीड-फ्री जनरेशन एकेडमी लेड (सीसे) के अलावा किन विषयों को कवर करती है?",
+      "summary": "लेड के अलावा, एकेडमी बाल स्वास्थ्य, स्कूलों, बैटरी जीवन चक्र, कचरे और ईपीआर (EPR), डेटा और जीआईएस (GIS), अनुसंधान संचार और गैर-लाभकारी नेतृत्व को कवर करती है।",
+      "content_text": "लेड के अलावा, एकेडमी बाल स्वास्थ्य, स्कूलों, बैटरी जीवन चक्र, कचरे और ईपीआर (EPR), डेटा और जीआईएस (GIS), अनुसंधान संचार और गैर-लाभकारी नेतृत्व को कवर करती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "लीड-फ्री जनरेशन के लिए पाठक किसी विषय का सुझाव कैसे दे सकते हैं?",
+      "summary": "पाठक ईमेल के माध्यम से प्रश्न, यह किसके लिए मददगार होगा और किसी ज्ञात स्रोत के साथ विषय का सुझाव दे सकते हैं; सुझावों को आवश्यकता, प्रमाण और ओवरलैप के आधार पर परखा जाता है।",
+      "content_text": "पाठक ईमेल के माध्यम से प्रश्न, यह किसके लिए मददगार होगा और किसी ज्ञात स्रोत के साथ विषय का सुझाव दे सकते हैं; सुझावों को आवश्यकता, प्रमाण और ओवरलैप के आधार पर परखा जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "Lead-Free Generation के लेखों की समीक्षा प्रकाशन से पहले कैसे की जाती है?",
+      "summary": "Lead-Free Generation के लेख नामित स्रोतों से तैयार किए जाते हैं, उनकी संख्याओं, योग्यताओं, सुरक्षा उपायों और दावों की जाँच की जाती है, और गलत होने पर उन्हें स्पष्ट रूप से सुधारा जाता है।",
+      "content_text": "Lead-Free Generation के लेख नामित स्रोतों से तैयार किए जाते हैं, उनकी संख्याओं, योग्यताओं, सुरक्षा उपायों और दावों की जाँच की जाती है, और गलत होने पर उन्हें स्पष्ट रूप से सुधारा जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "लेड-फ्री जनरेशन अपने काम के बारे में क्या साक्ष्य प्रकाशित करता है?",
+      "summary": "लेड-फ्री जनरेशन अपनी स्थिति, नियमों और गतिविधि रिपोर्टिंग को विधियों, अलग-अलग लक्ष्यों, मॉडल किए गए अनुमानों और मापे गए परिणामों के साथ प्रकाशित करता है।",
+      "content_text": "लेड-फ्री जनरेशन अपनी स्थिति, नियमों और गतिविधि रिपोर्टिंग को विधियों, अलग-अलग लक्ष्यों, मॉडल किए गए अनुमानों और मापे गए परिणामों के साथ प्रकाशित करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "Lead-Free Generation देशों का चयन कैसे करता है?",
+      "summary": "Lead-Free Generation देशों का चयन बच्चों पर लेड (सीसे) के बोझ, स्थानीय भागीदारों की मजबूती, सरकारी खुलेपन और वास्तविक क्षमता के आधार पर करता है, न कि प्रचार के मूल्य पर।",
+      "content_text": "Lead-Free Generation देशों का चयन बच्चों पर लेड (सीसे) के बोझ, स्थानीय भागीदारों की मजबूती, सरकारी खुलेपन और वास्तविक क्षमता के आधार पर करता है, न कि प्रचार के मूल्य पर।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "लेड (सीसा) रोकथाम में स्क्रीनिंग, परामर्श और रेफरल का क्या अर्थ है?",
+      "summary": "स्क्रीनिंग से प्रभावित बच्चों का पता चलता है, परामर्श परिवारों को कार्रवाई करने में मदद करता है, और रेफरल उन्हें नैदानिक देखभाल और स्रोत को हटाने से जोड़ता है; इनमें से कोई भी अकेले काम नहीं करता है।",
+      "content_text": "स्क्रीनिंग से प्रभावित बच्चों का पता चलता है, परामर्श परिवारों को कार्रवाई करने में मदद करता है, और रेफरल उन्हें नैदानिक देखभाल और स्रोत को हटाने से जोड़ता है; इनमें से कोई भी अकेले काम नहीं करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "Lead-Free Generation पहले चरण में बच्चों का परीक्षण क्यों नहीं करता है?",
+      "summary": "Lead-Free Generation पहले चरण में बच्चों का परीक्षण इसलिए नहीं करता है क्योंकि स्क्रीनिंग के लिए सबसे पहले क्लिनिकल गवर्नेंस, प्रयोगशालाओं, सहमति और उपचार के रास्तों की आवश्यकता होती है।",
+      "content_text": "Lead-Free Generation पहले चरण में बच्चों का परीक्षण इसलिए नहीं करता है क्योंकि स्क्रीनिंग के लिए सबसे पहले क्लिनिकल गवर्नेंस, प्रयोगशालाओं, सहमति और उपचार के रास्तों की आवश्यकता होती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "क्या पुराने बागों की मिट्टी में पुराने लेड-आर्सेनेट स्प्रे से लेड हो सकता है?",
+      "summary": "हाँ — दशकों पहले बागों में छिड़का गया लेड-आर्सेनेट ऊपरी मिट्टी में लेड और आर्सेनिक छोड़ गया है, जो आज भी आवासीय स्क्रीनिंग स्तरों से अधिक हो सकता है।",
+      "content_text": "हाँ — दशकों पहले बागों में छिड़का गया लेड-आर्सेनेट ऊपरी मिट्टी में लेड और आर्सेनिक छोड़ गया है, जो आज भी आवासीय स्क्रीनिंग स्तरों से अधिक हो सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "एक स्थानीय चैप्टर अपनी गतिविधियों की पारदर्शी रूप से रिपोर्ट कैसे कर सकता है?",
+      "summary": "एक स्थानीय चैप्टर अपनी गतिविधियों, धन, सुरक्षा (safeguarding) और परिणामों को उनकी विधियों और कमियों के साथ, एक निश्चित समय सारणी पर प्रकाशित करके पारदर्शी रूप से रिपोर्ट करता है।",
+      "content_text": "एक स्थानीय चैप्टर अपनी गतिविधियों, धन, सुरक्षा (safeguarding) और परिणामों को उनकी विधियों और कमियों के साथ, एक निश्चित समय सारणी पर प्रकाशित करके पारदर्शी रूप से रिपोर्ट करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "क्या शरीर में रह गए बुलेट के टुकड़े सालों बाद लेड पॉइजनिंग का कारण बन सकते हैं?",
+      "summary": "हाँ — शरीर में रह गए बुलेट के टुकड़े धीरे-धीरे घुल सकते हैं और सालों बाद शरीर को ज़हरीला बना सकते हैं; यदि लक्षण दिखाई दें तो अपने चिकित्सक को चोट के बारे में ज़रूर बताएं।",
+      "content_text": "हाँ — शरीर में रह गए बुलेट के टुकड़े धीरे-धीरे घुल सकते हैं और सालों बाद शरीर को ज़हरीला बना सकते हैं; यदि लक्षण दिखाई दें तो अपने चिकित्सक को चोट के बारे में ज़रूर बताएं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "अनुवादक Lead-Free Generation को अधिक परिवारों तक पहुँचने में कैसे मदद कर सकते हैं?",
+      "summary": "अनुवादक सटीक, सरल भाषा में लेड (सीसा) संबंधी मार्गदर्शन को परिवारों की अपनी भाषाओं में पहुँचाकर मदद करते हैं, जिसे प्रकाशन से पहले स्वास्थ्य-साक्षर वक्ताओं द्वारा जाँचा जाता है।",
+      "content_text": "अनुवादक सटीक, सरल भाषा में लेड (सीसा) संबंधी मार्गदर्शन को परिवारों की अपनी भाषाओं में पहुँचाकर मदद करते हैं, जिसे प्रकाशन से पहले स्वास्थ्य-साक्षर वक्ताओं द्वारा जाँचा जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "क्या पेशेवर Lead-Free Generation Organization के लिए ऑनलाइन स्वयंसेवक बन सकते हैं?",
+      "summary": "हाँ: पेशेवर अनुवाद, संपादन, डेटा, डिज़ाइन, अनुसंधान और मेंटरिंग में ऑनलाइन स्वयंसेवक के रूप में काम कर सकते हैं, जिसमें निर्धारित डिलिवरेबल्स (deliverables) होंगे और किसी भी बच्चे के डेटा को नहीं संभाला जाएगा।",
+      "content_text": "हाँ: पेशेवर अनुवाद, संपादन, डेटा, डिज़ाइन, अनुसंधान और मेंटरिंग में ऑनलाइन स्वयंसेवक के रूप में काम कर सकते हैं, जिसमें निर्धारित डिलिवरेबल्स (deliverables) होंगे और किसी भी बच्चे के डेटा को नहीं संभाला जाएगा।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "छात्र सीसा विषाक्तता की रोकथाम के लिए स्वयंसेवा कैसे कर सकते हैं?",
+      "summary": "छात्र कैंपस परियोजनाओं, अनुवाद, डेटा और संचार कार्य तथा पर्यवेक्षित सामुदायिक गतिविधियों के माध्यम से स्वयंसेवा कर सकते हैं, जिसमें सुरक्षा नियमों का पालन अनिवार्य है।",
+      "content_text": "छात्र कैंपस परियोजनाओं, अनुवाद, डेटा और संचार कार्य तथा पर्यवेक्षित सामुदायिक गतिविधियों के माध्यम से स्वयंसेवा कर सकते हैं, जिसमें सुरक्षा नियमों का पालन अनिवार्य है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "क्या घर पर लेड बुलेट्स की कास्टिंग या रीलोडिंग करना बच्चों के लिए लेड का खतरा है?",
+      "summary": "हाँ — घर पर लेड की कास्टिंग और रीलोडिंग करने से धूल और धुआँ पैदा होता है जहाँ बच्चे रहते हैं; US CDC बुलेट कास्टिंग को परिवार के लिए लेड के खतरे के रूप में सूचीबद्ध करता है।",
+      "content_text": "हाँ — घर पर लेड की कास्टिंग और रीलोडिंग करने से धूल और धुआँ पैदा होता है जहाँ बच्चे रहते हैं; US CDC बुलेट कास्टिंग को परिवार के लिए लेड के खतरे के रूप में सूचीबद्ध करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "स्वयंसेवक लीड-सुरक्षित घर की चेकलिस्ट विज़िट कैसे चला सकते हैं?",
+      "summary": "स्वयंसेवक केवल प्रशिक्षण, सहमति, एक नामित पर्यवेक्षक, सुरक्षा (safeguarding) और वास्तविक रेफरल मार्गों की उपस्थिति में ही लीड-सुरक्षित घर की चेकलिस्ट विज़िट चला सकते हैं।",
+      "content_text": "स्वयंसेवक केवल प्रशिक्षण, सहमति, एक नामित पर्यवेक्षक, सुरक्षा (safeguarding) और वास्तविक रेफरल मार्गों की उपस्थिति में ही लीड-सुरक्षित घर की चेकलिस्ट विज़िट चला सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "सामुदायिक स्वास्थ्य कार्यकर्ता घर के दौरों के दौरान सीसे (लेड) के जोखिमों की पहचान कैसे कर सकते हैं?",
+      "summary": "सामुदायिक स्वास्थ्य कार्यकर्ता घर के दौरों के दौरान पेंट, धूल, मिट्टी, काम, मिट्टी के बर्तनों और घरेलू उपचारों के बारे में संरचित अवलोकन और प्रश्नों के माध्यम से सीसे के जोखिमों की पहचान करते हैं।",
+      "content_text": "सामुदायिक स्वास्थ्य कार्यकर्ता घर के दौरों के दौरान पेंट, धूल, मिट्टी, काम, मिट्टी के बर्तनों और घरेलू उपचारों के बारे में संरचित अवलोकन और प्रश्नों के माध्यम से सीसे के जोखिमों की पहचान करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "लेड (सीसा) जागरूकता अभियान में क्या शामिल होना चाहिए?",
+      "summary": "एक लेड जागरूकता अभियान में एक नामित स्थानीय स्रोत, घरेलू स्तर पर किए जाने वाले ठोस कार्य, विश्वसनीय संदेशवाहक, जांच के रास्ते और बदलाव के प्रकाशित आंकड़े होने चाहिए।",
+      "content_text": "एक लेड जागरूकता अभियान में एक नामित स्थानीय स्रोत, घरेलू स्तर पर किए जाने वाले ठोस कार्य, विश्वसनीय संदेशवाहक, जांच के रास्ते और बदलाव के प्रकाशित आंकड़े होने चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "शिक्षक बच्चों को लेड (सीसा) सुरक्षा के बारे में कैसे सिखा सकते हैं?",
+      "summary": "शिक्षक बच्चों की उम्र के अनुसार हाथ धोने, गीली सफाई की दिनचर्या, नमूना लिए बिना स्रोतों की पहचान करने और अभिभावकों को शामिल करके लेड सुरक्षा सिखाते हैं।",
+      "content_text": "शिक्षक बच्चों की उम्र के अनुसार हाथ धोने, गीली सफाई की दिनचर्या, नमूना लिए बिना स्रोतों की पहचान करने और अभिभावकों को शामिल करके लेड सुरक्षा सिखाते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "पत्रकार बचपन में सीसा विषाक्तता (lead poisoning) को जिम्मेदारी से कैसे कवर कर सकते हैं?",
+      "summary": "पत्रकार सटीक आंकड़ों का उपयोग करके, बच्चों की पहचान सुरक्षित रखकर, कलंक से बचकर और समाधान का पीछा करके बचपन में सीसा विषाक्तता को जिम्मेदारी से कवर कर सकते हैं।",
+      "content_text": "पत्रकार सटीक आंकड़ों का उपयोग करके, बच्चों की पहचान सुरक्षित रखकर, कलंक से बचकर और समाधान का पीछा करके बचपन में सीसा विषाक्तता को जिम्मेदारी से कवर कर सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/hi/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "क्या कृत्रिम क्रिसमस ट्री में सीसा होता है?",
+      "summary": "कुछ पुराने कृत्रिम क्रिसमस ट्री में लेड-स्टेबलाइज्ड (lead-stabilised) PVC का उपयोग किया जाता था जो सीसा युक्त धूल छोड़ सकता है; आधुनिक विनियमित ट्री में इसकी संभावना बहुत कम होती है।",
+      "content_text": "कुछ पुराने कृत्रिम क्रिसमस ट्री में लेड-स्टेबलाइज्ड (lead-stabilised) PVC का उपयोग किया जाता था जो सीसा युक्त धूल छोड़ सकता है; आधुनिक विनियमित ट्री में इसकी संभावना बहुत कम होती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "2026–2029 के लिए यूरोपीय संघ (EU) की कार्यस्थल सीसा (lead) सीमाएँ क्या हैं?",
+      "summary": "निर्देश (EU) 2024/869 कार्यस्थल वायु सीमा को पांच गुना घटाकर 0.03 mg/m³ कर देता है और रक्त सीसा (blood lead) को 2029 तक 70 से घटाकर 30, और फिर 15 µg/100 ml करने के चरणों को लागू करता है।",
+      "content_text": "निर्देश (EU) 2024/869 कार्यस्थल वायु सीमा को पांच गुना घटाकर 0.03 mg/m³ कर देता है और रक्त सीसा (blood lead) को 2029 तक 70 से घटाकर 30, और फिर 15 µg/100 ml करने के चरणों को लागू करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/hi/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/hi/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/hi/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/hi/updates/who-is-prof-duong-van-sinh/",
       "title": "Prof Duong Van Sinh कौन हैं?",
-      "summary": "Prof Duong Van Sinh वियतनामी पर्यावरण वैज्ञानिक और RIDES हो ची मिन्ह सिटी शाखा के निदेशक और RIDES वैज्ञानिक परिषद के अध्यक्ष हैं जिन्होंने 2026 में Lead-Free Generation Organization स्थापित किया और आज नेतृत्व करते हैं, स्लोगन Keeping Lead Out of Children's Blood अधीन।",
-      "content_text": "Prof Duong Van Sinh वियतनामी पर्यावरण वैज्ञानिक और RIDES हो ची मिन्ह सिटी शाखा के निदेशक और RIDES वैज्ञानिक परिषद के अध्यक्ष हैं जिन्होंने 2026 में Lead-Free Generation Organization स्थापित किया और आज नेतृत्व करते हैं, स्लोगन Keeping Lead Out of Children's Blood अधीन।",
+      "summary": "Prof Duong Van Sinh वियतनामी पर्यावरण वैज्ञानिक हैं जिन्होंने 2026 में Lead-Free Generation Organization स्थापित किया और आज नेतृत्व करते हैं, स्लोगन Keeping Lead Out of Children's Blood अधीन।",
+      "content_text": "Prof Duong Van Sinh वियतनामी पर्यावरण वैज्ञानिक हैं जिन्होंने 2026 में Lead-Free Generation Organization स्थापित किया और आज नेतृत्व करते हैं, स्लोगन Keeping Lead Out of Children's Blood अधीन।",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

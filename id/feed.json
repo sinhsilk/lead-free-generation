@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Pembaruan",
   "home_page_url": "https://leadfreegeneration.org/id/updates/",
   "feed_url": "https://leadfreegeneration.org/id/feed.json",
-  "description": "Tujuh ratus tujuh puluh dua artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
+  "description": "Sembilan ratus satu artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
   "language": "id",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "Bagaimana siklus rekombinasi oksigen bekerja dalam baterai timbal-asam berkatup?",
+      "summary": "Dalam baterai VRLA, oksigen dari pelat positif berdifusi ke pelat negatif dan berekombinasi di sana, sehingga air terpelihara dan sel tetap tersegel.",
+      "content_text": "Dalam baterai VRLA, oksigen dari pelat positif berdifusi ke pelat negatif dan berekombinasi di sana, sehingga air terpelihara dan sel tetap tersegel.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "Apa yang dilakukan pengembang dalam pelat negatif baterai timbal-asam?",
+      "summary": "Pengembang menjaga timbal spons tetap berpori dan aktif melalui siklus; tanpa pengembang pelat negatif memadat, mengalami sulfasi, dan kehilangan kapasitas dengan cepat.",
+      "content_text": "Pengembang menjaga timbal spons tetap berpori dan aktif melalui siklus; tanpa pengembang pelat negatif memadat, mengalami sulfasi, dan kehilangan kapasitas dengan cepat.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "Apa itu pengawetan pelat dalam pembuatan baterai timbal-asam?",
+      "summary": "Pengawetan menahan pelat berpasta dalam keadaan hangat dan lembap selama berhari-hari agar kristal timbal sulfat basa tumbuh dan mengikat pasta ke kisi sebelum pembentukan.",
+      "content_text": "Pengawetan menahan pelat berpasta dalam keadaan hangat dan lembap selama berhari-hari agar kristal timbal sulfat basa tumbuh dan mengikat pasta ke kisi sebelum pembentukan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "Apa itu pengisian pembentukan dalam pembuatan baterai timbal-asam?",
+      "summary": "Pembentukan adalah pengisian pertama: ia mengubah pasta yang diawetkan menjadi timbal dioksida pada pelat positif dan timbal spons pada pelat negatif, menciptakan kapasitas baterai.",
+      "content_text": "Pembentukan adalah pengisian pertama: ia mengubah pasta yang diawetkan menjadi timbal dioksida pada pelat positif dan timbal spons pada pelat negatif, menciptakan kapasitas baterai.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "Bagaimana oksida bertimbal dibuat dalam pot Barton untuk pelat baterai?",
+      "summary": "Pot Barton melelehkan timbal, mengaduknya menjadi tetesan dalam udara panas, dan mengoksidasi permukaannya, menghasilkan bubuk oksida bertimbal untuk pasta baterai.",
+      "content_text": "Pot Barton melelehkan timbal, mengaduknya menjadi tetesan dalam udara panas, dan mengoksidasi permukaannya, menghasilkan bubuk oksida bertimbal untuk pasta baterai.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "Apa itu baterai timbal-asam bermuatan kering?",
+      "summary": "Baterai bermuatan kering dibentuk, dicuci, dan dikeringkan di pabrik serta dikirim tanpa asam; menambahkan elektrolit mengaktifkannya, memberikan masa simpan yang panjang.",
+      "content_text": "Baterai bermuatan kering dibentuk, dicuci, dan dikeringkan di pabrik serta dikirim tanpa asam; menambahkan elektrolit mengaktifkannya, memberikan masa simpan yang panjang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "Apa itu hukum Peukert dalam baterai timbal-asam?",
+      "summary": "Hukum Peukert menggambarkan bagaimana kapasitas baterai timbal-asam yang dapat digunakan turun saat arus pengosongan naik, melampaui aritmetika ampere-jam sederhana.",
+      "content_text": "Hukum Peukert menggambarkan bagaimana kapasitas baterai timbal-asam yang dapat digunakan turun saat arus pengosongan naik, melampaui aritmetika ampere-jam sederhana.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "Bisakah paparan timbal meningkatkan risiko katarak?",
+      "summary": "Dalam sebuah studi terhadap pria yang lebih tua, mereka dengan timbal kumulatif tertinggi dalam tulang memiliki risiko katarak sekitar tiga kali lipat dari mereka dengan yang terendah.",
+      "content_text": "Dalam sebuah studi terhadap pria yang lebih tua, mereka dengan timbal kumulatif tertinggi dalam tulang memiliki risiko katarak sekitar tiga kali lipat dari mereka dengan yang terendah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "Bisakah paparan timbal menurunkan kualitas sperma pada pria?",
+      "summary": "Ya: ATSDR mencantumkan penurunan jumlah, konsentrasi, motilitas, dan viabilitas sperma di antara efek reproduksi timbal pada pria, paling jelas pada timbal darah yang lebih tinggi.",
+      "content_text": "Ya: ATSDR mencantumkan penurunan jumlah, konsentrasi, motilitas, dan viabilitas sperma di antara efek reproduksi timbal pada pria, paling jelas pada timbal darah yang lebih tinggi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "Apa itu garis Burton dan kolik timbal?",
+      "summary": "Garis Burton adalah garis biru-hitam pada gusi dari timbal sulfida; kolik timbal adalah nyeri perut hebat yang hilang-timbul dengan sembelit pada timbal darah tinggi.",
+      "content_text": "Garis Burton adalah garis biru-hitam pada gusi dari timbal sulfida; kolik timbal adalah nyeri perut hebat yang hilang-timbul dengan sembelit pada timbal darah tinggi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "Bisakah asap tembakau memaparkan anak-anak pada timbal?",
+      "summary": "Ya: data survei Amerika Serikat mengaitkan paparan asap rokok orang lain dengan timbal darah yang lebih tinggi pada anak, dengan kelompok paling terpapar 28% lebih tinggi daripada yang paling sedikit terpapar.",
+      "content_text": "Ya: data survei Amerika Serikat mengaitkan paparan asap rokok orang lain dengan timbal darah yang lebih tinggi pada anak, dengan kelompok paling terpapar 28% lebih tinggi daripada yang paling sedikit terpapar.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "Bagaimana lumut digunakan untuk memetakan polusi udara timbal?",
+      "summary": "Lumut tidak memiliki akar dan menyerap logam dari udara dan hujan, sehingga menganalisis lumut di ribuan lokasi memetakan deposisi timbal atmosfer di Eropa.",
+      "content_text": "Lumut tidak memiliki akar dan menyerap logam dari udara dan hujan, sehingga menganalisis lumut di ribuan lokasi memetakan deposisi timbal atmosfer di Eropa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "Bagaimana pecahan peluru timbal meracuni elang botak?",
+      "summary": "Elang botak memakan bangkai rusa dan tumpukan jeroan yang mengandung pecahan peluru timbal; pecahan sebesar kepala peniti dapat membunuh seekor elang.",
+      "content_text": "Elang botak memakan bangkai rusa dan tumpukan jeroan yang mengandung pecahan peluru timbal; pecahan sebesar kepala peniti dapat membunuh seekor elang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "Bagaimana amunisi timbal meracuni kondor California?",
+      "summary": "Kondor memakan bangkai dan tumpukan isi perut yang mengandung pecahan peluru timbal; sidik jari isotop mencocokkan timbal dalam darah mereka dengan amunisi.",
+      "content_text": "Kondor memakan bangkai dan tumpukan isi perut yang mengandung pecahan peluru timbal; sidik jari isotop mencocokkan timbal dalam darah mereka dengan amunisi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/id/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "Apa yang terjadi pada keluarga-keluarga di lokasi USS Lead di East Chicago?",
+      "summary": "Keluarga-keluarga di Kompleks Perumahan West Calumet, East Chicago, tinggal di atas tanah yang terkontaminasi timbal; lebih dari 1,000 warga direlokasi dan kompleks tersebut dihancurkan.",
+      "content_text": "Keluarga-keluarga di Kompleks Perumahan West Calumet, East Chicago, tinggal di atas tanah yang terkontaminasi timbal; lebih dari 1,000 warga direlokasi dan kompleks tersebut dihancurkan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/id/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "Apa yang terjadi di lokasi timbal Bunker Hill di Idaho?",
+      "summary": "Di Bunker Hill, satu abad penambangan dan peleburan mencemari Lembah Perak Idaho; pembersihan Superfund EPA telah memangkas kadar timbal darah anak-anak hingga lebih dari separuhnya.",
+      "content_text": "Di Bunker Hill, satu abad penambangan dan peleburan mencemari Lembah Perak Idaho; pembersihan Superfund EPA telah memangkas kadar timbal darah anak-anak hingga lebih dari separuhnya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "Apa yang disyaratkan oleh hukum New Jersey untuk penggantian pipa servis timbal?",
+      "summary": "Undang-undang tahun 2021 di New Jersey mewajibkan setiap sistem pasokan air komunitas untuk menginventarisasi pipa servisnya dan mengganti semua pipa timbal dalam waktu sepuluh tahun, selambat-lambatnya pada bulan Juli 2031.",
+      "content_text": "Undang-undang tahun 2021 di New Jersey mewajibkan setiap sistem pasokan air komunitas untuk menginventarisasi pipa servisnya dan mengganti semua pipa timbal dalam waktu sepuluh tahun, selambat-lambatnya pada bulan Juli 2031.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "Bagaimana Michigan memperketat Aturan Timbal dan Tembaga setelah Flint?",
+      "summary": "Aturan tahun 2018 di Michigan mewajibkan penggantian penuh pipa saluran layanan timbal dalam waktu 20 tahun, melarang penggantian parsial, dan menurunkan tingkat tindakan menjadi 12 ppb mulai tahun 2025.",
+      "content_text": "Aturan tahun 2018 di Michigan mewajibkan penggantian penuh pipa saluran layanan timbal dalam waktu 20 tahun, melarang penggantian parsial, dan menurunkan tingkat tindakan menjadi 12 ppb mulai tahun 2025.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "Bagaimana India membatasi timbal dalam cat rumah tangga pada tahun 2016?",
+      "summary": "Aturan tahun 2016 di India melarang cat rumah tangga dan dekoratif dengan kandungan timbal di atas 90 ppm, mewajibkan label yang menyatakan hal tersebut, serta mengharuskan pengujian tahunan oleh lembaga resmi.",
+      "content_text": "Aturan tahun 2016 di India melarang cat rumah tangga dan dekoratif dengan kandungan timbal di atas 90 ppm, mewajibkan label yang menyatakan hal tersebut, serta mengharuskan pengujian tahunan oleh lembaga resmi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/id/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "Apa yang diusulkan ECHA untuk membatasi timbal dalam amunisi di seluruh Uni Eropa?",
+      "summary": "ECHA mengusulkan penghentian bertahap sebagian besar amunisi timbal untuk berburu dan menembak olahraga luar ruang, serta timbal dalam pemberat dan umpan pancing, di seluruh Uni Eropa.",
+      "content_text": "ECHA mengusulkan penghentian bertahap sebagian besar amunisi timbal untuk berburu dan menembak olahraga luar ruang, serta timbal dalam pemberat dan umpan pancing, di seluruh Uni Eropa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "Bagaimana cara orang tua memeriksa apakah mainan ditarik dari peredaran karena kandungan timbal?",
+      "summary": "Cari di basis data penarikan produk CPSC berdasarkan merek dan nomor model, serta periksa SaferProducts.gov; jika ada kecocokan, artinya hentikan penggunaan mainan tersebut dan ikuti solusi penanganannya.",
+      "content_text": "Cari di basis data penarikan produk CPSC berdasarkan merek dan nomor model, serta periksa SaferProducts.gov; jika ada kecocokan, artinya hentikan penggunaan mainan tersebut dan ikuti solusi penanganannya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "Apa saja risiko timbal yang berasal dari pembuatan perhiasan dan pengecoran logam di rumah?",
+      "summary": "Melebur, mencor, menggerinda, dan memoles logam yang mengandung timbal di rumah menghasilkan uap dan debu yang mengendap di tempat anak-anak tinggal, makan, dan bermain.",
+      "content_text": "Melebur, mencor, menggerinda, dan memoles logam yang mengandung timbal di rumah menghasilkan uap dan debu yang mengendap di tempat anak-anak tinggal, makan, dan bermain.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "Bagaimana para arkeolog mengukur timbal pada tulang dan gigi kuno?",
+      "summary": "Para arkeolog mengukur konsentrasi timbal dan rasio isotop pada email gigi, yang mempertahankan catatan paparan masa kanak-kanak yang tahan terhadap kontaminasi penguburan.",
+      "content_text": "Para arkeolog mengukur konsentrasi timbal dan rasio isotop pada email gigi, yang mempertahankan catatan paparan masa kanak-kanak yang tahan terhadap kontaminasi penguburan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "Dapatkah cat timbal tetap berada pada bangunan bersejarah berdasarkan peraturan cagar budaya?",
+      "summary": "Ya: Panduan pelestarian AS memperbolehkan cat timbal yang masih utuh untuk dibiarkan di tempatnya selama tidak menjadi bahaya, dengan menangani permukaan yang rusak alih-alih mengupas semuanya.",
+      "content_text": "Ya: Panduan pelestarian AS memperbolehkan cat timbal yang masih utuh untuk dibiarkan di tempatnya selama tidak menjadi bahaya, dengan menangani permukaan yang rusak alih-alih mengupas semuanya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/id/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "Mengapa dokter memeriksa zink protoporfirin pada paparan timbal?",
+      "summary": "Timbal menghambat enzim yang memasukkan zat besi ke dalam hem, sehingga zink yang dimasukkan sebagai gantinya; zink protoporfirin yang meningkat menandakan paparan signifikan selama berminggu-minggu.",
+      "content_text": "Timbal menghambat enzim yang memasukkan zat besi ke dalam hem, sehingga zink yang dimasukkan sebagai gantinya; zink protoporfirin yang meningkat menandakan paparan signifikan selama berminggu-minggu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "Berapakah batas paparan yang diizinkan OSHA untuk timbal dalam industri umum dan konstruksi?",
+      "summary": "OSHA membatasi timbal di udara hingga 50 mikrogram per meter kubik selama 8 jam baik dalam industri umum maupun konstruksi, dengan tingkat tindakan sebesar 30.",
+      "content_text": "OSHA membatasi timbal di udara hingga 50 mikrogram per meter kubik selama 8 jam baik dalam industri umum maupun konstruksi, dengan tingkat tindakan sebesar 30.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "Bagaimana NIOSH melacak kadar timbal dalam darah orang dewasa melalui ABLES?",
+      "summary": "ABLES adalah program surveilans berbasis negara bagian: laboratorium melaporkan hasil tes timbal dalam darah orang dewasa kepada departemen kesehatan negara bagian, yang kemudian membagikan tren tersebut kepada NIOSH.",
+      "content_text": "ABLES adalah program surveilans berbasis negara bagian: laboratorium melaporkan hasil tes timbal dalam darah orang dewasa kepada departemen kesehatan negara bagian, yang kemudian membagikan tren tersebut kepada NIOSH.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "Apa yang direkomendasikan oleh pedoman WHO untuk manajemen klinis paparan timbal?",
+      "summary": "Pedoman tahun 2021 dari WHO menetapkan ambang batas timbal dalam darah untuk penghapusan sumber, nutrisi, dan kelasi pada anak-anak serta orang dewasa yang terpapar timbal.",
+      "content_text": "Pedoman tahun 2021 dari WHO menetapkan ambang batas timbal dalam darah untuk penghapusan sumber, nutrisi, dan kelasi pada anak-anak serta orang dewasa yang terpapar timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "Apa saran CDC mengenai timbal dan menyusui?",
+      "summary": "CDC menyarankan untuk tetap menyusui di bawah kadar timbal darah ibu 40 mikrogram per desiliter, memantau bayi mulai dari 5, serta memompa dan membuang ASI pada kadar 40 atau lebih.",
+      "content_text": "CDC menyarankan untuk tetap menyusui di bawah kadar timbal darah ibu 40 mikrogram per desiliter, memantau bayi mulai dari 5, serta memompa dan membuang ASI pada kadar 40 atau lebih.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/id/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "Kapan terapi kelasi dengan succimer digunakan untuk keracunan timbal pada anak?",
+      "summary": "WHO merekomendasikan kelasi untuk anak berusia 10 tahun atau kurang dengan kadar timbal dalam darah 45 mikrogram per desiliter atau lebih; succimer adalah agen oral yang biasa digunakan.",
+      "content_text": "WHO merekomendasikan kelasi untuk anak berusia 10 tahun atau kurang dengan kadar timbal dalam darah 45 mikrogram per desiliter atau lebih; succimer adalah agen oral yang biasa digunakan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "Bagaimana analisis gabungan Lanphear mengubah pandangan tentang timbal dan IQ anak?",
+      "summary": "Analisis gabungan Lanphear tahun 2005 menunjukkan bahwa IQ anak turun paling tajam pada tingkat timbal darah yang rendah, tanpa ambang batas aman yang teridentifikasi.",
+      "content_text": "Analisis gabungan Lanphear tahun 2005 menunjukkan bahwa IQ anak turun paling tajam pada tingkat timbal darah yang rendah, tanpa ambang batas aman yang teridentifikasi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/id/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "Mengapa teknologi surya perovskite menimbulkan pertanyaan mengenai timbal?",
+      "summary": "Sel surya perovskite yang paling efisien menggunakan penyerap halida timbal; jika modul yang rusak terkena hujan, senyawa timbal yang larut dapat merembes keluar.",
+      "content_text": "Sel surya perovskite yang paling efisien menggunakan penyerap halida timbal; jika modul yang rusak terkena hujan, senyawa timbal yang larut dapat merembes keluar.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "Timbal apa yang ada di dalam kaca televisi dan monitor CRT lama?",
+      "summary": "Sebuah CRT warna lama menyimpan pon-pon timbal, terutama pada kaca corong dan frit-nya, itulah sebabnya EPA mengatur kaca CRT yang dibuang sebagai limbah berbahaya.",
+      "content_text": "Sebuah CRT warna lama menyimpan pon-pon timbal, terutama pada kaca corong dan frit-nya, itulah sebabnya EPA mengatur kaca CRT yang dibuang sebagai limbah berbahaya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/id/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "Bisakah selang taman melarutkan timbal ke dalam air minum?",
+      "summary": "Ya: pengujian menemukan timbal pada beberapa selang taman PVC dan timbal sebesar 13 hingga 20 ppb pada air yang dibiarkan tergenang di dalamnya, jadi air selang bukanlah air minum.",
+      "content_text": "Ya: pengujian menemukan timbal pada beberapa selang taman PVC dan timbal sebesar 13 hingga 20 ppb pada air yang dibiarkan tergenang di dalamnya, jadi air selang bukanlah air minum.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "Apa itu program 3Ts EPA untuk timbal dalam air minum sekolah?",
+      "summary": "3Ts EPA — Training (Pelatihan), Testing (Pengujian), dan Taking Action (Mengambil Tindakan) — adalah perangkat sukarela yang membantu sekolah dan fasilitas penitipan anak menemukan serta mengatasi timbal dalam air minum.",
+      "content_text": "3Ts EPA — Training (Pelatihan), Testing (Pengujian), dan Taking Action (Mengambil Tindakan) — adalah perangkat sukarela yang membantu sekolah dan fasilitas penitipan anak menemukan serta mengatasi timbal dalam air minum.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/id/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "Mengapa sistem air di Amerika Serikat harus mendata jalur servis timbal selambat-lambatnya pada bulan Oktober 2024?",
+      "summary": "Revisi Peraturan Timbal dan Tembaga EPA mewajibkan sistem air untuk mendata setiap jalur servis selambat-lambatnya pada tanggal 16 Oktober 2024 guna menemukan pipa timbal.",
+      "content_text": "Revisi Peraturan Timbal dan Tembaga EPA mewajibkan sistem air untuk mendata setiap jalur servis selambat-lambatnya pada tanggal 16 Oktober 2024 guna menemukan pipa timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/id/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "Apa yang disertifikasi oleh NSF/ANSI 61 dan NSF/ANSI 372 tentang timbal pada produk perpipaan?",
+      "summary": "NSF/ANSI 372 menyertifikasikan kadar timbal rata-rata tertimbang suatu produk; NSF/ANSI 61 menguji apa yang sebenarnya dilepaskan oleh produk tersebut ke dalam air minum.",
+      "content_text": "NSF/ANSI 372 menyertifikasikan kadar timbal rata-rata tertimbang suatu produk; NSF/ANSI 61 menguji apa yang sebenarnya dilepaskan oleh produk tersebut ke dalam air minum.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "Apa arti bebas timbal bagi pipa ledeng di bawah hukum Amerika Serikat sejak 2011?",
+      "summary": "Sejak 2011, pipa ledeng bebas timbal dalam hukum AS berarti rata-rata tertimbang tidak lebih dari 0.25% timbal pada seluruh permukaan yang bersentuhan dengan air.",
+      "content_text": "Sejak 2011, pipa ledeng bebas timbal dalam hukum AS berarti rata-rata tertimbang tidak lebih dari 0.25% timbal pada seluruh permukaan yang bersentuhan dengan air.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "Batasan timbal berapa yang ditetapkan Vietnam untuk cat dekoratif?",
+      "summary": "QCVN 08:2020/BCT Vietnam membatasi timbal dalam cat hingga 600 ppm untuk lima tahun pertama, lalu diperketat menjadi 90 ppm mulai tanggal 1 Juli 2027.",
+      "content_text": "QCVN 08:2020/BCT Vietnam membatasi timbal dalam cat hingga 600 ppm untuk lima tahun pertama, lalu diperketat menjadi 90 ppm mulai tanggal 1 Juli 2027.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "Bagaimana IPEN menguji cat bertimbal yang dijual di seluruh dunia?",
+      "summary": "Mitra IPEN membeli cat baru di toko-toko lokal dan menguji kandungan total timbalnya di laboratorium, lalu membandingkan hasilnya dengan batas 90 ppm yang direkomendasikan oleh lembaga kesehatan.",
+      "content_text": "Mitra IPEN membeli cat baru di toko-toko lokal dan menguji kandungan total timbalnya di laboratorium, lalu membandingkan hasilnya dengan batas 90 ppm yang direkomendasikan oleh lembaga kesehatan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "Bagaimana daur ulang timbal di desa Dong Mai di Vietnam memaparkan anak-anak?",
+      "summary": "Di Dong Mai, setiap anak yang diuji dalam sebuah penelitian tahun 2011 memiliki kadar timbal darah yang tinggi, dan 28% berada pada atau di atas 45 mikrogram per desiliter.",
+      "content_text": "Di Dong Mai, setiap anak yang diuji dalam sebuah penelitian tahun 2011 memiliki kadar timbal darah yang tinggi, dan 28% berada pada atau di atas 45 mikrogram per desiliter.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/id/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "Apa yang diubah oleh penutupan pabrik peleburan Doe Run di Herculaneum, Missouri?",
+      "summary": "Doe Run menutup pabrik peleburan timbal Herculaneum pada akhir tahun 2013 berdasarkan dekrit persetujuan federal, mengakhiri peleburan timbal primer di sana setelah satu abad.",
+      "content_text": "Doe Run menutup pabrik peleburan timbal Herculaneum pada akhir tahun 2013 berdasarkan dekrit persetujuan federal, mengakhiri peleburan timbal primer di sana setelah satu abad.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "Bagaimana opium yang dicampur timbal meracuni penggunanya di Iran?",
+      "summary": "Di Iran pada tahun 2016, opium yang dicampur dengan timbal untuk menambah berat badan membuat para penggunanya mengalami kadar timbal darah hingga 1,124 mikrogram per desiliter dan nyeri perut yang parah.",
+      "content_text": "Di Iran pada tahun 2016, opium yang dicampur dengan timbal untuk menambah berat badan membuat para penggunanya mengalami kadar timbal darah hingga 1,124 mikrogram per desiliter dan nyeri perut yang parah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "Apa itu aturan pelabelan LHAMA untuk timbal pada bahan seni?",
+      "summary": "Di bawah LHAMA, bahan seni yang dijual di AS memerlukan tinjauan toksikolog dan pernyataan kesesuaian ASTM D-4236; bahaya kronis harus diberi label.",
+      "content_text": "Di bawah LHAMA, bahan seni yang dijual di AS memerlukan tinjauan toksikolog dan pernyataan kesesuaian ASTM D-4236; bahaya kronis harus diberi label.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/id/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "Mengapa panci presto Afghanistan memicu peringatan timbal di King County?",
+      "summary": "King County memperingatkan bahwa beberapa panci presto impor dari Afghanistan melarutkan timbal dalam jumlah tinggi ke dalam makanan, dan menasihati keluarga-keluarga untuk berhenti menggunakannya.",
+      "content_text": "King County memperingatkan bahwa beberapa panci presto impor dari Afghanistan melarutkan timbal dalam jumlah tinggi ke dalam makanan, dan menasihati keluarga-keluarga untuk berhenti menggunakannya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/id/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "Mengapa FDA memperingatkan tentang timbal dalam asam jawa impor dan permen khas Meksiko?",
+      "summary": "Panduan FDA membatasi timbal dalam permen yang sering dimakan anak kecil pada 0.1 ppm, setelah permen khas Meksiko impor membawa timbal dari pembungkus, cabai, dan garam.",
+      "content_text": "Panduan FDA membatasi timbal dalam permen yang sering dimakan anak kecil pada 0.1 ppm, setelah permen khas Meksiko impor membawa timbal dari pembungkus, cabai, dan garam.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "Apa persyaratan pembatasan UE pada tinta tato untuk timbal?",
+      "summary": "Sejak 4 Januari 2022, entri REACH UE 75 telah membatasi kandungan timbal dalam tinta tato dan riasan permanen maksimal 0.00007% berdasarkan berat, atau sekitar 0.7 ppm.",
+      "content_text": "Sejak 4 Januari 2022, entri REACH UE 75 telah membatasi kandungan timbal dalam tinta tato dan riasan permanen maksimal 0.00007% berdasarkan berat, atau sekitar 0.7 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/id/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "Mengapa FDA melarang timbal asetat dalam pewarna rambut?",
+      "summary": "FDA menghapus timbal asetat dari bahan tambahan warna pewarna rambut yang diizinkan, mengakhiri penggunaannya dalam pewarna rambut progresif yang dijual di Amerika Serikat.",
+      "content_text": "FDA menghapus timbal asetat dari bahan tambahan warna pewarna rambut yang diizinkan, mengakhiri penggunaannya dalam pewarna rambut progresif yang dijual di Amerika Serikat.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "Bagaimana negara bagian Washington membatasi timbal dalam peralatan masak?",
+      "summary": "Washington membatasi timbal hingga 90 ppm pada peralatan masak aluminium dan kuningan mulai 2026, melarang timbal yang sengaja ditambahkan mulai 2027, lalu memperketat batas untuk panci dan wajan.",
+      "content_text": "Washington membatasi timbal hingga 90 ppm pada peralatan masak aluminium dan kuningan mulai 2026, melarang timbal yang sengaja ditambahkan mulai 2027, lalu memperketat batas untuk panci dan wajan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "Peringatan timah hitam apa yang diwajibkan oleh California pada peralatan masak?",
+      "summary": "California tidak melarang timah hitam pada peralatan masak; sejak tahun 2024 AB 1200 mewajibkan produsen untuk menyebutkan timah hitam yang ditambahkan secara sengaja pada label dan secara online.",
+      "content_text": "California tidak melarang timah hitam pada peralatan masak; sejak tahun 2024 AB 1200 mewajibkan produsen untuk menyebutkan timah hitam yang ditambahkan secara sengaja pada label dan secara online.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "Apa yang disyaratkan oleh larangan Uni Eropa terhadap penggunaan peluru timbal di lahan basah?",
+      "summary": "Peraturan Komisi (UE) 2021/57 melarang penggunaan dan membawa peluru timbal di dalam dan dalam jarak 100 meter dari lahan basah UE, guna melindungi burung air.",
+      "content_text": "Peraturan Komisi (UE) 2021/57 melarang penggunaan dan membawa peluru timbal di dalam dan dalam jarak 100 meter dari lahan basah UE, guna melindungi burung air.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "Apa itu electrowinning dalam daur ulang timbal?",
+      "summary": "Electrowinning melarutkan timbal dari pasta baterai atau limbah dalam asam dan mengendapkannya sebagai logam murni pada katoda menggunakan arus listrik.",
+      "content_text": "Electrowinning melarutkan timbal dari pasta baterai atau limbah dalam asam dan mengendapkannya sebagai logam murni pada katoda menggunakan arus listrik.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "Bagaimana pasta timbal didesulfurisasi sebelum daur ulang baterai?",
+      "summary": "Desulfurisasi mengubah timbal sulfat dalam pasta baterai menjadi karbonat atau oksida dengan alkali sebelum peleburan, sehingga mengurangi emisi belerang.",
+      "content_text": "Desulfurisasi mengubah timbal sulfat dalam pasta baterai menjadi karbonat atau oksida dengan alkali sebelum peleburan, sehingga mengurangi emisi belerang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "Mengapa sistem persinyalan kereta api mengandalkan baterai cadangan timbal-asam?",
+      "summary": "Persinyalan kereta api menggunakan baterai cadangan timbal-asam karena persinyalan harus tetap aman saat terjadi pemadaman, dan layanan float (pengisian daya mengambang) telah terbukti serta dapat dipantau.",
+      "content_text": "Persinyalan kereta api menggunakan baterai cadangan timbal-asam karena persinyalan harus tetap aman saat terjadi pemadaman, dan layanan float (pengisian daya mengambang) telah terbukti serta dapat dipantau.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "Apa perbedaan baterai timbal-asam pesawat terbang dengan baterai mobil?",
+      "summary": "Baterai timbal-asam pesawat terbang dibuat, diberi ventilasi, diuji, dan dirawat sesuai standar penerbangan, dengan pemeriksaan kapasitas dan aturan penggantian yang ketat.",
+      "content_text": "Baterai timbal-asam pesawat terbang dibuat, diberi ventilasi, diuji, dan dirawat sesuai standar penerbangan, dengan pemeriksaan kapasitas dan aturan penggantian yang ketat.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "Apa itu penerimaan pengisian daya dinamis pada aki mobil start-stop?",
+      "summary": "Penerimaan pengisian daya dinamis mengukur seberapa baik aki menyerap pulsa pengisian daya pengereman regeneratif yang singkat; hal ini menentukan penghematan bahan bakar pada sistem start-stop.",
+      "content_text": "Penerimaan pengisian daya dinamis mengukur seberapa baik aki menyerap pulsa pengisian daya pengereman regeneratif yang singkat; hal ini menentukan penghematan bahan bakar pada sistem start-stop.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "Apa itu sistem pengisian air satu titik untuk baterai forklift?",
+      "summary": "Sistem pengisian air satu titik menghubungkan semua sel baterai forklift ke satu titik pengisian dengan katup pengatur ketinggian, sehingga pengisian air menjadi lebih cepat dan aman.",
+      "content_text": "Sistem pengisian air satu titik menghubungkan semua sel baterai forklift ke satu titik pengisian dengan katup pengatur ketinggian, sehingga pengisian air menjadi lebih cepat dan aman.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "Bagaimana palet penampung tumpahan dan tanggul bekerja untuk penyimpanan baterai timbal-asam?",
+      "summary": "Palet tumpahan dan tanggul adalah sistem penahanan sekunder yang menangkap asam dari baterai yang bocor, menjaganya agar tidak mencemari tanah dan saluran air hingga dibuang.",
+      "content_text": "Palet tumpahan dan tanggul adalah sistem penahanan sekunder yang menangkap asam dari baterai yang bocor, menjaganya agar tidak mencemari tanah dan saluran air hingga dibuang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/id/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "Bagaimana baterai timbal-asam digunakan di kapal selam dan mengapa ventilasi sangat penting?",
+      "summary": "Kapal selam konvensional menggunakan bank baterai timbal-asam yang besar untuk propulsi saat menyelam; ventilasi menjadi penting karena pengisian daya melepaskan hidrogen dan kabut asam.",
+      "content_text": "Kapal selam konvensional menggunakan bank baterai timbal-asam yang besar untuk propulsi saat menyelam; ventilasi menjadi penting karena pengisian daya melepaskan hidrogen dan kabut asam.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/id/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "Mengapa pusat data masih menggunakan baterai timbal-asam untuk daya cadangan?",
+      "summary": "Pusat data tetap menggunakan baterai UPS timbal-asam karena keandalannya yang terbukti, kegagalan yang dapat diprediksi, biaya rendah, dan daur ulang yang matang, bahkan saat opsi litium-ion terus berkembang.",
+      "content_text": "Pusat data tetap menggunakan baterai UPS timbal-asam karena keandalannya yang terbukti, kegagalan yang dapat diprediksi, biaya rendah, dan daur ulang yang matang, bahkan saat opsi litium-ion terus berkembang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "Apa itu baterai timbal-asam bipolar?",
+      "summary": "Baterai timbal-asam bipolar menumpuk sel-sel pada pelat bersama, positif di satu sisi dan negatif di sisi lainnya, sehingga mengurangi hambatan dan bobot.",
+      "content_text": "Baterai timbal-asam bipolar menumpuk sel-sel pada pelat bersama, positif di satu sisi dan negatif di sisi lainnya, sehingga mengurangi hambatan dan bobot.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "Terbuat dari apakah separator baterai timbal-asam dan mengapa hal itu penting?",
+      "summary": "Separator adalah polietilena mikropori pada baterai basah (flooded) atau serat kaca (glass-fibre mat) pada desain AGM, yang mencegah hubungan arus pendek sekaligus membiarkan ion asam melewatinya.",
+      "content_text": "Separator adalah polietilena mikropori pada baterai basah (flooded) atau serat kaca (glass-fibre mat) pada desain AGM, yang mencegah hubungan arus pendek sekaligus membiarkan ion asam melewatinya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "Bagaimana inti es menunjukkan polusi timbal dari zaman Romawi hingga era bensin?",
+      "summary": "Inti es menyimpan timbal di udara dalam lapisan-lapisan bertanggal, menunjukkan polusi yang meningkat seiring peleburan logam zaman Romawi dan kembali meningkat dengan bensin bertimbal, lalu menurun.",
+      "content_text": "Inti es menyimpan timbal di udara dalam lapisan-lapisan bertanggal, menunjukkan polusi yang meningkat seiring peleburan logam zaman Romawi dan kembali meningkat dengan bensin bertimbal, lalu menurun.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "Bisakah timbal terakumulasi di sedimen di dasar sungai dan danau?",
+      "summary": "Ya: timbal terikat pada partikel dan mengendap ke dalam sedimen sungai dan danau, bertahan selama puluhan tahun dan termobilisasi kembali akibat banjir atau pengerukan.",
+      "content_text": "Ya: timbal terikat pada partikel dan mengendap ke dalam sedimen sungai dan danau, bertahan selama puluhan tahun dan termobilisasi kembali akibat banjir atau pengerukan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-wheat-flour/",
+      "title": "Apakah ada timbal dalam tepung terigu?",
+      "summary": "Tepung terigu dapat mengandung jejak timbal dari tanah dan deposisi; pemantauan FDA melacaknya, dan kadarnya dalam pasokan yang diatur tergolong rendah.",
+      "content_text": "Tepung terigu dapat mengandung jejak timbal dari tanah dan deposisi; pemantauan FDA melacaknya, dan kadarnya dalam pasokan yang diatur tergolong rendah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "Batas timbal apa yang ditetapkan Codex untuk rempah-rempah dan makanan lainnya?",
+      "summary": "Standar kontaminan Codex menetapkan kadar timbal maksimum di seluruh jenis makanan, memberikan referensi bersama bagi pemerintah dan pedagang untuk rempah-rempah dan banyak lagi.",
+      "content_text": "Standar kontaminan Codex menetapkan kadar timbal maksimum di seluruh jenis makanan, memberikan referensi bersama bagi pemerintah dan pedagang untuk rempah-rempah dan banyak lagi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "Bagaimana rencana Closer to Zero dari FDA menetapkan tingkat tindakan untuk timbal dalam makanan bayi?",
+      "summary": "Rencana Closer to Zero dari FDA menetapkan tingkat tindakan sebesar 10 ppb untuk sebagian besar makanan bayi dan 20 ppb untuk sayuran akar serta sereal bayi kering.",
+      "content_text": "Rencana Closer to Zero dari FDA menetapkan tingkat tindakan sebesar 10 ppb untuk sebagian besar makanan bayi dan 20 ppb untuk sayuran akar serta sereal bayi kering.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/id/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "Berapa batas maksimum timbal dalam makanan yang ditetapkan hukum Uni Eropa?",
+      "summary": "Peraturan Komisi (EU) 2023/915 menetapkan batas maksimum timbal untuk setiap jenis makanan, mulai dari 0.010 mg/kg pada susu formula bayi cair ke atas.",
+      "content_text": "Peraturan Komisi (EU) 2023/915 menetapkan batas maksimum timbal untuk setiap jenis makanan, mulai dari 0.010 mg/kg pada susu formula bayi cair ke atas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-wine/",
+      "title": "Apakah ada timbal dalam anggur?",
+      "summary": "Anggur dapat mengandung jejak timbal dari tanah, debu, dan peralatan; hukum Uni Eropa membatasi kadar timbal dalam anggur mulai dari panen tahun 2022 dan seterusnya sebesar 0.10 mg/kg.",
+      "content_text": "Anggur dapat mengandung jejak timbal dari tanah, debu, dan peralatan; hukum Uni Eropa membatasi kadar timbal dalam anggur mulai dari panen tahun 2022 dan seterusnya sebesar 0.10 mg/kg.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-maple-syrup/",
+      "title": "Apakah ada timbal dalam sirup mapel?",
+      "summary": "Sirup mapel dapat menyerap timbal dari ember galvanis lama, peralatan yang disolder dengan timbal, dan deposisi; peralatan modern yang aman untuk makanan menjaga kadarnya tetap rendah.",
+      "content_text": "Sirup mapel dapat menyerap timbal dari ember galvanis lama, peralatan yang disolder dengan timbal, dan deposisi; peralatan modern yang aman untuk makanan menjaga kadarnya tetap rendah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "Bisakah mulsa karet di taman bermain mengandung timbal?",
+      "summary": "Mulsa karet ban daur ulang dapat mengandung timbal; keputusan mengenai taman bermain harus mempertimbangkan sumber, kondisi, penelitian paparan, dan alternatifnya.",
+      "content_text": "Mulsa karet ban daur ulang dapat mengandung timbal; keputusan mengenai taman bermain harus mempertimbangkan sumber, kondisi, penelitian paparan, dan alternatifnya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "Bagaimana abu kebakaran hutan mengubah risiko timbal di lingkungan yang terbakar?",
+      "summary": "Abu kebakaran hutan dari bangunan yang terbakar dapat memusatkan timbal dari cat dan barang-barang rumah tangga, sehingga abu dan puing-puing mungkin terkontaminasi timbal.",
+      "content_text": "Abu kebakaran hutan dari bangunan yang terbakar dapat memusatkan timbal dari cat dan barang-barang rumah tangga, sehingga abu dan puing-puing mungkin terkontaminasi timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "Bagaimana pencucian tanah menghilangkan timbal dari lahan yang terkontaminasi?",
+      "summary": "Pencucian tanah menggunakan air, pemisahan, dan terkadang ekstraksi kimia untuk memusatkan timbal ke dalam fraksi halus yang kecil untuk dibuang.",
+      "content_text": "Pencucian tanah menggunakan air, pemisahan, dan terkadang ekstraksi kimia untuk memusatkan timbal ke dalam fraksi halus yang kecil untuk dibuang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/id/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "Bisakah tanaman menghilangkan timbal dari tanah yang terkontaminasi melalui fitoremediasi?",
+      "summary": "Tanaman dapat menstabilkan timbal di dalam tanah dan beberapa di antaranya mengekstraksinya secara perlahan, namun mobilitas timbal yang buruk menjadikan fitoremediasi utamanya sebagai penahanan jangka panjang.",
+      "content_text": "Tanaman dapat menstabilkan timbal di dalam tanah dan beberapa di antaranya mengekstraksinya secara perlahan, namun mobilitas timbal yang buruk menjadikan fitoremediasi utamanya sebagai penahanan jangka panjang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "Apa itu pengujian kelulusan setelah abatement timbal dan siapa yang harus melakukannya?",
+      "summary": "Pengujian kelulusan adalah pengambilan sampel usap debu independen setelah pekerjaan timbal, yang dilakukan oleh inspektur atau penilai risiko bersertifikat yang independen dari perusahaan abatement.",
+      "content_text": "Pengujian kelulusan adalah pengambilan sampel usap debu independen setelah pekerjaan timbal, yang dilakukan oleh inspektur atau penilai risiko bersertifikat yang independen dari perusahaan abatement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "Bagaimana alat analisis XRF mengukur timbal dalam cat tanpa harus mengelupasnya?",
+      "summary": "Alat analisis X-ray fluorescence (XRF) mengarahkan sinar-X ke cat dan mengukur fluoresensi dari atom timbal, sehingga memberikan data kandungan timbal di tempat dalam hitungan detik hingga menit.",
+      "content_text": "Alat analisis X-ray fluorescence (XRF) mengarahkan sinar-X ke cat dan mengukur fluoresensi dari atom timbal, sehingga memberikan data kandungan timbal di tempat dalam hitungan detik hingga menit.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/id/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "Pada usia berapa anak-anak yang terdaftar di Medicaid harus menerima tes timbal darah?",
+      "summary": "Medicaid mewajibkan tes timbal darah pada usia 12 dan 24 bulan, ditambah tes susulan pada usia 24 hingga 72 bulan bagi anak-anak yang tidak memiliki catatan tes.",
+      "content_text": "Medicaid mewajibkan tes timbal darah pada usia 12 dan 24 bulan, ditambah tes susulan pada usia 24 hingga 72 bulan bagi anak-anak yang tidak memiliki catatan tes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "Bisakah paparan timbal memengaruhi kesiapan sekolah dan nilai ujian anak?",
+      "summary": "Ya: paparan timbal pada masa kanak-kanak dikaitkan dengan kesiapan sekolah, IQ, dan nilai ujian standar yang lebih rendah, dengan dampak yang dapat dideteksi pada kadar timbal dalam darah yang rendah.",
+      "content_text": "Ya: paparan timbal pada masa kanak-kanak dikaitkan dengan kesiapan sekolah, IQ, dan nilai ujian standar yang lebih rendah, dengan dampak yang dapat dideteksi pada kadar timbal dalam darah yang rendah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "Bagaimana timbal dikaitkan dengan kematian kardiovaskular pada orang dewasa?",
+      "summary": "Studi kohort berskala besar mengaitkan kadar timbal dalam darah yang rendah sekalipun dengan angka kematian kardiovaskular yang lebih tinggi, dan timbal kini diakui sebagai faktor risiko kardiovaskular.",
+      "content_text": "Studi kohort berskala besar mengaitkan kadar timbal dalam darah yang rendah sekalipun dengan angka kematian kardiovaskular yang lebih tinggi, dan timbal kini diakui sebagai faktor risiko kardiovaskular.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/id/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "Bisakah paparan timbal jangka panjang melemahkan tulang dan meningkatkan risiko patah tulang?",
+      "summary": "Timbal terakumulasi di dalam tulang sepanjang hidup dan dikaitkan dengan penurunan kepadatan tulang serta risiko patah tulang yang lebih tinggi di masa dewasa.",
+      "content_text": "Timbal terakumulasi di dalam tulang sepanjang hidup dan dikaitkan dengan penurunan kepadatan tulang serta risiko patah tulang yang lebih tinggi di masa dewasa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "Bisakah paparan timbal selama kehamilan meningkatkan risiko kelahiran prematur?",
+      "summary": "Ya: paparan timbal pada masa kehamilan dikaitkan dengan risiko kelahiran prematur yang lebih tinggi dan terhambatnya pertumbuhan janin, sehingga paparan harus dikurangi sejak dini.",
+      "content_text": "Ya: paparan timbal pada masa kehamilan dikaitkan dengan risiko kelahiran prematur yang lebih tinggi dan terhambatnya pertumbuhan janin, sehingga paparan harus dikurangi sejak dini.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "Bagaimana paparan timbal memengaruhi perhatian dan gejala ADHD pada anak-anak?",
+      "summary": "Paparan timbal dikaitkan dengan masalah perhatian, hiperaktivitas, dan gejala ADHD pada anak-anak, dengan bukti adanya dampak pada tingkat rendah.",
+      "content_text": "Paparan timbal dikaitkan dengan masalah perhatian, hiperaktivitas, dan gejala ADHD pada anak-anak, dengan bukti adanya dampak pada tingkat rendah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "Risiko timbal apa yang dihadapi pekerja pembongkaran kapal saat memotong baja berlapis cat lama?",
+      "summary": "Pekerja pembongkaran kapal yang memotong baja berlapis cat timbal menghirup uap dan debu timbal, seringkali dengan perlindungan yang minim; panduan ILO menetapkan pengendalian yang diperlukan.",
+      "content_text": "Pekerja pembongkaran kapal yang memotong baja berlapis cat timbal menghirup uap dan debu timbal, seringkali dengan perlindungan yang minim; panduan ILO menetapkan pengendalian yang diperlukan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/id/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "Bagaimana pengecat jembatan dilindungi dari timbal selama pekerjaan pengecatan ulang?",
+      "summary": "Standar timbal konstruksi OSHA melindungi pengecat jembatan melalui penilaian paparan, penahanan, ventilasi, respirator, dan pemantauan timbal dalam darah.",
+      "content_text": "Standar timbal konstruksi OSHA melindungi pengecat jembatan melalui penilaian paparan, penahanan, ventilasi, respirator, dan pemantauan timbal dalam darah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/id/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "Mengapa bengkel perbaikan radiator menjadi risiko paparan timbal bagi anak-anak pekerja?",
+      "summary": "Perbaikan radiator memanaskan solder timbal, menciptakan asap dan debu yang dapat dibawa pulang oleh pekerja pada pakaian, kulit, dan kendaraan, sehingga memaparkan anak-anak mereka.",
+      "content_text": "Perbaikan radiator memanaskan solder timbal, menciptakan asap dan debu yang dapat dibawa pulang oleh pekerja pada pakaian, kulit, dan kendaraan, sehingga memaparkan anak-anak mereka.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "Bisakah timbal dalam minuman keras hasil sulingan dari kondensor radiator mobil meracuni peminumnya?",
+      "summary": "Ya: minuman beralkohol yang disuling atau dikondensasi melalui radiator mobil dan peralatan yang disolder dengan timbal telah berulang kali menyebabkan keracunan timbal yang parah pada peminumnya.",
+      "content_text": "Ya: minuman beralkohol yang disuling atau dikondensasi melalui radiator mobil dan peralatan yang disolder dengan timbal telah berulang kali menyebabkan keracunan timbal yang parah pada peminumnya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "Apa itu Daw Tway dan bagaimana obat tradisional ini dapat memaparkan anak-anak pada timbal?",
+      "summary": "Daw Tway, sebuah obat tradisional Myanmar, telah ditemukan mengandung kadar timbal yang tinggi dan telah meracuni bayi serta anak-anak dalam keluarga pengungsi.",
+      "content_text": "Daw Tway, sebuah obat tradisional Myanmar, telah ditemukan mengandung kadar timbal yang tinggi dan telah meracuni bayi serta anak-anak dalam keluarga pengungsi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "Apa itu azarcon dan mengapa obat tradisional ini berisiko menyebabkan keracunan timbal?",
+      "summary": "Azarcon adalah obat bubuk berwarna oranye tradisional yang sebagian besar terdiri dari timbal tetroksida; diberikan kepada anak-anak untuk keluhan perut, obat ini dapat menyebabkan keracunan timbal yang parah.",
+      "content_text": "Azarcon adalah obat bubuk berwarna oranye tradisional yang sebagian besar terdiri dari timbal tetroksida; diberikan kepada anak-anak untuk keluhan perut, obat ini dapat menyebabkan keracunan timbal yang parah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/id/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "Mengapa pipa besi galvanis dapat mengakumulasi timbal dari pipa timbal di bagian hulu?",
+      "summary": "Pipa galvanis yang berada di hilir pipa timbal dapat menyimpan timbal dalam lapisan seng dan kerak karat, kemudian melepaskannya selama bertahun-tahun setelah pipa timbal tersebut disingkirkan.",
+      "content_text": "Pipa galvanis yang berada di hilir pipa timbal dapat menyimpan timbal dalam lapisan seng dan kerak karat, kemudian melepaskannya selama bertahun-tahun setelah pipa timbal tersebut disingkirkan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "Bagaimana pengendalian korosi ortofosfat mengurangi timbal dalam air minum?",
+      "summary": "Pengendalian korosi ortofosfat membentuk lapisan mineral pelindung di dalam pipa timbal, sehingga mengurangi jumlah timbal yang larut ke dalam air minum.",
+      "content_text": "Pengendalian korosi ortofosfat membentuk lapisan mineral pelindung di dalam pipa timbal, sehingga mengurangi jumlah timbal yang larut ke dalam air minum.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/id/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "Berapa tingkat skrining timbal dalam tanah yang direkomendasikan EPA untuk rumah pada tahun 2024?",
+      "summary": "Pada Januari 2024, EPA menurunkan panduan skrining timbal dalam tanah perumahan menjadi 200 ppm, dan menjadi 100 ppm jika seorang anak juga menghadapi sumber timbal lainnya.",
+      "content_text": "Pada Januari 2024, EPA menurunkan panduan skrining timbal dalam tanah perumahan menjadi 200 ppm, dan menjadi 100 ppm jika seorang anak juga menghadapi sumber timbal lainnya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "Apa standar bahaya dan pembersihan debu timbal EPA tahun 2024 untuk rumah?",
+      "summary": "Aturan EPA tahun 2024 memperlakukan setiap timbal yang dapat dilaporkan pada debu di lantai atau ambang jendela sebagai bahaya dan menetapkan standar pembersihan pada 5, 40, dan 100 mikrogram per kaki persegi.",
+      "content_text": "Aturan EPA tahun 2024 memperlakukan setiap timbal yang dapat dilaporkan pada debu di lantai atau ambang jendela sebagai bahaya dan menetapkan standar pembersihan pada 5, 40, dan 100 mikrogram per kaki persegi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/id/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "Apa yang berubah dalam Perbaikan Aturan Timbal dan Tembaga Amerika Serikat tahun 2024?",
+      "summary": "Perbaikan Aturan Timbal dan Tembaga tahun 2024 dari EPA mewajibkan sebagian besar sistem untuk mengganti saluran layanan timbal dalam waktu sepuluh tahun dan menurunkan tingkat tindakan menjadi 10 ppb.",
+      "content_text": "Perbaikan Aturan Timbal dan Tembaga tahun 2024 dari EPA mewajibkan sebagian besar sistem untuk mengganti saluran layanan timbal dalam waktu sepuluh tahun dan menurunkan tingkat tindakan menjadi 10 ppb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "Berapa batas timbal yang ditetapkan oleh Arahan Air Minum Uni Eropa untuk tahun 2036?",
+      "summary": "Arahan (EU) 2020/2184 untuk saat ini mempertahankan kadar timbal dalam air minum pada 10 mikrogram per liter, dan akan diperketat menjadi 5 mikrogram per liter mulai tahun 2036.",
+      "content_text": "Arahan (EU) 2020/2184 untuk saat ini mempertahankan kadar timbal dalam air minum pada 10 mikrogram per liter, dan akan diperketat menjadi 5 mikrogram per liter mulai tahun 2036.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/id/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "Bagaimana Uni Eropa membatasi timbal dalam PVC pada tahun 2023?",
+      "summary": "Peraturan Komisi (EU) 2023/923 membatasi timbal dalam PVC hingga di bawah 0.1 persen berdasarkan berat, mengakhiri penggunaan penstabil timbal dalam produk PVC baru di Uni Eropa.",
+      "content_text": "Peraturan Komisi (EU) 2023/923 membatasi timbal dalam PVC hingga di bawah 0.1 persen berdasarkan berat, mengakhiri penggunaan penstabil timbal dalam produk PVC baru di Uni Eropa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "Apa yang dibatasi oleh REACH Annex XVII untuk timbal dalam perhiasan dan barang konsumen?",
+      "summary": "REACH Annex XVII entri 63 melarang timbal di atas 0.05 persen berdasarkan berat dalam perhiasan dan barang konsumen yang dapat dimasukkan ke mulut, dengan pengecualian tertentu.",
+      "content_text": "REACH Annex XVII entri 63 melarang timbal di atas 0.05 persen berdasarkan berat dalam perhiasan dan barang konsumen yang dapat dimasukkan ke mulut, dengan pengecualian tertentu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "Bagaimana Arahan Keamanan Mainan UE membatasi migrasi timbal dari mainan?",
+      "summary": "Arahan Keamanan Mainan UE membatasi migrasi timbal dari mainan hingga 2.0 mg/kg untuk bahan kering, 0.5 mg/kg untuk bahan cair atau lengket, dan 23 mg/kg untuk bahan yang dikerok.",
+      "content_text": "Arahan Keamanan Mainan UE membatasi migrasi timbal dari mainan hingga 2.0 mg/kg untuk bahan kering, 0.5 mg/kg untuk bahan cair atau lengket, dan 23 mg/kg untuk bahan yang dikerok.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "Berapakah batas timbal dalam produk anak-anak di Amerika Serikat menurut CPSIA?",
+      "summary": "Di bawah CPSIA, produk anak-anak di AS tidak boleh mengandung lebih dari 100 ppm total timbal, dan cat atau pelapis permukaannya dibatasi hingga 90 ppm.",
+      "content_text": "Di bawah CPSIA, produk anak-anak di AS tidak boleh mengandung lebih dari 100 ppm total timbal, dan cat atau pelapis permukaannya dibatasi hingga 90 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/id/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "Mengapa alat tes timbal darah LeadCare II ditarik pada tahun 2021?",
+      "summary": "Alat tes LeadCare II ditarik pada tahun 2021 karena dapat memberikan hasil timbal darah yang rendah secara keliru, sehingga berisiko menyebabkan keracunan yang tidak terdeteksi pada anak-anak dan kehamilan.",
+      "content_text": "Alat tes LeadCare II ditarik pada tahun 2021 karena dapat memberikan hasil timbal darah yang rendah secara keliru, sehingga berisiko menyebabkan keracunan yang tidak terdeteksi pada anak-anak dan kehamilan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/id/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "Apa yang diajarkan penarikan produk saus apel kayu manis tahun 2023 kepada orang tua tentang timbal dalam makanan anak-anak?",
+      "summary": "Pada tahun 2023, kantong saus apel kayu manis untuk balita ditarik dari peredaran setelah anak-anak memiliki kadar timbal darah yang tinggi; kayu manis yang dipalsukan adalah sumbernya.",
+      "content_text": "Pada tahun 2023, kantong saus apel kayu manis untuk balita ditarik dari peredaran setelah anak-anak memiliki kadar timbal darah yang tinggi; kayu manis yang dipalsukan adalah sumbernya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "Bagaimana mitra dapat menyelenggarakan sesi pelatihan Lead-Free Generation Academy?",
+      "summary": "Mitra dapat menyelenggarakan sesi pelatihan Academy dengan menyepakati audiens, pengajar, perlindungan, pengaturan tempat atau daring, serta ketentuan sertifikat yang jujur terlebih dahulu.",
+      "content_text": "Mitra dapat menyelenggarakan sesi pelatihan Academy dengan menyepakati audiens, pengajar, perlindungan, pengaturan tempat atau daring, serta ketentuan sertifikat yang jujur terlebih dahulu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "Bagaimana peserta dapat mengunduh dan membagikan sertifikat Akademi mereka?",
+      "summary": "Peserta mengunduh atau mencetak sertifikat mereka sebagai PDF dan membagikan tautan verifikasi atau kode QR agar siapa pun dapat memeriksa status registri secara langsung.",
+      "content_text": "Peserta mengunduh atau mencetak sertifikat mereka sebagai PDF dan membagikan tautan verifikasi atau kode QR agar siapa pun dapat memeriksa status registri secara langsung.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/id/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "Apa yang terjadi jika peserta didik tidak lulus ujian Akademi?",
+      "summary": "Peserta didik yang tidak lulus mendapatkan hasil belum-lulus disertai topik untuk ditinjau ulang, tetap memiliki akses ke ujian simulasi, dan dapat mengikuti ujian ulang setelah tujuh hari, tanpa dipungut biaya.",
+      "content_text": "Peserta didik yang tidak lulus mendapatkan hasil belum-lulus disertai topik untuk ditinjau ulang, tetap memiliki akses ke ujian simulasi, dan dapat mengikuti ujian ulang setelah tujuh hari, tanpa dipungut biaya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "Bagaimana peserta dapat mengikuti ujian ulang Lead-Free Generation Academy?",
+      "summary": "Peserta dapat mengikuti ujian ulang Foundation setelah setidaknya tujuh hari, hingga tiga kali percobaan resmi per fakultas dalam 30 hari, dengan ujian simulasi tanpa batas.",
+      "content_text": "Peserta dapat mengikuti ujian ulang Foundation setelah setidaknya tujuh hari, hingga tiga kali percobaan resmi per fakultas dalam 30 hari, dengan ujian simulasi tanpa batas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/id/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "Mengapa sertifikat Akademi tingkat yang lebih tinggi belum dibuka?",
+      "summary": "Sertifikat Akademi tingkat yang lebih tinggi belum dibuka karena Dewan Penilai yang dinamai, rubrik yang dipublikasikan, dan pengaturan perlindungan (safeguarding) harus ada terlebih dahulu.",
+      "content_text": "Sertifikat Akademi tingkat yang lebih tinggi belum dibuka karena Dewan Penilai yang dinamai, rubrik yang dipublikasikan, dan pengaturan perlindungan (safeguarding) harus ada terlebih dahulu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "Apa perbedaan antara sertifikat Foundation dan Practitioner?",
+      "summary": "Foundation mengesahkan pengetahuan yang dinilai melalui ujian daring; Practitioner akan mengesahkan praktik nyata melalui portofolio dan wawancara, dan belum dibuka.",
+      "content_text": "Foundation mengesahkan pengetahuan yang dinilai melalui ujian daring; Practitioner akan mengesahkan praktik nyata melalui portofolio dan wawancara, dan belum dibuka.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/id/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "Bisakah pemberi kerja menggunakan Lead-Free Generation Academy untuk pelatihan staf?",
+      "summary": "Ya: pemberi kerja dapat menggunakan program Academy untuk pelatihan staf, dengan sertifikat non-gelar gratis yang tidak boleh disajikan sebagai lisensi atau akreditasi.",
+      "content_text": "Ya: pemberi kerja dapat menggunakan program Academy untuk pelatihan staf, dengan sertifikat non-gelar gratis yang tidak boleh disajikan sebagai lisensi atau akreditasi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/id/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "Berapa lama durasi kursus Lead-Free Generation Academy?",
+      "summary": "Pembelajaran di Academy dilakukan dengan kecepatan mandiri dalam rentang waktu singkat, menengah, dan panjang, mulai dari beberapa jam hingga beberapa minggu, terpisah dari ujian Foundation yang berdurasi 30 menit.",
+      "content_text": "Pembelajaran di Academy dilakukan dengan kecepatan mandiri dalam rentang waktu singkat, menengah, dan panjang, mulai dari beberapa jam hingga beberapa minggu, terpisah dari ujian Foundation yang berdurasi 30 menit.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "Topik apa saja yang dicakup oleh Lead-Free Generation Academy selain timbal?",
+      "summary": "Selain timbal, Akademi ini mencakup kesehatan anak, sekolah, siklus hidup baterai, limbah dan EPR, data dan GIS, komunikasi penelitian, serta kepemimpinan nirlaba.",
+      "content_text": "Selain timbal, Akademi ini mencakup kesehatan anak, sekolah, siklus hidup baterai, limbah dan EPR, data dan GIS, komunikasi penelitian, serta kepemimpinan nirlaba.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "Bagaimana pembaca dapat mengusulkan topik untuk Lead-Free Generation?",
+      "summary": "Pembaca dapat mengusulkan topik melalui email yang berisi pertanyaan, siapa yang akan terbantu, dan sumber yang diketahui; usulan dinilai berdasarkan kebutuhan, bukti, dan tumpang tindih.",
+      "content_text": "Pembaca dapat mengusulkan topik melalui email yang berisi pertanyaan, siapa yang akan terbantu, dan sumber yang diketahui; usulan dinilai berdasarkan kebutuhan, bukti, dan tumpang tindih.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/id/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "Bagaimana artikel Lead-Free Generation ditinjau sebelum dipublikasikan?",
+      "summary": "Artikel Lead-Free Generation disusun dari sumber-sumber yang disebutkan, diperiksa angka, kualifikator, perlindungan, dan klaimnya, serta dikoreksi secara terlihat jika terdapat kesalahan.",
+      "content_text": "Artikel Lead-Free Generation disusun dari sumber-sumber yang disebutkan, diperiksa angka, kualifikator, perlindungan, dan klaimnya, serta dikoreksi secara terlihat jika terdapat kesalahan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/id/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "Bukti apa yang dipublikasikan Lead-Free Generation mengenai pekerjaannya?",
+      "summary": "Lead-Free Generation memublikasikan status, regulasi, dan laporan kegiatannya dengan metode yang memisahkan target, estimasi model, dan hasil terukur.",
+      "content_text": "Lead-Free Generation memublikasikan status, regulasi, dan laporan kegiatannya dengan metode yang memisahkan target, estimasi model, dan hasil terukur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "Bagaimana Lead-Free Generation memilih negara untuk bekerja?",
+      "summary": "Lead-Free Generation memilih negara berdasarkan beban timbal pada anak, kekuatan mitra lokal, keterbukaan pemerintah, dan kapasitas nyata, bukan nilai publisitas.",
+      "content_text": "Lead-Free Generation memilih negara berdasarkan beban timbal pada anak, kekuatan mitra lokal, keterbukaan pemerintah, dan kapasitas nyata, bukan nilai publisitas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "Apa arti skrining, konseling, dan rujukan dalam pencegahan timbal?",
+      "summary": "Skrining menemukan anak yang terpapar, konseling membantu keluarga untuk bertindak, dan rujukan menghubungkan mereka ke perawatan klinis serta penghapusan sumber; tidak ada satu pun yang efektif jika dilakukan sendiri.",
+      "content_text": "Skrining menemukan anak yang terpapar, konseling membantu keluarga untuk bertindak, dan rujukan menghubungkan mereka ke perawatan klinis serta penghapusan sumber; tidak ada satu pun yang efektif jika dilakukan sendiri.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/id/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "Mengapa Lead-Free Generation tidak menguji anak-anak pada fase satu?",
+      "summary": "Lead-Free Generation tidak menguji anak-anak pada fase satu karena skrining memerlukan tata kelola klinis, laboratorium, persetujuan, dan jalur pengobatan terlebih dahulu.",
+      "content_text": "Lead-Free Generation tidak menguji anak-anak pada fase satu karena skrining memerlukan tata kelola klinis, laboratorium, persetujuan, dan jalur pengobatan terlebih dahulu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/id/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "Bisakah tanah di bekas kebun buah masih mengandung timbal dari semprotan timbal arsenat lama?",
+      "summary": "Ya — timbal arsenat yang disemprotkan ke kebun buah selama beberapa dekade pada awal abad kedua puluh meninggalkan timbal dan arsenik di lapisan atas tanah yang saat ini masih bisa melebihi ambang batas skrining perumahan.",
+      "content_text": "Ya — timbal arsenat yang disemprotkan ke kebun buah selama beberapa dekade pada awal abad kedua puluh meninggalkan timbal dan arsenik di lapisan atas tanah yang saat ini masih bisa melebihi ambang batas skrining perumahan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "Bagaimana cabang lokal dapat melaporkan kegiatannya secara transparan?",
+      "summary": "Cabang lokal melaporkan secara transparan dengan memublikasikan kegiatan, keuangan, perlindungan, dan hasil beserta metode serta kegagalannya, sesuai jadwal yang tetap.",
+      "content_text": "Cabang lokal melaporkan secara transparan dengan memublikasikan kegiatan, keuangan, perlindungan, dan hasil beserta metode serta kegagalannya, sesuai jadwal yang tetap.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/id/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "Bisakah serpihan peluru yang tertinggal di dalam tubuh menyebabkan keracunan timbal bertahun-tahun kemudian?",
+      "summary": "Ya — serpihan peluru yang tertinggal dapat perlahan larut dan meracuni orang yang membawanya, terkadang bertahun-tahun setelah cedera terjadi; siapa pun yang memiliki serpihan tertinggal dan mengalami gejala yang tidak dapat dijelaskan harus memberi tahu dokter mereka tentang cedera tersebut.",
+      "content_text": "Ya — serpihan peluru yang tertinggal dapat perlahan larut dan meracuni orang yang membawanya, terkadang bertahun-tahun setelah cedera terjadi; siapa pun yang memiliki serpihan tertinggal dan mengalami gejala yang tidak dapat dijelaskan harus memberi tahu dokter mereka tentang cedera tersebut.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "Bagaimana penerjemah dapat membantu Lead-Free Generation menjangkau lebih banyak keluarga?",
+      "summary": "Penerjemah membantu dengan menyampaikan panduan timbal yang akurat dan menggunakan bahasa yang sederhana ke dalam bahasa ibu keluarga, yang ditinjau oleh penutur yang melek kesehatan sebelum dipublikasikan.",
+      "content_text": "Penerjemah membantu dengan menyampaikan panduan timbal yang akurat dan menggunakan bahasa yang sederhana ke dalam bahasa ibu keluarga, yang ditinjau oleh penutur yang melek kesehatan sebelum dipublikasikan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/id/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "Bisakah para profesional menjadi sukarelawan daring untuk Lead-Free Generation Organization?",
+      "summary": "Ya: para profesional dapat menjadi sukarelawan daring dalam bidang penerjemahan, penyuntingan, data, desain, penelitian, dan pendampingan, dengan hasil kerja yang terdefinisi dan tanpa menangani data anak.",
+      "content_text": "Ya: para profesional dapat menjadi sukarelawan daring dalam bidang penerjemahan, penyuntingan, data, desain, penelitian, dan pendampingan, dengan hasil kerja yang terdefinisi dan tanpa menangani data anak.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "Bagaimana mahasiswa dapat menjadi sukarelawan untuk pencegahan keracunan timbal?",
+      "summary": "Mahasiswa dapat menjadi sukarelawan melalui proyek kampus, penerjemahan, pekerjaan data dan komunikasi, serta kegiatan masyarakat yang diawasi, dengan tetap menghormati perlindungan anak.",
+      "content_text": "Mahasiswa dapat menjadi sukarelawan melalui proyek kampus, penerjemahan, pekerjaan data dan komunikasi, serta kegiatan masyarakat yang diawasi, dengan tetap menghormati perlindungan anak.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/id/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "Apakah mencetak atau mengisi ulang peluru timbal di rumah merupakan bahaya timbal bagi anak-anak?",
+      "summary": "Ya — melelehkan, mencetak, dan mengisi ulang timbal di rumah menghasilkan debu dan asap yang mengendap di tempat tinggal anak-anak; CDC Amerika Serikat mencantumkan pencetakan peluru di antara hobi yang memaparkan keluarga pada timbal.",
+      "content_text": "Ya — melelehkan, mencetak, dan mengisi ulang timbal di rumah menghasilkan debu dan asap yang mengendap di tempat tinggal anak-anak; CDC Amerika Serikat mencantumkan pencetakan peluru di antara hobi yang memaparkan keluarga pada timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "Bagaimana sukarelawan dapat menjalankan kunjungan daftar periksa rumah aman timbal?",
+      "summary": "Sukarelawan hanya dapat menjalankan kunjungan daftar periksa rumah aman timbal dengan pelatihan, persetujuan, penyelia yang ditunjuk, perlindungan, dan jalur rujukan nyata yang tersedia.",
+      "content_text": "Sukarelawan hanya dapat menjalankan kunjungan daftar periksa rumah aman timbal dengan pelatihan, persetujuan, penyelia yang ditunjuk, perlindungan, dan jalur rujukan nyata yang tersedia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "Bagaimana petugas kesehatan masyarakat dapat mengidentifikasi risiko timbal selama kunjungan rumah?",
+      "summary": "Petugas kesehatan masyarakat mengidentifikasi risiko timbal saat kunjungan rumah melalui observasi terstruktur dan pertanyaan mengenai cat, debu, tanah, pekerjaan, tembikar, dan pengobatan.",
+      "content_text": "Petugas kesehatan masyarakat mengidentifikasi risiko timbal saat kunjungan rumah melalui observasi terstruktur dan pertanyaan mengenai cat, debu, tanah, pekerjaan, tembikar, dan pengobatan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/id/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "Apa yang harus disertakan dalam kampanye kesadaran timbal?",
+      "summary": "Kampanye kesadaran timbal memerlukan sumber lokal yang disebutkan secara spesifik, tindakan rumah tangga yang konkret, penyampai pesan tepercaya, jalur pengujian, dan publikasi mengenai perubahan yang terukur.",
+      "content_text": "Kampanye kesadaran timbal memerlukan sumber lokal yang disebutkan secara spesifik, tindakan rumah tangga yang konkret, penyampai pesan tepercaya, jalur pengujian, dan publikasi mengenai perubahan yang terukur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "Bagaimana guru dapat mengajarkan anak-anak tentang keamanan timbal?",
+      "summary": "Guru mengajarkan keamanan timbal melalui kebiasaan mencuci tangan, rutinitas pembersihan basah, mengenali sumber tanpa pengambilan sampel, dan keterlibatan orang tua, yang disesuaikan dengan usia anak.",
+      "content_text": "Guru mengajarkan keamanan timbal melalui kebiasaan mencuci tangan, rutinitas pembersihan basah, mengenali sumber tanpa pengambilan sampel, dan keterlibatan orang tua, yang disesuaikan dengan usia anak.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "Bagaimana jurnalis dapat meliput keracunan timbal pada anak secara bertanggung jawab?",
+      "summary": "Jurnalis meliput keracunan timbal pada anak secara bertanggung jawab dengan mencari angka secara tepat, melindungi identitas anak, menghindari stigma, dan mengikuti upaya perbaikan.",
+      "content_text": "Jurnalis meliput keracunan timbal pada anak secara bertanggung jawab dengan mencari angka secara tepat, melindungi identitas anak, menghindari stigma, dan mengikuti upaya perbaikan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/id/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "Apakah ada timbal di pohon Natal buatan?",
+      "summary": "Beberapa pohon Natal buatan yang lebih tua menggunakan PVC yang distabilkan dengan timbal yang dapat melepaskan debu yang mengandung timbal; pohon modern yang teregulasi jauh lebih kecil kemungkinannya untuk mengandung timbal.",
+      "content_text": "Beberapa pohon Natal buatan yang lebih tua menggunakan PVC yang distabilkan dengan timbal yang dapat melepaskan debu yang mengandung timbal; pohon modern yang teregulasi jauh lebih kecil kemungkinannya untuk mengandung timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "Berapakah batas timbal di tempat kerja yang baru di Uni Eropa untuk tahun 2026–2029?",
+      "summary": "Arahan (EU) 2024/869 memangkas batas paparan timbal di udara tempat kerja sebanyak lima kali lipat menjadi 0.03 mg/m³ dan menurunkan batas timbal dalam darah secara bertahap dari 70 menjadi 30, kemudian menjadi 15 mikrogram per 100 mililiter pada tahun 2029.",
+      "content_text": "Arahan (EU) 2024/869 memangkas batas paparan timbal di udara tempat kerja sebanyak lima kali lipat menjadi 0.03 mg/m³ dan menurunkan batas timbal dalam darah secara bertahap dari 70 menjadi 30, kemudian menjadi 15 mikrogram per 100 mililiter pada tahun 2029.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/id/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/id/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/id/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/id/updates/who-is-prof-duong-van-sinh/",
       "title": "Siapa Prof Duong Van Sinh?",
-      "summary": "Prof Duong Van Sinh adalah ilmuwan lingkungan Vietnam dan direktur cabang RIDES di Kota Ho Chi Minh dan Ketua Dewan Ilmiah RIDES yang mendirikan Lead-Free Generation Organization pada 2026 dan memimpinnya hari ini, di bawah slogan Keeping Lead Out of Children's Blood.",
-      "content_text": "Prof Duong Van Sinh adalah ilmuwan lingkungan Vietnam dan direktur cabang RIDES di Kota Ho Chi Minh dan Ketua Dewan Ilmiah RIDES yang mendirikan Lead-Free Generation Organization pada 2026 dan memimpinnya hari ini, di bawah slogan Keeping Lead Out of Children's Blood.",
+      "summary": "Prof Duong Van Sinh adalah ilmuwan lingkungan Vietnam yang mendirikan Lead-Free Generation Organization pada 2026 dan memimpinnya hari ini, di bawah slogan Keeping Lead Out of Children's Blood.",
+      "content_text": "Prof Duong Van Sinh adalah ilmuwan lingkungan Vietnam yang mendirikan Lead-Free Generation Organization pada 2026 dan memimpinnya hari ini, di bawah slogan Keeping Lead Out of Children's Blood.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

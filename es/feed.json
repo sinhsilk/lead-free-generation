@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Novedades",
   "home_page_url": "https://leadfreegeneration.org/es/updates/",
   "feed_url": "https://leadfreegeneration.org/es/feed.json",
-  "description": "Setecientos setenta y dos artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
+  "description": "Novecientos un artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
   "language": "es",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "¿Cómo funciona el ciclo de recombinación de oxígeno en una batería de plomo-ácido regulada por válvula?",
+      "summary": "En una batería VRLA, el oxígeno de la placa positiva se difunde a la negativa y se recombina allí, de modo que el agua se conserva y la celda permanece sellada.",
+      "content_text": "En una batería VRLA, el oxígeno de la placa positiva se difunde a la negativa y se recombina allí, de modo que el agua se conserva y la celda permanece sellada.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/es/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "¿Qué hacen los expansores en la placa negativa de una batería de plomo-ácido?",
+      "summary": "Los expansores mantienen el plomo esponjoso poroso y activo a través de los ciclos; sin ellos, la placa negativa se densifica, se sulfata y pierde capacidad rápidamente.",
+      "content_text": "Los expansores mantienen el plomo esponjoso poroso y activo a través de los ciclos; sin ellos, la placa negativa se densifica, se sulfata y pierde capacidad rápidamente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "¿Qué es el curado de placas en la fabricación de baterías de plomo-ácido?",
+      "summary": "El curado mantiene las placas empastadas cálidas y húmedas durante días para que los cristales de sulfato básico de plomo crezcan y unan la pasta a la rejilla antes de la formación.",
+      "content_text": "El curado mantiene las placas empastadas cálidas y húmedas durante días para que los cristales de sulfato básico de plomo crezcan y unan la pasta a la rejilla antes de la formación.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "¿Qué es la carga de formación en la fabricación de baterías de plomo-ácido?",
+      "summary": "La formación es la primera carga: convierte la pasta curada en dióxido de plomo en las placas positivas y plomo esponjoso en las negativas, creando la capacidad de la batería.",
+      "content_text": "La formación es la primera carga: convierte la pasta curada en dióxido de plomo en las placas positivas y plomo esponjoso en las negativas, creando la capacidad de la batería.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/es/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "¿Cómo se fabrica el óxido plomoso en un crisol Barton para placas de batería?",
+      "summary": "Un crisol Barton funde el plomo, lo agita hasta formar gotas en aire caliente y oxida sus superficies, produciendo polvo de óxido plomoso para la pasta de la batería.",
+      "content_text": "Un crisol Barton funde el plomo, lo agita hasta formar gotas en aire caliente y oxida sus superficies, produciendo polvo de óxido plomoso para la pasta de la batería.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "¿Qué es una batería de plomo-ácido cargada en seco?",
+      "summary": "Una batería cargada en seco se forma, se lava y se seca en la fábrica y se envía sin ácido; añadir el electrolito la activa, lo que le da una larga vida útil en almacén.",
+      "content_text": "Una batería cargada en seco se forma, se lava y se seca en la fábrica y se envía sin ácido; añadir el electrolito la activa, lo que le da una larga vida útil en almacén.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "¿Qué es la ley de Peukert en las baterías de plomo-ácido?",
+      "summary": "La ley de Peukert describe cómo la capacidad utilizable de una batería de plomo-ácido cae a medida que aumenta la corriente de descarga, más allá de la simple aritmética de amperios-hora.",
+      "content_text": "La ley de Peukert describe cómo la capacidad utilizable de una batería de plomo-ácido cae a medida que aumenta la corriente de descarga, más allá de la simple aritmética de amperios-hora.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "¿Puede la exposición al plomo aumentar el riesgo de cataratas?",
+      "summary": "En un estudio de hombres mayores, quienes tenían el mayor plomo acumulado en el hueso presentaban unas tres veces el riesgo de cataratas de quienes tenían el menor.",
+      "content_text": "En un estudio de hombres mayores, quienes tenían el mayor plomo acumulado en el hueso presentaban unas tres veces el riesgo de cataratas de quienes tenían el menor.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "¿Puede la exposición al plomo reducir la calidad del esperma en los hombres?",
+      "summary": "Sí: la ATSDR enumera la disminución del recuento, la concentración, la motilidad y la viabilidad de los espermatozoides entre los efectos reproductivos del plomo en los hombres, más claros a mayor plomo en sangre.",
+      "content_text": "Sí: la ATSDR enumera la disminución del recuento, la concentración, la motilidad y la viabilidad de los espermatozoides entre los efectos reproductivos del plomo en los hombres, más claros a mayor plomo en sangre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "¿Qué son las líneas de Burton y el cólico por plomo?",
+      "summary": "Las líneas de Burton son una línea azul negruzca en las encías por sulfuro de plomo; el cólico por plomo es un dolor abdominal intermitente grave con estreñimiento a plomo alto en sangre.",
+      "content_text": "Las líneas de Burton son una línea azul negruzca en las encías por sulfuro de plomo; el cólico por plomo es un dolor abdominal intermitente grave con estreñimiento a plomo alto en sangre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "¿Puede el humo del tabaco exponer a los niños al plomo?",
+      "summary": "Sí: datos de encuestas de EE. UU. vinculan la exposición al humo de segunda mano con un mayor plomo en sangre en niños, con el grupo más expuesto un 28% más alto que el menos expuesto.",
+      "content_text": "Sí: datos de encuestas de EE. UU. vinculan la exposición al humo de segunda mano con un mayor plomo en sangre en niños, con el grupo más expuesto un 28% más alto que el menos expuesto.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/es/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "¿Cómo se usa el musgo para cartografiar la contaminación atmosférica por plomo?",
+      "summary": "Los musgos no tienen raíces y absorben metales del aire y la lluvia, por lo que analizar musgo en miles de sitios cartografía la deposición atmosférica de plomo en Europa.",
+      "content_text": "Los musgos no tienen raíces y absorben metales del aire y la lluvia, por lo que analizar musgo en miles de sitios cartografía la deposición atmosférica de plomo en Europa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "¿Cómo envenenan los fragmentos de balas de plomo a las águilas calvas?",
+      "summary": "Las águilas calvas carroñean cadáveres de ciervos y montones de vísceras salpicados de fragmentos de balas de plomo; un fragmento del tamaño de una cabeza de alfiler puede matar a un águila.",
+      "content_text": "Las águilas calvas carroñean cadáveres de ciervos y montones de vísceras salpicados de fragmentos de balas de plomo; un fragmento del tamaño de una cabeza de alfiler puede matar a un águila.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "¿Cómo envenena la munición de plomo a los cóndores de California?",
+      "summary": "Los cóndores carroñean cadáveres y vísceras que contienen fragmentos de balas de plomo; la huella isotópica coincide el plomo de su sangre con la munición.",
+      "content_text": "Los cóndores carroñean cadáveres y vísceras que contienen fragmentos de balas de plomo; la huella isotópica coincide el plomo de su sangre con la munición.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/es/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "¿Qué les ocurrió a las familias en el emplazamiento USS Lead en East Chicago?",
+      "summary": "Las familias del Complejo de Vivienda West Calumet de East Chicago vivían sobre suelo contaminado con plomo; más de 1,000 residentes fueron reubicados y el complejo demolido.",
+      "content_text": "Las familias del Complejo de Vivienda West Calumet de East Chicago vivían sobre suelo contaminado con plomo; más de 1,000 residentes fueron reubicados y el complejo demolido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/es/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "¿Qué ocurrió en el emplazamiento de plomo de Bunker Hill en Idaho?",
+      "summary": "En Bunker Hill, un siglo de minería y fundición contaminó el Silver Valley de Idaho; la limpieza Superfund de la EPA ha reducido el plomo en sangre de los niños en más de la mitad.",
+      "content_text": "En Bunker Hill, un siglo de minería y fundición contaminó el Silver Valley de Idaho; la limpieza Superfund de la EPA ha reducido el plomo en sangre de los niños en más de la mitad.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "¿Qué exige la ley de Nueva Jersey para sustituir las tuberías de servicio de plomo?",
+      "summary": "La ley de Nueva Jersey de 2021 exige que cada sistema comunitario de agua inventaríe sus tuberías de servicio y sustituya todas las de plomo en diez años, para julio de 2031.",
+      "content_text": "La ley de Nueva Jersey de 2021 exige que cada sistema comunitario de agua inventaríe sus tuberías de servicio y sustituya todas las de plomo en diez años, para julio de 2031.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "¿Cómo endureció Michigan su Norma sobre Plomo y Cobre tras Flint?",
+      "summary": "La norma de Michigan de 2018 exige la sustitución completa de las tuberías de servicio de plomo en 20 años, prohíbe la sustitución parcial y redujo el nivel de acción a 12 ppb desde 2025.",
+      "content_text": "La norma de Michigan de 2018 exige la sustitución completa de las tuberías de servicio de plomo en 20 años, prohíbe la sustitución parcial y redujo el nivel de acción a 12 ppb desde 2025.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "¿Cómo limitó la India el plomo en la pintura doméstica en 2016?",
+      "summary": "Las normas indias de 2016 prohíben la pintura doméstica y decorativa con más de 90 ppm de plomo, exigen una etiqueta que así lo indique y exigen análisis anuales por agencias autorizadas.",
+      "content_text": "Las normas indias de 2016 prohíben la pintura doméstica y decorativa con más de 90 ppm de plomo, exigen una etiqueta que así lo indique y exigen análisis anuales por agencias autorizadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/es/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "¿Qué propuso la ECHA para restringir el plomo en la munición en toda la UE?",
+      "summary": "La ECHA propuso eliminar gradualmente la mayor parte de la munición de plomo para la caza y el tiro deportivo al aire libre, y el plomo en plomadas y señuelos de pesca, en toda la Unión Europea.",
+      "content_text": "La ECHA propuso eliminar gradualmente la mayor parte de la munición de plomo para la caza y el tiro deportivo al aire libre, y el plomo en plomadas y señuelos de pesca, en toda la Unión Europea.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "¿Cómo pueden los padres comprobar si un juguete ha sido retirado por plomo?",
+      "summary": "Busque en la base de datos de retiradas de la CPSC por marca y número de modelo, y consulte SaferProducts.gov; una coincidencia significa dejar de usar el juguete y seguir la solución indicada.",
+      "content_text": "Busque en la base de datos de retiradas de la CPSC por marca y número de modelo, y consulte SaferProducts.gov; una coincidencia significa dejar de usar el juguete y seguir la solución indicada.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "¿Qué riesgos de plomo provienen de la fabricación casera de joyas y la fundición de metales?",
+      "summary": "Fundir, colar, esmerilar y pulir metales con plomo en casa crea humo y polvo que se asienta donde los niños viven, comen y juegan.",
+      "content_text": "Fundir, colar, esmerilar y pulir metales con plomo en casa crea humo y polvo que se asienta donde los niños viven, comen y juegan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "¿Cómo miden los arqueólogos el plomo en huesos y dientes antiguos?",
+      "summary": "Los arqueólogos miden la concentración de plomo y las razones isotópicas en el esmalte dental, preservando un registro de exposición infantil resistente a la contaminación del entierro.",
+      "content_text": "Los arqueólogos miden la concentración de plomo y las razones isotópicas en el esmalte dental, preservando un registro de exposición infantil resistente a la contaminación del entierro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "¿Puede la pintura con plomo permanecer en edificios históricos según las normas patrimoniales?",
+      "summary": "Sí: la orientación de preservación de los Estados Unidos permite que la pintura con plomo intacta permanezca donde no es un peligro, tratando las superficies deterioradas en lugar de desnudarlo todo.",
+      "content_text": "Sí: la orientación de preservación de los Estados Unidos permite que la pintura con plomo intacta permanezca donde no es un peligro, tratando las superficies deterioradas en lugar de desnudarlo todo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/es/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "¿Por qué los médicos comprueban la protoporfirina de zinc en la exposición al plomo?",
+      "summary": "El plomo bloquea la enzima que inserta hierro en el hemo, por lo que se inserta zinc en su lugar; la protoporfirina de zinc elevada señala semanas de exposición significativa.",
+      "content_text": "El plomo bloquea la enzima que inserta hierro en el hemo, por lo que se inserta zinc en su lugar; la protoporfirina de zinc elevada señala semanas de exposición significativa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "¿Cuáles son los límites de exposición permisibles de OSHA para el plomo en la industria general y la construcción?",
+      "summary": "OSHA limita el plomo en el aire a 50 microgramos por metro cúbico durante 8 horas tanto en la industria general como en la construcción, con un nivel de acción de 30.",
+      "content_text": "OSHA limita el plomo en el aire a 50 microgramos por metro cúbico durante 8 horas tanto en la industria general como en la construcción, con un nivel de acción de 30.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "¿Cómo sigue el NIOSH los niveles de plomo en sangre en adultos a través de ABLES?",
+      "summary": "ABLES es un programa de vigilancia basado en los estados: los laboratorios informan los resultados de plomo en sangre en adultos a los departamentos estatales de salud, que comparten las tendencias con el NIOSH.",
+      "content_text": "ABLES es un programa de vigilancia basado en los estados: los laboratorios informan los resultados de plomo en sangre en adultos a los departamentos estatales de salud, que comparten las tendencias con el NIOSH.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "¿Qué recomienda la guía de la OMS para el manejo clínico de la exposición al plomo?",
+      "summary": "La guía de la OMS de 2021 establece umbrales de plomo en sangre para la eliminación de la fuente, la nutrición y la quelación en niños y adultos expuestos al plomo.",
+      "content_text": "La guía de la OMS de 2021 establece umbrales de plomo en sangre para la eliminación de la fuente, la nutrición y la quelación en niños y adultos expuestos al plomo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "¿Qué aconseja el CDC sobre el plomo y la lactancia materna?",
+      "summary": "El CDC aconseja amamantar por debajo de un plomo en sangre materno de 40 microgramos por decilitro, vigilar a los bebés desde 5, y extraer y desechar la leche con 40 o más.",
+      "content_text": "El CDC aconseja amamantar por debajo de un plomo en sangre materno de 40 microgramos por decilitro, vigilar a los bebés desde 5, y extraer y desechar la leche con 40 o más.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/es/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "¿Cuándo se utiliza la terapia de quelación con succimer para la intoxicación infantil por plomo?",
+      "summary": "La OMS recomienda la quelación para un niño de 10 años o menos con un nivel de plomo en sangre de 45 microgramos por decilitro o más; el succimer es el agente oral habitual.",
+      "content_text": "La OMS recomienda la quelación para un niño de 10 años o menos con un nivel de plomo en sangre de 45 microgramos por decilitro o más; el succimer es el agente oral habitual.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "¿Cómo cambió el análisis combinado de Lanphear las opiniones sobre el plomo y el coeficiente intelectual infantil?",
+      "summary": "El análisis combinado de Lanphear de 2005 mostró que el coeficiente intelectual de los niños cae con mayor pendiente a niveles bajos de plomo en sangre, sin que se identificara un umbral seguro.",
+      "content_text": "El análisis combinado de Lanphear de 2005 mostró que el coeficiente intelectual de los niños cae con mayor pendiente a niveles bajos de plomo en sangre, sin que se identificara un umbral seguro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/es/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "¿Por qué la tecnología solar de perovskita plantea una cuestión de plomo?",
+      "summary": "Las células solares de perovskita más eficientes utilizan un absorbente de haluro de plomo; si un módulo dañado se encuentra con la lluvia, los compuestos solubles de plomo pueden lixiviarse.",
+      "content_text": "Las células solares de perovskita más eficientes utilizan un absorbente de haluro de plomo; si un módulo dañado se encuentra con la lluvia, los compuestos solubles de plomo pueden lixiviarse.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "¿Qué plomo hay en el vidrio de televisores y monitores CRT antiguos?",
+      "summary": "Un CRT en color antiguo contiene libras de plomo, sobre todo en su vidrio de embudo y su frita, por lo que la EPA regula el vidrio CRT desechado como residuo peligroso.",
+      "content_text": "Un CRT en color antiguo contiene libras de plomo, sobre todo en su vidrio de embudo y su frita, por lo que la EPA regula el vidrio CRT desechado como residuo peligroso.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/es/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "¿Pueden las mangueras de jardín liberar plomo en el agua potable?",
+      "summary": "Sí: las pruebas encontraron plomo en algunas mangueras de jardín de PVC y plomo de 13 a 20 ppb en el agua que permaneció en ellas, por lo que el agua de manguera no es agua potable.",
+      "content_text": "Sí: las pruebas encontraron plomo en algunas mangueras de jardín de PVC y plomo de 13 a 20 ppb en el agua que permaneció en ellas, por lo que el agua de manguera no es agua potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "¿Qué es el programa 3Ts de la EPA para el plomo en el agua potable escolar?",
+      "summary": "El programa 3Ts de la EPA —formación, pruebas y acción— es una caja de herramientas voluntaria que ayuda a las escuelas e instalaciones de cuidado infantil a encontrar y corregir el plomo en el agua potable.",
+      "content_text": "El programa 3Ts de la EPA —formación, pruebas y acción— es una caja de herramientas voluntaria que ayuda a las escuelas e instalaciones de cuidado infantil a encontrar y corregir el plomo en el agua potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/es/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "¿Por qué tuvieron que inventariar los sistemas de agua de los Estados Unidos las líneas de servicio de plomo para octubre de 2024?",
+      "summary": "Las Revisiones de la Norma de Plomo y Cobre de la EPA exigieron a los sistemas de agua inventariar cada línea de servicio para el 16 de octubre de 2024 para encontrar tuberías de plomo.",
+      "content_text": "Las Revisiones de la Norma de Plomo y Cobre de la EPA exigieron a los sistemas de agua inventariar cada línea de servicio para el 16 de octubre de 2024 para encontrar tuberías de plomo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/es/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "¿Qué certifican NSF/ANSI 61 y NSF/ANSI 372 sobre el plomo en los productos de fontanería?",
+      "summary": "NSF/ANSI 372 certifica el contenido de plomo en promedio ponderado de un producto; NSF/ANSI 61 analiza lo que el producto realmente libera en el agua potable.",
+      "content_text": "NSF/ANSI 372 certifica el contenido de plomo en promedio ponderado de un producto; NSF/ANSI 61 analiza lo que el producto realmente libera en el agua potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "¿Qué significa sin plomo para la fontanería en virtud de la ley de los Estados Unidos desde 2011?",
+      "summary": "Desde 2011, la fontanería sin plomo en la ley de los Estados Unidos significa un promedio ponderado de no más del 0.25% de plomo en las superficies que toca el agua.",
+      "content_text": "Desde 2011, la fontanería sin plomo en la ley de los Estados Unidos significa un promedio ponderado de no más del 0.25% de plomo en las superficies que toca el agua.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "¿Qué límite de plomo establece Vietnam para la pintura decorativa?",
+      "summary": "La QCVN 08:2020/BCT de Vietnam limita el plomo en la pintura a 600 ppm durante sus primeros cinco años, endureciéndose a 90 ppm desde el 1 de julio de 2027 en adelante.",
+      "content_text": "La QCVN 08:2020/BCT de Vietnam limita el plomo en la pintura a 600 ppm durante sus primeros cinco años, endureciéndose a 90 ppm desde el 1 de julio de 2027 en adelante.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "¿Cómo analiza IPEN la pintura con plomo vendida en todo el mundo?",
+      "summary": "Los socios de IPEN compran pintura nueva en tiendas locales y analizan su plomo total en laboratorios, comparando los resultados con el límite de 90 ppm que recomiendan las agencias de salud.",
+      "content_text": "Los socios de IPEN compran pintura nueva en tiendas locales y analizan su plomo total en laboratorios, comparando los resultados con el límite de 90 ppm que recomiendan las agencias de salud.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "¿Cómo expuso a los niños el reciclaje de plomo en la aldea de Dong Mai en Vietnam?",
+      "summary": "En Dong Mai, todos los niños analizados en un estudio de 2011 tenían un nivel alto de plomo en sangre, y el 28% estaba en 45 microgramos por decilitro o por encima.",
+      "content_text": "En Dong Mai, todos los niños analizados en un estudio de 2011 tenían un nivel alto de plomo en sangre, y el 28% estaba en 45 microgramos por decilitro o por encima.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/es/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "¿Qué cambió el cierre de la fundición de Doe Run en Herculaneum, Misuri?",
+      "summary": "Doe Run cerró su fundición de plomo de Herculaneum a finales de 2013 en virtud de un decreto de consentimiento federal, poniendo fin a la fundición primaria de plomo allí después de un siglo.",
+      "content_text": "Doe Run cerró su fundición de plomo de Herculaneum a finales de 2013 en virtud de un decreto de consentimiento federal, poniendo fin a la fundición primaria de plomo allí después de un siglo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "¿Cómo envenenó el opio adulterado con plomo a los usuarios en Irán?",
+      "summary": "En Irán en 2016, el opio mezclado con plomo para añadir peso dejó a los usuarios con plomo en sangre de hasta 1,124 microgramos por decilitro y un dolor abdominal intenso.",
+      "content_text": "En Irán en 2016, el opio mezclado con plomo para añadir peso dejó a los usuarios con plomo en sangre de hasta 1,124 microgramos por decilitro y un dolor abdominal intenso.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "¿Cuál es la norma de etiquetado LHAMA para el plomo en los materiales de arte?",
+      "summary": "En virtud de la LHAMA, los materiales de arte vendidos en los Estados Unidos necesitan una revisión toxicológica y una declaración de conformidad con la ASTM D-4236; los peligros crónicos deben etiquetarse.",
+      "content_text": "En virtud de la LHAMA, los materiales de arte vendidos en los Estados Unidos necesitan una revisión toxicológica y una declaración de conformidad con la ASTM D-4236; los peligros crónicos deben etiquetarse.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/es/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "¿Por qué las ollas a presión afganas provocaron una advertencia sobre el plomo en el condado de King?",
+      "summary": "El condado de King advirtió que algunas ollas a presión afganas importadas filtraban altos niveles de plomo a los alimentos y aconsejó a las familias que dejaran de usarlas.",
+      "content_text": "El condado de King advirtió que algunas ollas a presión afganas importadas filtraban altos niveles de plomo a los alimentos y aconsejó a las familias que dejaran de usarlas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/es/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "¿Por qué la FDA ha advertido sobre el plomo en el tamarindo importado y los dulces al estilo mexicano?",
+      "summary": "La guía de la FDA establece un límite máximo de plomo de 0.1 ppm en los dulces que consumen con frecuencia los niños pequeños, después de que dulces importados al estilo mexicano contuvieran plomo procedente de envoltorios, chile y sal.",
+      "content_text": "La guía de la FDA establece un límite máximo de plomo de 0.1 ppm en los dulces que consumen con frecuencia los niños pequeños, después de que dulces importados al estilo mexicano contuvieran plomo procedente de envoltorios, chile y sal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "¿Qué exige la restricción de la UE sobre tintas para tatuajes con respecto al plomo?",
+      "summary": "Desde el 4 de enero de 2022, la entrada 75 del Reglamento REACH de la UE limita el plomo en las tintas para tatuajes y el maquillaje permanente a un 0.00007% en peso, aproximadamente 0.7 ppm.",
+      "content_text": "Desde el 4 de enero de 2022, la entrada 75 del Reglamento REACH de la UE limita el plomo en las tintas para tatuajes y el maquillaje permanente a un 0.00007% en peso, aproximadamente 0.7 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/es/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "¿Por qué la FDA prohibió el acetato de plomo en los tintes para el cabello?",
+      "summary": "La FDA retiró el acetato de plomo de la lista de aditivos de color permitidos para tintes capilares, poniendo fin a su uso en tintes progresivos para el cabello vendidos en los Estados Unidos.",
+      "content_text": "La FDA retiró el acetato de plomo de la lista de aditivos de color permitidos para tintes capilares, poniendo fin a su uso en tintes progresivos para el cabello vendidos en los Estados Unidos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "¿Cómo limita el estado de Washington el plomo en los utensilios de cocina?",
+      "summary": "Washington limita el plomo a 90 ppm en utensilios de cocina de aluminio y latón desde 2026, prohíbe el plomo añadido intencionadamente desde 2027 y luego endurece el límite para ollas y sartenes.",
+      "content_text": "Washington limita el plomo a 90 ppm en utensilios de cocina de aluminio y latón desde 2026, prohíbe el plomo añadido intencionadamente desde 2027 y luego endurece el límite para ollas y sartenes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "¿Qué advertencias sobre el plomo exige California en los utensilios de cocina?",
+      "summary": "California no prohíbe el plomo en los utensilios de cocina; desde 2024, la AB 1200 exige a los fabricantes nombrar el plomo añadido intencionadamente en la etiqueta y en línea.",
+      "content_text": "California no prohíbe el plomo en los utensilios de cocina; desde 2024, la AB 1200 exige a los fabricantes nombrar el plomo añadido intencionadamente en la etiqueta y en línea.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "¿Qué exige la prohibición de la UE sobre el uso de perdigones de plomo en los humedales?",
+      "summary": "El Reglamento (Commission Regulation (EU) 2021/57) prohíbe el uso y transporte de perdigones de plomo en los humedales de la UE y a una distancia de 100 metros de estos, para proteger a las aves acuáticas.",
+      "content_text": "El Reglamento (Commission Regulation (EU) 2021/57) prohíbe el uso y transporte de perdigones de plomo en los humedales de la UE y a una distancia de 100 metros de estos, para proteger a las aves acuáticas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "¿Qué es la electroextracción en el reciclaje de plomo?",
+      "summary": "La electroextracción disuelve el plomo de la pasta o los residuos de baterías en ácido y lo deposita como metal puro en los cátodos mediante corriente eléctrica.",
+      "content_text": "La electroextracción disuelve el plomo de la pasta o los residuos de baterías en ácido y lo deposita como metal puro en los cátodos mediante corriente eléctrica.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/es/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "¿Cómo se desulfuriza la pasta de plomo antes del reciclaje de baterías?",
+      "summary": "La desulfuración convierte el sulfato de plomo de la pasta de las baterías en carbonato u óxido con un álcali antes de la fundición, lo que reduce las emisiones de azufre.",
+      "content_text": "La desulfuración convierte el sulfato de plomo de la pasta de las baterías en carbonato u óxido con un álcali antes de la fundición, lo que reduce las emisiones de azufre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "¿Por qué los sistemas de señalización ferroviaria dependen de baterías de reserva de plomo-ácido?",
+      "summary": "La señalización ferroviaria utiliza baterías de reserva de plomo-ácido porque la señalización debe fallar de forma segura en los apagones, y el servicio en flotación está probado y es monitorizable.",
+      "content_text": "La señalización ferroviaria utiliza baterías de reserva de plomo-ácido porque la señalización debe fallar de forma segura en los apagones, y el servicio en flotación está probado y es monitorizable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "¿En qué se diferencian las baterías de plomo-ácido de aviación de las de automóviles?",
+      "summary": "Las baterías de plomo-ácido para aeronaves están fabricadas, ventiladas, probadas y mantenidas según estándares de aviación, con estrictos controles de capacidad y normas de reemplazo.",
+      "content_text": "Las baterías de plomo-ácido para aeronaves están fabricadas, ventiladas, probadas y mantenidas según estándares de aviación, con estrictos controles de capacidad y normas de reemplazo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "¿Qué es la aceptación de carga dinámica en las baterías de automóviles con sistema start-stop?",
+      "summary": "La aceptación de carga dinámica mide la capacidad de una batería para absorber breves pulsos de carga de frenado regenerativo; determina el ahorro de combustible del sistema start-stop.",
+      "content_text": "La aceptación de carga dinámica mide la capacidad de una batería para absorber breves pulsos de carga de frenado regenerativo; determina el ahorro de combustible del sistema start-stop.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "¿Qué es un sistema de riego de punto único para baterías de carretillas elevadoras?",
+      "summary": "Un sistema de riego de punto único conecta todas las celdas de la batería de una carretilla elevadora a un solo punto de llenado con válvulas de nivel, lo que hace que el llenado con agua sea más rápido y seguro.",
+      "content_text": "Un sistema de riego de punto único conecta todas las celdas de la batería de una carretilla elevadora a un solo punto de llenado con válvulas de nivel, lo que hace que el llenado con agua sea más rápido y seguro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "¿Cómo funcionan los palés de contención de derrames y los cubetos para baterías de plomo-ácido almacenadas?",
+      "summary": "Los palés de contención y los cubetos son sistemas de contención secundaria que atrapan el ácido de las baterías con fugas, impidiendo que llegue al suelo y a los desagües hasta su eliminación.",
+      "content_text": "Los palés de contención y los cubetos son sistemas de contención secundaria que atrapan el ácido de las baterías con fugas, impidiendo que llegue al suelo y a los desagües hasta su eliminación.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "¿Cómo se utilizan las baterías de plomo-ácido en los submarinos y por qué es fundamental la ventilación?",
+      "summary": "Los submarinos convencionales utilizan grandes bancadas de baterías de plomo-ácido para su propulsión en inmersión; la ventilación importa porque la carga libera hidrógeno y neblina ácida.",
+      "content_text": "Los submarinos convencionales utilizan grandes bancadas de baterías de plomo-ácido para su propulsión en inmersión; la ventilación importa porque la carga libera hidrógeno y neblina ácida.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/es/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "¿Por qué los centros de datos siguen utilizando baterías de plomo-ácido para la energía de respaldo?",
+      "summary": "Los centros de datos conservan las baterías UPS de plomo-ácido por su fiabilidad probada, fallos predecibles, bajo costo y reciclaje maduro, incluso mientras crecen las opciones de iones de litio.",
+      "content_text": "Los centros de datos conservan las baterías UPS de plomo-ácido por su fiabilidad probada, fallos predecibles, bajo costo y reciclaje maduro, incluso mientras crecen las opciones de iones de litio.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "¿Qué es una batería de plomo-ácido bipolar?",
+      "summary": "Una batería de plomo-ácido bipolar apila celdas sobre placas compartidas, con el positivo en una cara y el negativo en la otra, lo que reduce la resistencia y el peso.",
+      "content_text": "Una batería de plomo-ácido bipolar apila celdas sobre placas compartidas, con el positivo en una cara y el negativo en la otra, lo que reduce la resistencia y el peso.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "¿De qué está hecho el separador de una batería de plomo-ácido y por qué importa?",
+      "summary": "Los separadores son de polietileno microporoso en baterías inundadas o de estera de fibra de vidrio en diseños AGM, lo que evita cortocircuitos al tiempo que permite el paso de los iones de ácido.",
+      "content_text": "Los separadores son de polietileno microporoso en baterías inundadas o de estera de fibra de vidrio en diseños AGM, lo que evita cortocircuitos al tiempo que permite el paso de los iones de ácido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "¿Cómo muestran los núcleos de hielo la contaminación por plomo desde la época romana hasta la era de la gasolina?",
+      "summary": "Los núcleos de hielo conservan el plomo atmosférico en capas fechadas, lo que muestra que la contaminación aumentó con la fundición romana y de nuevo con la gasolina con plomo, para luego disminuir.",
+      "content_text": "Los núcleos de hielo conservan el plomo atmosférico en capas fechadas, lo que muestra que la contaminación aumentó con la fundición romana y de nuevo con la gasolina con plomo, para luego disminuir.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "¿Puede acumularse plomo en los sedimentos del fondo de ríos y lagos?",
+      "summary": "Sí: el plomo se une a las partículas y se deposita en los sedimentos de ríos y lagos, donde persiste durante décadas y se remobiliza con las inundaciones o el dragado.",
+      "content_text": "Sí: el plomo se une a las partículas y se deposita en los sedimentos de ríos y lagos, donde persiste durante décadas y se remobiliza con las inundaciones o el dragado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-wheat-flour/",
+      "title": "¿Hay plomo en la harina de trigo?",
+      "summary": "La harina de trigo puede contener trazas de plomo procedentes del suelo y de la deposición atmosférica; la supervisión de la FDA realiza su seguimiento y los niveles en el suministro regulado son bajos.",
+      "content_text": "La harina de trigo puede contener trazas de plomo procedentes del suelo y de la deposición atmosférica; la supervisión de la FDA realiza su seguimiento y los niveles en el suministro regulado son bajos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "¿Qué límites de plomo establece el Codex para las especias y otros alimentos?",
+      "summary": "La norma del Codex sobre contaminantes establece niveles máximos de plomo en todos los alimentos, lo que ofrece a los gobiernos y a los comerciantes una referencia común para las especias y más.",
+      "content_text": "La norma del Codex sobre contaminantes establece niveles máximos de plomo en todos los alimentos, lo que ofrece a los gobiernos y a los comerciantes una referencia común para las especias y más.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "¿Cómo establece el plan Closer to Zero de la FDA los niveles de acción para el plomo en alimentos para bebés?",
+      "summary": "El plan Closer to Zero de la FDA estableció niveles de acción de 10 ppb para la mayoría de los alimentos para bebés y de 20 ppb para las hortalizas de raíz y los cereales secos para lactantes.",
+      "content_text": "El plan Closer to Zero de la FDA estableció niveles de acción de 10 ppb para la mayoría de los alimentos para bebés y de 20 ppb para las hortalizas de raíz y los cereales secos para lactantes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/es/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "¿Qué niveles máximos de plomo en los alimentos establece la legislación de la UE?",
+      "summary": "El Reglamento (Comisión) (UE) 2023/915 establece niveles máximos de plomo alimento por alimento, desde 0.010 mg/kg en preparaciones líquidas para lactantes en adelante.",
+      "content_text": "El Reglamento (Comisión) (UE) 2023/915 establece niveles máximos de plomo alimento por alimento, desde 0.010 mg/kg en preparaciones líquidas para lactantes en adelante.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-wine/",
+      "title": "¿Hay plomo en el vino?",
+      "summary": "El vino puede contener trazas de plomo procedentes del suelo, el polvo y los equipos; la legislación de la UE limita el plomo en el vino a partir de la cosecha de 2022 en adelante a 0.10 mg/kg.",
+      "content_text": "El vino puede contener trazas de plomo procedentes del suelo, el polvo y los equipos; la legislación de la UE limita el plomo en el vino a partir de la cosecha de 2022 en adelante a 0.10 mg/kg.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-maple-syrup/",
+      "title": "¿Hay plomo en el jarabe de arce?",
+      "summary": "El jarabe de arce puede absorber plomo de viejos cubos galvanizados, equipos soldados con plomo y deposición atmosférica; los equipos modernos aptos para uso alimentario mantienen los niveles bajos.",
+      "content_text": "El jarabe de arce puede absorber plomo de viejos cubos galvanizados, equipos soldados con plomo y deposición atmosférica; los equipos modernos aptos para uso alimentario mantienen los niveles bajos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "¿Puede el caucho triturado en los parques infantiles contener plomo?",
+      "summary": "El mantillo de caucho de neumáticos reciclados puede contener plomo; las decisiones sobre los parques infantiles deben sopesar su origen, su estado, la investigación sobre la exposición y las alternativas.",
+      "content_text": "El mantillo de caucho de neumáticos reciclados puede contener plomo; las decisiones sobre los parques infantiles deben sopesar su origen, su estado, la investigación sobre la exposición y las alternativas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "¿Cómo alteran las cenizas de los incendios forestales los riesgos de plomo en los barrios quemados?",
+      "summary": "Las cenizas de incendios forestales procedentes de edificios quemados pueden concentrar plomo de la pintura y de artículos domésticos, por lo que las cenizas y los escombros pueden estar contaminados con plomo.",
+      "content_text": "Las cenizas de incendios forestales procedentes de edificios quemados pueden concentrar plomo de la pintura y de artículos domésticos, por lo que las cenizas y los escombros pueden estar contaminados con plomo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "¿Cómo elimina el lavado de suelos el plomo de los terrenos contaminados?",
+      "summary": "El lavado de suelos utiliza agua, separación y, a veces, extracción química para concentrar el plomo en una fracción fina pequeña para su eliminación.",
+      "content_text": "El lavado de suelos utiliza agua, separación y, a veces, extracción química para concentrar el plomo en una fracción fina pequeña para su eliminación.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/es/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "¿Pueden las plantas eliminar el plomo del suelo contaminado mediante fitorremediación?",
+      "summary": "Las plantas pueden estabilizar el plomo en el suelo y algunas lo extraen lentamente, pero la escasa movilidad del plomo hace que la fitorremediación sea principalmente una contención a largo plazo.",
+      "content_text": "Las plantas pueden estabilizar el plomo en el suelo y algunas lo extraen lentamente, pero la escasa movilidad del plomo hace que la fitorremediación sea principalmente una contención a largo plazo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "¿Qué es la prueba de conformidad después de la reducción de plomo y quién debe realizarla?",
+      "summary": "La prueba de conformidad consiste en un muestreo independiente de toallitas para polvo después de realizar trabajos con plomo, a cargo de un inspector certificado o evaluador de riesgos que sea independiente de la empresa de reducción.",
+      "content_text": "La prueba de conformidad consiste en un muestreo independiente de toallitas para polvo después de realizar trabajos con plomo, a cargo de un inspector certificado o evaluador de riesgos que sea independiente de la empresa de reducción.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "¿Cómo mide un analizador XRF el plomo en la pintura sin retirarla?",
+      "summary": "Un analizador XRF dirige rayos X hacia la pintura y mide la fluorescencia de los átomos de plomo, proporcionando la carga de plomo en el lugar en cuestión de segundos o minutos.",
+      "content_text": "Un analizador XRF dirige rayos X hacia la pintura y mide la fluorescencia de los átomos de plomo, proporcionando la carga de plomo en el lugar en cuestión de segundos o minutos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/es/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "¿A qué edades deben recibir pruebas de plomo en sangre los niños inscritos en Medicaid?",
+      "summary": "Medicaid exige pruebas de plomo en sangre a los 12 y 24 meses, además de una prueba de recuperación entre los 24 y 72 meses para los niños que no tengan un registro previo.",
+      "content_text": "Medicaid exige pruebas de plomo en sangre a los 12 y 24 meses, además de una prueba de recuperación entre los 24 y 72 meses para los niños que no tengan un registro previo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "¿Puede la exposición al plomo afectar la preparación escolar y las calificaciones de los exámenes de un niño?",
+      "summary": "Sí: la exposición infantil al plomo se asocia con una menor preparación escolar, un menor coeficiente intelectual y peores calificaciones en exámenes estandarizados, y sus efectos se pueden detectar incluso con niveles bajos de plomo en sangre.",
+      "content_text": "Sí: la exposición infantil al plomo se asocia con una menor preparación escolar, un menor coeficiente intelectual y peores calificaciones en exámenes estandarizados, y sus efectos se pueden detectar incluso con niveles bajos de plomo en sangre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/es/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "¿Cómo se relaciona el plomo con la muerte cardiovascular en los adultos?",
+      "summary": "Los grandes estudios de cohortes relacionan incluso los niveles bajos de plomo en sangre con una mayor mortalidad cardiovascular, y el plomo se reconoce como un factor de riesgo cardiovascular.",
+      "content_text": "Los grandes estudios de cohortes relacionan incluso los niveles bajos de plomo en sangre con una mayor mortalidad cardiovascular, y el plomo se reconoce como un factor de riesgo cardiovascular.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/es/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "¿Puede la exposición prolongada al plomo debilitar los huesos y aumentar el riesgo de fracturas?",
+      "summary": "El plomo se acumula en los huesos a lo largo de la vida y se asocia con una menor densidad ósea y un mayor riesgo de fracturas en etapas posteriores de la edad adulta.",
+      "content_text": "El plomo se acumula en los huesos a lo largo de la vida y se asocia con una menor densidad ósea y un mayor riesgo de fracturas en etapas posteriores de la edad adulta.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "¿Puede la exposición al plomo durante el embarazo aumentar el riesgo de parto prematuro?",
+      "summary": "Sí: la exposición al plomo en el embarazo se asocia con un mayor riesgo de parto prematuro y un crecimiento fetal reducido, por lo que la exposición debe reducirse tempranamente.",
+      "content_text": "Sí: la exposición al plomo en el embarazo se asocia con un mayor riesgo de parto prematuro y un crecimiento fetal reducido, por lo que la exposición debe reducirse tempranamente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "¿Cómo afecta la exposición al plomo a la atención y a los síntomas del TDAH en los niños?",
+      "summary": "La exposición al plomo se asocia con problemas de atención, hiperactividad y síntomas de TDAH en los niños, con evidencia de efectos a niveles bajos.",
+      "content_text": "La exposición al plomo se asocia con problemas de atención, hiperactividad y síntomas de TDAH en los niños, con evidencia de efectos a niveles bajos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "¿A qué riesgos de plomo se enfrentan los trabajadores del desguace de barcos al cortar acero viejo pintado?",
+      "summary": "Los trabajadores del desguace de barcos que cortan acero pintado con plomo inhalan humo y polvo de plomo, a menudo con escasa protección; las directrices de la OIT establecen los controles necesarios.",
+      "content_text": "Los trabajadores del desguace de barcos que cortan acero pintado con plomo inhalan humo y polvo de plomo, a menudo con escasa protección; las directrices de la OIT establecen los controles necesarios.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "¿Cómo se protege a los pintores de puentes contra el plomo durante los trabajos de repintado?",
+      "summary": "La norma de plomo para la construcción de la OSHA protege a los pintores de puentes mediante la evaluación de la exposición, el confinamiento, la ventilación, los respiradores y la monitorización del plomo en sangre.",
+      "content_text": "La norma de plomo para la construcción de la OSHA protege a los pintores de puentes mediante la evaluación de la exposición, el confinamiento, la ventilación, los respiradores y la monitorización del plomo en sangre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/es/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "¿Por qué los talleres de reparación de radiadores representan un riesgo de exposición al plomo para los hijos de los trabajadores?",
+      "summary": "La reparación de radiadores calienta soldadura de plomo, lo que genera humos y polvo que los trabajadores pueden llevar a casa en su ropa, piel y vehículos, exponiendo a sus hijos.",
+      "content_text": "La reparación de radiadores calienta soldadura de plomo, lo que genera humos y polvo que los trabajadores pueden llevar a casa en su ropa, piel y vehículos, exponiendo a sus hijos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "¿Puede el plomo del alcohol clandestino condensado en radiadores de automóviles envenenar a los bebedores?",
+      "summary": "Sí: los licores destilados o condensados a través de radiadores de automóviles y equipos soldados con plomo han causado repetidamente intoxicaciones graves por plomo en los bebedores.",
+      "content_text": "Sí: los licores destilados o condensados a través de radiadores de automóviles y equipos soldados con plomo han causado repetidamente intoxicaciones graves por plomo en los bebedores.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "¿Qué es Daw Tway y cómo puede este medicamento tradicional exponer a los niños al plomo?",
+      "summary": "Se ha descubierto que Daw Tway, un medicamento tradicional de Myanmar, contiene altos niveles de plomo y ha envenenado a bebés y niños en familias de refugiados.",
+      "content_text": "Se ha descubierto que Daw Tway, un medicamento tradicional de Myanmar, contiene altos niveles de plomo y ha envenenado a bebés y niños en familias de refugiados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "¿Qué es el azarcón y por qué este remedio tradicional representa un riesgo de intoxicación por plomo?",
+      "summary": "El azarcón es un remedio tradicional en polvo de color naranja que consiste principalmente en tetróxido de plomo; administrado a los niños para los problemas estomacales, puede causar una intoxicación grave por plomo.",
+      "content_text": "El azarcón es un remedio tradicional en polvo de color naranja que consiste principalmente en tetróxido de plomo; administrado a los niños para los problemas estomacales, puede causar una intoxicación grave por plomo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/es/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "¿Por qué las tuberías de hierro galvanizado pueden acumular plomo procedente de tuberías de plomo ubicadas aguas arriba?",
+      "summary": "Las tuberías galvanizadas situadas aguas abajo de las tuberías de plomo pueden almacenar plomo en su revestimiento de zinc y en las incrustaciones de óxido, y luego liberarlo durante años después de que la tubería de plomo haya desaparecido.",
+      "content_text": "Las tuberías galvanizadas situadas aguas abajo de las tuberías de plomo pueden almacenar plomo en su revestimiento de zinc y en las incrustaciones de óxido, y luego liberarlo durante años después de que la tubería de plomo haya desaparecido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "¿Cómo reduce el control de la corrosión con ortofosfato el plomo en el agua potable?",
+      "summary": "El control de la corrosión con ortofosfato forma una capa mineral protectora dentro de las tuberías de plomo, lo que reduce la cantidad de plomo que se disuelve en el agua potable.",
+      "content_text": "El control de la corrosión con ortofosfato forma una capa mineral protectora dentro de las tuberías de plomo, lo que reduce la cantidad de plomo que se disuelve en el agua potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/es/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "¿Qué niveles de detección de plomo en el suelo recomendó la EPA para los hogares en 2024?",
+      "summary": "En enero de 2024, la EPA redujo la directriz de detección de plomo en el suelo residencial a 200 ppm, y a 100 ppm cuando un niño también se enfrenta a otras fuentes de plomo.",
+      "content_text": "En enero de 2024, la EPA redujo la directriz de detección de plomo en el suelo residencial a 200 ppm, y a 100 ppm cuando un niño también se enfrenta a otras fuentes de plomo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "¿Cuáles son las normas de la EPA para 2024 sobre el polvo con plomo y los niveles de aprobación en los hogares?",
+      "summary": "La normativa de 2024 de la EPA considera peligroso cualquier nivel detectable de plomo en el polvo de los suelos o alféizares, y establece los niveles de aprobación en 5, 40 y 100 microgramos por pie cuadrado.",
+      "content_text": "La normativa de 2024 de la EPA considera peligroso cualquier nivel detectable de plomo en el polvo de los suelos o alféizares, y establece los niveles de aprobación en 5, 40 y 100 microgramos por pie cuadrado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/es/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "¿Qué cambió en las Mejoras de la Regla sobre el Plomo y el Cobre de 2024 en Estados Unidos?",
+      "summary": "Las Mejoras de la Regla sobre el Plomo y el Cobre de 2024 de la EPA exigen que la mayoría de los sistemas reemplacen las líneas de servicio de plomo en un plazo de diez años y reducen el nivel de acción a 10 ppb.",
+      "content_text": "Las Mejoras de la Regla sobre el Plomo y el Cobre de 2024 de la EPA exigen que la mayoría de los sistemas reemplacen las líneas de servicio de plomo en un plazo de diez años y reducen el nivel de acción a 10 ppb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "¿Qué límite de plomo establece la Directiva de Aguas Potables de la UE para 2036?",
+      "summary": "La Directiva (UE) 2020/2184 mantiene por ahora el plomo en el agua potable en 10 microgramos por litro, y se endurecerá a 5 microgramos por litro a partir de 2036.",
+      "content_text": "La Directiva (UE) 2020/2184 mantiene por ahora el plomo en el agua potable en 10 microgramos por litro, y se endurecerá a 5 microgramos por litro a partir de 2036.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/es/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "¿Cómo restringió la UE el plomo en el PVC en 2023?",
+      "summary": "El Reglamento (Comisión) (UE) 2023/923 restringe el plomo en el PVC a menos de 0.1 por ciento en peso, poniendo fin a los estabilizantes de plomo en los nuevos artículos de PVC de la UE.",
+      "content_text": "El Reglamento (Comisión) (UE) 2023/923 restringe el plomo en el PVC a menos de 0.1 por ciento en peso, poniendo fin a los estabilizantes de plomo en los nuevos artículos de PVC de la UE.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "¿Qué restringe el anexo XVII de REACH en cuanto al plomo en joyería y artículos de consumo?",
+      "summary": "La entrada 63 del anexo XVII de REACH prohíbe el plomo que supere el 0.05 por ciento en peso en joyería y en artículos de consumo accesibles para la boca, con exenciones específicas.",
+      "content_text": "La entrada 63 del anexo XVII de REACH prohíbe el plomo que supere el 0.05 por ciento en peso en joyería y en artículos de consumo accesibles para la boca, con exenciones específicas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "¿Cómo limita la Directiva de seguridad de los juguetes de la UE la migración de plomo de los juguetes?",
+      "summary": "La Directiva de seguridad de los juguetes de la UE limita la migración de plomo de los juguetes a 2.0 mg/kg en seco, 0.5 mg/kg en líquido o pegajoso y 23 mg/kg en material raspado.",
+      "content_text": "La Directiva de seguridad de los juguetes de la UE limita la migración de plomo de los juguetes a 2.0 mg/kg en seco, 0.5 mg/kg en líquido o pegajoso y 23 mg/kg en material raspado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "¿Cuáles son los límites de plomo en productos infantiles en Estados Unidos según la CPSIA?",
+      "summary": "Bajo la CPSIA, los productos infantiles en Estados Unidos no deben contener más de 100 ppm de plomo total, y la pintura o los revestimientos superficiales en ellos están limitados a 90 ppm.",
+      "content_text": "Bajo la CPSIA, los productos infantiles en Estados Unidos no deben contener más de 100 ppm de plomo total, y la pintura o los revestimientos superficiales en ellos están limitados a 90 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/es/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "¿Por qué se retiraron los kits de prueba de plomo en sangre LeadCare II en 2021?",
+      "summary": "Los kits LeadCare II fueron retirados en 2021 porque podían arrojar resultados falsamente bajos de plomo en sangre, lo que conllevaba el riesgo de no detectar casos de intoxicación en niños y embarazadas.",
+      "content_text": "Los kits LeadCare II fueron retirados en 2021 porque podían arrojar resultados falsamente bajos de plomo en sangre, lo que conllevaba el riesgo de no detectar casos de intoxicación en niños y embarazadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/es/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "¿Qué nos enseñó a los padres la retirada de puré de manzana con canela de 2023 sobre el plomo en los alimentos infantiles?",
+      "summary": "En 2023, se retiraron del mercado bolsitas de puré de manzana con canela para niños pequeños después de que varios menores presentaran niveles elevados de plomo en sangre; la causa fue canela adulterada.",
+      "content_text": "En 2023, se retiraron del mercado bolsitas de puré de manzana con canela para niños pequeños después de que varios menores presentaran niveles elevados de plomo en sangre; la causa fue canela adulterada.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "¿Cómo pueden los socios organizar una sesión de formación de Lead-Free Generation Academy?",
+      "summary": "Los socios pueden organizar una sesión de formación de la Academy acordando primero la audiencia, el profesorado, la protección de menores, el lugar o los preparativos en línea y los términos honestos de los certificados.",
+      "content_text": "Los socios pueden organizar una sesión de formación de la Academy acordando primero la audiencia, el profesorado, la protección de menores, el lugar o los preparativos en línea y los términos honestos de los certificados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "¿Cómo pueden los estudiantes descargar y compartir su certificado de la Academy?",
+      "summary": "Los estudiantes descargan o imprimen su certificado como un PDF y comparten el enlace de verificación o el código QR para que cualquier persona pueda consultar el estado en el registro en vivo.",
+      "content_text": "Los estudiantes descargan o imprimen su certificado como un PDF y comparten el enlace de verificación o el código QR para que cualquier persona pueda consultar el estado en el registro en vivo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/es/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "¿Qué sucede si un estudiante reprueba un examen de la Academia?",
+      "summary": "Un estudiante que no aprueba recibe un resultado de \"aún no aprobado\" con temas para revisar, mantiene el acceso a simulacros y puede volver a realizarlo después de siete días, sin cargo alguno.",
+      "content_text": "Un estudiante que no aprueba recibe un resultado de \"aún no aprobado\" con temas para revisar, mantiene el acceso a simulacros y puede volver a realizarlo después de siete días, sin cargo alguno.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "¿Cómo pueden los estudiantes volver a realizar un examen de la Lead-Free Generation Academy?",
+      "summary": "Los estudiantes pueden volver a realizar el examen de Foundation después de al menos siete días, con hasta tres intentos oficiales por facultad en 30 días, y simulacros ilimitados.",
+      "content_text": "Los estudiantes pueden volver a realizar el examen de Foundation después de al menos siete días, con hasta tres intentos oficiales por facultad en 30 días, y simulacros ilimitados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/es/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "¿Por qué aún no se han habilitado los certificados superiores de la Academy?",
+      "summary": "Los certificados superiores de la Academy aún no se han habilitado porque previamente deben existir una Junta de Evaluación designada, rúbricas publicadas y medidas de salvaguardia.",
+      "content_text": "Los certificados superiores de la Academy aún no se han habilitado porque previamente deben existir una Junta de Evaluación designada, rúbricas publicadas y medidas de salvaguardia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "¿Cuál es la diferencia entre los certificados Foundation y Practitioner?",
+      "summary": "Foundation certifica el conocimiento evaluado mediante un examen en línea; Practitioner certificará la práctica real mediante un portafolio y una entrevista, y aún no está disponible.",
+      "content_text": "Foundation certifica el conocimiento evaluado mediante un examen en línea; Practitioner certificará la práctica real mediante un portafolio y una entrevista, y aún no está disponible.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/es/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "¿Pueden los empleadores utilizar Lead-Free Generation Academy para la capacitación del personal?",
+      "summary": "Sí: los empleadores pueden utilizar los programas de la Academy para la capacitación del personal, con certificados gratuitos sin título que nunca se presenten como licencias o acreditaciones.",
+      "content_text": "Sí: los empleadores pueden utilizar los programas de la Academy para la capacitación del personal, con certificados gratuitos sin título que nunca se presenten como licencias o acreditaciones.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/es/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "¿Cuánto tiempo dura un curso de la Lead-Free Generation Academy?",
+      "summary": "El aprendizaje en la Academy es a ritmo propio en bandas cortas, medianas y largas que van desde unas pocas horas hasta varias semanas, de forma separada del examen Foundation de 30-minute.",
+      "content_text": "El aprendizaje en la Academy es a ritmo propio en bandas cortas, medianas y largas que van desde unas pocas horas hasta varias semanas, de forma separada del examen Foundation de 30-minute.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "¿Qué temas cubre Lead-Free Generation Academy más allá del plomo?",
+      "summary": "Más allá del plomo, la Academia cubre salud infantil, escuelas, ciclo de vida de las baterías, residuos y EPR, datos y GIS, comunicación de investigación y liderazgo sin fines de lucro.",
+      "content_text": "Más allá del plomo, la Academia cubre salud infantil, escuelas, ciclo de vida de las baterías, residuos y EPR, datos y GIS, comunicación de investigación y liderazgo sin fines de lucro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "¿Cómo pueden los lectores sugerir un tema para Lead-Free Generation?",
+      "summary": "Los lectores pueden sugerir un tema por correo electrónico indicando la pregunta, a quién ayudaría y cualquier fuente conocida; las sugerencias se evalúan según la necesidad, la evidencia y la duplicidad.",
+      "content_text": "Los lectores pueden sugerir un tema por correo electrónico indicando la pregunta, a quién ayudaría y cualquier fuente conocida; las sugerencias se evalúan según la necesidad, la evidencia y la duplicidad.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "¿Cómo se revisan los artículos de Lead-Free Generation antes de su publicación?",
+      "summary": "Los artículos de Lead-Free Generation se redactan a partir de fuentes identificadas, se verifican sus números, calificadores, medidas de salvaguardia y afirmaciones, y se corrigen de forma visible cuando hay errores.",
+      "content_text": "Los artículos de Lead-Free Generation se redactan a partir de fuentes identificadas, se verifican sus números, calificadores, medidas de salvaguardia y afirmaciones, y se corrigen de forma visible cuando hay errores.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/es/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "¿Qué evidencia publica Lead-Free Generation sobre su trabajo?",
+      "summary": "Lead-Free Generation publica su estado, regulaciones e informes de actividad con métodos, separando objetivos, estimaciones modeladas y resultados medidos.",
+      "content_text": "Lead-Free Generation publica su estado, regulaciones e informes de actividad con métodos, separando objetivos, estimaciones modeladas y resultados medidos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "¿Cómo elige Lead-Free Generation los países en los que trabaja?",
+      "summary": "Lead-Free Generation elige los países según la carga de plomo en la infancia, la solidez del socio local, la apertura gubernamental y la capacidad real, no por su valor publicitario.",
+      "content_text": "Lead-Free Generation elige los países según la carga de plomo en la infancia, la solidez del socio local, la apertura gubernamental y la capacidad real, no por su valor publicitario.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "¿Qué significan el cribado, el asesoramiento y la derivación en la prevención del plomo?",
+      "summary": "El cribado encuentra a los niños expuestos, el asesoramiento ayuda a las familias a actuar y la derivación las conecta con la atención clínica y la eliminación de la fuente; ninguno funciona por sí solo.",
+      "content_text": "El cribado encuentra a los niños expuestos, el asesoramiento ayuda a las familias a actuar y la derivación las conecta con la atención clínica y la eliminación de la fuente; ninguno funciona por sí solo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/es/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "¿Por qué Lead-Free Generation no realiza pruebas a los niños en la fase uno?",
+      "summary": "Lead-Free Generation no realiza pruebas a los niños en la fase uno porque el cribado requiere primero gobernanza clínica, laboratorios, consentimiento y vías de tratamiento.",
+      "content_text": "Lead-Free Generation no realiza pruebas a los niños en la fase uno porque el cribado requiere primero gobernanza clínica, laboratorios, consentimiento y vías de tratamiento.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/es/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "¿Puede el suelo de un antiguo huerto contener todavía plomo de las viejas pulverizaciones de arseniato de plomo?",
+      "summary": "Sí — el arseniato de plomo pulverizado en los huertos hace décadas dejó plomo y arsénico en la capa superficial del suelo que aún hoy puede superar los niveles de detección residenciales.",
+      "content_text": "Sí — el arseniato de plomo pulverizado en los huertos hace décadas dejó plomo y arsénico en la capa superficial del suelo que aún hoy puede superar los niveles de detección residenciales.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "¿Cómo puede una sección local informar de sus actividades de forma transparente?",
+      "summary": "Una sección local informa de forma transparente publicando actividades, dinero, salvaguardia y resultados con métodos y fallos, siguiendo un calendario fijo.",
+      "content_text": "Una sección local informa de forma transparente publicando actividades, dinero, salvaguardia y resultados con métodos y fallos, siguiendo un calendario fijo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/es/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "¿Pueden los fragmentos de bala que quedan en el cuerpo causar intoxicación por plomo años después?",
+      "summary": "Sí — los fragmentos de bala retenidos pueden disolverse lentamente y envenenar a la persona que los porta, a veces años después de la lesión; cualquier persona con fragmentos retenidos y síntomas inexplicables debe informar a su médico sobre la lesión.",
+      "content_text": "Sí — los fragmentos de bala retenidos pueden disolverse lentamente y envenenar a la persona que los porta, a veces años después de la lesión; cualquier persona con fragmentos retenidos y síntomas inexplicables debe informar a su médico sobre la lesión.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "¿Cómo pueden los traductores ayudar a que Lead-Free Generation llegue a más familias?",
+      "summary": "Los traductores ayudan al llevar orientación sobre el plomo precisa y en lenguaje sencillo a los propios idiomas de las familias, revisada por hablantes con alfabetización sanitaria antes de su publicación.",
+      "content_text": "Los traductores ayudan al llevar orientación sobre el plomo precisa y en lenguaje sencillo a los propios idiomas de las familias, revisada por hablantes con alfabetización sanitaria antes de su publicación.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/es/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "¿Pueden los profesionales ser voluntarios en línea para la organización Lead-Free Generation?",
+      "summary": "Sí: los profesionales pueden ser voluntarios en línea en traducción, edición, datos, diseño, investigación y mentoría, con entregables definidos y sin manejar datos de niños.",
+      "content_text": "Sí: los profesionales pueden ser voluntarios en línea en traducción, edición, datos, diseño, investigación y mentoría, con entregables definidos y sin manejar datos de niños.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "¿Cómo pueden los estudiantes ser voluntarios para la prevención del envenenamiento por plomo?",
+      "summary": "Los estudiantes pueden ser voluntarios a través de proyectos en el campus, traducción, trabajo de datos y comunicaciones y actividades comunitarias supervisadas, respetando la salvaguardia.",
+      "content_text": "Los estudiantes pueden ser voluntarios a través de proyectos en el campus, traducción, trabajo de datos y comunicaciones y actividades comunitarias supervisadas, respetando la salvaguardia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/es/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "¿Es la fundición o la recarga de balas de plomo en casa un peligro de plomo para los niños?",
+      "summary": "Sí — la fundición y la recarga de plomo en casa genera polvo y vapores donde viven los niños; el CDC de los EE. UU. incluye la fundición de balas como un peligro de plomo para la familia.",
+      "content_text": "Sí — la fundición y la recarga de plomo en casa genera polvo y vapores donde viven los niños; el CDC de los EE. UU. incluye la fundición de balas como un peligro de plomo para la familia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "¿Cómo pueden los voluntarios realizar una visita de lista de verificación para un hogar seguro frente al plomo?",
+      "summary": "Los voluntarios pueden realizar una visita de lista de verificación para un hogar seguro frente al plomo solo con capacitación, consentimiento, un supervisor designado, salvaguardia y rutas de derivación reales establecidas.",
+      "content_text": "Los voluntarios pueden realizar una visita de lista de verificación para un hogar seguro frente al plomo solo con capacitación, consentimiento, un supervisor designado, salvaguardia y rutas de derivación reales establecidas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "¿Cómo pueden los trabajadores de salud comunitaria identificar los riesgos de plomo durante las visitas domiciliarias?",
+      "summary": "Los trabajadores de salud comunitaria identifican los riesgos de plomo en las visitas domiciliarias mediante la observación estructurada y preguntas sobre pintura, polvo, suelo, trabajo, cerámica y remedios.",
+      "content_text": "Los trabajadores de salud comunitaria identifican los riesgos de plomo en las visitas domiciliarias mediante la observación estructurada y preguntas sobre pintura, polvo, suelo, trabajo, cerámica y remedios.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/es/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "¿Qué debe incluir una campaña de concienciación sobre el plomo?",
+      "summary": "Una campaña de concienciación sobre el plomo necesita una fuente local identificada, acciones domésticas concretas, mensajeros de confianza, rutas de pruebas y medidas de cambio publicadas.",
+      "content_text": "Una campaña de concienciación sobre el plomo necesita una fuente local identificada, acciones domésticas concretas, mensajeros de confianza, rutas de pruebas y medidas de cambio publicadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "¿Cómo pueden los docentes enseñar a los niños sobre la seguridad ante el plomo?",
+      "summary": "Los docentes enseñan la seguridad ante el plomo mediante el lavado de manos, rutinas de limpieza húmeda, la detección de fuentes sin realizar muestreos y la participación de los padres, adaptándose a la edad de los niños.",
+      "content_text": "Los docentes enseñan la seguridad ante el plomo mediante el lavado de manos, rutinas de limpieza húmeda, la detección de fuentes sin realizar muestreos y la participación de los padres, adaptándose a la edad de los niños.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "¿Cómo pueden los periodistas cubrir el envenenamiento por plomo infantil de forma responsable?",
+      "summary": "Los periodistas cubren el envenenamiento por plomo infantil de forma responsable obteniendo los números con precisión, protegiendo la identidad de los niños, evitando el estigma y siguiendo el remedio.",
+      "content_text": "Los periodistas cubren el envenenamiento por plomo infantil de forma responsable obteniendo los números con precisión, protegiendo la identidad de los niños, evitando el estigma y siguiendo el remedio.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "¿Hay plomo en los árboles de Navidad artificiales?",
+      "summary": "Algunos árboles de Navidad artificiales más antiguos utilizaban PVC estabilizado con plomo que puede desprender polvo con contenido de plomo; es mucho menos probable que los árboles modernos regulados lo hagan.",
+      "content_text": "Algunos árboles de Navidad artificiales más antiguos utilizaban PVC estabilizado con plomo que puede desprender polvo con contenido de plomo; es mucho menos probable que los árboles modernos regulados lo hagan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "¿Cuáles son los nuevos límites de plomo en el lugar de trabajo de la UE para 2026–2029?",
+      "summary": "La Directiva (EU) 2024/869 reduce el límite de aire en el lugar de trabajo cinco veces hasta 0.03 mg/m³ y reduce gradualmente el plomo en sangre de 70 a 30, y luego a 15 µg/100 ml para 2029.",
+      "content_text": "La Directiva (EU) 2024/869 reduce el límite de aire en el lugar de trabajo cinco veces hasta 0.03 mg/m³ y reduce gradualmente el plomo en sangre de 70 a 30, y luego a 15 µg/100 ml para 2029.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/es/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/es/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/es/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/es/updates/who-is-prof-duong-van-sinh/",
       "title": "¿Quién es Prof Duong Van Sinh?",
-      "summary": "Prof Duong Van Sinh es un científico ambiental y director de la sucursal de RIDES en Ciudad Ho Chi Minh y presidente del Consejo Científico de RIDES que fundó Lead-Free Generation Organization en 2026 y la dirige hoy, bajo el lema Keeping Lead Out of Children's Blood.",
-      "content_text": "Prof Duong Van Sinh es un científico ambiental y director de la sucursal de RIDES en Ciudad Ho Chi Minh y presidente del Consejo Científico de RIDES que fundó Lead-Free Generation Organization en 2026 y la dirige hoy, bajo el lema Keeping Lead Out of Children's Blood.",
+      "summary": "Prof Duong Van Sinh es un científico ambiental vietnamita que fundó Lead-Free Generation Organization en 2026 y la dirige hoy, bajo el lema Keeping Lead Out of Children's Blood.",
+      "content_text": "Prof Duong Van Sinh es un científico ambiental vietnamita que fundó Lead-Free Generation Organization en 2026 y la dirige hoy, bajo el lema Keeping Lead Out of Children's Blood.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

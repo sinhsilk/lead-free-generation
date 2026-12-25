@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Actualités",
   "home_page_url": "https://leadfreegeneration.org/fr/updates/",
   "feed_url": "https://leadfreegeneration.org/fr/feed.json",
-  "description": "Sept cent soixante-douze articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
+  "description": "Neuf cent un articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
   "language": "fr",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "Comment fonctionne le cycle de recombinaison de l'oxygène dans une batterie au plomb-acide régulée par soupape ?",
+      "summary": "Dans une batterie VRLA, l'oxygène de la plaque positive diffuse vers la négative et s'y recombine, de sorte que l'eau est conservée et que l'élément reste scellé.",
+      "content_text": "Dans une batterie VRLA, l'oxygène de la plaque positive diffuse vers la négative et s'y recombine, de sorte que l'eau est conservée et que l'élément reste scellé.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "Que font les expanseurs dans la plaque négative d'une batterie au plomb-acide ?",
+      "summary": "Les expanseurs maintiennent le plomb spongieux poreux et actif à travers les cycles ; sans eux, la plaque négative se densifie, se sulfate et perd rapidement sa capacité.",
+      "content_text": "Les expanseurs maintiennent le plomb spongieux poreux et actif à travers les cycles ; sans eux, la plaque négative se densifie, se sulfate et perd rapidement sa capacité.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "Qu'est-ce que le durcissement des plaques dans la fabrication des batteries au plomb-acide ?",
+      "summary": "Le durcissement maintient les plaques enduites de pâte chaudes et humides pendant des jours afin que les cristaux de sulfate basique de plomb grandissent et lient la pâte à la grille avant la formation.",
+      "content_text": "Le durcissement maintient les plaques enduites de pâte chaudes et humides pendant des jours afin que les cristaux de sulfate basique de plomb grandissent et lient la pâte à la grille avant la formation.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "Qu'est-ce que la charge de formation dans la fabrication des batteries au plomb-acide ?",
+      "summary": "La formation est la première charge : elle convertit la pâte durcie en dioxyde de plomb sur les plaques positives et en plomb spongieux sur les négatives, créant la capacité de la batterie.",
+      "content_text": "La formation est la première charge : elle convertit la pâte durcie en dioxyde de plomb sur les plaques positives et en plomb spongieux sur les négatives, créant la capacité de la batterie.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "Comment l'oxyde plombeux est-il fabriqué dans un pot Barton pour les plaques de batterie ?",
+      "summary": "Un pot Barton fond le plomb, le remue en gouttelettes dans l'air chaud et oxyde leurs surfaces, produisant de la poudre d'oxyde plombeux pour la pâte de batterie.",
+      "content_text": "Un pot Barton fond le plomb, le remue en gouttelettes dans l'air chaud et oxyde leurs surfaces, produisant de la poudre d'oxyde plombeux pour la pâte de batterie.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "Qu'est-ce qu'une batterie au plomb-acide chargée à sec ?",
+      "summary": "Une batterie chargée à sec est formée, lavée et séchée à l'usine et expédiée sans acide ; l'ajout d'électrolyte l'active, donnant une longue durée de conservation.",
+      "content_text": "Une batterie chargée à sec est formée, lavée et séchée à l'usine et expédiée sans acide ; l'ajout d'électrolyte l'active, donnant une longue durée de conservation.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "Qu'est-ce que la loi de Peukert dans les batteries au plomb-acide ?",
+      "summary": "La loi de Peukert décrit comment la capacité utilisable d'une batterie au plomb-acide diminue lorsque le courant de décharge augmente, au-delà de la simple arithmétique des ampères-heures.",
+      "content_text": "La loi de Peukert décrit comment la capacité utilisable d'une batterie au plomb-acide diminue lorsque le courant de décharge augmente, au-delà de la simple arithmétique des ampères-heures.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "L'exposition au plomb peut-elle augmenter le risque de cataracte ?",
+      "summary": "Dans une étude d'hommes plus âgés, ceux qui avaient le plomb cumulé le plus élevé dans les os avaient environ trois fois le risque de cataracte de ceux qui avaient le plus bas.",
+      "content_text": "Dans une étude d'hommes plus âgés, ceux qui avaient le plomb cumulé le plus élevé dans les os avaient environ trois fois le risque de cataracte de ceux qui avaient le plus bas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "L'exposition au plomb peut-elle réduire la qualité du sperme chez les hommes ?",
+      "summary": "Oui : l'ATSDR énumère la diminution du nombre, de la concentration, de la motilité et de la viabilité des spermatozoïdes parmi les effets reproducteurs du plomb chez les hommes, le plus clairement lorsque le plomb dans le sang est plus élevé.",
+      "content_text": "Oui : l'ATSDR énumère la diminution du nombre, de la concentration, de la motilité et de la viabilité des spermatozoïdes parmi les effets reproducteurs du plomb chez les hommes, le plus clairement lorsque le plomb dans le sang est plus élevé.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "Que sont les lignes de Burton et la colique de plomb ?",
+      "summary": "Les lignes de Burton sont une ligne bleu-noir sur les gencives due au sulfure de plomb ; la colique de plomb est une douleur abdominale intermittente grave avec constipation lorsque le plomb dans le sang est élevé.",
+      "content_text": "Les lignes de Burton sont une ligne bleu-noir sur les gencives due au sulfure de plomb ; la colique de plomb est une douleur abdominale intermittente grave avec constipation lorsque le plomb dans le sang est élevé.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "La fumée de tabac peut-elle exposer les enfants au plomb ?",
+      "summary": "Oui : les données d'enquêtes américaines lient l'exposition à la fumée secondaire à un taux de plomb dans le sang plus élevé chez les enfants, le groupe le plus exposé étant 28% plus haut que le moins exposé.",
+      "content_text": "Oui : les données d'enquêtes américaines lient l'exposition à la fumée secondaire à un taux de plomb dans le sang plus élevé chez les enfants, le groupe le plus exposé étant 28% plus haut que le moins exposé.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "Comment la mousse est-elle utilisée pour cartographier la pollution de l'air par le plomb ?",
+      "summary": "Les mousses n'ont pas de racines et absorbent les métaux de l'air et de la pluie, de sorte qu'analyser la mousse sur des milliers de sites cartographie le dépôt atmosphérique de plomb sur l'Europe.",
+      "content_text": "Les mousses n'ont pas de racines et absorbent les métaux de l'air et de la pluie, de sorte qu'analyser la mousse sur des milliers de sites cartographie le dépôt atmosphérique de plomb sur l'Europe.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "Comment les fragments de balles en plomb empoisonnent-ils les pygargues à tête blanche ?",
+      "summary": "Les pygargues à tête blanche se nourrissent de carcasses de cerfs et de tas d'abats imprégnés de fragments de balles en plomb ; un fragment de la taille d'une tête d'épingle peut tuer un pygargue.",
+      "content_text": "Les pygargues à tête blanche se nourrissent de carcasses de cerfs et de tas d'abats imprégnés de fragments de balles en plomb ; un fragment de la taille d'une tête d'épingle peut tuer un pygargue.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "Comment les munitions au plomb empoisonnent-elles les condors de Californie ?",
+      "summary": "Les condors se nourrissent de carcasses et de tas de viscères contenant des fragments de balles en plomb ; l'empreinte isotopique fait correspondre le plomb dans leur sang aux munitions.",
+      "content_text": "Les condors se nourrissent de carcasses et de tas de viscères contenant des fragments de balles en plomb ; l'empreinte isotopique fait correspondre le plomb dans leur sang aux munitions.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "Qu'est-il arrivé aux familles du site USS Lead à East Chicago ?",
+      "summary": "Les familles du West Calumet Housing Complex d'East Chicago vivaient sur un sol contaminé au plomb ; plus de 1,000 résidents ont été relogés et le complexe démoli.",
+      "content_text": "Les familles du West Calumet Housing Complex d'East Chicago vivaient sur un sol contaminé au plomb ; plus de 1,000 résidents ont été relogés et le complexe démoli.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "Que s'est-il passé sur le site de plomb de Bunker Hill dans l'Idaho ?",
+      "summary": "À Bunker Hill, un siècle d'extraction et de fonderie a contaminé la Silver Valley de l'Idaho ; le nettoyage Superfund de l'EPA a réduit le plomb sanguin des enfants de plus de moitié.",
+      "content_text": "À Bunker Hill, un siècle d'extraction et de fonderie a contaminé la Silver Valley de l'Idaho ; le nettoyage Superfund de l'EPA a réduit le plomb sanguin des enfants de plus de moitié.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "Qu'exige la loi du New Jersey pour le remplacement des branchements en plomb ?",
+      "summary": "La loi du New Jersey de 2021 exige que chaque réseau d'eau communautaire inventorie ses branchements et remplace tous les branchements en plomb en dix ans, d'ici juillet 2031.",
+      "content_text": "La loi du New Jersey de 2021 exige que chaque réseau d'eau communautaire inventorie ses branchements et remplace tous les branchements en plomb en dix ans, d'ici juillet 2031.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "Comment le Michigan a-t-il renforcé sa règle sur le plomb et le cuivre après Flint ?",
+      "summary": "La règle du Michigan de 2018 exige le remplacement complet des branchements en plomb en 20 ans, interdit le remplacement partiel, et a abaissé le niveau d'action à 12 ppb à partir de 2025.",
+      "content_text": "La règle du Michigan de 2018 exige le remplacement complet des branchements en plomb en 20 ans, interdit le remplacement partiel, et a abaissé le niveau d'action à 12 ppb à partir de 2025.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "Comment l'Inde a-t-elle limité le plomb dans la peinture domestique en 2016 ?",
+      "summary": "Les règles indiennes de 2016 interdisent la peinture domestique et décorative au-dessus de 90 ppm de plomb, exigent une étiquette le déclarant, et exigent des tests annuels par des agences autorisées.",
+      "content_text": "Les règles indiennes de 2016 interdisent la peinture domestique et décorative au-dessus de 90 ppm de plomb, exigent une étiquette le déclarant, et exigent des tests annuels par des agences autorisées.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "Qu'a proposé l'ECHA pour restreindre le plomb dans les munitions dans toute l'UE ?",
+      "summary": "L'ECHA a proposé d'éliminer progressivement la plupart des munitions au plomb pour la chasse et le tir sportif en extérieur, ainsi que le plomb dans les plombs et leurres de pêche, dans toute l'Union européenne.",
+      "content_text": "L'ECHA a proposé d'éliminer progressivement la plupart des munitions au plomb pour la chasse et le tir sportif en extérieur, ainsi que le plomb dans les plombs et leurres de pêche, dans toute l'Union européenne.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "Comment les parents peuvent-ils vérifier si un jouet a été rappelé pour cause de plomb ?",
+      "summary": "Recherchez dans la base de données des rappels de la CPSC par marque et numéro de modèle, et vérifiez SaferProducts.gov ; une correspondance signifie cesser d'utiliser le jouet et suivre le remède indiqué.",
+      "content_text": "Recherchez dans la base de données des rappels de la CPSC par marque et numéro de modèle, et vérifiez SaferProducts.gov ; une correspondance signifie cesser d'utiliser le jouet et suivre le remède indiqué.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "Quels risques liés au plomb proviennent de la fabrication de bijoux et de la fonderie de métal à domicile ?",
+      "summary": "Fondre, couler, meuler et polir des métaux contenant du plomb à domicile crée des fumées et des poussières qui se déposent là où les enfants vivent, mangent et jouent.",
+      "content_text": "Fondre, couler, meuler et polir des métaux contenant du plomb à domicile crée des fumées et des poussières qui se déposent là où les enfants vivent, mangent et jouent.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "Comment les archéologues mesurent-ils le plomb dans les os et les dents anciens ?",
+      "summary": "Les archéologues mesurent la concentration de plomb et les rapports isotopiques dans l'émail dentaire, qui conserve un enregistrement de l'exposition pendant l'enfance résistant à la contamination par l'enfouissement.",
+      "content_text": "Les archéologues mesurent la concentration de plomb et les rapports isotopiques dans l'émail dentaire, qui conserve un enregistrement de l'exposition pendant l'enfance résistant à la contamination par l'enfouissement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "La peinture au plomb peut-elle rester sur les bâtiments historiques selon les règles du patrimoine ?",
+      "summary": "Oui : les orientations américaines en matière de préservation permettent à la peinture au plomb intacte de rester là où elle ne constitue pas un danger, en traitant les surfaces détériorées au lieu de tout décaper.",
+      "content_text": "Oui : les orientations américaines en matière de préservation permettent à la peinture au plomb intacte de rester là où elle ne constitue pas un danger, en traitant les surfaces détériorées au lieu de tout décaper.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "Pourquoi les médecins vérifient-ils la protoporphyrine de zinc dans l'exposition au plomb ?",
+      "summary": "Le plomb bloque l'enzyme qui insère le fer dans l'hème, de sorte que le zinc est inséré à la place ; une protoporphyrine de zinc élevée signale des semaines d'exposition significative.",
+      "content_text": "Le plomb bloque l'enzyme qui insère le fer dans l'hème, de sorte que le zinc est inséré à la place ; une protoporphyrine de zinc élevée signale des semaines d'exposition significative.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "Quelles sont les limites d'exposition admissibles de l'OSHA pour le plomb dans l'industrie générale et la construction ?",
+      "summary": "L'OSHA limite le plomb dans l'air à 50 microgrammes par mètre cube sur 8 heures dans l'industrie générale comme dans la construction, avec un niveau d'action de 30.",
+      "content_text": "L'OSHA limite le plomb dans l'air à 50 microgrammes par mètre cube sur 8 heures dans l'industrie générale comme dans la construction, avec un niveau d'action de 30.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "Comment le NIOSH suit-il les niveaux de plomb sanguin des adultes par ABLES ?",
+      "summary": "ABLES est un programme de surveillance fondé sur les États : les laboratoires rapportent les résultats de plomb sanguin des adultes aux services de santé des États, qui partagent les tendances avec le NIOSH.",
+      "content_text": "ABLES est un programme de surveillance fondé sur les États : les laboratoires rapportent les résultats de plomb sanguin des adultes aux services de santé des États, qui partagent les tendances avec le NIOSH.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "Que recommande la ligne directrice de l'OMS pour la gestion clinique de l'exposition au plomb ?",
+      "summary": "La ligne directrice de l'OMS de 2021 fixe des seuils de plomb sanguin pour le retrait de la source, la nutrition et la chélation chez les enfants et les adultes exposés au plomb.",
+      "content_text": "La ligne directrice de l'OMS de 2021 fixe des seuils de plomb sanguin pour le retrait de la source, la nutrition et la chélation chez les enfants et les adultes exposés au plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "Que conseille le CDC au sujet du plomb et de l'allaitement ?",
+      "summary": "Le CDC conseille l'allaitement en dessous d'un plomb sanguin maternel de 40 microgrammes par décilitre, la surveillance des nourrissons à partir de 5, et tirer et jeter le lait à 40 ou plus.",
+      "content_text": "Le CDC conseille l'allaitement en dessous d'un plomb sanguin maternel de 40 microgrammes par décilitre, la surveillance des nourrissons à partir de 5, et tirer et jeter le lait à 40 ou plus.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/fr/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "Quand le traitement par chélation au succimer est-il utilisé pour l'intoxication au plomb chez l'enfant ?",
+      "summary": "L'OMS recommande la chélation pour un enfant de 10 ans ou moins à un niveau de plomb sanguin de 45 microgrammes par décilitre ou plus ; le succimer est l'agent oral habituel.",
+      "content_text": "L'OMS recommande la chélation pour un enfant de 10 ans ou moins à un niveau de plomb sanguin de 45 microgrammes par décilitre ou plus ; le succimer est l'agent oral habituel.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "Comment l'analyse groupée de Lanphear a-t-elle changé les vues sur le plomb et le QI des enfants ?",
+      "summary": "L'analyse groupée de Lanphear de 2005 a montré que le QI des enfants baisse le plus abruptement à de faibles niveaux de plomb dans le sang, sans seuil sûr identifié.",
+      "content_text": "L'analyse groupée de Lanphear de 2005 a montré que le QI des enfants baisse le plus abruptement à de faibles niveaux de plomb dans le sang, sans seuil sûr identifié.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "Pourquoi la technologie solaire à pérovskite soulève-t-elle une question de plomb ?",
+      "summary": "Les cellules solaires à pérovskite les plus efficaces utilisent un absorbeur en halogénure de plomb ; si un module endommagé rencontre la pluie, des composés de plomb solubles peuvent s'en échapper par lixiviation.",
+      "content_text": "Les cellules solaires à pérovskite les plus efficaces utilisent un absorbeur en halogénure de plomb ; si un module endommagé rencontre la pluie, des composés de plomb solubles peuvent s'en échapper par lixiviation.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "Quel plomb y a-t-il dans le verre des anciens téléviseurs et moniteurs à tube cathodique ?",
+      "summary": "Un ancien tube cathodique couleur contient des livres de plomb, surtout dans son verre d'entonnoir et sa fritte, raison pour laquelle l'EPA réglemente le verre de tube cathodique mis au rebut comme déchet dangereux.",
+      "content_text": "Un ancien tube cathodique couleur contient des livres de plomb, surtout dans son verre d'entonnoir et sa fritte, raison pour laquelle l'EPA réglemente le verre de tube cathodique mis au rebut comme déchet dangereux.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "Les tuyaux d'arrosage peuvent-ils relarguer du plomb dans l'eau potable ?",
+      "summary": "Oui : des tests ont trouvé du plomb dans certains tuyaux d'arrosage en PVC et du plomb à 13 à 20 ppb dans l'eau laissée en stagnation dedans, de sorte que l'eau d'un tuyau d'arrosage n'est pas de l'eau potable.",
+      "content_text": "Oui : des tests ont trouvé du plomb dans certains tuyaux d'arrosage en PVC et du plomb à 13 à 20 ppb dans l'eau laissée en stagnation dedans, de sorte que l'eau d'un tuyau d'arrosage n'est pas de l'eau potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "Qu'est-ce que le programme 3Ts de l'EPA pour le plomb dans l'eau potable des écoles ?",
+      "summary": "Les 3Ts de l'EPA — Training, Testing and Taking Action — sont une boîte à outils volontaire qui aide les écoles et les établissements de garde d'enfants à trouver et à corriger le plomb dans l'eau potable.",
+      "content_text": "Les 3Ts de l'EPA — Training, Testing and Taking Action — sont une boîte à outils volontaire qui aide les écoles et les établissements de garde d'enfants à trouver et à corriger le plomb dans l'eau potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "Pourquoi les réseaux d'eau des États-Unis ont-ils dû inventorier les branchements en plomb avant octobre 2024 ?",
+      "summary": "Les Lead and Copper Rule Revisions de l'EPA exigeaient des réseaux d'eau qu'ils inventorent chaque branchement avant le 16 octobre 2024 pour trouver les tuyaux en plomb.",
+      "content_text": "Les Lead and Copper Rule Revisions de l'EPA exigeaient des réseaux d'eau qu'ils inventorent chaque branchement avant le 16 octobre 2024 pour trouver les tuyaux en plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "Que certifient NSF/ANSI 61 et NSF/ANSI 372 au sujet du plomb dans les produits de plomberie ?",
+      "summary": "NSF/ANSI 372 certifie la teneur moyenne pondérée en plomb d'un produit ; NSF/ANSI 61 teste ce que le produit relargue réellement dans l'eau potable.",
+      "content_text": "NSF/ANSI 372 certifie la teneur moyenne pondérée en plomb d'un produit ; NSF/ANSI 61 teste ce que le produit relargue réellement dans l'eau potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "Que signifie « sans plomb » pour la plomberie en vertu du droit des États-Unis depuis 2011 ?",
+      "summary": "Depuis 2011, la plomberie sans plomb dans le droit des États-Unis signifie une moyenne pondérée de pas plus de 0.25% de plomb sur les surfaces que l'eau touche.",
+      "content_text": "Depuis 2011, la plomberie sans plomb dans le droit des États-Unis signifie une moyenne pondérée de pas plus de 0.25% de plomb sur les surfaces que l'eau touche.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "Quelle limite de plomb le Vietnam fixe-t-il pour la peinture décorative ?",
+      "summary": "La QCVN 08:2020/BCT du Vietnam limite le plomb dans la peinture à 600 ppm pendant ses cinq premières années, en se resserrant à 90 ppm à partir du 1 juillet 2027.",
+      "content_text": "La QCVN 08:2020/BCT du Vietnam limite le plomb dans la peinture à 600 ppm pendant ses cinq premières années, en se resserrant à 90 ppm à partir du 1 juillet 2027.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "Comment l'IPEN teste-t-il la peinture au plomb vendue dans le monde entier ?",
+      "summary": "Les partenaires de l'IPEN achètent de la peinture neuve dans des magasins locaux et testent son plomb total en laboratoire, en comparant les résultats à la limite de 90 ppm que les agences de santé recommandent.",
+      "content_text": "Les partenaires de l'IPEN achètent de la peinture neuve dans des magasins locaux et testent son plomb total en laboratoire, en comparant les résultats à la limite de 90 ppm que les agences de santé recommandent.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "Comment le recyclage du plomb dans le village de Dong Mai, au Vietnam, a-t-il exposé les enfants ?",
+      "summary": "À Dong Mai, chaque enfant testé dans une étude de 2011 présentait un taux élevé de plomb dans le sang, et 28% étaient à 45 microgrammes par décilitre ou au-dessus.",
+      "content_text": "À Dong Mai, chaque enfant testé dans une étude de 2011 présentait un taux élevé de plomb dans le sang, et 28% étaient à 45 microgrammes par décilitre ou au-dessus.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "Qu'a changé la fermeture de la fonderie Doe Run à Herculaneum, dans le Missouri ?",
+      "summary": "Doe Run a fermé sa fonderie de plomb d'Herculaneum d'ici la fin de 2013 en vertu d'un décret de consentement fédéral, mettant fin à la fusion primaire du plomb sur place après un siècle.",
+      "content_text": "Doe Run a fermé sa fonderie de plomb d'Herculaneum d'ici la fin de 2013 en vertu d'un décret de consentement fédéral, mettant fin à la fusion primaire du plomb sur place après un siècle.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "Comment l'opium adultéré au plomb a-t-il empoisonné des usagers en Iran ?",
+      "summary": "En Iran en 2016, de l'opium coupé au plomb pour ajouter du poids a laissé des usagers avec du plomb dans le sang jusqu'à 1,124 microgrammes par décilitre et de graves douleurs abdominales.",
+      "content_text": "En Iran en 2016, de l'opium coupé au plomb pour ajouter du poids a laissé des usagers avec du plomb dans le sang jusqu'à 1,124 microgrammes par décilitre et de graves douleurs abdominales.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "Qu'est-ce que la règle d'étiquetage LHAMA pour le plomb dans les matériaux d'art ?",
+      "summary": "En vertu de la LHAMA, les matériaux d'art vendus aux États-Unis nécessitent un examen par un toxicologue et une déclaration de conformité à l'ASTM D-4236 ; les dangers chroniques doivent être étiquetés.",
+      "content_text": "En vertu de la LHAMA, les matériaux d'art vendus aux États-Unis nécessitent un examen par un toxicologue et une déclaration de conformité à l'ASTM D-4236 ; les dangers chroniques doivent être étiquetés.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "Pourquoi les autocuiseurs afghans ont-ils suscité un avertissement sur le plomb dans le comté de King ?",
+      "summary": "Le comté de King a averti que certains autocuiseurs afghans importés libéraient de grandes quantités de plomb dans les aliments et a conseillé aux familles de cesser de les utiliser.",
+      "content_text": "Le comté de King a averti que certains autocuiseurs afghans importés libéraient de grandes quantités de plomb dans les aliments et a conseillé aux familles de cesser de les utiliser.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "Pourquoi la FDA a-t-elle averti au sujet du plomb dans le tamarin importé et les bonbons de style mexicain ?",
+      "summary": "Les orientations de la FDA plafonnent à 0.1 ppm le plomb dans les bonbons que les jeunes enfants mangent souvent, après que des bonbons importés de style mexicain ont transporté du plomb provenant des emballages, du piment et du sel.",
+      "content_text": "Les orientations de la FDA plafonnent à 0.1 ppm le plomb dans les bonbons que les jeunes enfants mangent souvent, après que des bonbons importés de style mexicain ont transporté du plomb provenant des emballages, du piment et du sel.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "Qu'exige la restriction de l'UE sur les encres de tatouage concernant le plomb ?",
+      "summary": "Depuis le 4 janvier 2022, l'entrée 75 de REACH dans l'UE plafonne le plomb dans les encres de tatouage et le maquillage permanent à 0.00007% en poids, environ 0.7 ppm.",
+      "content_text": "Depuis le 4 janvier 2022, l'entrée 75 de REACH dans l'UE plafonne le plomb dans les encres de tatouage et le maquillage permanent à 0.00007% en poids, environ 0.7 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "Pourquoi la FDA a-t-elle interdit l'acétate de plomb dans les teintures capillaires ?",
+      "summary": "La FDA a retiré l'acétate de plomb des colorants capillaires autorisés, mettant fin à son utilisation dans les teintures capillaires progressives vendues aux États-Unis.",
+      "content_text": "La FDA a retiré l'acétate de plomb des colorants capillaires autorisés, mettant fin à son utilisation dans les teintures capillaires progressives vendues aux États-Unis.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "Comment l'État de Washington limite-t-il le plomb dans les ustensiles de cuisine ?",
+      "summary": "L'État de Washington plafonne le plomb à 90 ppm dans les ustensiles de cuisine en aluminium et en laiton à partir de 2026, interdit le plomb ajouté intentionnellement à partir de 2027, puis resserre les limites pour les casseroles et les poêles.",
+      "content_text": "L'État de Washington plafonne le plomb à 90 ppm dans les ustensiles de cuisine en aluminium et en laiton à partir de 2026, interdit le plomb ajouté intentionnellement à partir de 2027, puis resserre les limites pour les casseroles et les poêles.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "Quels avertissements concernant le plomb la Californie exige-t-elle sur les ustensiles de cuisine ?",
+      "summary": "La Californie n'interdit pas le plomb dans les ustensiles de cuisine ; depuis 2024, la loi AB 1200 impose aux fabricants d'indiquer la présence de plomb ajouté intentionnellement sur l'étiquette et en ligne.",
+      "content_text": "La Californie n'interdit pas le plomb dans les ustensiles de cuisine ; depuis 2024, la loi AB 1200 impose aux fabricants d'indiquer la présence de plomb ajouté intentionnellement sur l'étiquette et en ligne.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "Que prévoit l'interdiction européenne de la grenaille de plomb dans les zones humides ?",
+      "summary": "Le Règlement de la Commission (UE) 2021/57 interdit l'utilisation et le transport de grenaille de plomb dans les zones humides de l'UE ainsi que dans une zone de 100 mètres autour de celles-ci, protégeant ainsi les oiseaux d'eau.",
+      "content_text": "Le Règlement de la Commission (UE) 2021/57 interdit l'utilisation et le transport de grenaille de plomb dans les zones humides de l'UE ainsi que dans une zone de 100 mètres autour de celles-ci, protégeant ainsi les oiseaux d'eau.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "Qu'est-ce que l'électroextraction dans le recyclage du plomb ?",
+      "summary": "L'électroextraction dissout le plomb provenant de la pâte de batterie ou des déchets dans de l'acide et le dépose sous forme de métal pur sur des cathodes à l'aide d'un courant électrique.",
+      "content_text": "L'électroextraction dissout le plomb provenant de la pâte de batterie ou des déchets dans de l'acide et le dépose sous forme de métal pur sur des cathodes à l'aide d'un courant électrique.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "Comment la pâte de plomb est-elle désulfurisée avant le recyclage des batteries ?",
+      "summary": "La désulfuration convertit le sulfate de plomb présent dans la pâte de batterie en carbonate ou en oxyde à l'aide d'un alcali avant la fusion, réduisant ainsi les émissions de soufre.",
+      "content_text": "La désulfuration convertit le sulfate de plomb présent dans la pâte de batterie en carbonate ou en oxyde à l'aide d'un alcali avant la fusion, réduisant ainsi les émissions de soufre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "Pourquoi les systèmes de signalisation ferroviaire s'appuient-ils sur des batteries de secours au plomb-acide ?",
+      "summary": "La signalisation ferroviaire utilise des batteries de secours au plomb-acide parce que la signalisation doit se replier sur un mode sûr en cas de panne, et que le service en floating est éprouvé et contrôlable.",
+      "content_text": "La signalisation ferroviaire utilise des batteries de secours au plomb-acide parce que la signalisation doit se replier sur un mode sûr en cas de panne, et que le service en floating est éprouvé et contrôlable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "En quoi les batteries au plomb pour aéronefs diffèrent-elles des batteries de voiture ?",
+      "summary": "Les batteries au plomb pour aéronefs sont construites, ventilées, testées et entretenues selon les normes aéronautiques, avec des vérifications de capacité strictes et des règles de remplacement précises.",
+      "content_text": "Les batteries au plomb pour aéronefs sont construites, ventilées, testées et entretenues selon les normes aéronautiques, avec des vérifications de capacité strictes et des règles de remplacement précises.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "Qu'est-ce que l'acceptation de charge dynamique dans les batteries de voitures à système start-stop ?",
+      "summary": "L'acceptation de charge dynamique mesure la capacité d'une batterie à absorber de brèves impulsions de charge par freinage régénératif ; elle détermine les économies de carburant du système start-stop.",
+      "content_text": "L'acceptation de charge dynamique mesure la capacité d'une batterie à absorber de brèves impulsions de charge par freinage régénératif ; elle détermine les économies de carburant du système start-stop.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "Qu'est-ce qu'un système de remplissage centralisé pour les batteries de chariots élévateurs ?",
+      "summary": "Un système de remplissage centralisé relie tous les éléments d'une batterie de chariot élévateur à un point de remplissage unique doté de valves de niveau, ce qui rend le remplissage plus rapide et plus sûr.",
+      "content_text": "Un système de remplissage centralisé relie tous les éléments d'une batterie de chariot élévateur à un point de remplissage unique doté de valves de niveau, ce qui rend le remplissage plus rapide et plus sûr.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "Comment fonctionnent les bacs de rétention et cuvettes de rétention pour les batteries au plomb stockées ?",
+      "summary": "Les bacs et cuvettes de rétention constituent une double protection qui capture l'acide des batteries qui fuient, l'empêchant de pénétrer dans le sol et les canalisations avant son élimination.",
+      "content_text": "Les bacs et cuvettes de rétention constituent une double protection qui capture l'acide des batteries qui fuient, l'empêchant de pénétrer dans le sol et les canalisations avant son élimination.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "Comment les batteries au plomb sont-elles utilisées sur les sous-marins et pourquoi la ventilation est-elle essentielle ?",
+      "summary": "Les sous-marins conventionnels utilisent de larges parcs de batteries au plomb pour leur propulsion en immersion ; la ventilation importe car la charge libère de l'hydrogène et du brouillard acide.",
+      "content_text": "Les sous-marins conventionnels utilisent de larges parcs de batteries au plomb pour leur propulsion en immersion ; la ventilation importe car la charge libère de l'hydrogène et du brouillard acide.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "Pourquoi les centres de données utilisent-ils encore des batteries au plomb pour l'alimentation de secours ?",
+      "summary": "Les centres de données conservent les batteries d'onduleur (UPS) au plomb pour leur fiabilité éprouvée, leurs défaillances prévisibles, leur faible coût et un recyclage bien établi, alors même que les options lithium-ion progressent.",
+      "content_text": "Les centres de données conservent les batteries d'onduleur (UPS) au plomb pour leur fiabilité éprouvée, leurs défaillances prévisibles, leur faible coût et un recyclage bien établi, alors même que les options lithium-ion progressent.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "Qu'est-ce qu'une batterie au plomb bipolaire ?",
+      "summary": "Une batterie au plomb bipolaire empile des cellules sur des plaques partagées, positives sur une face et négatives sur l'autre, ce qui réduit la résistance et le poids.",
+      "content_text": "Une batterie au plomb bipolaire empile des cellules sur des plaques partagées, positives sur une face et négatives sur l'autre, ce qui réduit la résistance et le poids.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "De quoi est fait le séparateur d'une batterie au plomb et pourquoi est-ce important ?",
+      "summary": "Les séparateurs sont en polyéthylène microporeux dans les batteries ouverts ou en matelas de fibre de verre dans les conceptions AGM, empêchant les courts-circuits tout en laissant passer les ions acides.",
+      "content_text": "Les séparateurs sont en polyéthylène microporeux dans les batteries ouverts ou en matelas de fibre de verre dans les conceptions AGM, empêchant les courts-circuits tout en laissant passer les ions acides.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "Comment les carottes de glace révèlent-elles la pollution au plomb de l'époque romaine à l'ère de l'essence ?",
+      "summary": "Les carottes de glace préservent le plomb atmosphérique dans des couches datées, montrant une pollution qui augmente avec la fonte romaine, puis à nouveau avec l'essence au plomb, avant de décliner.",
+      "content_text": "Les carottes de glace préservent le plomb atmosphérique dans des couches datées, montrant une pollution qui augmente avec la fonte romaine, puis à nouveau avec l'essence au plomb, avant de décliner.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "Le plomb peut-il s'accumuler dans les sédiments au fond des rivières et des lacs ?",
+      "summary": "Oui : le plomb se lie aux particules et se dépose dans les sédiments des rivières et des lacs, persistant pendant des décennies et se remobilisant lors des crues ou du dragage.",
+      "content_text": "Oui : le plomb se lie aux particules et se dépose dans les sédiments des rivières et des lacs, persistant pendant des décennies et se remobilisant lors des crues ou du dragage.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-wheat-flour/",
+      "title": "Y a-t-il du plomb dans la farine de blé ?",
+      "summary": "La farine de blé peut contenir des traces de plomb provenant du sol et des retombées atmosphériques ; la surveillance de la FDA en assure le suivi, et les niveaux dans l'approvisionnement réglementé sont faibles.",
+      "content_text": "La farine de blé peut contenir des traces de plomb provenant du sol et des retombées atmosphériques ; la surveillance de la FDA en assure le suivi, et les niveaux dans l'approvisionnement réglementé sont faibles.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "Quelles limites de plomb le Codex fixe-t-il pour les épices et autres aliments ?",
+      "summary": "La norme du Codex sur les contaminants fixe des teneurs maximales en plomb dans l'ensemble des denrées alimentaires, offrant aux gouvernements et aux négociants une référence commune pour les épices et bien d'autres produits.",
+      "content_text": "La norme du Codex sur les contaminants fixe des teneurs maximales en plomb dans l'ensemble des denrées alimentaires, offrant aux gouvernements et aux négociants une référence commune pour les épices et bien d'autres produits.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "Comment le plan Closer to Zero de la FDA fixe-t-il les seuils d'intervention pour le plomb dans les aliments pour bébés ?",
+      "summary": "Le plan Closer to Zero de la FDA a fixé des seuils d'intervention de 10 ppb pour la plupart des aliments pour bébés et de 20 ppb pour les légumes-racines et les céréales sèches pour nourrissons.",
+      "content_text": "Le plan Closer to Zero de la FDA a fixé des seuils d'intervention de 10 ppb pour la plupart des aliments pour bébés et de 20 ppb pour les légumes-racines et les céréales sèches pour nourrissons.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "Quelles sont les teneurs maximales en plomb dans les denrées alimentaires fixées par la législation de l'UE ?",
+      "summary": "Le règlement (UE) 2023/915 de la Commission fixe des teneurs maximales en plomb denrée par denrée, à partir de 0.010 mg/kg pour les préparations pour nourrissons sous forme liquide.",
+      "content_text": "Le règlement (UE) 2023/915 de la Commission fixe des teneurs maximales en plomb denrée par denrée, à partir de 0.010 mg/kg pour les préparations pour nourrissons sous forme liquide.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-wine/",
+      "title": "Y a-t-il du plomb dans le vin ?",
+      "summary": "Le vin peut contenir des traces de plomb provenant du sol, de la poussière et du matériel ; la réglementation européenne fixe la limite maximale de plomb dans le vin issu de la récolte 2022 et des années suivantes à 0.10 mg/kg.",
+      "content_text": "Le vin peut contenir des traces de plomb provenant du sol, de la poussière et du matériel ; la réglementation européenne fixe la limite maximale de plomb dans le vin issu de la récolte 2022 et des années suivantes à 0.10 mg/kg.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-maple-syrup/",
+      "title": "Y a-t-il du plomb dans le sirop d'érable ?",
+      "summary": "Le sirop d'érable peut absorber du plomb provenant de vieux seaux galvanisés, d'équipements soudés au plomb et des retombées atmosphériques ; les équipements modernes de qualité alimentaire maintiennent les teneurs à un niveau bas.",
+      "content_text": "Le sirop d'érable peut absorber du plomb provenant de vieux seaux galvanisés, d'équipements soudés au plomb et des retombées atmosphériques ; les équipements modernes de qualité alimentaire maintiennent les teneurs à un niveau bas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "Le paillis en caoutchouc sur les aires de jeux peut-il contenir du plomb ?",
+      "summary": "Le paillis en caoutchouc issu de pneus recyclés peut contenir du plomb ; les choix concernant les aires de jeux doivent peser sa source, son état, les recherches sur l'exposition et les alternatives.",
+      "content_text": "Le paillis en caoutchouc issu de pneus recyclés peut contenir du plomb ; les choix concernant les aires de jeux doivent peser sa source, son état, les recherches sur l'exposition et les alternatives.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "Comment les cendres de feux de forêt modifient-elles les risques liés au plomb dans les quartiers incendiés ?",
+      "summary": "Les cendres de feux de forêt provenant de bâtiments brûlés peuvent concentrer le plomb issu de la peinture et des articles ménagers, de sorte que les cendres et les débris peuvent être contaminés par du plomb.",
+      "content_text": "Les cendres de feux de forêt provenant de bâtiments brûlés peuvent concentrer le plomb issu de la peinture et des articles ménagers, de sorte que les cendres et les débris peuvent être contaminés par du plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "Comment le lavage des sols élimine-t-il le plomb des terrains contaminés ?",
+      "summary": "Le lavage des sols utilise l'eau, la séparation et parfois l'extraction chimique pour concentrer le plomb dans une petite fraction fine en vue de son élimination.",
+      "content_text": "Le lavage des sols utilise l'eau, la séparation et parfois l'extraction chimique pour concentrer le plomb dans une petite fraction fine en vue de son élimination.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "Les plantes peuvent-elles éliminer le plomb des sols contaminés grâce à la phytoremédiation ?",
+      "summary": "Les plantes peuvent stabiliser le plomb dans le sol et certaines l'extraient lentement, mais la faible mobilité du plomb fait de la phytoremédiation principalement un confinement à long terme.",
+      "content_text": "Les plantes peuvent stabiliser le plomb dans le sol et certaines l'extraient lentement, mais la faible mobilité du plomb fait de la phytoremédiation principalement un confinement à long terme.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "Qu'est-ce que le test de conformité après le désamiantage ou le retrait du plomb et qui doit le réaliser ?",
+      "summary": "Le test de conformité consiste en un prélèvement d'échantillons de poussière par lingettes, réalisé de manière indépendante après des travaux liés au plomb, par un inspecteur certifié ou un évaluateur des risques indépendant de l'entreprise de désamiantage.",
+      "content_text": "Le test de conformité consiste en un prélèvement d'échantillons de poussière par lingettes, réalisé de manière indépendante après des travaux liés au plomb, par un inspecteur certifié ou un évaluateur des risques indépendant de l'entreprise de désamiantage.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "Comment un analyseur XRF mesure-t-il le plomb dans la peinture sans l'enlever ?",
+      "summary": "Un analyseur XRF dirige des rayons X vers la peinture et mesure la fluorescence des atomes de plomb, donnant la charge en plomb en place en quelques secondes à quelques minutes.",
+      "content_text": "Un analyseur XRF dirige des rayons X vers la peinture et mesure la fluorescence des atomes de plomb, donnant la charge en plomb en place en quelques secondes à quelques minutes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/fr/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "À quels âges les enfants inscrits à Medicaid doivent-ils subir un test de plombémie ?",
+      "summary": "Medicaid exige un test de dépistage du plomb dans le sang à 12 et 24 mois, ainsi qu'un test de rattrapage entre 24 et 72 mois pour les enfants sans antécédent de test.",
+      "content_text": "Medicaid exige un test de dépistage du plomb dans le sang à 12 et 24 mois, ainsi qu'un test de rattrapage entre 24 et 72 mois pour les enfants sans antécédent de test.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "L'exposition au plomb peut-elle nuire à l'aptitude d'un enfant à entrer à l'école et à ses résultats aux tests ?",
+      "summary": "Oui : l'exposition au plomb pendant l'enfance est associée à une diminution de l'aptitude à entrer à l'école, du QI et des scores aux tests standardisés, avec des effets détectables à de faibles taux de plomb dans le sang.",
+      "content_text": "Oui : l'exposition au plomb pendant l'enfance est associée à une diminution de l'aptitude à entrer à l'école, du QI et des scores aux tests standardisés, avec des effets détectables à de faibles taux de plomb dans le sang.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "Quel est le lien entre le plomb et la mort cardiovasculaire chez les adultes ?",
+      "summary": "De grandes études de cohorte relient même de faibles taux de plomb dans le sang à une mortalité cardiovasculaire plus élevée, et le plomb est reconnu comme un facteur de risque cardiovasculaire.",
+      "content_text": "De grandes études de cohorte relient même de faibles taux de plomb dans le sang à une mortalité cardiovasculaire plus élevée, et le plomb est reconnu comme un facteur de risque cardiovasculaire.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "Une exposition à long terme au plomb peut-elle affaiblir les os et accroître le risque de fractures ?",
+      "summary": "Le plomb s'accumule dans les os au cours d'une vie et est associé à une réduction de la densité osseuse et à un risque accru de fractures à un âge avancé.",
+      "content_text": "Le plomb s'accumule dans les os au cours d'une vie et est associé à une réduction de la densité osseuse et à un risque accru de fractures à un âge avancé.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "L'exposition au plomb pendant la grossesse peut-elle augmenter le risque d'accouchement prématuré ?",
+      "summary": "Oui : l'exposition au plomb pendant la grossesse est associée à un risque accru d'accouchement prématuré et à une réduction de la croissance fœtale, c'est pourquoi l'exposition doit être réduite tôt.",
+      "content_text": "Oui : l'exposition au plomb pendant la grossesse est associée à un risque accru d'accouchement prématuré et à une réduction de la croissance fœtale, c'est pourquoi l'exposition doit être réduite tôt.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "Comment l'exposition au plomb affecte-t-elle l'attention et les symptômes du TDAH chez les enfants ?",
+      "summary": "L'exposition au plomb est associée aux problèmes d'attention, à l'hyperactivité et aux symptômes du TDAH chez les enfants, avec des données probantes démontrant des effets à de faibles niveaux.",
+      "content_text": "L'exposition au plomb est associée aux problèmes d'attention, à l'hyperactivité et aux symptômes du TDAH chez les enfants, avec des données probantes démontrant des effets à de faibles niveaux.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "À quels risques liés au plomb les ouvriers de la démolition navale sont-ils exposés lors de la découpe d'acier peint ancien ?",
+      "summary": "Les ouvriers de la démolition navale qui découpent de l'acier peint au plomb inhalent des fumées et de la poussière de plomb, souvent avec peu de protection ; les directives de l'OIT définissent les contrôles requis.",
+      "content_text": "Les ouvriers de la démolition navale qui découpent de l'acier peint au plomb inhalent des fumées et de la poussière de plomb, souvent avec peu de protection ; les directives de l'OIT définissent les contrôles requis.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "Comment les peintres de ponts sont-ils protégés contre le plomb lors des travaux de repinture ?",
+      "summary": "La norme de l'OSHA sur le plomb dans la construction protège les peintres de ponts grâce à l'évaluation des expositions, au confinement, à la ventilation, aux respirateurs et à la surveillance de la plombémie.",
+      "content_text": "La norme de l'OSHA sur le plomb dans la construction protège les peintres de ponts grâce à l'évaluation des expositions, au confinement, à la ventilation, aux respirateurs et à la surveillance de la plombémie.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "Pourquoi les ateliers de réparation de radiateurs présentent-ils un risque d'exposition au plomb pour les enfants des travailleurs ?",
+      "summary": "La réparation des radiateurs chauffe la soudure au plomb, générant des fumées et des poussières que les travailleurs peuvent ramener chez eux sur leurs vêtements, leur peau et leurs véhicules, exposant ainsi leurs enfants.",
+      "content_text": "La réparation des radiateurs chauffe la soudure au plomb, générant des fumées et des poussières que les travailleurs peuvent ramener chez eux sur leurs vêtements, leur peau et leurs véhicules, exposant ainsi leurs enfants.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "Le plomb contenu dans l'alcool clandestin distillé à l'aide de radiateurs de voiture peut-il empoisonner les consommateurs ?",
+      "summary": "Oui : les spiritueux distillés ou condensés au moyen de radiateurs de voiture et de matériel soudé au plomb ont provoqué de graves intoxications au plomb chez les consommateurs de manière répétée.",
+      "content_text": "Oui : les spiritueux distillés ou condensés au moyen de radiateurs de voiture et de matériel soudé au plomb ont provoqué de graves intoxications au plomb chez les consommateurs de manière répétée.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "Qu'est-ce que le Daw Tway et comment ce médicament traditionnel peut-il exposer les enfants au plomb ?",
+      "summary": "Le Daw Tway, un médicament traditionnel du Myanmar, s'est révélé contenir des niveaux élevés de plomb et a empoisonné des nourrissons et des enfants dans des familles de réfugiés.",
+      "content_text": "Le Daw Tway, un médicament traditionnel du Myanmar, s'est révélé contenir des niveaux élevés de plomb et a empoisonné des nourrissons et des enfants dans des familles de réfugiés.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "Qu'est-ce que l'azarcon et pourquoi ce remède populaire présente-t-il un risque d'intoxication au plomb ?",
+      "summary": "L'azarcon est un remède traditionnel à base de poudre orange qui se compose principalement de tétroxyde de plomb ; administré aux enfants pour des maux d'estomac, il peut provoquer une grave intoxication au plomb.",
+      "content_text": "L'azarcon est un remède traditionnel à base de poudre orange qui se compose principalement de tétroxyde de plomb ; administré aux enfants pour des maux d'estomac, il peut provoquer une grave intoxication au plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "Pourquoi les tuyaux en fer galvanisé peuvent-ils accumuler du plomb provenant de tuyaux en plomb situés en amont ?",
+      "summary": "Les tuyaux galvanisés situés en aval des tuyaux en plomb peuvent stocker du plomb dans le revêtement de zinc et les dépôts de rouille, puis le libérer pendant des années après la disparition du tuyau en plomb.",
+      "content_text": "Les tuyaux galvanisés situés en aval des tuyaux en plomb peuvent stocker du plomb dans le revêtement de zinc et les dépôts de rouille, puis le libérer pendant des années après la disparition du tuyau en plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "Comment le contrôle de la corrosion par l'orthophosphate réduit-il la teneur en plomb de l'eau potable ?",
+      "summary": "Le contrôle de la corrosion par l'orthophosphate forme un dépôt minéral protecteur à l'intérieur des conduites en plomb, ce qui réduit la quantité de plomb qui se dissout dans l'eau potable.",
+      "content_text": "Le contrôle de la corrosion par l'orthophosphate forme un dépôt minéral protecteur à l'intérieur des conduites en plomb, ce qui réduit la quantité de plomb qui se dissout dans l'eau potable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "Quels niveaux de dépistage du plomb dans le sol l'EPA a-t-elle recommandés pour les habitations en 2024 ?",
+      "summary": "En janvier 2024, l'EPA a abaissé le seuil de référence pour le dépistage du plomb dans les sols résidentiels à 200 ppm, et à 100 ppm lorsqu'un enfant est également exposé à d'autres sources de plomb.",
+      "content_text": "En janvier 2024, l'EPA a abaissé le seuil de référence pour le dépistage du plomb dans les sols résidentiels à 200 ppm, et à 100 ppm lorsqu'un enfant est également exposé à d'autres sources de plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "Quelles sont les normes de l'EPA pour 2024 concernant les seuils de danger et de restitution des poussières de plomb dans les habitations ?",
+      "summary": "La règle de 2024 de l'EPA considère toute trace quantifiable de plomb dans la poussière des sols ou des rebords de fenêtres comme un danger et fixe les seuils de restitution à 5, 40 et 100 microgrammes par pied carré.",
+      "content_text": "La règle de 2024 de l'EPA considère toute trace quantifiable de plomb dans la poussière des sols ou des rebords de fenêtres comme un danger et fixe les seuils de restitution à 5, 40 et 100 microgrammes par pied carré.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "Quels ont été les changements apportés par les améliorations de 2024 de la réglementation sur le plomb et le cuivre aux États-Unis ?",
+      "summary": "Les améliorations de 2024 de la réglementation sur le plomb et le cuivre de l'EPA exigent que la plupart des réseaux remplacent les branchements d'eau en plomb d'ici dix ans et abaissent le seuil d'intervention à 10 ppb.",
+      "content_text": "Les améliorations de 2024 de la réglementation sur le plomb et le cuivre de l'EPA exigent que la plupart des réseaux remplacent les branchements d'eau en plomb d'ici dix ans et abaissent le seuil d'intervention à 10 ppb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "Quelle limite de plomb la directive européenne sur l'eau potable fixe-t-elle pour 2036 ?",
+      "summary": "La directive (UE) 2020/2184 maintient pour l'instant le plomb dans l'eau potable à 10 microgrammes par litre, avant de durcir la limite à 5 microgrammes par litre à partir de 2036.",
+      "content_text": "La directive (UE) 2020/2184 maintient pour l'instant le plomb dans l'eau potable à 10 microgrammes par litre, avant de durcir la limite à 5 microgrammes par litre à partir de 2036.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "Comment l'UE a-t-elle restreint le plomb dans le PVC en 2023 ?",
+      "summary": "Le règlement (UE) 2023/923 de la Commission limite le plomb dans le PVC à moins de 0.1 pour cent en poids, mettant fin aux stabilisants au plomb dans les nouveaux articles en PVC de l'UE.",
+      "content_text": "Le règlement (UE) 2023/923 de la Commission limite le plomb dans le PVC à moins de 0.1 pour cent en poids, mettant fin aux stabilisants au plomb dans les nouveaux articles en PVC de l'UE.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "Que restreint l'annexe XVII de REACH concernant le plomb dans les bijoux et les articles de consommation ?",
+      "summary": "L'entrée 63 de l'annexe XVII de REACH interdit le plomb au-delà de 0.05 pour cent en poids dans les bijoux et les articles de consommation portés à la bouche, avec des exemptions spécifiques.",
+      "content_text": "L'entrée 63 de l'annexe XVII de REACH interdit le plomb au-delà de 0.05 pour cent en poids dans les bijoux et les articles de consommation portés à la bouche, avec des exemptions spécifiques.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "Comment la directive européenne sur la sécurité des jouets limite-t-elle la migration du plomb provenant des jouets ?",
+      "summary": "La directive européenne sur la sécurité des jouets limite la migration du plomb provenant des jouets à 2.0 mg/kg pour les matériaux secs, 0.5 mg/kg pour les matériaux liquides ou collants et 23 mg/kg pour les matériaux raclés.",
+      "content_text": "La directive européenne sur la sécurité des jouets limite la migration du plomb provenant des jouets à 2.0 mg/kg pour les matériaux secs, 0.5 mg/kg pour les matériaux liquides ou collants et 23 mg/kg pour les matériaux raclés.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "Quelles sont les limites américaines pour le plomb dans les produits pour enfants en vertu de la CPSIA ?",
+      "summary": "En vertu de la CPSIA, les produits pour enfants aux États-Unis ne doivent pas contenir plus de 100 ppm de plomb total, et la peinture ou les revêtements de surface de ces produits sont limités à 90 ppm.",
+      "content_text": "En vertu de la CPSIA, les produits pour enfants aux États-Unis ne doivent pas contenir plus de 100 ppm de plomb total, et la peinture ou les revêtements de surface de ces produits sont limités à 90 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "Pourquoi les kits de dosage de la plombémie LeadCare II ont-ils été rappelés en 2021 ?",
+      "summary": "Les kits LeadCare II ont été rappelés en 2021 parce qu'ils pouvaient afficher des résultats de plombémie faussement bas, risquant ainsi de passer à côté d'une intoxication chez les enfants et les femmes enceintes.",
+      "content_text": "Les kits LeadCare II ont été rappelés en 2021 parce qu'ils pouvaient afficher des résultats de plombémie faussement bas, risquant ainsi de passer à côté d'une intoxication chez les enfants et les femmes enceintes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "Qu'est-ce que le rappel de compote de pommes à la cannelle de 2023 a appris aux parents sur le plomb dans l'alimentation des enfants ?",
+      "summary": "En 2023, des gourdes de compote de pommes à la cannelle destinées aux tout-petits ont été rappelées après que des enfants ont présenté des taux de plomb élevés dans le sang ; la cannelle frelatée était à l'origine du problème.",
+      "content_text": "En 2023, des gourdes de compote de pommes à la cannelle destinées aux tout-petits ont été rappelées après que des enfants ont présenté des taux de plomb élevés dans le sang ; la cannelle frelatée était à l'origine du problème.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "Comment les partenaires peuvent-ils organiser une session de formation de la Lead-Free Generation Academy ?",
+      "summary": "Les partenaires peuvent organiser une session de formation de l'Academy en convenant au préalable du public, du corps enseignant, de la protection des mineurs, des dispositions relatives au lieu ou à la plateforme en ligne, ainsi que des conditions honnêtes concernant les certificats.",
+      "content_text": "Les partenaires peuvent organiser une session de formation de l'Academy en convenant au préalable du public, du corps enseignant, de la protection des mineurs, des dispositions relatives au lieu ou à la plateforme en ligne, ainsi que des conditions honnêtes concernant les certificats.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "Comment les apprenants peuvent-ils télécharger et partager leur certificat de l'Académie ?",
+      "summary": "Les apprenants téléchargent ou impriment leur certificat au format PDF et partagent le lien de vérification ou le code QR afin que quiconque puisse vérifier le statut en temps réel dans le registre.",
+      "content_text": "Les apprenants téléchargent ou impriment leur certificat au format PDF et partagent le lien de vérification ou le code QR afin que quiconque puisse vérifier le statut en temps réel dans le registre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "Que se passe-t-il si un apprenant échoue à un examen de l'Académie ?",
+      "summary": "Un apprenant qui ne réussit pas obtient un résultat « pas encore » avec des sujets à revoir, conserve l'accès aux examens blancs et peut se représenter après sept jours, gratuitement.",
+      "content_text": "Un apprenant qui ne réussit pas obtient un résultat « pas encore » avec des sujets à revoir, conserve l'accès aux examens blancs et peut se représenter après sept jours, gratuitement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "Comment les apprenants peuvent-ils repasser un examen de la Lead-Free Generation Academy ?",
+      "summary": "Les apprenants peuvent repasser l'examen de base après au moins sept jours, dans la limite de trois tentatives officielles par faculté tous les 30 jours, avec un nombre illimité d'examens blancs.",
+      "content_text": "Les apprenants peuvent repasser l'examen de base après au moins sept jours, dans la limite de trois tentatives officielles par faculté tous les 30 jours, avec un nombre illimité d'examens blancs.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "Pourquoi les certificats de niveau supérieur de l'Académie ne sont-ils pas encore ouverts ?",
+      "summary": "Les certificats de niveau supérieur de l'Académie ne sont pas encore ouverts car un jury d'évaluation nommé, des grilles d'évaluation publiées et des dispositifs de protection doivent exister au préalable.",
+      "content_text": "Les certificats de niveau supérieur de l'Académie ne sont pas encore ouverts car un jury d'évaluation nommé, des grilles d'évaluation publiées et des dispositifs de protection doivent exister au préalable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "Quelle est la différence entre les certificats Foundation et Practitioner ?",
+      "summary": "Le certificat Foundation atteste des connaissances évaluées par un examen en ligne ; le certificat Practitioner attestera d'une pratique réelle par le biais d'un portfolio et d'un entretien, et n'est pas encore ouvert.",
+      "content_text": "Le certificat Foundation atteste des connaissances évaluées par un examen en ligne ; le certificat Practitioner attestera d'une pratique réelle par le biais d'un portfolio et d'un entretien, et n'est pas encore ouvert.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "Les employeurs peuvent-ils utiliser la Lead-Free Generation Academy pour la formation de leur personnel ?",
+      "summary": "Oui : les employeurs peuvent utiliser les programmes de l'Academy pour la formation de leur personnel, avec des certificats gratuits sans grade universitaire qui ne doivent jamais être présentés comme des licences ou des accréditations.",
+      "content_text": "Oui : les employeurs peuvent utiliser les programmes de l'Academy pour la formation de leur personnel, avec des certificats gratuits sans grade universitaire qui ne doivent jamais être présentés comme des licences ou des accréditations.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "Combien de temps dure un cours de la Lead-Free Generation Academy ?",
+      "summary": "L'apprentissage à l'Académie se fait à votre rythme, selon des tranches courte, moyenne et longue allant de quelques heures à plusieurs semaines, indépendamment de l'examen Foundation de 30 minutes.",
+      "content_text": "L'apprentissage à l'Académie se fait à votre rythme, selon des tranches courte, moyenne et longue allant de quelques heures à plusieurs semaines, indépendamment de l'examen Foundation de 30 minutes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "Quels sujets la Lead-Free Generation Academy couvre-t-elle au-delà du plomb ?",
+      "summary": "Au-delà du plomb, l'Académie couvre la santé infantile, les écoles, le cycle de vie des batteries, les déchets et la REP, les données et le SIG, la communication scientifique et la direction d'organisations à but non lucratif.",
+      "content_text": "Au-delà du plomb, l'Académie couvre la santé infantile, les écoles, le cycle de vie des batteries, les déchets et la REP, les données et le SIG, la communication scientifique et la direction d'organisations à but non lucratif.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "Comment les lecteurs peuvent-ils suggérer un sujet pour Lead-Free Generation ?",
+      "summary": "Les lecteurs peuvent suggérer un sujet par e-mail en précisant la question, les personnes que cela aiderait et toute source connue ; les suggestions sont évaluées en fonction du besoin, des preuves et du chevauchement avec le contenu existant.",
+      "content_text": "Les lecteurs peuvent suggérer un sujet par e-mail en précisant la question, les personnes que cela aiderait et toute source connue ; les suggestions sont évaluées en fonction du besoin, des preuves et du chevauchement avec le contenu existant.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "Comment les articles de Lead-Free Generation sont-ils révisés avant publication ?",
+      "summary": "Les articles de Lead-Free Generation sont rédigés à partir de sources nommées, vérifiés pour ce qui est des chiffres, des qualificatifs, de la protection des personnes et des affirmations, et corrigés de manière visible en cas d'erreur.",
+      "content_text": "Les articles de Lead-Free Generation sont rédigés à partir de sources nommées, vérifiés pour ce qui est des chiffres, des qualificatifs, de la protection des personnes et des affirmations, et corrigés de manière visible en cas d'erreur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "Quelles preuves Lead-Free Generation publie-t-il sur son travail ?",
+      "summary": "Lead-Free Generation publie son statut, ses règlements et ses rapports d'activité avec les méthodes utilisées, en séparant les objectifs, les estimations modélisées et les résultats mesurés.",
+      "content_text": "Lead-Free Generation publie son statut, ses règlements et ses rapports d'activité avec les méthodes utilisées, en séparant les objectifs, les estimations modélisées et les résultats mesurés.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "Comment Lead-Free Generation choisit-il les pays dans lesquels intervenir ?",
+      "summary": "Lead-Free Generation choisit les pays en fonction de la charge de saturnisme infantile, de la solidité des partenaires locaux, de l'ouverture du gouvernement et de la capacité réelle, et non de la valeur publicitaire.",
+      "content_text": "Lead-Free Generation choisit les pays en fonction de la charge de saturnisme infantile, de la solidité des partenaires locaux, de l'ouverture du gouvernement et de la capacité réelle, et non de la valeur publicitaire.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "Que signifient le dépistage, le conseil et l'orientation dans la prévention du saturnisme ?",
+      "summary": "Le dépistage identifie les enfants exposés, le conseil aide les familles à agir, et l'orientation les met en relation avec des soins cliniques et l'élimination des sources ; aucune de ces étapes ne fonctionne seule.",
+      "content_text": "Le dépistage identifie les enfants exposés, le conseil aide les familles à agir, et l'orientation les met en relation avec des soins cliniques et l'élimination des sources ; aucune de ces étapes ne fonctionne seule.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "Pourquoi Lead-Free Generation ne teste-t-il pas les enfants lors de la phase un ?",
+      "summary": "Lead-Free Generation ne teste pas les enfants lors de la phase un car le dépistage nécessite au préalable une gouvernance clinique, des laboratoires, un consentement et des parcours de traitement.",
+      "content_text": "Lead-Free Generation ne teste pas les enfants lors de la phase un car le dépistage nécessite au préalable une gouvernance clinique, des laboratoires, un consentement et des parcours de traitement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "Le sol d'un ancien verger peut-il encore contenir du plomb provenant d'anciens traitements à l'arséniate de plomb ?",
+      "summary": "Oui — l'arséniate de plomb pulvérisé dans les vergers il y a des décennies a laissé du plomb et de l'arsenic dans la couche arable, qui peuvent encore aujourd'hui dépasser les seuils de dépistage résidentiels.",
+      "content_text": "Oui — l'arséniate de plomb pulvérisé dans les vergers il y a des décennies a laissé du plomb et de l'arsenic dans la couche arable, qui peuvent encore aujourd'hui dépasser les seuils de dépistage résidentiels.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "Comment une section locale peut-elle rendre compte de ses activités en toute transparence ?",
+      "summary": "Une section locale rend compte de ses activités en toute transparence en publiant ses actions, ses finances, ses mesures de protection et ses résultats, en incluant les méthodes et les échecs, selon un calendrier fixe.",
+      "content_text": "Une section locale rend compte de ses activités en toute transparence en publiant ses actions, ses finances, ses mesures de protection et ses résultats, en incluant les méthodes et les échecs, selon un calendrier fixe.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "Les fragments de balle laissés dans le corps peuvent-ils provoquer un saturnisme des années plus tard ?",
+      "summary": "Oui — les fragments de balle retenus peuvent se dissoudre lentement et empoisonner leur porteur des années plus tard ; informez votre médecin de la blessure si des symptômes apparaissent.",
+      "content_text": "Oui — les fragments de balle retenus peuvent se dissoudre lentement et empoisonner leur porteur des années plus tard ; informez votre médecin de la blessure si des symptômes apparaissent.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "Comment les traducteurs peuvent-ils aider Lead-Free Generation à atteindre davantage de familles ?",
+      "summary": "Les traducteurs apportent leur aide en transmettant des conseils précis et rédigés en langage clair sur le plomb dans les langues maternelles des familles, après une relecture par des locuteurs ayant des compétences en santé avant toute publication.",
+      "content_text": "Les traducteurs apportent leur aide en transmettant des conseils précis et rédigés en langage clair sur le plomb dans les langues maternelles des familles, après une relecture par des locuteurs ayant des compétences en santé avant toute publication.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "Les professionnels peuvent-ils faire du bénévolat en ligne pour Lead-Free Generation Organization ?",
+      "summary": "Oui : les professionnels peuvent faire du bénévolat en ligne dans les domaines de la traduction, de l'édition, des données, du design, de la recherche et du mentorat, avec des livrables définis et sans traitement de données relatives aux enfants.",
+      "content_text": "Oui : les professionnels peuvent faire du bénévolat en ligne dans les domaines de la traduction, de l'édition, des données, du design, de la recherche et du mentorat, avec des livrables définis et sans traitement de données relatives aux enfants.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "Comment les étudiants peuvent-ils faire du bénévolat pour la prévention de l'empoisonnement au plomb ?",
+      "summary": "Les étudiants peuvent faire du bénévolat par le biais de projets sur le campus, de traduction, de travail sur les données et la communication, ainsi que d'activités communautaires supervisées, dans le respect de la protection des personnes.",
+      "content_text": "Les étudiants peuvent faire du bénévolat par le biais de projets sur le campus, de traduction, de travail sur les données et la communication, ainsi que d'activités communautaires supervisées, dans le respect de la protection des personnes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "Le moulage ou le rechargement de balles en plomb à domicile présente-t-il un risque de saturnisme pour les enfants ?",
+      "summary": "Oui — le moulage et le rechargement du plomb à domicile créent de la poussière et des fumées là où vivent les enfants ; le CDC américain classe le moulage de balles comme un risque de saturnisme familial.",
+      "content_text": "Oui — le moulage et le rechargement du plomb à domicile créent de la poussière et des fumées là où vivent les enfants ; le CDC américain classe le moulage de balles comme un risque de saturnisme familial.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "Comment les bénévoles peuvent-ils effectuer une visite de contrôle pour un foyer sans plomb ?",
+      "summary": "Les bénévoles ne peuvent effectuer une visite de contrôle pour un foyer sans plomb qu'avec une formation, un consentement, un superviseur désigné, des mesures de protection et des voies d'orientation réelles en place.",
+      "content_text": "Les bénévoles ne peuvent effectuer une visite de contrôle pour un foyer sans plomb qu'avec une formation, un consentement, un superviseur désigné, des mesures de protection et des voies d'orientation réelles en place.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "Comment les agents de santé communautaires peuvent-ils identifier les risques de plomb lors des visites à domicile ?",
+      "summary": "Les agents de santé communautaires identifient les risques de plomb lors des visites à domicile par l'observation structurée et des questions sur la peinture, la poussière, le sol, le travail, la poterie et les remèdes.",
+      "content_text": "Les agents de santé communautaires identifient les risques de plomb lors des visites à domicile par l'observation structurée et des questions sur la peinture, la poussière, le sol, le travail, la poterie et les remèdes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "Que devrait inclure une campagne de sensibilisation au plomb ?",
+      "summary": "Une campagne de sensibilisation au plomb nécessite une source locale nommée, des actions domestiques concrètes, des messagers de confiance, des parcours de dépistage et des mesures de changement publiées.",
+      "content_text": "Une campagne de sensibilisation au plomb nécessite une source locale nommée, des actions domestiques concrètes, des messagers de confiance, des parcours de dépistage et des mesures de changement publiées.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "Comment les enseignants peuvent-ils enseigner la sécurité face au plomb aux enfants ?",
+      "summary": "Les enseignants enseignent la sécurité face au plomb par le lavage des mains, les routines de nettoyage humide, la détection des sources sans échantillonnage et l'engagement des parents, en fonction de l'âge des enfants.",
+      "content_text": "Les enseignants enseignent la sécurité face au plomb par le lavage des mains, les routines de nettoyage humide, la détection des sources sans échantillonnage et l'engagement des parents, en fonction de l'âge des enfants.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "Comment les journalistes peuvent-ils couvrir l'empoisonnement au plomb chez les enfants de manière responsable ?",
+      "summary": "Les journalistes couvrent l'empoisonnement au plomb chez les enfants de manière responsable en s'appuyant sur des chiffres précis, en protégeant l'identité des enfants, en évitant la stigmatisation et en suivant la remédiation.",
+      "content_text": "Les journalistes couvrent l'empoisonnement au plomb chez les enfants de manière responsable en s'appuyant sur des chiffres précis, en protégeant l'identité des enfants, en évitant la stigmatisation et en suivant la remédiation.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "Y a-t-il du plomb dans les sapins de Noël artificiels ?",
+      "summary": "Certains sapins de Noël artificiels anciens utilisaient du PVC stabilisé au plomb susceptible de libérer de la poussière contenant du plomb ; les arbres modernes réglementés présentent beaucoup moins de risques.",
+      "content_text": "Certains sapins de Noël artificiels anciens utilisaient du PVC stabilisé au plomb susceptible de libérer de la poussière contenant du plomb ; les arbres modernes réglementés présentent beaucoup moins de risques.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "Quelles sont les nouvelles limites de l'UE pour le plomb au travail pour 2026–2029 ?",
+      "summary": "La directive (EU) 2024/869 réduit de cinq fois la limite d'exposition dans l'air au travail à 0.03 mg/m³ et fait passer progressivement la limite de plomb dans le sang de 70 à 30, puis 15 µg/100 ml d'ici 2029.",
+      "content_text": "La directive (EU) 2024/869 réduit de cinq fois la limite d'exposition dans l'air au travail à 0.03 mg/m³ et fait passer progressivement la limite de plomb dans le sang de 70 à 30, puis 15 µg/100 ml d'ici 2029.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/fr/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/fr/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/fr/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/fr/updates/who-is-prof-duong-van-sinh/",
       "title": "Qui est Prof Duong Van Sinh ?",
-      "summary": "Prof Duong Van Sinh est un scientifique vietnamien de l'environnement et directeur de la succursale RIDES de Hô Chi Minh-Ville et président du conseil scientifique de RIDES qui a fondé Lead-Free Generation Organization en 2026 et la dirige aujourd'hui, sous le slogan Keeping Lead Out of Children's Blood.",
-      "content_text": "Prof Duong Van Sinh est un scientifique vietnamien de l'environnement et directeur de la succursale RIDES de Hô Chi Minh-Ville et président du conseil scientifique de RIDES qui a fondé Lead-Free Generation Organization en 2026 et la dirige aujourd'hui, sous le slogan Keeping Lead Out of Children's Blood.",
+      "summary": "Prof Duong Van Sinh est un scientifique vietnamien de l'environnement qui a fondé Lead-Free Generation Organization en 2026 et la dirige aujourd'hui, sous le slogan Keeping Lead Out of Children's Blood.",
+      "content_text": "Prof Duong Van Sinh est un scientifique vietnamien de l'environnement qui a fondé Lead-Free Generation Organization en 2026 et la dirige aujourd'hui, sous le slogan Keeping Lead Out of Children's Blood.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

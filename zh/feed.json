@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — 最新动态",
   "home_page_url": "https://leadfreegeneration.org/zh/updates/",
   "feed_url": "https://leadfreegeneration.org/zh/feed.json",
-  "description": "七百七十二篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
+  "description": "九百零一篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
   "language": "zh-CN",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "氧复合循环在阀控式铅酸电池中如何工作？",
+      "summary": "在 VRLA 电池中，正极板产生的氧扩散到负极并在那里复合，因此水得以保存，单体保持密封。",
+      "content_text": "在 VRLA 电池中，正极板产生的氧扩散到负极并在那里复合，因此水得以保存，单体保持密封。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "膨胀剂在铅酸电池负极板中起什么作用？",
+      "summary": "膨胀剂使海绵铅在循环中保持多孔和活性；没有它们，负极板会致密化、硫酸盐化并迅速失去容量。",
+      "content_text": "膨胀剂使海绵铅在循环中保持多孔和活性；没有它们，负极板会致密化、硫酸盐化并迅速失去容量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "铅酸电池制造中的极板固化是什么？",
+      "summary": "固化将涂膏极板在温暖潮湿中保持数天，使碱式硫酸铅晶体生长并在化成前将铅膏与板栅结合。",
+      "content_text": "固化将涂膏极板在温暖潮湿中保持数天，使碱式硫酸铅晶体生长并在化成前将铅膏与板栅结合。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "铅酸电池制造中的化成充电是什么？",
+      "summary": "化成是首次充电：它将固化铅膏转化为正极板上的二氧化铅和负极板上的海绵铅，从而产生电池的容量。",
+      "content_text": "化成是首次充电：它将固化铅膏转化为正极板上的二氧化铅和负极板上的海绵铅，从而产生电池的容量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "电池极板用的铅粉如何在 Barton 锅中制造？",
+      "summary": "Barton 锅熔化铅，在热空气中将其搅成液滴并氧化其表面，生产用于电池铅膏的铅粉。",
+      "content_text": "Barton 锅熔化铅，在热空气中将其搅成液滴并氧化其表面，生产用于电池铅膏的铅粉。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "什么是干荷电铅酸电池？",
+      "summary": "干荷电电池在工厂化成、清洗和干燥，不带酸运输；加入电解液即可激活，保质期长。",
+      "content_text": "干荷电电池在工厂化成、清洗和干燥，不带酸运输；加入电解液即可激活，保质期长。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "铅酸电池中的 Peukert 定律是什么？",
+      "summary": "Peukert 定律描述了铅酸电池的可用容量如何随放电电流上升而下降，超出简单的安时算术。",
+      "content_text": "Peukert 定律描述了铅酸电池的可用容量如何随放电电流上升而下降，超出简单的安时算术。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "铅暴露会增加白内障的风险吗？",
+      "summary": "在一项针对老年男性的研究中，骨中累积铅最高者的白内障风险约为最低者的三倍。",
+      "content_text": "在一项针对老年男性的研究中，骨中累积铅最高者的白内障风险约为最低者的三倍。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "铅暴露会降低男性的精子质量吗？",
+      "summary": "会：ATSDR 将精子数量、浓度、活力和存活率下降列为铅对男性的生殖影响，在血铅较高时最明显。",
+      "content_text": "会：ATSDR 将精子数量、浓度、活力和存活率下降列为铅对男性的生殖影响，在血铅较高时最明显。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "什么是伯顿线和铅绞痛？",
+      "summary": "伯顿线是牙龈上由硫化铅形成的蓝黑色线条；铅绞痛是在血铅高时出现的严重间歇性腹痛并伴有便秘。",
+      "content_text": "伯顿线是牙龈上由硫化铅形成的蓝黑色线条；铅绞痛是在血铅高时出现的严重间歇性腹痛并伴有便秘。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "烟草烟雾会使儿童接触铅吗？",
+      "summary": "会：美国调查数据将二手烟暴露与儿童较高的血铅联系起来，暴露最高组比最低组高 28%。",
+      "content_text": "会：美国调查数据将二手烟暴露与儿童较高的血铅联系起来，暴露最高组比最低组高 28%。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "苔藓如何用于绘制铅空气污染地图？",
+      "summary": "苔藓没有根，会从空气和雨水中吸收金属，因此分析数千个地点的苔藓可以绘制欧洲大气铅沉降图。",
+      "content_text": "苔藓没有根，会从空气和雨水中吸收金属，因此分析数千个地点的苔藓可以绘制欧洲大气铅沉降图。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "铅子弹碎片如何毒害白头海雕？",
+      "summary": "白头海雕食腐布满铅子弹碎片的鹿尸体和内脏堆；针头大小的碎片就能杀死一只海雕。",
+      "content_text": "白头海雕食腐布满铅子弹碎片的鹿尸体和内脏堆；针头大小的碎片就能杀死一只海雕。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "铅弹药如何毒害加利福尼亚秃鹫？",
+      "summary": "秃鹫食腐含有铅子弹碎片的尸体和内脏堆；同位素指纹将它们血液中的铅与弹药匹配。",
+      "content_text": "秃鹫食腐含有铅子弹碎片的尸体和内脏堆；同位素指纹将它们血液中的铅与弹药匹配。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "东芝加哥 USS Lead 场地家庭发生了什么？",
+      "summary": "东芝加哥西卡柳梅特住房综合体的家庭生活在铅污染土壤上；超过 1,000 名居民被重新安置，综合体被拆除。",
+      "content_text": "东芝加哥西卡柳梅特住房综合体的家庭生活在铅污染土壤上；超过 1,000 名居民被重新安置，综合体被拆除。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "爱达荷州邦克山铅场地发生了什么？",
+      "summary": "在邦克山，一个世纪的采矿和冶炼污染了爱达荷州的银谷；EPA 的超级基金清理已使儿童血铅下降一半以上。",
+      "content_text": "在邦克山，一个世纪的采矿和冶炼污染了爱达荷州的银谷；EPA 的超级基金清理已使儿童血铅下降一半以上。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "新泽西州法律对更换铅供水管线有什么要求？",
+      "summary": "新泽西州 2021 年的法律要求每个社区供水系统清查其供水管线，并在十年内，即 2031 年七月前，更换所有铅管线。",
+      "content_text": "新泽西州 2021 年的法律要求每个社区供水系统清查其供水管线，并在十年内，即 2031 年七月前，更换所有铅管线。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "密歇根州在弗林特事件后如何收紧其《铅和铜规则》？",
+      "summary": "密歇根州 2018 年的规则要求在 20 年内完全更换铅供水管线，禁止部分更换，并从 2025 年起将行动水平降至 12 ppb。",
+      "content_text": "密歇根州 2018 年的规则要求在 20 年内完全更换铅供水管线，禁止部分更换，并从 2025 年起将行动水平降至 12 ppb。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "印度如何在 2016 年限制家用油漆中的铅？",
+      "summary": "印度 2016 年的规则禁止铅含量超过 90 ppm 的家用和装饰油漆，要求标签说明这一点，并要求授权机构每年检测。",
+      "content_text": "印度 2016 年的规则禁止铅含量超过 90 ppm 的家用和装饰油漆，要求标签说明这一点，并要求授权机构每年检测。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "ECHA 提议如何在整个欧盟限制弹药中的铅？",
+      "summary": "ECHA 提议在整个欧盟逐步淘汰大多数用于狩猎和户外射击运动的铅弹药，以及钓鱼坠和拟饵中的铅。",
+      "content_text": "ECHA 提议在整个欧盟逐步淘汰大多数用于狩猎和户外射击运动的铅弹药，以及钓鱼坠和拟饵中的铅。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "父母如何检查玩具是否因铅被召回？",
+      "summary": "按品牌和型号搜索 CPSC 召回数据库，并检查 SaferProducts.gov；匹配意味着停止使用玩具并遵循补救措施。",
+      "content_text": "按品牌和型号搜索 CPSC 召回数据库，并检查 SaferProducts.gov；匹配意味着停止使用玩具并遵循补救措施。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "家庭珠宝制作和金属铸造带来哪些铅风险？",
+      "summary": "在家熔化、铸造、研磨和抛光含铅金属会产生烟气和灰尘，沉降在儿童生活、进食和玩耍之处。",
+      "content_text": "在家熔化、铸造、研磨和抛光含铅金属会产生烟气和灰尘，沉降在儿童生活、进食和玩耍之处。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "考古学家如何测量古代骨骼和牙齿中的铅？",
+      "summary": "考古学家测量牙釉质中的铅浓度和同位素比，保存一份抗埋藏污染的童年暴露记录。",
+      "content_text": "考古学家测量牙釉质中的铅浓度和同位素比，保存一份抗埋藏污染的童年暴露记录。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "根据遗产规则，铅涂料可以留在历史建筑上吗？",
+      "summary": "可以：美国保护指南允许完整的铅涂料在不构成危害之处保留，处理劣化的表面，而不是全部剥离。",
+      "content_text": "可以：美国保护指南允许完整的铅涂料在不构成危害之处保留，处理劣化的表面，而不是全部剥离。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "为什么医生在铅暴露中检查锌原卟啉？",
+      "summary": "铅阻断将铁插入血红素的酶，于是锌被插入取而代之；锌原卟啉升高表明数周的显著暴露。",
+      "content_text": "铅阻断将铁插入血红素的酶，于是锌被插入取而代之；锌原卟啉升高表明数周的显著暴露。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "美国职业安全与健康管理局对一般工业和建筑业中铅的容许暴露限值是什么？",
+      "summary": "美国职业安全与健康管理局将空气中的铅限制在一般工业和建筑业中均为 8 小时内每立方米 50 微克，行动水平为 30。",
+      "content_text": "美国职业安全与健康管理局将空气中的铅限制在一般工业和建筑业中均为 8 小时内每立方米 50 微克，行动水平为 30。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "美国国家职业安全与健康研究所如何通过 ABLES 追踪成人血铅水平？",
+      "summary": "ABLES 是一项以州为基础的监测计划：实验室向州卫生部门报告成人血铅结果，州卫生部门与美国国家职业安全与健康研究所分享趋势。",
+      "content_text": "ABLES 是一项以州为基础的监测计划：实验室向州卫生部门报告成人血铅结果，州卫生部门与美国国家职业安全与健康研究所分享趋势。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "世界卫生组织铅暴露临床管理指南建议什么？",
+      "summary": "世界卫生组织 2021 年的指南为暴露于铅的儿童和成人设定了去除来源、营养和螯合的血铅阈值。",
+      "content_text": "世界卫生组织 2021 年的指南为暴露于铅的儿童和成人设定了去除来源、营养和螯合的血铅阈值。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "疾病控制与预防中心对铅与母乳喂养有何建议？",
+      "summary": "疾病控制与预防中心建议在母亲血铅低于每分升 40 微克时进行母乳喂养，从 5 起监测婴儿，在 40 或更高时泵出并丢弃母乳。",
+      "content_text": "疾病控制与预防中心建议在母亲血铅低于每分升 40 微克时进行母乳喂养，从 5 起监测婴儿，在 40 或更高时泵出并丢弃母乳。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/zh/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "何时使用二巯丁二酸螯合疗法治疗儿童铅中毒？",
+      "summary": "世界卫生组织建议对血铅水平为每分升 45 微克或更高的 10 岁及以下儿童进行螯合治疗；二巯丁二酸是常用的口服药物。",
+      "content_text": "世界卫生组织建议对血铅水平为每分升 45 微克或更高的 10 岁及以下儿童进行螯合治疗；二巯丁二酸是常用的口服药物。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "Lanphear 的合并分析如何改变了对铅与儿童智商的看法？",
+      "summary": "Lanphear 2005 年的合并分析表明，儿童智商在低血铅水平时下降最陡，未发现安全阈值。",
+      "content_text": "Lanphear 2005 年的合并分析表明，儿童智商在低血铅水平时下降最陡，未发现安全阈值。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "为什么钙钛矿太阳能技术引发铅的问题？",
+      "summary": "效率最高的钙钛矿太阳能电池使用卤化铅吸收层；如果受损组件遇到雨水，可溶性铅化合物可能浸出。",
+      "content_text": "效率最高的钙钛矿太阳能电池使用卤化铅吸收层；如果受损组件遇到雨水，可溶性铅化合物可能浸出。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "旧 CRT 电视和显示器玻璃中有什么铅？",
+      "summary": "一台旧彩色 CRT 含有数磅铅，主要在其漏斗玻璃和玻璃熔块中，这正是美国环境保护署将废弃 CRT 玻璃作为危险废物监管的原因。",
+      "content_text": "一台旧彩色 CRT 含有数磅铅，主要在其漏斗玻璃和玻璃熔块中，这正是美国环境保护署将废弃 CRT 玻璃作为危险废物监管的原因。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "花园软管会向饮用水中浸出铅吗？",
+      "summary": "会：检测发现某些 PVC 花园软管中含有铅，留在其中的水中铅含量为 13 至 20 ppb，因此软管水不是饮用水。",
+      "content_text": "会：检测发现某些 PVC 花园软管中含有铅，留在其中的水中铅含量为 13 至 20 ppb，因此软管水不是饮用水。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "美国环境保护署针对学校饮用水中铅的 3Ts 计划是什么？",
+      "summary": "美国环境保护署的 3Ts——培训、检测和采取行动——是一套自愿工具包，帮助学校和托儿机构发现并修复饮用水中的铅。",
+      "content_text": "美国环境保护署的 3Ts——培训、检测和采取行动——是一套自愿工具包，帮助学校和托儿机构发现并修复饮用水中的铅。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "为什么美国供水系统必须在 2024 年十月之前清查铅供水管线？",
+      "summary": "美国环境保护署的《铅和铜规则修订》要求供水系统在 2024 年十月 16 日之前清查每条供水管线，以找出铅管。",
+      "content_text": "美国环境保护署的《铅和铜规则修订》要求供水系统在 2024 年十月 16 日之前清查每条供水管线，以找出铅管。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "NSF/ANSI 61 和 NSF/ANSI 372 对管道产品中的铅证明什么？",
+      "summary": "NSF/ANSI 372 证明产品的铅加权平均含量；NSF/ANSI 61 检测产品实际向饮用水中浸出什么。",
+      "content_text": "NSF/ANSI 372 证明产品的铅加权平均含量；NSF/ANSI 61 检测产品实际向饮用水中浸出什么。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "自 2011 年起，美国法律中管道的“无铅”是什么意思？",
+      "summary": "自 2011 年起，美国法律中的无铅管道是指水接触表面上的铅加权平均含量不超过 0.25%。",
+      "content_text": "自 2011 年起，美国法律中的无铅管道是指水接触表面上的铅加权平均含量不超过 0.25%。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "越南为装饰油漆设定了什么铅限值？",
+      "summary": "越南的 QCVN 08:2020/BCT 将油漆中的铅限值设为最初五年 600 ppm，自 2027 年七月 1 日起收紧至 90 ppm。",
+      "content_text": "越南的 QCVN 08:2020/BCT 将油漆中的铅限值设为最初五年 600 ppm，自 2027 年七月 1 日起收紧至 90 ppm。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "IPEN 如何检测世界各地销售的含铅油漆？",
+      "summary": "IPEN 合作伙伴在当地商店购买新油漆，并在实验室检测其总铅，将结果与卫生机构推荐的 90 ppm 限值比较。",
+      "content_text": "IPEN 合作伙伴在当地商店购买新油漆，并在实验室检测其总铅，将结果与卫生机构推荐的 90 ppm 限值比较。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "越南 Dong Mai 村的铅回收如何使儿童暴露？",
+      "summary": "在 Dong Mai，2011 年一项研究中受检的每个儿童血铅水平都很高，28% 达到或超过每分升 45 微克。",
+      "content_text": "在 Dong Mai，2011 年一项研究中受检的每个儿童血铅水平都很高，28% 达到或超过每分升 45 微克。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "密苏里州 Herculaneum 的 Doe Run 冶炼厂关闭改变了什么？",
+      "summary": "Doe Run 根据联邦同意令在 2013 年底前关闭了其 Herculaneum 铅冶炼厂，结束了那里一个世纪的原生铅冶炼。",
+      "content_text": "Doe Run 根据联邦同意令在 2013 年底前关闭了其 Herculaneum 铅冶炼厂，结束了那里一个世纪的原生铅冶炼。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "掺铅鸦片如何在伊朗毒害使用者？",
+      "summary": "2016 年在伊朗，为增加重量而掺铅的鸦片使使用者的血铅高达每分升 1,124 微克，并出现严重腹痛。",
+      "content_text": "2016 年在伊朗，为增加重量而掺铅的鸦片使使用者的血铅高达每分升 1,124 微克，并出现严重腹痛。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "艺术材料中铅的 LHAMA 标签规则是什么？",
+      "summary": "根据 LHAMA，在美国销售的艺术材料需要毒理学家审查和 ASTM D-4236 符合性声明；慢性危害必须标注。",
+      "content_text": "根据 LHAMA，在美国销售的艺术材料需要毒理学家审查和 ASTM D-4236 符合性声明；慢性危害必须标注。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "阿富汗压力锅为什么在 King County 引发铅警告？",
+      "summary": "King County 警告说，一些进口的阿富汗压力锅会将高水平的铅浸入食物，并建议家庭停止使用它们。",
+      "content_text": "King County 警告说，一些进口的阿富汗压力锅会将高水平的铅浸入食物，并建议家庭停止使用它们。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "FDA 为什么警告进口罗望子和墨西哥风味糖果中的铅？",
+      "summary": "FDA 指南将幼儿经常食用的糖果中的铅上限设为 0.1 ppm，此前进口的墨西哥风味糖果曾从包装纸、辣椒和盐中带入铅。",
+      "content_text": "FDA 指南将幼儿经常食用的糖果中的铅上限设为 0.1 ppm，此前进口的墨西哥风味糖果曾从包装纸、辣椒和盐中带入铅。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "欧盟对纹身墨水的限制对铅有何要求？",
+      "summary": "自 2022 年一月 4 日起，欧盟 REACH 第 75 条将纹身墨水和永久化妆品中的铅上限设为按重量计 0.00007%，约 0.7 ppm。",
+      "content_text": "自 2022 年一月 4 日起，欧盟 REACH 第 75 条将纹身墨水和永久化妆品中的铅上限设为按重量计 0.00007%，约 0.7 ppm。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "FDA 为什么禁止染发剂中使用醋酸铅？",
+      "summary": "FDA 将醋酸铅从允许的染发剂着色添加剂中移除，结束了它在美国销售的渐进式染发剂中的使用。",
+      "content_text": "FDA 将醋酸铅从允许的染发剂着色添加剂中移除，结束了它在美国销售的渐进式染发剂中的使用。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "华盛顿州如何限制炊具中的铅？",
+      "summary": "华盛顿州自 2026 年起将铝制和黄铜炊具中的铅上限设为 90 ppm，自 2027 年起禁止有意添加的铅，然后再收紧锅具的要求。",
+      "content_text": "华盛顿州自 2026 年起将铝制和黄铜炊具中的铅上限设为 90 ppm，自 2027 年起禁止有意添加的铅，然后再收紧锅具的要求。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "加利福尼亚州要求在炊具上标注哪些铅警告？",
+      "summary": "加利福尼亚州并不禁止炊具含铅；自 2024 年起，AB 1200 要求制造商在标签和网上列明有意添加的铅。",
+      "content_text": "加利福尼亚州并不禁止炊具含铅；自 2024 年起，AB 1200 要求制造商在标签和网上列明有意添加的铅。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "欧盟关于湿地铅弹禁令的要求是什么？",
+      "summary": "欧盟委员会条例 (EU) 2021/57 禁止在欧盟湿地内及其周围 100 米范围内使用和携带铅弹，以保护水鸟。",
+      "content_text": "欧盟委员会条例 (EU) 2021/57 禁止在欧盟湿地内及其周围 100 米范围内使用和携带铅弹，以保护水鸟。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "铅回收中的电积是什么？",
+      "summary": "电积是将电池膏或废料中的铅溶解在酸中，并在电流作用下作为纯金属镀在阴极上。",
+      "content_text": "电积是将电池膏或废料中的铅溶解在酸中，并在电流作用下作为纯金属镀在阴极上。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "铅膏在电池回收前是如何进行脱硫的？",
+      "summary": "脱硫在冶炼前使用碱将电池铅膏中的硫酸铅转化为碳酸盐或氧化物，从而减少硫排放。",
+      "content_text": "脱硫在冶炼前使用碱将电池铅膏中的硫酸铅转化为碳酸盐或氧化物，从而减少硫排放。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "为什么铁路信号系统依赖铅酸备用电池？",
+      "summary": "铁路信号系统采用铅酸备用电池，是因为信号系统在断电时必须具备故障安全（fail-safe）特性，且浮充运行经过了实践检验且易于监控。",
+      "content_text": "铁路信号系统采用铅酸备用电池，是因为信号系统在断电时必须具备故障安全（fail-safe）特性，且浮充运行经过了实践检验且易于监控。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "航空铅酸蓄电池与汽车蓄电池有何不同？",
+      "summary": "航空铅酸蓄电池按照航空标准制造、排气、测试和维护，具有严格的容量检查和更换规则。",
+      "content_text": "航空铅酸蓄电池按照航空标准制造、排气、测试和维护，具有严格的容量检查和更换规则。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "启停汽车蓄电池的动态充电接受能力是什么？",
+      "summary": "动态充电接受能力衡量电池吸收短暂再生制动充电脉冲的效果；它决定了启停系统的燃油节省量。",
+      "content_text": "动态充电接受能力衡量电池吸收短暂再生制动充电脉冲的效果；它决定了启停系统的燃油节省量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "什么是叉车电池的单点加水系统？",
+      "summary": "单点加水系统通过带有液位阀的管路将所有叉车电池单体连接到一个加水点，使加水过程更快、更安全。",
+      "content_text": "单点加水系统通过带有液位阀的管路将所有叉车电池单体连接到一个加水点，使加水过程更快、更安全。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "溢漏 containment 托盘和围堰如何用于存放铅酸蓄电池？",
+      "summary": "溢漏托盘和围堰是一种二次围堵设施，可收集漏液电池中的酸液，防止其渗入土壤和排水沟，直至妥善处理。",
+      "content_text": "溢漏托盘和围堰是一种二次围堵设施，可收集漏液电池中的酸液，防止其渗入土壤和排水沟，直至妥善处理。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "潜艇如何使用铅酸电池，为什么通风至关重要？",
+      "summary": "常规动力潜艇使用大型铅酸电池组进行水下推进；之所以需要通风，是因为充电会释放氢气和酸雾。",
+      "content_text": "常规动力潜艇使用大型铅酸电池组进行水下推进；之所以需要通风，是因为充电会释放氢气和酸雾。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "为什么数据中心仍然使用铅酸电池作为备用电源？",
+      "summary": "尽管锂离子电池选项不断增加，数据中心仍因其已被证明的可靠性、可预测的故障模式、低成本以及成熟的回收体系，而继续在不间断电源（UPS）中使用铅酸电池。",
+      "content_text": "尽管锂离子电池选项不断增加，数据中心仍因其已被证明的可靠性、可预测的故障模式、低成本以及成熟的回收体系，而继续在不间断电源（UPS）中使用铅酸电池。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "什么是双极性铅酸电池？",
+      "summary": "双极性铅酸电池将多个单体电池堆叠在共享的极板上（一面为正极，另一面为负极），从而降低了电阻和重量。",
+      "content_text": "双极性铅酸电池将多个单体电池堆叠在共享的极板上（一面为正极，另一面为负极），从而降低了电阻和重量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "铅酸蓄电池的隔板是什么材质制造的？为什么它如此重要？",
+      "summary": "隔板在富液式电池中采用微孔聚乙烯，或在 AGM 设计中采用玻璃纤维棉，在防止短路的同时允许酸离子通过。",
+      "content_text": "隔板在富液式电池中采用微孔聚乙烯，或在 AGM 设计中采用玻璃纤维棉，在防止短路的同时允许酸离子通过。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "冰芯如何记录从古罗马到含铅汽油时代的铅污染？",
+      "summary": "冰芯在分层的年代中保存了空气中的铅，展示了污染随着古罗马冶炼和含铅汽油的使用而上升，随后又下降的过程。",
+      "content_text": "冰芯在分层的年代中保存了空气中的铅，展示了污染随着古罗马冶炼和含铅汽油的使用而上升，随后又下降的过程。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "铅会积聚在河流和湖泊底部的沉积物中吗？",
+      "summary": "会：铅会结合到颗粒物中并沉降到河流和湖泊的沉积物中，持续存在数十年，并会在洪水或疏浚时重新迁移。",
+      "content_text": "会：铅会结合到颗粒物中并沉降到河流和湖泊的沉积物中，持续存在数十年，并会在洪水或疏浚时重新迁移。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-wheat-flour/",
+      "title": "小麦面粉里有铅吗？",
+      "summary": "小麦面粉可能含有来自土壤和沉淀的微量铅；FDA 的监测对其进行追踪，监管供应链中的铅含量处于较低水平。",
+      "content_text": "小麦面粉可能含有来自土壤和沉淀的微量铅；FDA 的监测对其进行追踪，监管供应链中的铅含量处于较低水平。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "国际食品法典委员会对香料和其他食品规定了哪些铅限量？",
+      "summary": "《食品法典》污染物标准规定了各类食品的铅最高限量，为政府和贸易商管理香料等产品提供了共同的参考依据。",
+      "content_text": "《食品法典》污染物标准规定了各类食品的铅最高限量，为政府和贸易商管理香料等产品提供了共同的参考依据。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "美国食品药品监督管理局的“零距离”计划是如何为婴儿食品中的铅设定行动水平的？",
+      "summary": "美国食品药品监督管理局的“零距离”计划将大多数婴儿食品的铅行动水平设定为 10 ppb，根茎类蔬菜和婴儿干麦片则设定为 20 ppb。",
+      "content_text": "美国食品药品监督管理局的“零距离”计划将大多数婴儿食品的铅行动水平设定为 10 ppb，根茎类蔬菜和婴儿干麦片则设定为 20 ppb。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "欧盟法律对食品中的铅设定了哪些最高限量？",
+      "summary": "《委员会条例 (EU) 2023/915》设定了按食品类别划分的铅最高限量，其中液体婴儿配方奶粉的限量低至 0.010 mg/kg。",
+      "content_text": "《委员会条例 (EU) 2023/915》设定了按食品类别划分的铅最高限量，其中液体婴儿配方奶粉的限量低至 0.010 mg/kg。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-wine/",
+      "title": "葡萄酒中含有铅吗？",
+      "summary": "葡萄酒可能含有来自土壤、灰尘和设备的微量铅；欧盟法律规定，2022年及以后收获的葡萄酒中铅含量上限为 0.10 mg/kg。",
+      "content_text": "葡萄酒可能含有来自土壤、灰尘和设备的微量铅；欧盟法律规定，2022年及以后收获的葡萄酒中铅含量上限为 0.10 mg/kg。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-maple-syrup/",
+      "title": "枫糖浆里有铅吗？",
+      "summary": "枫糖浆可能会从旧的镀锌桶、含铅焊接设备以及大气沉降中吸收铅；现代食品级设备使铅含量保持在较低水平。",
+      "content_text": "枫糖浆可能会从旧的镀锌桶、含铅焊接设备以及大气沉降中吸收铅；现代食品级设备使铅含量保持在较低水平。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "游乐场的橡胶覆盖物会含铅吗？",
+      "summary": "回收轮胎橡胶覆盖物可能含有铅；在做游乐场选址和材料决策时，应权衡其来源、状况、接触研究和替代方案。",
+      "content_text": "回收轮胎橡胶覆盖物可能含有铅；在做游乐场选址和材料决策时，应权衡其来源、状况、接触研究和替代方案。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "野火灰烬如何改变被烧毁社区中的铅风险？",
+      "summary": "被烧毁建筑物的野火灰烬会富集来自油漆和家居用品的铅，因此灰烬和废墟可能受到铅污染。",
+      "content_text": "被烧毁建筑物的野火灰烬会富集来自油漆和家居用品的铅，因此灰烬和废墟可能受到铅污染。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "土壤水洗如何去除受污染土地中的铅？",
+      "summary": "土壤水洗利用水、分离技术有时还结合化学提取，将铅富集到一小部分细粒土壤中以便进行处置。",
+      "content_text": "土壤水洗利用水、分离技术有时还结合化学提取，将铅富集到一小部分细粒土壤中以便进行处置。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "植物能否通过植物修复去除受污染土壤中的铅？",
+      "summary": "植物可以稳定土壤中的铅，少数植物能缓慢提取铅，但由于铅的迁移性较差，植物修复主要表现为长期控制。",
+      "content_text": "植物可以稳定土壤中的铅，少数植物能缓慢提取铅，但由于铅的迁移性较差，植物修复主要表现为长期控制。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "铅减排后什么是清场检测，谁应进行检测？",
+      "summary": "清场检测是指铅作业完成后，由独立于减排公司的认证检查人员或风险评估员进行的独立灰尘擦拭采样。",
+      "content_text": "清场检测是指铅作业完成后，由独立于减排公司的认证检查人员或风险评估员进行的独立灰尘擦拭采样。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "XRF分析仪如何在不去除漆膜的情况下测量油漆中的铅？",
+      "summary": "XRF分析仪将X射线照射到油漆上，并测量铅原子发出的荧光，在几秒到几分钟内即可原位给出铅负荷量。",
+      "content_text": "XRF分析仪将X射线照射到油漆上，并测量铅原子发出的荧光，在几秒到几分钟内即可原位给出铅负荷量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/zh/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "Medicaid 参保儿童应在哪些年龄段接受血铅检测？",
+      "summary": "Medicaid 要求在 12 个月和 24 个月时进行血铅检测，对于没有检测记录的儿童，还需在 24 个月到 72 个月之间进行补测。",
+      "content_text": "Medicaid 要求在 12 个月和 24 个月时进行血铅检测，对于没有检测记录的儿童，还需在 24 个月到 72 个月之间进行补测。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "铅暴露会影响儿童的入学准备状态和考试成绩吗？",
+      "summary": "会：儿童期铅暴露与较低的入学准备状态、智商（IQ）以及标准化考试成绩密切相关，且在较低的血铅水平下即可检测到这种影响。",
+      "content_text": "会：儿童期铅暴露与较低的入学准备状态、智商（IQ）以及标准化考试成绩密切相关，且在较低的血铅水平下即可检测到这种影响。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "铅是如何与成年人心血管疾病死亡相关的？",
+      "summary": "大型队列研究表明，即使是较低的血铅水平也与更高的心血管死亡率相关，铅已被公认为心血管危险因素。",
+      "content_text": "大型队列研究表明，即使是较低的血铅水平也与更高的心血管死亡率相关，铅已被公认为心血管危险因素。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "长期铅暴露会削弱骨骼并增加骨折风险吗？",
+      "summary": "铅在人的一生中会蓄积在骨骼中，并与成年后期较低的骨密度和较高的骨折风险相关。",
+      "content_text": "铅在人的一生中会蓄积在骨骼中，并与成年后期较低的骨密度和较高的骨折风险相关。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "孕期接触铅会增加早产风险吗？",
+      "summary": "会：孕期接触铅与更高的早产风险和胎儿生长受限有关，因此应尽早减少接触。",
+      "content_text": "会：孕期接触铅与更高的早产风险和胎儿生长受限有关，因此应尽早减少接触。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "铅暴露如何影响儿童的注意力及多动症（ADHD）症状？",
+      "summary": "铅暴露与儿童的注意力问题、多动症及多动症（ADHD）症状相关，且有证据表明即使在低水平下也会产生影响。",
+      "content_text": "铅暴露与儿童的注意力问题、多动症及多动症（ADHD）症状相关，且有证据表明即使在低水平下也会产生影响。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "拆船工人切割旧涂漆钢材会面临哪些铅风险？",
+      "summary": "拆船工人切割含铅涂料钢材时会吸入铅烟尘，且通常缺乏防护；国际劳工组织指南规定了必需的控制措施。",
+      "content_text": "拆船工人切割含铅涂料钢材时会吸入铅烟尘，且通常缺乏防护；国际劳工组织指南规定了必需的控制措施。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "桥梁油漆工在重新涂漆作业中是如何受到铅防护的？",
+      "summary": "美国职业安全与健康管理局的建筑铅标准通过暴露评估、围挡、通风、呼吸器和血铅监测来保护桥梁油漆工。",
+      "content_text": "美国职业安全与健康管理局的建筑铅标准通过暴露评估、围挡、通风、呼吸器和血铅监测来保护桥梁油漆工。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "为什么散热器维修店会对工人的子女造成铅暴露风险？",
+      "summary": "散热器维修会加热铅焊料，产生烟雾和粉尘，工人可能会将其带回家中，沾染在衣服、皮肤和车辆上，从而导致子女暴露于铅污染中。",
+      "content_text": "散热器维修会加热铅焊料，产生烟雾和粉尘，工人可能会将其带回家中，沾染在衣服、皮肤和车辆上，从而导致子女暴露于铅污染中。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "私酿酒中的铅通过汽车散热器冷凝器会使饮用者中毒吗？",
+      "summary": "会：通过汽车散热器和含铅焊接设备蒸馏或冷凝的烈酒，已多次导致饮用者发生严重的铅中毒。",
+      "content_text": "会：通过汽车散热器和含铅焊接设备蒸馏或冷凝的烈酒，已多次导致饮用者发生严重的铅中毒。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "什么是 Daw Tway，这种传统药物如何导致儿童铅中毒？",
+      "summary": "Daw Tway 是一种缅甸传统药物，被发现含有高浓度的铅，并已导致难民家庭中的婴儿和儿童中毒。",
+      "content_text": "Daw Tway 是一种缅甸传统药物，被发现含有高浓度的铅，并已导致难民家庭中的婴儿和儿童中毒。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "什么是 Azarcon，为什么这种民间疗法会带来铅中毒风险？",
+      "summary": "Azarcon 是一种传统的橙色粉末疗法，其主要成分是四氧化三铅；它被用于治疗儿童的胃部不适，却可能导致严重的铅中毒。",
+      "content_text": "Azarcon 是一种传统的橙色粉末疗法，其主要成分是四氧化三铅；它被用于治疗儿童的胃部不适，却可能导致严重的铅中毒。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "为什么镀锌铁管会积聚来自上游铅管的铅？",
+      "summary": "位于铅管下游的镀锌管可以在其锌涂层和锈垢中储存铅，即使在铅管被移除后，这些铅仍可能在多年内持续释放。",
+      "content_text": "位于铅管下游的镀锌管可以在其锌涂层和锈垢中储存铅，即使在铅管被移除后，这些铅仍可能在多年内持续释放。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "正磷酸盐腐蚀控制如何减少饮用水中的铅？",
+      "summary": "正磷酸盐腐蚀控制在铅管内部形成一层保护性矿物垢，从而减少了铅溶解到饮用水中的量。",
+      "content_text": "正磷酸盐腐蚀控制在铅管内部形成一层保护性矿物垢，从而减少了铅溶解到饮用水中的量。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "环保局在 2024 年为住宅推荐了怎样的土壤铅筛选水平？",
+      "summary": "在 2024 年 一月，美国环保局将住宅土壤铅筛选指导值降至 200 ppm，而在儿童面临其他铅来源的情况下则降至 100 ppm。",
+      "content_text": "在 2024 年 一月，美国环保局将住宅土壤铅筛选指导值降至 200 ppm，而在儿童面临其他铅来源的情况下则降至 100 ppm。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "美国环保署2024年针对住宅的粉尘铅危害与清场标准是什么？",
+      "summary": "美国环保署2024年的新规将地板或窗台粉尘中任何可检测出的铅均视为危害，并将清场标准分别设定为 5、40 和 100 微克每平方英尺。",
+      "content_text": "美国环保署2024年的新规将地板或窗台粉尘中任何可检测出的铅均视为危害，并将清场标准分别设定为 5、40 和 100 微克每平方英尺。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "2024 年美国《铅和铜规则改进》有哪些变化？",
+      "summary": "美国环保署 2024 年的《铅和铜规则改进》要求大多数供水系统在十年内更换铅制供水管线，并将行动水平降至 10 ppb。",
+      "content_text": "美国环保署 2024 年的《铅和铜规则改进》要求大多数供水系统在十年内更换铅制供水管线，并将行动水平降至 10 ppb。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "欧盟饮用水指令为 2036 年设定的铅含量限值是多少？",
+      "summary": "指令 (EU) 2020/2184 目前将饮用水中的铅含量保持在每升 10 微克，并从 2036 年起收紧至每升 5 微克。",
+      "content_text": "指令 (EU) 2020/2184 目前将饮用水中的铅含量保持在每升 10 微克，并从 2036 年起收紧至每升 5 微克。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "欧盟如何在 2023 年限制聚氯乙烯（PVC）中的铅？",
+      "summary": "欧盟委员会第 2023/923 号条例将 PVC 中的铅含量限制在重量的 0.1% 以下，终结了欧盟新 PVC 制品中使用铅稳定剂的历史。",
+      "content_text": "欧盟委员会第 2023/923 号条例将 PVC 中的铅含量限制在重量的 0.1% 以下，终结了欧盟新 PVC 制品中使用铅稳定剂的历史。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "REACH 附件 XVII 对珠宝和消费品中的铅作出了哪些限制？",
+      "summary": "REACH 附件 XVII 第 63 条禁止在珠宝和儿童可放入口中的消费品中铅含量超过按重量计算的 0.05%，并规定了特定豁免情形。",
+      "content_text": "REACH 附件 XVII 第 63 条禁止在珠宝和儿童可放入口中的消费品中铅含量超过按重量计算的 0.05%，并规定了特定豁免情形。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "欧盟《玩具安全指令》如何限制玩具中的铅迁移？",
+      "summary": "欧盟《玩具安全指令》将玩具中铅的迁移量限制为干性材料 2.0 mg/kg，液体或粘性材料 0.5 mg/kg，以及刮取材料 23 mg/kg。",
+      "content_text": "欧盟《玩具安全指令》将玩具中铅的迁移量限制为干性材料 2.0 mg/kg，液体或粘性材料 0.5 mg/kg，以及刮取材料 23 mg/kg。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "根据《消费品安全改进法》(CPSIA)，美国对儿童产品中的铅含量有何限制？",
+      "summary": "根据《消费品安全改进法》(CPSIA)，美国儿童产品中的总铅含量不得超过 100 ppm，其油漆或表面涂层的铅含量限制为 90 ppm。",
+      "content_text": "根据《消费品安全改进法》(CPSIA)，美国儿童产品中的总铅含量不得超过 100 ppm，其油漆或表面涂层的铅含量限制为 90 ppm。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "为什么 LeadCare II 血铅检测试剂盒在 2021 年被召回？",
+      "summary": "LeadCare II 试剂盒在 2021 年被召回，因为它们可能报告虚假的低血铅结果，从而导致儿童和孕妇的铅中毒被漏诊。",
+      "content_text": "LeadCare II 试剂盒在 2021 年被召回，因为它们可能报告虚假的低血铅结果，从而导致儿童和孕妇的铅中毒被漏诊。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "2023 年肉桂苹果酱召回事件给家长们关于儿童食品中的铅带来了什么启示？",
+      "summary": "2023 年，在多名儿童被发现血铅水平升高后，幼儿食用的肉桂苹果酱袋装食品被召回；掺假的肉桂是罪魁祸首。",
+      "content_text": "2023 年，在多名儿童被发现血铅水平升高后，幼儿食用的肉桂苹果酱袋装食品被召回；掺假的肉桂是罪魁祸首。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "合作伙伴如何举办“无铅一代”学院培训课程？",
+      "summary": "合作伙伴可以通过事先商定受众、师资、安全保障、场地或线上安排以及诚实的证书条款来举办学院培训课程。",
+      "content_text": "合作伙伴可以通过事先商定受众、师资、安全保障、场地或线上安排以及诚实的证书条款来举办学院培训课程。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "学员如何下载并分享他们的学院证书？",
+      "summary": "学员可以下载或打印 PDF 格式的证书，并分享验证链接或二维码，以便任何人都能查看实时注册状态。",
+      "content_text": "学员可以下载或打印 PDF 格式的证书，并分享验证链接或二维码，以便任何人都能查看实时注册状态。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "如果学员未通过学院考试会怎样？",
+      "summary": "未通过考试的学员将获得“尚未通过”的结果，并附有需要复习的主题。学员可保留模拟考试权限，并在七天后免费重考。",
+      "content_text": "未通过考试的学员将获得“尚未通过”的结果，并附有需要复习的主题。学员可保留模拟考试权限，并在七天后免费重考。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "学员如何参加 Lead-Free Generation Academy 的重考？",
+      "summary": "学员在至少七天后可以参加基础考试的重考，每个学科在 30 天内最多可进行三次正式尝试，模拟考试次数不限。",
+      "content_text": "学员在至少七天后可以参加基础考试的重考，每个学科在 30 天内最多可进行三次正式尝试，模拟考试次数不限。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "为什么更高级别的学院证书尚未开放？",
+      "summary": "更高级别的学院证书尚未开放，是因为必须先建立指定的评估委员会、发布评分标准并落实保障措施。",
+      "content_text": "更高级别的学院证书尚未开放，是因为必须先建立指定的评估委员会、发布评分标准并落实保障措施。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "基础证书与从业者证书有何区别？",
+      "summary": "基础证书通过在线考试证明已评估的知识；从业者证书将通过作品集和面试证明实际操作能力，目前尚未开放。",
+      "content_text": "基础证书通过在线考试证明已评估的知识；从业者证书将通过作品集和面试证明实际操作能力，目前尚未开放。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "雇主可以使用 Lead-Free Generation Academy 进行员工培训吗？",
+      "summary": "可以：雇主可以使用 Academy 的课程进行员工培训，但免费的非学位证书绝不能作为执照或认证使用。",
+      "content_text": "可以：雇主可以使用 Academy 的课程进行员工培训，但免费的非学位证书绝不能作为执照或认证使用。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "Lead-Free Generation Academy 的课程需要多长时间？",
+      "summary": "学院的学习采用自定进度模式，分为从几小时到几周不等的短、中、长三个阶段，与 30 分钟的 Foundation 考试分开进行。",
+      "content_text": "学院的学习采用自定进度模式，分为从几小时到几周不等的短、中、长三个阶段，与 30 分钟的 Foundation 考试分开进行。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "Lead-Free Generation Academy 除了铅以外还涵盖哪些主题？",
+      "summary": "除了铅之外，本学院还涵盖儿童健康、学校、电池生命周期、废物与生产者责任延伸制度 (EPR)、数据与地理信息系统 (GIS)、研究传播以及非营利组织领导力。",
+      "content_text": "除了铅之外，本学院还涵盖儿童健康、学校、电池生命周期、废物与生产者责任延伸制度 (EPR)、数据与地理信息系统 (GIS)、研究传播以及非营利组织领导力。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "读者如何为“无铅一代”建议主题？",
+      "summary": "读者可以通过电子邮件发送建议，内容包括问题、该问题能帮助的对象以及任何已知的来源；建议将根据需求、证据和重叠情况进行评估。",
+      "content_text": "读者可以通过电子邮件发送建议，内容包括问题、该问题能帮助的对象以及任何已知的来源；建议将根据需求、证据和重叠情况进行评估。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "Lead-Free Generation 的文章在发布前是如何审核的？",
+      "summary": "Lead-Free Generation 的文章均根据指定来源起草，并对数字、限定词、安全保障和声明进行核查，若有错误会进行公开更正。",
+      "content_text": "Lead-Free Generation 的文章均根据指定来源起草，并对数字、限定词、安全保障和声明进行核查，若有错误会进行公开更正。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "Lead-Free Generation 发布了哪些关于其工作的证据？",
+      "summary": "Lead-Free Generation 发布其状态、规章和活动报告，并采用区分目标、模型估算和测量结果的方法。",
+      "content_text": "Lead-Free Generation 发布其状态、规章和活动报告，并采用区分目标、模型估算和测量结果的方法。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "Lead-Free Generation 如何选择开展工作的国家？",
+      "summary": "Lead-Free Generation 根据儿童铅负担、当地合作伙伴的实力、政府的开放程度以及实际能力来选择国家，而不是看重宣传价值。",
+      "content_text": "Lead-Free Generation 根据儿童铅负担、当地合作伙伴的实力、政府的开放程度以及实际能力来选择国家，而不是看重宣传价值。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "筛查、咨询和转诊在铅中毒预防中意味着什么？",
+      "summary": "筛查旨在发现受影响的儿童，咨询帮助家庭采取行动，而转诊则将他们与临床护理和源头清除联系起来；这三者缺一不可。",
+      "content_text": "筛查旨在发现受影响的儿童，咨询帮助家庭采取行动，而转诊则将他们与临床护理和源头清除联系起来；这三者缺一不可。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "为什么“无铅一代”在第一阶段不对儿童进行检测？",
+      "summary": "“无铅一代”在第一阶段不对儿童进行检测，是因为筛查工作首先需要临床治理、实验室支持、知情同意以及治疗途径。",
+      "content_text": "“无铅一代”在第一阶段不对儿童进行检测，是因为筛查工作首先需要临床治理、实验室支持、知情同意以及治疗途径。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "前果园的土壤中是否仍含有来自旧时砷酸铅喷雾的铅？",
+      "summary": "是的——几十年前在果园喷洒的砷酸铅在表层土壤中留下了铅和砷，这些残留物至今仍可能超过住宅用地的筛查水平。",
+      "content_text": "是的——几十年前在果园喷洒的砷酸铅在表层土壤中留下了铅和砷，这些残留物至今仍可能超过住宅用地的筛查水平。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "地方分会如何透明地报告其活动？",
+      "summary": "地方分会通过按固定时间表发布活动、资金、安全保障措施以及包含方法和失误在内的结果来做到透明。",
+      "content_text": "地方分会通过按固定时间表发布活动、资金、安全保障措施以及包含方法和失误在内的结果来做到透明。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "留在体内的子弹碎片多年后会导致铅中毒吗？",
+      "summary": "是的——留在体内的子弹碎片会缓慢溶解，并在多年后使携带者中毒；如果出现症状，请告知您的临床医生这一受伤史。",
+      "content_text": "是的——留在体内的子弹碎片会缓慢溶解，并在多年后使携带者中毒；如果出现症状，请告知您的临床医生这一受伤史。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "译者如何帮助“无铅一代”触达更多家庭？",
+      "summary": "译者通过将准确、通俗易懂的铅危害指导翻译成家庭的母语，并在发布前由具备健康素养的审校人员进行审核，从而提供帮助。",
+      "content_text": "译者通过将准确、通俗易懂的铅危害指导翻译成家庭的母语，并在发布前由具备健康素养的审校人员进行审核，从而提供帮助。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "专业人士可以为“无铅一代”组织进行在线志愿服务吗？",
+      "summary": "可以：专业人士可以在翻译、编辑、数据、设计、研究和指导方面进行在线志愿服务，并有明确的交付成果，且不涉及儿童数据处理。",
+      "content_text": "可以：专业人士可以在翻译、编辑、数据、设计、研究和指导方面进行在线志愿服务，并有明确的交付成果，且不涉及儿童数据处理。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "学生如何参与预防铅中毒的志愿服务？",
+      "summary": "学生可以通过校园项目、翻译、数据和传播工作以及受监督的社区活动进行志愿服务，同时必须遵守安全保障准则。",
+      "content_text": "学生可以通过校园项目、翻译、数据和传播工作以及受监督的社区活动进行志愿服务，同时必须遵守安全保障准则。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "在家中铸造或重装铅弹对儿童是否存在铅危害？",
+      "summary": "是的——在家中铸造和重装铅弹会产生粉尘和烟雾，影响儿童居住环境；美国疾病控制与预防中心（CDC）将弹药铸造列为家庭铅危害来源。",
+      "content_text": "是的——在家中铸造和重装铅弹会产生粉尘和烟雾，影响儿童居住环境；美国疾病控制与预防中心（CDC）将弹药铸造列为家庭铅危害来源。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "志愿者如何进行无铅家庭核查访问？",
+      "summary": "只有在经过培训、获得同意、有指定监督员、落实保障措施并具备实际转诊途径的情况下，志愿者才能进行无铅家庭核查访问。",
+      "content_text": "只有在经过培训、获得同意、有指定监督员、落实保障措施并具备实际转诊途径的情况下，志愿者才能进行无铅家庭核查访问。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "社区卫生工作者如何在入户走访中识别铅风险？",
+      "summary": "社区卫生工作者通过结构化观察以及针对油漆、灰尘、土壤、工作、陶器和药物的提问，在入户走访中识别铅风险。",
+      "content_text": "社区卫生工作者通过结构化观察以及针对油漆、灰尘、土壤、工作、陶器和药物的提问，在入户走访中识别铅风险。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "铅意识宣传活动应包含哪些内容？",
+      "summary": "铅意识宣传活动需要明确的本地来源、具体的家庭行动、值得信赖的传播者、检测途径以及已公布的变革衡量标准。",
+      "content_text": "铅意识宣传活动需要明确的本地来源、具体的家庭行动、值得信赖的传播者、检测途径以及已公布的变革衡量标准。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "教师如何教导儿童铅安全知识？",
+      "summary": "教师通过洗手、湿式清洁常规、无需取样的源头识别以及家长参与，并根据儿童的年龄进行针对性教学来教授铅安全知识。",
+      "content_text": "教师通过洗手、湿式清洁常规、无需取样的源头识别以及家长参与，并根据儿童的年龄进行针对性教学来教授铅安全知识。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "记者应如何负责任地报道儿童铅中毒？",
+      "summary": "记者通过精确引用数据、保护儿童身份、避免污名化并追踪补救措施，来负责任地报道儿童铅中毒事件。",
+      "content_text": "记者通过精确引用数据、保护儿童身份、避免污名化并追踪补救措施，来负责任地报道儿童铅中毒事件。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "人造圣诞树中含有铅吗？",
+      "summary": "一些较旧的人造圣诞树使用了铅稳定剂聚氯乙烯（PVC），可能会散落含铅粉尘；而现代受监管的圣诞树出现这种情况的可能性要小得多。",
+      "content_text": "一些较旧的人造圣诞树使用了铅稳定剂聚氯乙烯（PVC），可能会散落含铅粉尘；而现代受监管的圣诞树出现这种情况的可能性要小得多。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "欧盟 2026–2029 年新的工作场所铅限值是多少？",
+      "summary": "第 (EU) 2024/869 号指令将工作场所空气限值降低了五倍至 0.03 mg/m³，并将血铅限值从 70 逐步调整至 30，最终在 2029 年达到 15 µg/100 ml。",
+      "content_text": "第 (EU) 2024/869 号指令将工作场所空气限值降低了五倍至 0.03 mg/m³，并将血铅限值从 70 逐步调整至 30，最终在 2029 年达到 15 µg/100 ml。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/zh/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/zh/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/zh/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/zh/updates/who-is-prof-duong-van-sinh/",
       "title": "Prof Duong Van Sinh是谁？",
-      "summary": "Prof Duong Van Sinh是越南环境科学家和RIDES胡志明市分部主任兼RIDES科学委员会主席，2026年创立Lead-Free Generation Organization并领导它至今，口号Keeping Lead Out of Children's Blood。",
-      "content_text": "Prof Duong Van Sinh是越南环境科学家和RIDES胡志明市分部主任兼RIDES科学委员会主席，2026年创立Lead-Free Generation Organization并领导它至今，口号Keeping Lead Out of Children's Blood。",
+      "summary": "Prof Duong Van Sinh是越南环境科学家，2026年创立Lead-Free Generation Organization并领导它至今，口号Keeping Lead Out of Children's Blood。",
+      "content_text": "Prof Duong Van Sinh是越南环境科学家，2026年创立Lead-Free Generation Organization并领导它至今，口号Keeping Lead Out of Children's Blood。",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

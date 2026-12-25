@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Atualizações",
   "home_page_url": "https://leadfreegeneration.org/pt/updates/",
   "feed_url": "https://leadfreegeneration.org/pt/feed.json",
-  "description": "Setecentos e setenta e dois artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.",
+  "description": "Novecentos e um artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.",
   "language": "pt-BR",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,2715 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
+      "title": "Como funciona o ciclo de recombinação de oxigênio em uma bateria de chumbo-ácido regulada por válvula?",
+      "summary": "Em uma bateria VRLA, o oxigênio da placa positiva se difunde para a negativa e se recombina lá, de modo que a água é conservada e a célula permanece selada.",
+      "content_text": "Em uma bateria VRLA, o oxigênio da placa positiva se difunde para a negativa e se recombina lá, de modo que a água é conservada e a célula permanece selada.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/",
+      "title": "O que os expansores fazem na placa negativa de uma bateria de chumbo-ácido?",
+      "summary": "Os expansores mantêm o chumbo esponjoso poroso e ativo durante os ciclos; sem eles, a placa negativa se densifica, sulfata e perde capacidade rapidamente.",
+      "content_text": "Os expansores mantêm o chumbo esponjoso poroso e ativo durante os ciclos; sem eles, a placa negativa se densifica, sulfata e perde capacidade rapidamente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/",
+      "title": "O que é a cura de placas na fabricação de baterias de chumbo-ácido?",
+      "summary": "A cura mantém placas empastadas aquecidas e úmidas por dias para que cristais de sulfato básico de chumbo cresçam e liguem a pasta à grade antes da formação.",
+      "content_text": "A cura mantém placas empastadas aquecidas e úmidas por dias para que cristais de sulfato básico de chumbo cresçam e liguem a pasta à grade antes da formação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/",
+      "title": "O que é a carga de formação na fabricação de baterias de chumbo-ácido?",
+      "summary": "A formação é a primeira carga: ela converte a pasta curada em dióxido de chumbo nas placas positivas e chumbo esponjoso nas negativas, criando a capacidade da bateria.",
+      "content_text": "A formação é a primeira carga: ela converte a pasta curada em dióxido de chumbo nas placas positivas e chumbo esponjoso nas negativas, criando a capacidade da bateria.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/",
+      "title": "Como o óxido de chumbo é feito em um pote Barton para placas de bateria?",
+      "summary": "Um pote Barton funde chumbo, agita-o em gotículas em ar quente e oxida suas superfícies, produzindo pó de óxido de chumbo para pasta de bateria.",
+      "content_text": "Um pote Barton funde chumbo, agita-o em gotículas em ar quente e oxida suas superfícies, produzindo pó de óxido de chumbo para pasta de bateria.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-a-dry-charged-lead-acid-battery/",
+      "title": "O que é uma bateria de chumbo-ácido com carga seca?",
+      "summary": "Uma bateria com carga seca é formada, lavada e seca na fábrica e enviada sem ácido; adicionar eletrólito a ativa, dando longa vida útil de prateleira.",
+      "content_text": "Uma bateria com carga seca é formada, lavada e seca na fábrica e enviada sem ácido; adicionar eletrólito a ativa, dando longa vida útil de prateleira.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-peukerts-law-in-lead-acid-batteries/",
+      "title": "O que é a lei de Peukert em baterias de chumbo-ácido?",
+      "summary": "A lei de Peukert descreve como a capacidade utilizável de uma bateria de chumbo-ácido cai à medida que a corrente de descarga aumenta, além da simples aritmética de ampere-horas.",
+      "content_text": "A lei de Peukert descreve como a capacidade utilizável de uma bateria de chumbo-ácido cai à medida que a corrente de descarga aumenta, além da simples aritmética de ampere-horas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-raise-the-risk-of-cataracts/",
+      "title": "A exposição ao chumbo pode aumentar o risco de cataratas?",
+      "summary": "Em um estudo de homens mais velhos, aqueles com o maior chumbo cumulativo no osso tinham cerca de três vezes o risco de catarata daqueles com o menor.",
+      "content_text": "Em um estudo de homens mais velhos, aqueles com o maior chumbo cumulativo no osso tinham cerca de três vezes o risco de catarata daqueles com o menor.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-reduce-sperm-quality-in-men/",
+      "title": "A exposição ao chumbo pode reduzir a qualidade do esperma em homens?",
+      "summary": "Sim: a ATSDR lista diminuição da contagem, concentração, motilidade e viabilidade dos espermatozoides entre os efeitos reprodutivos do chumbo em homens, mais claros com chumbo no sangue mais alto.",
+      "content_text": "Sim: a ATSDR lista diminuição da contagem, concentração, motilidade e viabilidade dos espermatozoides entre os efeitos reprodutivos do chumbo em homens, mais claros com chumbo no sangue mais alto.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-burton-lines-and-lead-colic/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-burton-lines-and-lead-colic/",
+      "title": "O que são as linhas de Burton e a cólica de chumbo?",
+      "summary": "As linhas de Burton são uma linha azul-preta nas gengivas causada por sulfeto de chumbo; a cólica de chumbo é dor abdominal intermitente grave com constipação em níveis altos de chumbo no sangue.",
+      "content_text": "As linhas de Burton são uma linha azul-preta nas gengivas causada por sulfeto de chumbo; a cólica de chumbo é dor abdominal intermitente grave com constipação em níveis altos de chumbo no sangue.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-tobacco-smoke-expose-children-to-lead/",
+      "title": "A fumaça do tabaco pode expor crianças ao chumbo?",
+      "summary": "Sim: dados de levantamentos dos Estados Unidos ligam a exposição à fumaça passiva a níveis mais altos de chumbo no sangue em crianças, com o grupo mais exposto 28% acima do menos exposto.",
+      "content_text": "Sim: dados de levantamentos dos Estados Unidos ligam a exposição à fumaça passiva a níveis mais altos de chumbo no sangue em crianças, com o grupo mais exposto 28% acima do menos exposto.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-is-moss-used-to-map-lead-air-pollution/",
+      "title": "Como o musgo é usado para mapear a poluição do ar por chumbo?",
+      "summary": "Os musgos não têm raízes e absorvem metais do ar e da chuva, por isso analisar musgos em milhares de locais mapeia a deposição atmosférica de chumbo pela Europa.",
+      "content_text": "Os musgos não têm raízes e absorvem metais do ar e da chuva, por isso analisar musgos em milhares de locais mapeia a deposição atmosférica de chumbo pela Europa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-lead-bullet-fragments-poison-bald-eagles/",
+      "title": "Como fragmentos de balas de chumbo envenenam águias-carecas?",
+      "summary": "Águias-carecas comem carcaças de cervos e pilhas de vísceras misturadas com fragmentos de balas de chumbo; um fragmento do tamanho de uma cabeça de alfinete pode matar uma águia.",
+      "content_text": "Águias-carecas comem carcaças de cervos e pilhas de vísceras misturadas com fragmentos de balas de chumbo; um fragmento do tamanho de uma cabeça de alfinete pode matar uma águia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-lead-ammunition-poison-california-condors/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-lead-ammunition-poison-california-condors/",
+      "title": "Como a munição de chumbo envenena condores da Califórnia?",
+      "summary": "Condores comem carcaças e pilhas de vísceras contendo fragmentos de balas de chumbo; impressão digital isotópica corresponde o chumbo em seu sangue à munição.",
+      "content_text": "Condores comem carcaças e pilhas de vísceras contendo fragmentos de balas de chumbo; impressão digital isotópica corresponde o chumbo em seu sangue à munição.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/",
+      "title": "O que aconteceu com famílias no local USS Lead em East Chicago?",
+      "summary": "Famílias no West Calumet Housing Complex de East Chicago viveram sobre solo contaminado com chumbo; mais de 1,000 residentes foram realocados e o complexo demolido.",
+      "content_text": "Famílias no West Calumet Housing Complex de East Chicago viveram sobre solo contaminado com chumbo; mais de 1,000 residentes foram realocados e o complexo demolido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/",
+      "title": "O que aconteceu no local de chumbo de Bunker Hill em Idaho?",
+      "summary": "Em Bunker Hill, um século de mineração e fundição contaminou o Silver Valley de Idaho; a limpeza Superfund da EPA cortou o chumbo no sangue das crianças em mais da metade.",
+      "content_text": "Em Bunker Hill, um século de mineração e fundição contaminou o Silver Valley de Idaho; a limpeza Superfund da EPA cortou o chumbo no sangue das crianças em mais da metade.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/",
+      "title": "O que a lei de Nova Jersey exige para substituir linhas de serviço de chumbo?",
+      "summary": "A lei de Nova Jersey de 2021 exige que cada sistema comunitário de água inventarie suas linhas de serviço e substitua todas as linhas de chumbo dentro de dez anos, até julho de 2031.",
+      "content_text": "A lei de Nova Jersey de 2021 exige que cada sistema comunitário de água inventarie suas linhas de serviço e substitua todas as linhas de chumbo dentro de dez anos, até julho de 2031.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/",
+      "title": "Como Michigan apertou sua Regra de Chumbo e Cobre após Flint?",
+      "summary": "A regra de Michigan de 2018 exige substituição completa de linhas de serviço de chumbo dentro de 20 anos, proíbe substituição parcial, e cortou o nível de ação para 12 ppb a partir de 2025.",
+      "content_text": "A regra de Michigan de 2018 exige substituição completa de linhas de serviço de chumbo dentro de 20 anos, proíbe substituição parcial, e cortou o nível de ação para 12 ppb a partir de 2025.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-india-limit-lead-in-household-paint-in-2016/",
+      "title": "Como a Índia limitou chumbo em tinta doméstica em 2016?",
+      "summary": "As regras da Índia de 2016 proíbem tinta doméstica e decorativa acima de 90 ppm de chumbo, exigem um rótulo dizendo isso, e exigem teste anual por agências autorizadas.",
+      "content_text": "As regras da Índia de 2016 proíbem tinta doméstica e decorativa acima de 90 ppm de chumbo, exigem um rótulo dizendo isso, e exigem teste anual por agências autorizadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/",
+      "title": "O que a ECHA propôs para restringir chumbo em munição em toda a UE?",
+      "summary": "A ECHA propôs eliminar gradualmente a maioria da munição de chumbo para caça e tiro esportivo ao ar livre, e chumbo em pesos e iscas de pesca, em toda a União Europeia.",
+      "content_text": "A ECHA propôs eliminar gradualmente a maioria da munição de chumbo para caça e tiro esportivo ao ar livre, e chumbo em pesos e iscas de pesca, em toda a União Europeia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/",
+      "title": "Como os pais podem verificar se um brinquedo foi recolhido por chumbo?",
+      "summary": "Pesquise no banco de dados de recolhimentos da CPSC por marca e número do modelo, e verifique SaferProducts.gov; uma correspondência significa parar de usar o brinquedo e seguir a solução.",
+      "content_text": "Pesquise no banco de dados de recolhimentos da CPSC por marca e número do modelo, e verifique SaferProducts.gov; uma correspondência significa parar de usar o brinquedo e seguir a solução.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/",
+      "title": "Quais riscos de chumbo vêm da fabricação doméstica de joias e da fundição de metal?",
+      "summary": "Fundir, moldar, esmerilhar e polir metais contendo chumbo em casa cria fumos e poeira que se depositam onde crianças vivem, comem e brincam.",
+      "content_text": "Fundir, moldar, esmerilhar e polir metais contendo chumbo em casa cria fumos e poeira que se depositam onde crianças vivem, comem e brincam.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/",
+      "title": "Como os arqueólogos medem chumbo em ossos e dentes antigos?",
+      "summary": "Arqueólogos medem concentração de chumbo e razões isotópicas no esmalte dentário, preservando um registro de exposição na infância resistente à contaminação do sepultamento.",
+      "content_text": "Arqueólogos medem concentração de chumbo e razões isotópicas no esmalte dentário, preservando um registro de exposição na infância resistente à contaminação do sepultamento.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/",
+      "title": "A tinta com chumbo pode permanecer em edifícios históricos sob regras de patrimônio?",
+      "summary": "Sim: a orientação de preservação dos Estados Unidos permite que tinta com chumbo intacta permaneça onde não é um risco, tratando superfícies deterioradas em vez de remover tudo.",
+      "content_text": "Sim: a orientação de preservação dos Estados Unidos permite que tinta com chumbo intacta permaneça onde não é um risco, tratando superfícies deterioradas em vez de remover tudo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/",
+      "title": "Por que os médicos verificam a protoporfirina de zinco na exposição ao chumbo?",
+      "summary": "O chumbo bloqueia a enzima que insere ferro no heme, então o zinco é inserido em seu lugar; protoporfirina de zinco elevada sinaliza semanas de exposição significativa.",
+      "content_text": "O chumbo bloqueia a enzima que insere ferro no heme, então o zinco é inserido em seu lugar; protoporfirina de zinco elevada sinaliza semanas de exposição significativa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/",
+      "title": "Quais são os limites permissíveis de exposição da OSHA para chumbo na indústria geral e na construção?",
+      "summary": "A OSHA limita chumbo no ar a 50 microgramas por metro cúbico ao longo de 8 horas tanto na indústria geral quanto na construção, com um nível de ação de 30.",
+      "content_text": "A OSHA limita chumbo no ar a 50 microgramas por metro cúbico ao longo de 8 horas tanto na indústria geral quanto na construção, com um nível de ação de 30.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/",
+      "title": "Como o NIOSH acompanha níveis adultos de chumbo no sangue por meio do ABLES?",
+      "summary": "ABLES é um programa de vigilância baseado em estados: laboratórios relatam resultados adultos de chumbo no sangue a departamentos estaduais de saúde, que compartilham tendências com o NIOSH.",
+      "content_text": "ABLES é um programa de vigilância baseado em estados: laboratórios relatam resultados adultos de chumbo no sangue a departamentos estaduais de saúde, que compartilham tendências com o NIOSH.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/",
+      "title": "O que a diretriz da OMS para manejo clínico da exposição ao chumbo recomenda?",
+      "summary": "A diretriz da OMS de 2021 fixa limiares de chumbo no sangue para remoção da fonte, nutrição e quelação em crianças e adultos expostos ao chumbo.",
+      "content_text": "A diretriz da OMS de 2021 fixa limiares de chumbo no sangue para remoção da fonte, nutrição e quelação em crianças e adultos expostos ao chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-cdc-advise-about-lead-and-breastfeeding/",
+      "title": "O que o CDC aconselha sobre chumbo e amamentação?",
+      "summary": "O CDC aconselha amamentação abaixo de um chumbo materno no sangue de 40 microgramas por decilitro, monitoramento de lactentes a partir de 5, e ordenha e descarte a 40 ou mais.",
+      "content_text": "O CDC aconselha amamentação abaixo de um chumbo materno no sangue de 40 microgramas por decilitro, monitoramento de lactentes a partir de 5, e ordenha e descarte a 40 ou mais.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/pt/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/",
+      "title": "Quando a terapia de quelação com succimer é usada para envenenamento infantil por chumbo?",
+      "summary": "A OMS recomenda quelação para uma criança com idade de 10 anos ou menos a um nível de chumbo no sangue de 45 microgramas por decilitro ou mais; succimer é o agente oral usual.",
+      "content_text": "A OMS recomenda quelação para uma criança com idade de 10 anos ou menos a um nível de chumbo no sangue de 45 microgramas por decilitro ou mais; succimer é o agente oral usual.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/",
+      "title": "Como a análise agrupada de Lanphear mudou visões sobre chumbo e QI de crianças?",
+      "summary": "A análise agrupada de Lanphear de 2005 mostrou que o QI de crianças cai mais acentuadamente em baixos níveis de chumbo no sangue, sem limiar seguro identificado.",
+      "content_text": "A análise agrupada de Lanphear de 2005 mostrou que o QI de crianças cai mais acentuadamente em baixos níveis de chumbo no sangue, sem limiar seguro identificado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-does-perovskite-solar-technology-raise-a-lead-question/",
+      "title": "Por que a tecnologia solar de perovskita levanta uma questão de chumbo?",
+      "summary": "As células solares de perovskita mais eficientes usam um absorvedor de haleto de chumbo; se um módulo danificado encontra chuva, compostos solúveis de chumbo podem lixiviar.",
+      "content_text": "As células solares de perovskita mais eficientes usam um absorvedor de haleto de chumbo; se um módulo danificado encontra chuva, compostos solúveis de chumbo podem lixiviar.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-is-in-old-crt-television-and-monitor-glass/",
+      "title": "Que chumbo há no vidro antigo de televisões e monitores CRT?",
+      "summary": "Um CRT colorido antigo guarda libras de chumbo, principalmente em seu vidro de funil e frita, razão pela qual a EPA regula vidro CRT descartado como resíduo perigoso.",
+      "content_text": "Um CRT colorido antigo guarda libras de chumbo, principalmente em seu vidro de funil e frita, razão pela qual a EPA regula vidro CRT descartado como resíduo perigoso.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-garden-hoses-leach-lead-into-drinking-water/",
+      "title": "Mangueiras de jardim podem lixiviar chumbo para a água potável?",
+      "summary": "Sim: testes encontraram chumbo em algumas mangueiras de jardim de PVC e chumbo a 13 a 20 ppb em água deixada parada nelas, de modo que água de mangueira não é água potável.",
+      "content_text": "Sim: testes encontraram chumbo em algumas mangueiras de jardim de PVC e chumbo a 13 a 20 ppb em água deixada parada nelas, de modo que água de mangueira não é água potável.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/",
+      "title": "O que é o programa 3Ts da EPA para chumbo na água potável escolar?",
+      "summary": "Os 3Ts da EPA — Training, Testing and Taking Action — são um kit voluntário que ajuda escolas e instalações de cuidado infantil a encontrar e corrigir chumbo na água potável.",
+      "content_text": "Os 3Ts da EPA — Training, Testing and Taking Action — são um kit voluntário que ajuda escolas e instalações de cuidado infantil a encontrar e corrigir chumbo na água potável.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/",
+      "title": "Por que os sistemas de água dos Estados Unidos tiveram de inventariar ramais de serviço de chumbo até outubro de 2024?",
+      "summary": "As Revisões da Regra do Chumbo e do Cobre da EPA exigiram que sistemas de água inventariassem cada ramal de serviço até 16 de outubro de 2024 para encontrar tubos de chumbo.",
+      "content_text": "As Revisões da Regra do Chumbo e do Cobre da EPA exigiram que sistemas de água inventariassem cada ramal de serviço até 16 de outubro de 2024 para encontrar tubos de chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/",
+      "title": "O que NSF/ANSI 61 e NSF/ANSI 372 certificam sobre chumbo em produtos de encanamento?",
+      "summary": "NSF/ANSI 372 certifica o teor de chumbo em média ponderada de um produto; NSF/ANSI 61 testa o que o produto realmente lixivia para a água potável.",
+      "content_text": "NSF/ANSI 372 certifica o teor de chumbo em média ponderada de um produto; NSF/ANSI 61 testa o que o produto realmente lixivia para a água potável.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/",
+      "title": "O que significa sem chumbo para encanamentos na lei dos Estados Unidos desde 2011?",
+      "summary": "Desde 2011, encanamento sem chumbo na lei dos Estados Unidos significa uma média ponderada de no máximo 0.25% de chumbo nas superfícies que a água toca.",
+      "content_text": "Desde 2011, encanamento sem chumbo na lei dos Estados Unidos significa uma média ponderada de no máximo 0.25% de chumbo nas superfícies que a água toca.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/",
+      "title": "Qual limite de chumbo o Vietnã fixa para tinta decorativa?",
+      "summary": "A QCVN 08:2020/BCT do Vietnã limita o chumbo em tinta a 600 ppm durante seus primeiros cinco anos, apertando para 90 ppm a partir de 1 de julho de 2027 em diante.",
+      "content_text": "A QCVN 08:2020/BCT do Vietnã limita o chumbo em tinta a 600 ppm durante seus primeiros cinco anos, apertando para 90 ppm a partir de 1 de julho de 2027 em diante.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-ipen-test-lead-paint-sold-around-the-world/",
+      "title": "Como a IPEN testa tinta com chumbo vendida ao redor do mundo?",
+      "summary": "Parceiros da IPEN compram tinta nova em lojas locais e testam seu chumbo total em laboratórios, comparando os resultados com o limite de 90 ppm que as agências de saúde recomendam.",
+      "content_text": "Parceiros da IPEN compram tinta nova em lojas locais e testam seu chumbo total em laboratórios, comparando os resultados com o limite de 90 ppm que as agências de saúde recomendam.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/",
+      "title": "Como a reciclagem de chumbo na aldeia de Dong Mai, no Vietnã, expôs crianças?",
+      "summary": "Em Dong Mai, toda criança testada em um estudo de 2011 tinha um nível alto de chumbo no sangue, e 28% estavam em ou acima de 45 microgramas por decilitro.",
+      "content_text": "Em Dong Mai, toda criança testada em um estudo de 2011 tinha um nível alto de chumbo no sangue, e 28% estavam em ou acima de 45 microgramas por decilitro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/",
+      "title": "O que o fechamento da fundição Doe Run em Herculaneum, Missouri, mudou?",
+      "summary": "A Doe Run fechou sua fundição de chumbo em Herculaneum até o fim de 2013 sob um decreto de consentimento federal, encerrando ali a fundição primária de chumbo após um século.",
+      "content_text": "A Doe Run fechou sua fundição de chumbo em Herculaneum até o fim de 2013 sob um decreto de consentimento federal, encerrando ali a fundição primária de chumbo após um século.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-lead-adulterated-opium-poison-users-in-iran/",
+      "title": "Como o ópio adulterado com chumbo envenenou usuários no Irã?",
+      "summary": "No Irã, em 2016, ópio misturado com chumbo para ganhar peso deixou usuários com chumbo no sangue de até 1,124 microgramas por decilitro e dor abdominal intensa.",
+      "content_text": "No Irã, em 2016, ópio misturado com chumbo para ganhar peso deixou usuários com chumbo no sangue de até 1,124 microgramas por decilitro e dor abdominal intensa.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/",
+      "title": "Qual é a regra de rotulagem da LHAMA para chumbo em materiais de arte?",
+      "summary": "Sob a LHAMA, materiais de arte vendidos nos EUA precisam de uma análise de toxicologista e de uma declaração de conformidade com a ASTM D-4236; perigos crônicos devem ser rotulados.",
+      "content_text": "Sob a LHAMA, materiais de arte vendidos nos EUA precisam de uma análise de toxicologista e de uma declaração de conformidade com a ASTM D-4236; perigos crônicos devem ser rotulados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/",
+      "title": "Por que panelas de pressão afegãs levantaram um alerta sobre chumbo no King County?",
+      "summary": "O King County alertou que algumas panelas de pressão afegãs importadas liberavam muito chumbo nos alimentos e aconselhou as famílias a parar de usá-las.",
+      "content_text": "O King County alertou que algumas panelas de pressão afegãs importadas liberavam muito chumbo nos alimentos e aconselhou as famílias a parar de usá-las.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/",
+      "title": "Por que a FDA alertou sobre chumbo em doces importados de tamarindo e em estilo mexicano?",
+      "summary": "A orientação da FDA limita o chumbo em doces que crianças pequenas comem com frequência a 0.1 ppm, depois que doces importados em estilo mexicano trouxeram chumbo de embalagens, pimenta e sal.",
+      "content_text": "A orientação da FDA limita o chumbo em doces que crianças pequenas comem com frequência a 0.1 ppm, depois que doces importados em estilo mexicano trouxeram chumbo de embalagens, pimenta e sal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/",
+      "title": "O que a restrição da UE sobre tintas de tatuagem exige quanto ao chumbo?",
+      "summary": "Desde 4 de janeiro de 2022, a entrada 75 do REACH da UE limitou o chumbo em tintas de tatuagem e maquiagem permanente a 0.00007% em peso, cerca de 0.7 ppm.",
+      "content_text": "Desde 4 de janeiro de 2022, a entrada 75 do REACH da UE limitou o chumbo em tintas de tatuagem e maquiagem permanente a 0.00007% em peso, cerca de 0.7 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/",
+      "title": "Por que a FDA proibiu o acetato de chumbo em tinturas de cabelo?",
+      "summary": "A FDA removeu o acetato de chumbo dos corantes permitidos para tinturas de cabelo, encerrando seu uso em tinturas progressivas vendidas nos Estados Unidos.",
+      "content_text": "A FDA removeu o acetato de chumbo dos corantes permitidos para tinturas de cabelo, encerrando seu uso em tinturas progressivas vendidas nos Estados Unidos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-washington-state-limit-lead-in-cookware/",
+      "title": "Como o estado de Washington limita o chumbo em utensílios de cozinha?",
+      "summary": "Washington limita o chumbo a 90 ppm em utensílios de cozinha de alumínio e latão a partir de 2026, proíbe o chumbo adicionado intencionalmente a partir de 2027 e depois aperta as regras para panelas.",
+      "content_text": "Washington limita o chumbo a 90 ppm em utensílios de cozinha de alumínio e latão a partir de 2026, proíbe o chumbo adicionado intencionalmente a partir de 2027 e depois aperta as regras para panelas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-warnings-does-california-require-on-cookware/",
+      "title": "Quais avisos sobre chumbo a Califórnia exige em utensílios de cozinha?",
+      "summary": "A Califórnia não proíbe o chumbo em utensílios de cozinha; desde 2024, a AB 1200 exige que os fabricantes indiquem no rótulo e on-line o chumbo adicionado intencionalmente.",
+      "content_text": "A Califórnia não proíbe o chumbo em utensílios de cozinha; desde 2024, a AB 1200 exige que os fabricantes indiquem no rótulo e on-line o chumbo adicionado intencionalmente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/",
+      "title": "O que exige a proibição da UE de chumbo de caça sobre zonas húmidas?",
+      "summary": "O Regulamento da Comissão (UE) 2021/57 proíbe o uso e o transporte de chumbo de caça dentro e a menos de 100 metros das zonas húmidas da UE, protegendo as aves aquáticas.",
+      "content_text": "O Regulamento da Comissão (UE) 2021/57 proíbe o uso e o transporte de chumbo de caça dentro e a menos de 100 metros das zonas húmidas da UE, protegendo as aves aquáticas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-electrowinning-in-lead-recycling/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-electrowinning-in-lead-recycling/",
+      "title": "O que é a eletrodeposição (electrowinning) na reciclagem de chumbo?",
+      "summary": "A eletrodeposição dissolve o chumbo da pasta de bateria ou de sucata em ácido e o deposita como metal puro em cátodos usando corrente elétrica.",
+      "content_text": "A eletrodeposição dissolve o chumbo da pasta de bateria ou de sucata em ácido e o deposita como metal puro em cátodos usando corrente elétrica.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-is-lead-paste-desulfurized-before-battery-recycling/",
+      "title": "Como a pasta de chumbo é dessulfurizada antes da reciclagem de baterias?",
+      "summary": "A dessulfurização converte o sulfato de chumbo presente na pasta de bateria em carbonato ou óxido com álcali antes da fundição, reduzindo as emissões de enxofre.",
+      "content_text": "A dessulfurização converte o sulfato de chumbo presente na pasta de bateria em carbonato ou óxido com álcali antes da fundição, reduzindo as emissões de enxofre.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/",
+      "title": "Por que os sistemas de sinalização ferroviária dependem de baterias de reserva de chumbo-ácido?",
+      "summary": "A sinalização ferroviária utiliza baterias de reserva de chumbo-ácido porque a sinalização deve falhar de forma segura em caso de quedas de energia, e o serviço em flutuação é comprovado e passível de monitoramento.",
+      "content_text": "A sinalização ferroviária utiliza baterias de reserva de chumbo-ácido porque a sinalização deve falhar de forma segura em caso de quedas de energia, e o serviço em flutuação é comprovado e passível de monitoramento.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/",
+      "title": "Como as baterias de chumbo-ácido de aeronaves diferem das baterias de automóveis?",
+      "summary": "As baterias de chumbo-ácido de aeronaves são fabricadas, ventiladas, testadas e mantidas de acordo com os padrões da aviação, com verificações rigorosas de capacidade e regras de substituição.",
+      "content_text": "As baterias de chumbo-ácido de aeronaves são fabricadas, ventiladas, testadas e mantidas de acordo com os padrões da aviação, com verificações rigorosas de capacidade e regras de substituição.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/",
+      "title": "O que é a aceitação de carga dinâmica em baterias de automóveis com sistema start-stop?",
+      "summary": "A aceitação de carga dinâmica mede quão bem uma bateria absorve breves pulsos de carga de frenagem regenerativa; ela determina a economia de combustível do sistema start-stop.",
+      "content_text": "A aceitação de carga dinâmica mede quão bem uma bateria absorve breves pulsos de carga de frenagem regenerativa; ela determina a economia de combustível do sistema start-stop.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-a-single-point-watering-system-for-forklift-batteries/",
+      "title": "O que é um sistema de abastecimento de ponto único para baterias de empilhadeiras?",
+      "summary": "Um sistema de abastecimento de ponto único conecta todas as células da bateria de uma empilhadeira a um único ponto de enchimento com válvulas de nível, tornando o abastecimento mais rápido e seguro.",
+      "content_text": "Um sistema de abastecimento de ponto único conecta todas as células da bateria de uma empilhadeira a um único ponto de enchimento com válvulas de nível, tornando o abastecimento mais rápido e seguro.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/",
+      "title": "Como funcionam os estrados e bacias de contenção de derrames para baterias de chumbo-ácido armazenadas?",
+      "summary": "Os estrados e bacias de contenção funcionam como sistemas de contenção secundária que retêm o ácido de baterias com fugas, impedindo que este atinja o solo e os ralos até à sua eliminação.",
+      "content_text": "Os estrados e bacias de contenção funcionam como sistemas de contenção secundária que retêm o ácido de baterias com fugas, impedindo que este atinja o solo e os ralos até à sua eliminação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/",
+      "title": "Como as baterias de chumbo-ácido são usadas em submarinos e por que a ventilação é fundamental?",
+      "summary": "Submarinos convencionais usam grandes bancos de chumbo-ácido para propulsão submersa; a ventilação importa porque a carga libera hidrogênio e névoa ácida.",
+      "content_text": "Submarinos convencionais usam grandes bancos de chumbo-ácido para propulsão submersa; a ventilação importa porque a carga libera hidrogênio e névoa ácida.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/",
+      "title": "Por que os centros de dados ainda usam baterias de chumbo-ácido para energia de reserva?",
+      "summary": "Os centros de dados mantêm baterias UPS de chumbo-ácido devido à fiabilidade comprovada, à falha previsível, ao baixo custo e à reciclagem madura, mesmo com o crescimento das opções de iões de lítio.",
+      "content_text": "Os centros de dados mantêm baterias UPS de chumbo-ácido devido à fiabilidade comprovada, à falha previsível, ao baixo custo e à reciclagem madura, mesmo com o crescimento das opções de iões de lítio.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-a-bipolar-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-a-bipolar-lead-acid-battery/",
+      "title": "O que é uma bateria de chumbo-ácido bipolar?",
+      "summary": "Uma bateria de chumbo-ácido bipolar empilha células em placas compartilhadas, positivas em uma face e negativas na outra, reduzindo a resistência e o peso.",
+      "content_text": "Uma bateria de chumbo-ácido bipolar empilha células em placas compartilhadas, positivas em uma face e negativas na outra, reduzindo a resistência e o peso.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/",
+      "title": "De que é feito o separador de uma bateria de chumbo-ácido e por que isso importa?",
+      "summary": "Os separadores são de polietileno microporoso em baterias inundadas ou de manta de fibra de vidro em designs AGM, evitando curtos-circuitos enquanto permitem a passagem de iões de ácido.",
+      "content_text": "Os separadores são de polietileno microporoso em baterias inundadas ou de manta de fibra de vidro em designs AGM, evitando curtos-circuitos enquanto permitem a passagem de iões de ácido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/",
+      "title": "Como as testemunhas de gelo mostram a poluição por chumbo desde os tempos romanos até a era da gasolina?",
+      "summary": "As testemunhas de gelo preservam o chumbo atmosférico em camadas datadas, mostrando a poluição a aumentar com a fundição romana e novamente com a gasolina com chumbo, declinando em seguida.",
+      "content_text": "As testemunhas de gelo preservam o chumbo atmosférico em camadas datadas, mostrando a poluição a aumentar com a fundição romana e novamente com a gasolina com chumbo, declinando em seguida.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/",
+      "title": "O chumbo pode acumular-se nos sedimentos no fundo dos rios e lagos?",
+      "summary": "Sim: o chumbo liga-se às partículas e deposita-se nos sedimentos de rios e lagos, persistindo durante décadas e sendo remobilizado por cheias ou dragagens.",
+      "content_text": "Sim: o chumbo liga-se às partículas e deposita-se nos sedimentos de rios e lagos, persistindo durante décadas e sendo remobilizado por cheias ou dragagens.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-wheat-flour/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-wheat-flour/",
+      "title": "Há chumbo na farinha de trigo?",
+      "summary": "A farinha de trigo pode conter vestígios de chumbo provenientes do solo e da deposição; a monitorização da FDA acompanha o problema, e os níveis no abastecimento regulado são baixos.",
+      "content_text": "A farinha de trigo pode conter vestígios de chumbo provenientes do solo e da deposição; a monitorização da FDA acompanha o problema, e os níveis no abastecimento regulado são baixos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/",
+      "title": "Quais limites de chumbo o Codex estabelece para especiarias e outros alimentos?",
+      "summary": "A norma do Codex sobre contaminantes estabelece teores máximos de chumbo em diversos alimentos, fornecendo a governos e comerciantes uma referência compartilhada para especiarias e muito mais.",
+      "content_text": "A norma do Codex sobre contaminantes estabelece teores máximos de chumbo em diversos alimentos, fornecendo a governos e comerciantes uma referência compartilhada para especiarias e muito mais.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/",
+      "title": "Como o plano Closer to Zero da FDA define níveis de ação para o chumbo em alimentos para bebês?",
+      "summary": "O plano Closer to Zero da FDA estabeleceu níveis de ação de 10 ppb para a maioria dos alimentos para bebês e 20 ppb para vegetais de raiz e cereais infantis secos.",
+      "content_text": "O plano Closer to Zero da FDA estabeleceu níveis de ação de 10 ppb para a maioria dos alimentos para bebês e 20 ppb para vegetais de raiz e cereais infantis secos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/",
+      "title": "Quais são os níveis máximos de chumbo nos alimentos estabelecidos pela legislação da UE?",
+      "summary": "O Regulamento da Comissão (UE) 2023/915 estabelece níveis máximos de chumbo alimento por alimento, a partir de 0.010 mg/kg em fórmulas infantis líquidas.",
+      "content_text": "O Regulamento da Comissão (UE) 2023/915 estabelece níveis máximos de chumbo alimento por alimento, a partir de 0.010 mg/kg em fórmulas infantis líquidas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-wine/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-wine/",
+      "title": "Há chumbo no vinho?",
+      "summary": "O vinho pode conter vestígios de chumbo provenientes do solo, do pó e dos equipamentos; a legislação da UE limita o teor de chumbo no vinho a partir da colheita de 2022 em diante a 0.10 mg/kg.",
+      "content_text": "O vinho pode conter vestígios de chumbo provenientes do solo, do pó e dos equipamentos; a legislação da UE limita o teor de chumbo no vinho a partir da colheita de 2022 em diante a 0.10 mg/kg.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-maple-syrup/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-maple-syrup/",
+      "title": "Há chumbo no xarope de ácer?",
+      "summary": "O xarope de ácer pode absorver chumbo de baldes galvanizados antigos, equipamentos soldados com chumbo e deposição atmosférica; os equipamentos modernos próprios para uso alimentar mantêm os níveis baixos.",
+      "content_text": "O xarope de ácer pode absorver chumbo de baldes galvanizados antigos, equipamentos soldados com chumbo e deposição atmosférica; os equipamentos modernos próprios para uso alimentar mantêm os níveis baixos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-rubber-mulch-on-playgrounds-contain-lead/",
+      "title": "O cobertura de solo de borracha em parques infantis pode conter chumbo?",
+      "summary": "A cobertura de solo de borracha de pneus reciclados pode conter chumbo; as decisões sobre parques infantis devem ponderar sua origem, estado de conservação, pesquisas de exposição e alternativas.",
+      "content_text": "A cobertura de solo de borracha de pneus reciclados pode conter chumbo; as decisões sobre parques infantis devem ponderar sua origem, estado de conservação, pesquisas de exposição e alternativas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/",
+      "title": "Como as cinzas de incêndios florestais alteram os riscos de chumbo em bairros atingidos pelo fogo?",
+      "summary": "As cinzas de incêndios florestais provenientes de edifícios queimados podem concentrar chumbo de tintas e itens domésticos, de modo que as cinzas e os escombros podem estar contaminados com chumbo.",
+      "content_text": "As cinzas de incêndios florestais provenientes de edifícios queimados podem concentrar chumbo de tintas e itens domésticos, de modo que as cinzas e os escombros podem estar contaminados com chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-soil-washing-remove-lead-from-contaminated-land/",
+      "title": "Como a lavagem de solo remove o chumbo de terrenos contaminados?",
+      "summary": "A lavagem de solo utiliza água, separação e, por vezes, extração química para concentrar o chumbo numa pequena fração fina destinada a descarte.",
+      "content_text": "A lavagem de solo utiliza água, separação e, por vezes, extração química para concentrar o chumbo numa pequena fração fina destinada a descarte.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/",
+      "title": "As plantas conseguem remover o chumbo do solo contaminado por meio da fitorremediação?",
+      "summary": "As plantas podem estabilizar o chumbo no solo e algumas o extraem lentamente, mas a baixa mobilidade do chumbo faz com que a fitorremediação seja principalmente uma contenção de longo prazo.",
+      "content_text": "As plantas podem estabilizar o chumbo no solo e algumas o extraem lentamente, mas a baixa mobilidade do chumbo faz com que a fitorremediação seja principalmente uma contenção de longo prazo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/",
+      "title": "O que é o teste de liberação após a remediação de chumbo e quem deve realizá-lo?",
+      "summary": "O teste de liberação consiste em uma amostragem independente de poeira por meio de lenços umedecidos após trabalhos com chumbo, realizada por um inspetor certificado ou avaliador de riscos independente da empresa de remediação.",
+      "content_text": "O teste de liberação consiste em uma amostragem independente de poeira por meio de lenços umedecidos após trabalhos com chumbo, realizada por um inspetor certificado ou avaliador de riscos independente da empresa de remediação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/",
+      "title": "Como um analisador XRF mede o chumbo na tinta sem removê-lo?",
+      "summary": "Um analisador XRF direciona raios X para a tinta e mede a fluorescência dos átomos de chumbo, fornecendo a carga de chumbo no local em segundos ou minutos.",
+      "content_text": "Um analisador XRF direciona raios X para a tinta e mede a fluorescência dos átomos de chumbo, fornecendo a carga de chumbo no local em segundos ou minutos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "url": "https://leadfreegeneration.org/pt/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/",
+      "title": "Com que idade as crianças inscritas no Medicaid devem realizar exames de chumbo no sangue?",
+      "summary": "O Medicaid exige exames de chumbo no sangue aos 12 e 24 meses, além de um exame de recuperação dos 24 aos 72 meses para crianças sem registro de exame anterior.",
+      "content_text": "O Medicaid exige exames de chumbo no sangue aos 12 e 24 meses, além de um exame de recuperação dos 24 aos 72 meses para crianças sem registro de exame anterior.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/",
+      "title": "A exposição ao chumbo pode afetar a prontidão escolar e as notas de testes de uma criança?",
+      "summary": "Sim: a exposição infantil ao chumbo está associada a uma menor prontidão escolar, a um QI mais baixo e a notas mais baixas em testes padronizados, com efeitos detectáveis a baixos níveis de chumbo no sangue.",
+      "content_text": "Sim: a exposição infantil ao chumbo está associada a uma menor prontidão escolar, a um QI mais baixo e a notas mais baixas em testes padronizados, com efeitos detectáveis a baixos níveis de chumbo no sangue.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/",
+      "title": "Como o chumbo está ligado à morte cardiovascular em adultos?",
+      "summary": "Grandes estudos de coorte ligam até mesmo níveis baixos de chumbo no sangue a uma maior mortalidade cardiovascular, e o chumbo é reconhecido como um fator de risco cardiovascular.",
+      "content_text": "Grandes estudos de coorte ligam até mesmo níveis baixos de chumbo no sangue a uma maior mortalidade cardiovascular, e o chumbo é reconhecido como um fator de risco cardiovascular.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/",
+      "title": "A exposição de longo prazo ao chumbo pode enfraquecer os ossos e aumentar o risco de fraturas?",
+      "summary": "O chumbo acumula-se nos ossos ao longo da vida e está associado a uma menor densidade óssea e a um maior risco de fraturas na idade adulta avançada.",
+      "content_text": "O chumbo acumula-se nos ossos ao longo da vida e está associado a uma menor densidade óssea e a um maior risco de fraturas na idade adulta avançada.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/",
+      "title": "A exposição ao chumbo durante a gravidez pode aumentar o risco de parto prematuro?",
+      "summary": "Sim: a exposição ao chumbo na gravidez está associada a um maior risco de parto prematuro e ao crescimento fetal reduzido, pelo que a exposição deve ser cortada precocemente.",
+      "content_text": "Sim: a exposição ao chumbo na gravidez está associada a um maior risco de parto prematuro e ao crescimento fetal reduzido, pelo que a exposição deve ser cortada precocemente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/",
+      "title": "Como a exposição ao chumbo afeta a atenção e os sintomas de TDAH em crianças?",
+      "summary": "A exposição ao chumbo está associada a problemas de atenção, hiperatividade e sintomas de TDAH em crianças, com evidências de efeitos em níveis baixos.",
+      "content_text": "A exposição ao chumbo está associada a problemas de atenção, hiperatividade e sintomas de TDAH em crianças, com evidências de efeitos em níveis baixos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/",
+      "title": "Quais são os riscos de chumbo que os trabalhadores de desmonte de navios enfrentam ao cortar aço antigo pintado?",
+      "summary": "Os trabalhadores de desmonte de navios que cortam aço com tinta à base de chumbo inalam fumos e poeiras de chumbo, muitas vezes com pouca proteção; as diretrizes da OIT estabelecem os controles necessários.",
+      "content_text": "Os trabalhadores de desmonte de navios que cortam aço com tinta à base de chumbo inalam fumos e poeiras de chumbo, muitas vezes com pouca proteção; as diretrizes da OIT estabelecem os controles necessários.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/",
+      "title": "Como os pintores de pontes são protegidos contra o chumbo durante o trabalho de repintura?",
+      "summary": "A norma de chumbo na construção civil da OSHA protege os pintores de pontes por meio de avaliação de exposição, contenção, ventilação, respiradores e monitoramento de chumbo no sangue.",
+      "content_text": "A norma de chumbo na construção civil da OSHA protege os pintores de pontes por meio de avaliação de exposição, contenção, ventilação, respiradores e monitoramento de chumbo no sangue.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/",
+      "title": "Por que as oficinas de reparo de radiadores representam um risco de exposição ao chumbo para os filhos dos trabalhadores?",
+      "summary": "O reparo de radiadores aquece solda de chumbo, gerando fumos e poeira que os trabalhadores podem levar para casa na roupa, na pele e em veículos, expondo seus filhos.",
+      "content_text": "O reparo de radiadores aquece solda de chumbo, gerando fumos e poeira que os trabalhadores podem levar para casa na roupa, na pele e em veículos, expondo seus filhos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/",
+      "title": "O chumbo em bebidas destiladas clandestinas em condensadores de radiadores de automóveis pode envenenar os consumidores?",
+      "summary": "Sim: as bebidas espirituosas destiladas ou condensadas através de radiadores de automóveis e equipamentos soldados com chumbo têm causado repetidamente graves envenenamentos por chumbo nos consumidores.",
+      "content_text": "Sim: as bebidas espirituosas destiladas ou condensadas através de radiadores de automóveis e equipamentos soldados com chumbo têm causado repetidamente graves envenenamentos por chumbo nos consumidores.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/",
+      "title": "O que é Daw Tway e como este medicamento tradicional pode expor crianças ao chumbo?",
+      "summary": "O Daw Tway, um medicamento tradicional de Mianmar, apresentou altos níveis de chumbo e causou envenenamento em bebês e crianças de famílias refugiadas.",
+      "content_text": "O Daw Tway, um medicamento tradicional de Mianmar, apresentou altos níveis de chumbo e causou envenenamento em bebês e crianças de famílias refugiadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/",
+      "title": "O que é azarcon e por que esse remédio caseiro representa um risco de envenenamento por chumbo?",
+      "summary": "O azarcon é um remédio tradicional em pó de cor laranja que consiste basicamente em tetróxido de chumbo; administrado a crianças para problemas estomacais, pode causar intoxicação grave por chumbo.",
+      "content_text": "O azarcon é um remédio tradicional em pó de cor laranja que consiste basicamente em tetróxido de chumbo; administrado a crianças para problemas estomacais, pode causar intoxicação grave por chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/",
+      "title": "Por que canos de ferro galvanizado podem acumular chumbo de canos de chumbo a montante?",
+      "summary": "Canos galvanizados a jusante de canos de chumbo podem reter chumbo em seu revestimento de zinco e em camadas de ferrugem, liberando-o por anos após a remoção do cano de chumbo.",
+      "content_text": "Canos galvanizados a jusante de canos de chumbo podem reter chumbo em seu revestimento de zinco e em camadas de ferrugem, liberando-o por anos após a remoção do cano de chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/",
+      "title": "Como o controle de corrosão por ortofosfato reduz o chumbo na água potável?",
+      "summary": "O controle de corrosão por ortofosfato forma uma camada mineral protetora dentro dos canos de chumbo, reduzindo a quantidade de chumbo que se dissolve na água potável.",
+      "content_text": "O controle de corrosão por ortofosfato forma uma camada mineral protetora dentro dos canos de chumbo, reduzindo a quantidade de chumbo que se dissolve na água potável.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/",
+      "title": "Que níveis de triagem de chumbo no solo a EPA recomendou para residências em 2024?",
+      "summary": "Em Janeiro de 2024, a EPA reduziu a orientação de triagem de chumbo em solos residenciais para 200 ppm, e para 100 ppm nos casos em que uma criança também enfrenta outras fontes de chumbo.",
+      "content_text": "Em Janeiro de 2024, a EPA reduziu a orientação de triagem de chumbo em solos residenciais para 200 ppm, e para 100 ppm nos casos em que uma criança também enfrenta outras fontes de chumbo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/",
+      "title": "Quais são os padrões de 2024 da EPA para perigos e liberação de chumbo na poeira em residências?",
+      "summary": "A norma de 2024 da EPA considera qualquer nível detectável de chumbo na poeira de pisos ou parapeitos como um perigo e estabelece a liberação em 5, 40 e 100 microgramas por pé quadrado.",
+      "content_text": "A norma de 2024 da EPA considera qualquer nível detectável de chumbo na poeira de pisos ou parapeitos como um perigo e estabelece a liberação em 5, 40 e 100 microgramas por pé quadrado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/",
+      "title": "O que mudou nas Melhorias da Regra sobre Chumbo e Cobre de 2024 nos Estados Unidos?",
+      "summary": "As Melhorias da Regra sobre Chumbo e Cobre de 2024 da EPA exigem que a maioria dos sistemas substitua os ramais de chumbo em dez anos e reduza o nível de ação para 10 ppb.",
+      "content_text": "As Melhorias da Regra sobre Chumbo e Cobre de 2024 da EPA exigem que a maioria dos sistemas substitua os ramais de chumbo em dez anos e reduza o nível de ação para 10 ppb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/",
+      "title": "Qual é o limite de chumbo estabelecido pela Diretiva de Água Potável da UE para 2036?",
+      "summary": "A Diretiva (UE) 2020/2184 mantém o chumbo na água potável em 10 microgramas por litro por enquanto, tornando-se mais restrita para 5 microgramas por litro a partir de 2036.",
+      "content_text": "A Diretiva (UE) 2020/2184 mantém o chumbo na água potável em 10 microgramas por litro por enquanto, tornando-se mais restrita para 5 microgramas por litro a partir de 2036.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/",
+      "title": "Como a UE restringiu o chumbo no PVC em 2023?",
+      "summary": "O Regulamento (UE) 2023/923 da Comissão restringe o chumbo no PVC a menos de 0.1 por cento em peso, pondo fim aos estabilizantes de chumbo em novos artigos de PVC na UE.",
+      "content_text": "O Regulamento (UE) 2023/923 da Comissão restringe o chumbo no PVC a menos de 0.1 por cento em peso, pondo fim aos estabilizantes de chumbo em novos artigos de PVC na UE.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/",
+      "title": "O que o Anexo XVII do REACH restringe quanto ao chumbo em joias e artigos de consumo?",
+      "summary": "O anexo XVII, entrada 63, do REACH proíbe o chumbo acima de 0.05 por cento em peso em joias e artigos de consumo que possam ser levados à boca, com isenções específicas.",
+      "content_text": "O anexo XVII, entrada 63, do REACH proíbe o chumbo acima de 0.05 por cento em peso em joias e artigos de consumo que possam ser levados à boca, com isenções específicas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/",
+      "title": "Como a Diretiva de Segurança de Brinquedos da UE limita a migração de chumbo nos brinquedos?",
+      "summary": "A Diretiva de Segurança de Brinquedos da UE limita a migração de chumbo nos brinquedos a 2.0 mg/kg em material seco, 0.5 mg/kg em material líquido ou pegajoso e 23 mg/kg em material raspado.",
+      "content_text": "A Diretiva de Segurança de Brinquedos da UE limita a migração de chumbo nos brinquedos a 2.0 mg/kg em material seco, 0.5 mg/kg em material líquido ou pegajoso e 23 mg/kg em material raspado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/",
+      "title": "Quais são os limites dos Estados Unidos para chumbo em produtos infantis sob a CPSIA?",
+      "summary": "Sob a CPSIA, os produtos infantis nos EUA devem conter no máximo 100 ppm de chumbo total, e a tinta ou os revestimentos de superfície neles aplicados são limitados a 90 ppm.",
+      "content_text": "Sob a CPSIA, os produtos infantis nos EUA devem conter no máximo 100 ppm de chumbo total, e a tinta ou os revestimentos de superfície neles aplicados são limitados a 90 ppm.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/",
+      "title": "Por que os kits de teste de chumbo no sangue LeadCare II foram recolhidos em 2021?",
+      "summary": "Os kits LeadCare II foram recolhidos em 2021 porque podiam apresentar resultados de chumbo no sangue falsamente baixos, correndo o risco de não detetar envenenamentos em crianças e na gravidez.",
+      "content_text": "Os kits LeadCare II foram recolhidos em 2021 porque podiam apresentar resultados de chumbo no sangue falsamente baixos, correndo o risco de não detetar envenenamentos em crianças e na gravidez.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/",
+      "title": "O que o recall de purê de maçã com canela de 2023 ensinou aos pais sobre o chumbo nos alimentos infantis?",
+      "summary": "Em 2023, sachês de purê de maçã com canela para crianças pequenas foram recolhidos após crianças apresentarem níveis elevados de chumbo no sangue; a canela adulterada foi a fonte.",
+      "content_text": "Em 2023, sachês de purê de maçã com canela para crianças pequenas foram recolhidos após crianças apresentarem níveis elevados de chumbo no sangue; a canela adulterada foi a fonte.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/",
+      "title": "Como os parceiros podem organizar uma sessão de treinamento da Lead-Free Generation Academy?",
+      "summary": "Os parceiros podem organizar uma sessão de treinamento da Academy ao concordarem primeiro com o público, corpo docente, salvaguarda, local ou arranjos online e termos honestos de certificação.",
+      "content_text": "Os parceiros podem organizar uma sessão de treinamento da Academy ao concordarem primeiro com o público, corpo docente, salvaguarda, local ou arranjos online e termos honestos de certificação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-learners-download-and-share-their-academy-certificate/",
+      "title": "Como os alunos podem baixar e compartilhar seu certificado da Academy?",
+      "summary": "Os alunos baixam ou imprimem seu certificado como um PDF e compartilham o link de verificação ou o código QR para que qualquer pessoa possa verificar o status do registro em tempo real.",
+      "content_text": "Os alunos baixam ou imprimem seu certificado como um PDF e compartilham o link de verificação ou o código QR para que qualquer pessoa possa verificar o status do registro em tempo real.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-happens-if-a-learner-fails-an-academy-exam/",
+      "title": "O que acontece se um aluno reprovar em um exame da Academia?",
+      "summary": "Um aluno que não é aprovado recebe um resultado de \"ainda não\", com tópicos para revisão, mantém acesso aos simulados e pode refazer o exame após sete dias, sem custo adicional.",
+      "content_text": "Um aluno que não é aprovado recebe um resultado de \"ainda não\", com tópicos para revisão, mantém acesso aos simulados e pode refazer o exame após sete dias, sem custo adicional.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/",
+      "title": "Como os alunos podem refazer um exame da Lead-Free Generation Academy?",
+      "summary": "Os alunos podem refazer o exame de Fundamentos após pelo menos sete dias, com um limite de três tentativas oficiais por faculdade a cada 30 dias, e tentativas ilimitadas em simulados.",
+      "content_text": "Os alunos podem refazer o exame de Fundamentos após pelo menos sete dias, com um limite de três tentativas oficiais por faculdade a cada 30 dias, e tentativas ilimitadas em simulados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-are-higher-academy-certificates-not-open-yet/",
+      "title": "Por que os certificados de nível superior da Academia ainda não estão disponíveis?",
+      "summary": "Os certificados de nível superior da Academia ainda não estão disponíveis porque é necessário que existam previamente um Conselho de Avaliação nomeado, rubricas publicadas e mecanismos de salvaguarda.",
+      "content_text": "Os certificados de nível superior da Academia ainda não estão disponíveis porque é necessário que existam previamente um Conselho de Avaliação nomeado, rubricas publicadas e mecanismos de salvaguarda.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/",
+      "title": "Qual é a diferença entre os certificados Foundation e Practitioner?",
+      "summary": "O Foundation certifica o conhecimento avaliado por exame online; o Practitioner certificará a prática real por meio de portfólio e entrevista, e ainda não está disponível.",
+      "content_text": "O Foundation certifica o conhecimento avaliado por exame online; o Practitioner certificará a prática real por meio de portfólio e entrevista, e ainda não está disponível.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-employers-use-lead-free-generation-academy-for-staff-training/",
+      "title": "Podem os empregadores utilizar a Lead-Free Generation Academy para a formação de pessoal?",
+      "summary": "Sim: os empregadores podem utilizar os programas da Academy para a formação de pessoal, com certificados gratuitos de nível não superior que nunca são apresentados como licenças ou acreditação.",
+      "content_text": "Sim: os empregadores podem utilizar os programas da Academy para a formação de pessoal, com certificados gratuitos de nível não superior que nunca são apresentados como licenças ou acreditação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-long-does-a-lead-free-generation-academy-course-take/",
+      "title": "Quanto tempo dura um curso da Lead-Free Generation Academy?",
+      "summary": "O aprendizado na Academy é feito no próprio ritmo, em faixas de curta, média e longa duração, de algumas horas a várias semanas, separadas do exame Foundation de 30 minutos.",
+      "content_text": "O aprendizado na Academy é feito no próprio ritmo, em faixas de curta, média e longa duração, de algumas horas a várias semanas, separadas do exame Foundation de 30 minutos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/",
+      "title": "Que tópicos a Lead-Free Generation Academy aborda além do chumbo?",
+      "summary": "Além do chumbo, a Academia aborda a saúde infantil, escolas, ciclo de vida das baterias, resíduos e EPR, dados e SIG, comunicação de pesquisa e liderança de organizações sem fins lucrativos.",
+      "content_text": "Além do chumbo, a Academia aborda a saúde infantil, escolas, ciclo de vida das baterias, resíduos e EPR, dados e SIG, comunicação de pesquisa e liderança de organizações sem fins lucrativos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/",
+      "title": "Como os leitores podem sugerir um tópico para a Lead-Free Generation?",
+      "summary": "Os leitores podem sugerir um tópico por e-mail com a pergunta, a quem ajudaria e qualquer fonte conhecida; as sugestões são avaliadas com base na necessidade, evidência e sobreposição.",
+      "content_text": "Os leitores podem sugerir um tópico por e-mail com a pergunta, a quem ajudaria e qualquer fonte conhecida; as sugestões são avaliadas com base na necessidade, evidência e sobreposição.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-are-lead-free-generation-articles-reviewed-before-publication/",
+      "title": "Como os artigos da Lead-Free Generation são revisados antes da publicação?",
+      "summary": "Os artigos da Lead-Free Generation são redigidos a partir de fontes nomeadas, verificados quanto a números, qualificadores, salvaguardas e alegações, e corrigidos de forma visível quando estão incorretos.",
+      "content_text": "Os artigos da Lead-Free Generation são redigidos a partir de fontes nomeadas, verificados quanto a números, qualificadores, salvaguardas e alegações, e corrigidos de forma visível quando estão incorretos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-evidence-does-lead-free-generation-publish-about-its-work/",
+      "title": "Que evidências a Lead-Free Generation publica sobre o seu trabalho?",
+      "summary": "A Lead-Free Generation publica o seu estatuto, regulamentos e relatórios de atividades com métodos, separando metas, estimativas modeladas e resultados medidos.",
+      "content_text": "A Lead-Free Generation publica o seu estatuto, regulamentos e relatórios de atividades com métodos, separando metas, estimativas modeladas e resultados medidos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-does-lead-free-generation-choose-countries-to-work-in/",
+      "title": "Como a Lead-Free Generation escolhe os países em que atua?",
+      "summary": "A Lead-Free Generation escolhe os países com base na carga de chumbo em crianças, na força dos parceiros locais, na abertura do governo e na capacidade real, não no valor publicitário.",
+      "content_text": "A Lead-Free Generation escolhe os países com base na carga de chumbo em crianças, na força dos parceiros locais, na abertura do governo e na capacidade real, não no valor publicitário.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/",
+      "title": "O que significam triagem, aconselhamento e encaminhamento na prevenção do chumbo?",
+      "summary": "A triagem encontra crianças expostas, o aconselhamento ajuda as famílias a agir e o encaminhamento conecta-as aos cuidados clínicos e à remoção da fonte; nada disso funciona isoladamente.",
+      "content_text": "A triagem encontra crianças expostas, o aconselhamento ajuda as famílias a agir e o encaminhamento conecta-as aos cuidados clínicos e à remoção da fonte; nada disso funciona isoladamente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-does-lead-free-generation-not-test-children-in-phase-one/",
+      "title": "Por que a Lead-Free Generation não testa crianças na fase um?",
+      "summary": "A Lead-Free Generation não testa crianças na fase um porque a triagem precisa primeiro de governança clínica, laboratórios, consentimento e vias de tratamento.",
+      "content_text": "A Lead-Free Generation não testa crianças na fase um porque a triagem precisa primeiro de governança clínica, laboratórios, consentimento e vias de tratamento.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/",
+      "title": "O solo de um antigo pomar ainda pode conter chumbo proveniente de antigos sprays de arseniato de chumbo?",
+      "summary": "Sim — o arseniato de chumbo pulverizado em pomares décadas atrás deixou chumbo e arsénico na camada superficial do solo que ainda hoje podem exceder os níveis de triagem residencial.",
+      "content_text": "Sim — o arseniato de chumbo pulverizado em pomares décadas atrás deixou chumbo e arsénico na camada superficial do solo que ainda hoje podem exceder os níveis de triagem residencial.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-a-local-chapter-report-its-activities-transparently/",
+      "title": "Como um capítulo local pode relatar suas atividades de forma transparente?",
+      "summary": "Um capítulo local relata de forma transparente ao publicar atividades, dinheiro, salvaguarda e resultados com métodos e falhas, em um cronograma fixo.",
+      "content_text": "Um capítulo local relata de forma transparente ao publicar atividades, dinheiro, salvaguarda e resultados com métodos e falhas, em um cronograma fixo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/",
+      "title": "Fragmentos de projétil deixados no corpo podem causar intoxicação por chumbo anos depois?",
+      "summary": "Sim — fragmentos de projétil retidos podem se dissolver lentamente e envenenar o hospedeiro anos depois; informe seu clínico sobre a lesão se os sintomas aparecerem.",
+      "content_text": "Sim — fragmentos de projétil retidos podem se dissolver lentamente e envenenar o hospedeiro anos depois; informe seu clínico sobre a lesão se os sintomas aparecerem.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-translators-help-lead-free-generation-reach-more-families/",
+      "title": "Como os tradutores podem ajudar a Lead-Free Generation a alcançar mais famílias?",
+      "summary": "Os tradutores ajudam ao levar orientações sobre chumbo precisas e em linguagem simples para os próprios idiomas das famílias, revisadas por falantes com literacia em saúde antes da publicação.",
+      "content_text": "Os tradutores ajudam ao levar orientações sobre chumbo precisas e em linguagem simples para os próprios idiomas das famílias, revisadas por falantes com literacia em saúde antes da publicação.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/",
+      "title": "Profissionais podem ser voluntários online para a Lead-Free Generation Organization?",
+      "summary": "Sim: profissionais podem ser voluntários online em tradução, edição, dados, design, pesquisa e mentoria, com entregas definidas e sem manuseio de dados de crianças.",
+      "content_text": "Sim: profissionais podem ser voluntários online em tradução, edição, dados, design, pesquisa e mentoria, com entregas definidas e sem manuseio de dados de crianças.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-students-volunteer-for-lead-poisoning-prevention/",
+      "title": "Como os estudantes podem ser voluntários na prevenção do envenenamento por chumbo?",
+      "summary": "Os estudantes podem ser voluntários por meio de projetos no campus, tradução, trabalho de dados e comunicações e atividades comunitárias supervisionadas, com o respeito à salvaguarda.",
+      "content_text": "Os estudantes podem ser voluntários por meio de projetos no campus, tradução, trabalho de dados e comunicações e atividades comunitárias supervisionadas, com o respeito à salvaguarda.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/",
+      "title": "A fundição ou recarga de projéteis de chumbo em casa é um risco de chumbo para crianças?",
+      "summary": "Sim — a fundição e a recarga de chumbo em casa criam poeira e fumaça onde as crianças vivem; o CDC dos EUA lista a fundição de projéteis como um risco de chumbo para a família.",
+      "content_text": "Sim — a fundição e a recarga de chumbo em casa criam poeira e fumaça onde as crianças vivem; o CDC dos EUA lista a fundição de projéteis como um risco de chumbo para a família.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/",
+      "title": "Como os voluntários podem realizar uma visita de checklist de uma casa segura contra o chumbo?",
+      "summary": "Os voluntários podem realizar uma visita de checklist de uma casa segura contra o chumbo apenas com treinamento, consentimento, um supervisor nomeado, salvaguarda e rotas de encaminhamento reais estabelecidas.",
+      "content_text": "Os voluntários podem realizar uma visita de checklist de uma casa segura contra o chumbo apenas com treinamento, consentimento, um supervisor nomeado, salvaguarda e rotas de encaminhamento reais estabelecidas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/",
+      "title": "Como os agentes comunitários de saúde podem identificar riscos de chumbo durante as visitas domiciliares?",
+      "summary": "Os agentes comunitários de saúde identificam riscos de chumbo em visitas domiciliares por meio de observação estruturada e perguntas sobre tinta, poeira, solo, trabalho, cerâmica e remédios.",
+      "content_text": "Os agentes comunitários de saúde identificam riscos de chumbo em visitas domiciliares por meio de observação estruturada e perguntas sobre tinta, poeira, solo, trabalho, cerâmica e remédios.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-should-a-lead-awareness-campaign-include/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-should-a-lead-awareness-campaign-include/",
+      "title": "O que uma campanha de conscientização sobre o chumbo deve incluir?",
+      "summary": "Uma campanha de conscientização sobre o chumbo precisa de uma fonte local identificada, ações domésticas concretas, mensageiros de confiança, rotas de testagem e medidas de mudança publicadas.",
+      "content_text": "Uma campanha de conscientização sobre o chumbo precisa de uma fonte local identificada, ações domésticas concretas, mensageiros de confiança, rotas de testagem e medidas de mudança publicadas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-teachers-teach-children-about-lead-safety/",
+      "title": "Como os professores podem ensinar as crianças sobre a segurança contra o chumbo?",
+      "summary": "Os professores ensinam a segurança contra o chumbo por meio da lavagem das mãos, rotinas de limpeza úmida, identificação de fontes sem coleta de amostras e envolvimento dos pais, adaptados à idade das crianças.",
+      "content_text": "Os professores ensinam a segurança contra o chumbo por meio da lavagem das mãos, rotinas de limpeza úmida, identificação de fontes sem coleta de amostras e envolvimento dos pais, adaptados à idade das crianças.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/",
+      "title": "Como os jornalistas podem cobrir o envenenamento infantil por chumbo de forma responsável?",
+      "summary": "Jornalistas cobrem o envenenamento infantil por chumbo de forma responsável ao obter números com precisão, proteger a identidade das crianças, evitar o estigma e acompanhar a solução.",
+      "content_text": "Jornalistas cobrem o envenenamento infantil por chumbo de forma responsável ao obter números com precisão, proteger a identidade das crianças, evitar o estigma e acompanhar a solução.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-artificial-christmas-trees/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-artificial-christmas-trees/",
+      "title": "Existe chumbo em árvores de Natal artificiais?",
+      "summary": "Algumas árvores de Natal artificiais mais antigas utilizavam PVC estabilizado com chumbo que pode desprender poeira contendo chumbo; árvores modernas regulamentadas têm muito menos probabilidade de o fazer.",
+      "content_text": "Algumas árvores de Natal artificiais mais antigas utilizavam PVC estabilizado com chumbo que pode desprender poeira contendo chumbo; árvores modernas regulamentadas têm muito menos probabilidade de o fazer.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/",
+      "title": "Quais são os novos limites de chumbo no local de trabalho da UE para 2026–2029?",
+      "summary": "A Diretiva (EU) 2024/869 reduz o limite de chumbo no ar no local de trabalho em cinco vezes para 0.03 mg/m³ e reduz gradualmente o chumbo no sangue de 70 para 30, e depois para 15 µg/100 ml até 2029.",
+      "content_text": "A Diretiva (EU) 2024/869 reduz o limite de chumbo no ar no local de trabalho em cinco vezes para 0.03 mg/m³ e reduz gradualmente o chumbo no sangue de 70 para 30, e depois para 15 µg/100 ml até 2029.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "date_modified": "2026-12-25T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/pt/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/pt/updates/how-can-local-government-partner-with-lead-free-generation-organization/",
@@ -11464,8 +14173,8 @@
       "id": "https://leadfreegeneration.org/pt/updates/who-is-prof-duong-van-sinh/",
       "url": "https://leadfreegeneration.org/pt/updates/who-is-prof-duong-van-sinh/",
       "title": "Quem é Prof Duong Van Sinh?",
-      "summary": "Prof Duong Van Sinh é um cientista ambiental vietnamita, diretor da filial do RIDES na Cidade de Ho Chi Minh e presidente do Conselho Científico do Instituto RIDES, que fundou a Lead-Free Generation Organization em 2026 e a lidera hoje, sob o lema Keeping Lead Out of Children's Blood.",
-      "content_text": "Prof Duong Van Sinh é um cientista ambiental vietnamita, diretor da filial do RIDES na Cidade de Ho Chi Minh e presidente do Conselho Científico do Instituto RIDES, que fundou a Lead-Free Generation Organization em 2026 e a lidera hoje, sob o lema Keeping Lead Out of Children's Blood.",
+      "summary": "Prof Duong Van Sinh é um cientista ambiental vietnamita que fundou a Lead-Free Generation Organization em 2026 e a lidera hoje, sob o lema Keeping Lead Out of Children's Blood.",
+      "content_text": "Prof Duong Van Sinh é um cientista ambiental vietnamita que fundou a Lead-Free Generation Organization em 2026 e a lidera hoje, sob o lema Keeping Lead Out of Children's Blood.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-17T00:00:00+00:00",

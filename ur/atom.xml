@@ -1,17 +1,1823 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ur">
   <title>Lead-Free Generation Organization — اپ ڈیٹس</title>
-  <subtitle>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں سات سو بہتر وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</subtitle>
+  <subtitle>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں نو سو ایک وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</subtitle>
   <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/" />
   <link href="https://leadfreegeneration.org/ur/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ur/atom.xml</id>
-  <updated>2026-12-24T00:00:00+00:00</updated>
+  <updated>2026-12-25T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="بچوں میں سیسے کا زہر" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>والو ریگولیٹڈ سیسہ تیزابی بیٹری میں آکسیجن ری کمبینیشن چکر کیسے کام کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>VRLA بیٹری میں، مثبت پلیٹ سے آکسیجن منفی تک پھیلتی ہے اور وہاں دوبارہ مل جاتی ہے، لہٰذا پانی محفوظ رہتا ہے اور خلیہ سیل رہتا ہے۔</summary>
+    <content type="text">VRLA بیٹری میں، مثبت پلیٹ سے آکسیجن منفی تک پھیلتی ہے اور وہاں دوبارہ مل جاتی ہے، لہٰذا پانی محفوظ رہتا ہے اور خلیہ سیل رہتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ تیزابی بیٹری کی منفی پلیٹ میں ایکسپینڈرز کیا کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-do-expanders-do-in-the-negative-plate-of-a-lead-acid-battery/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایکسپینڈرز اسفنج سیسے کو سائیکلنگ کے دوران مسام دار اور فعال رکھتے ہیں؛ ان کے بغیر منفی پلیٹ گھنی ہو جاتی ہے، سلفیٹ ہو جاتی ہے اور تیزی سے گنجائش کھو دیتی ہے۔</summary>
+    <content type="text">ایکسپینڈرز اسفنج سیسے کو سائیکلنگ کے دوران مسام دار اور فعال رکھتے ہیں؛ ان کے بغیر منفی پلیٹ گھنی ہو جاتی ہے، سلفیٹ ہو جاتی ہے اور تیزی سے گنجائش کھو دیتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ تیزابی بیٹری کی تیاری میں پلیٹ کیورنگ کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-plate-curing-in-lead-acid-battery-manufacture/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کیورنگ پیسٹ شدہ پلیٹوں کو دنوں تک گرم اور مرطوب رکھتی ہے تاکہ بنیادی سیسے کے سلفیٹ کرسٹل بڑھیں اور فارمیشن سے پہلے پیسٹ کو گرڈ سے باندھیں۔</summary>
+    <content type="text">کیورنگ پیسٹ شدہ پلیٹوں کو دنوں تک گرم اور مرطوب رکھتی ہے تاکہ بنیادی سیسے کے سلفیٹ کرسٹل بڑھیں اور فارمیشن سے پہلے پیسٹ کو گرڈ سے باندھیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ تیزابی بیٹری کی تیاری میں فارمیشن چارجنگ کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-formation-charging-in-lead-acid-battery-manufacture/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>فارمیشن پہلا چارج ہے: یہ کیور شدہ پیسٹ کو مثبت پلیٹوں پر سیسے کے ڈائی آکسائیڈ اور منفی پر اسفنج سیسے میں تبدیل کرتی ہے، جس سے بیٹری کی گنجائش پیدا ہوتی ہے۔</summary>
+    <content type="text">فارمیشن پہلا چارج ہے: یہ کیور شدہ پیسٹ کو مثبت پلیٹوں پر سیسے کے ڈائی آکسائیڈ اور منفی پر اسفنج سیسے میں تبدیل کرتی ہے، جس سے بیٹری کی گنجائش پیدا ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>بیٹری پلیٹوں کے لیے بارٹن پاٹ میں سیسے والا آکسائیڈ کیسے بنایا جاتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-is-leady-oxide-made-in-a-barton-pot-for-battery-plates/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>بارٹن پاٹ سیسے کو پگھلاتا ہے، اسے گرم ہوا میں بوندوں میں ہلاتا ہے اور ان کی سطحوں کو آکسائڈائز کرتا ہے، جس سے بیٹری پیسٹ کے لیے سیسے والا آکسائیڈ پاؤڈر بنتا ہے۔</summary>
+    <content type="text">بارٹن پاٹ سیسے کو پگھلاتا ہے، اسے گرم ہوا میں بوندوں میں ہلاتا ہے اور ان کی سطحوں کو آکسائڈائز کرتا ہے، جس سے بیٹری پیسٹ کے لیے سیسے والا آکسائیڈ پاؤڈر بنتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>خشک چارج شدہ سیسہ تیزابی بیٹری کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-a-dry-charged-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-a-dry-charged-lead-acid-battery/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>خشک چارج شدہ بیٹری فیکٹری میں فارم، دھوئی اور خشک کی جاتی ہے اور تیزاب کے بغیر بھیجی جاتی ہے؛ الیکٹرولائٹ شامل کرنے سے یہ فعال ہو جاتی ہے، جس سے طویل شیلف لائف ملتی ہے۔</summary>
+    <content type="text">خشک چارج شدہ بیٹری فیکٹری میں فارم، دھوئی اور خشک کی جاتی ہے اور تیزاب کے بغیر بھیجی جاتی ہے؛ الیکٹرولائٹ شامل کرنے سے یہ فعال ہو جاتی ہے، جس سے طویل شیلف لائف ملتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ تیزابی بیٹریوں میں پیوکرٹ کا قانون کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-peukerts-law-in-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-peukerts-law-in-lead-acid-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>پیوکرٹ کا قانون بیان کرتا ہے کہ جیسے ڈسچارج کرنٹ بڑھتا ہے، سیسہ تیزابی بیٹری کی قابل استعمال گنجائش سادہ ایمپیئر گھنٹے کے حساب سے آگے بڑھ کر کیسے گرتی ہے۔</summary>
+    <content type="text">پیوکرٹ کا قانون بیان کرتا ہے کہ جیسے ڈسچارج کرنٹ بڑھتا ہے، سیسہ تیزابی بیٹری کی قابل استعمال گنجائش سادہ ایمپیئر گھنٹے کے حساب سے آگے بڑھ کر کیسے گرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا سیسے کی نمائش موتیا بند کے خطرے کو بڑھا سکتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-exposure-raise-the-risk-of-cataracts/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-exposure-raise-the-risk-of-cataracts/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>بزرگ مردوں کے ایک مطالعے میں، ہڈی میں سب سے زیادہ مجموعی سیسہ رکھنے والوں میں موتیا بند کا خطرہ سب سے کم رکھنے والوں کے مقابلے میں تقریباً تین گنا تھا۔</summary>
+    <content type="text">بزرگ مردوں کے ایک مطالعے میں، ہڈی میں سب سے زیادہ مجموعی سیسہ رکھنے والوں میں موتیا بند کا خطرہ سب سے کم رکھنے والوں کے مقابلے میں تقریباً تین گنا تھا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا سیسے کی نمائش مردوں میں نطفے کے معیار کو کم کر سکتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-exposure-reduce-sperm-quality-in-men/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-exposure-reduce-sperm-quality-in-men/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: ATSDR نطفے کی تعداد، ارتکاز، حرکت اور زندہ رہنے کی صلاحیت میں کمی کو مردوں میں سیسے کے تولیدی اثرات میں شامل کرتا ہے، جو خون میں سیسے کی بلند سطح پر سب سے واضح ہوتے ہیں۔</summary>
+    <content type="text">جی ہاں: ATSDR نطفے کی تعداد، ارتکاز، حرکت اور زندہ رہنے کی صلاحیت میں کمی کو مردوں میں سیسے کے تولیدی اثرات میں شامل کرتا ہے، جو خون میں سیسے کی بلند سطح پر سب سے واضح ہوتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>برٹن لائنز اور سیسے کا قولنج کیا ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-are-burton-lines-and-lead-colic/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-are-burton-lines-and-lead-colic/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>برٹن لائنز سیسے کے سلفائیڈ سے مسوڑھوں پر نیلی سیاہ لکیر ہیں؛ سیسے کا قولنج خون میں بلند سیسے پر قبض کے ساتھ شدید وقفے وقفے سے پیٹ کا درد ہے۔</summary>
+    <content type="text">برٹن لائنز سیسے کے سلفائیڈ سے مسوڑھوں پر نیلی سیاہ لکیر ہیں؛ سیسے کا قولنج خون میں بلند سیسے پر قبض کے ساتھ شدید وقفے وقفے سے پیٹ کا درد ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا تمباکو کا دھواں بچوں کو سیسے سے متاثر کر سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-tobacco-smoke-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-tobacco-smoke-expose-children-to-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: امریکی سروے کے اعداد دوسروں کے دھوئیں کی نمائش کو بچوں کے خون میں زیادہ سیسے سے جوڑتے ہیں، سب سے زیادہ متاثر گروپ سب سے کم متاثر گروپ سے 28% اوپر ہے۔</summary>
+    <content type="text">جی ہاں: امریکی سروے کے اعداد دوسروں کے دھوئیں کی نمائش کو بچوں کے خون میں زیادہ سیسے سے جوڑتے ہیں، سب سے زیادہ متاثر گروپ سب سے کم متاثر گروپ سے 28% اوپر ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسے کی فضائی آلودگی کا نقشہ بنانے کے لیے کائی کیسے استعمال ہوتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-is-moss-used-to-map-lead-air-pollution/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-is-moss-used-to-map-lead-air-pollution/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کائی کی جڑیں نہیں ہوتیں اور وہ ہوا اور بارش سے دھاتیں جذب کرتی ہے، اس لیے ہزاروں مقامات پر کائی کا تجزیہ یورپ بھر میں فضائی سیسے کے جماؤ کا نقشہ بناتا ہے۔</summary>
+    <content type="text">کائی کی جڑیں نہیں ہوتیں اور وہ ہوا اور بارش سے دھاتیں جذب کرتی ہے، اس لیے ہزاروں مقامات پر کائی کا تجزیہ یورپ بھر میں فضائی سیسے کے جماؤ کا نقشہ بناتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسے کی گولی کے ٹکڑے گنجے عقابوں کو کیسے زہر دیتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-lead-bullet-fragments-poison-bald-eagles/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-lead-bullet-fragments-poison-bald-eagles/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>گنجے عقاب سیسے کی گولی کے ٹکڑوں سے بھری ہرن کی لاشیں اور آنتوں کے ڈھیر کھاتے ہیں؛ سوئی کے سر کے برابر ٹکڑا عقاب کو مار سکتا ہے۔</summary>
+    <content type="text">گنجے عقاب سیسے کی گولی کے ٹکڑوں سے بھری ہرن کی لاشیں اور آنتوں کے ڈھیر کھاتے ہیں؛ سوئی کے سر کے برابر ٹکڑا عقاب کو مار سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسے کا گولہ بارود کیلیفورنیا کے کنڈورز کو کیسے زہر دیتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-lead-ammunition-poison-california-condors/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-lead-ammunition-poison-california-condors/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کنڈور سیسے کی گولی کے ٹکڑوں والی لاشیں اور آنتوں کے ڈھیر کھاتے ہیں؛ آئسوٹوپ کے نشانات ان کے خون میں موجود سیسے کو گولہ بارود سے ملاتے ہیں۔</summary>
+    <content type="text">کنڈور سیسے کی گولی کے ٹکڑوں والی لاشیں اور آنتوں کے ڈھیر کھاتے ہیں؛ آئسوٹوپ کے نشانات ان کے خون میں موجود سیسے کو گولہ بارود سے ملاتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایسٹ شکاگو کے USS لیڈ مقام پر خاندانوں کے ساتھ کیا ہوا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-happened-to-families-at-the-uss-lead-site-in-east-chicago/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایسٹ شکاگو کے ویسٹ کیلومیٹ ہاؤسنگ کمپلیکس کے خاندان سیسے سے آلودہ مٹی پر رہتے تھے؛ 1,000 سے زیادہ رہائشی منتقل کیے گئے اور کمپلیکس منہدم کر دیا گیا۔</summary>
+    <content type="text">ایسٹ شکاگو کے ویسٹ کیلومیٹ ہاؤسنگ کمپلیکس کے خاندان سیسے سے آلودہ مٹی پر رہتے تھے؛ 1,000 سے زیادہ رہائشی منتقل کیے گئے اور کمپلیکس منہدم کر دیا گیا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایڈاہو کے بنکر ہل سیسے کے مقام پر کیا ہوا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-happened-at-the-bunker-hill-lead-site-in-idaho/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>بنکر ہل میں، ایک صدی کی کان کنی اور پگھلانے کے عمل نے ایڈاہو کی سلور ویلی کو آلودہ کر دیا؛ EPA کی سپر فنڈ صفائی نے بچوں کے خون میں سیسہ آدھے سے زیادہ کم کر دیا ہے۔</summary>
+    <content type="text">بنکر ہل میں، ایک صدی کی کان کنی اور پگھلانے کے عمل نے ایڈاہو کی سلور ویلی کو آلودہ کر دیا؛ EPA کی سپر فنڈ صفائی نے بچوں کے خون میں سیسہ آدھے سے زیادہ کم کر دیا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>نیو جرسی کا قانون سیسے کی سروس لائنوں کی تبدیلی کے لیے کیا تقاضا کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-new-jersey-law-require-for-replacing-lead-service-lines/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>نیو جرسی کا 2021 کا قانون ہر کمیونٹی واٹر سسٹم سے تقاضا کرتا ہے کہ وہ اپنی سروس لائنوں کی فہرست بنائے اور دس سالوں کے اندر، جولائی 2031 تک، تمام سیسے کی لائنیں تبدیل کر دے۔</summary>
+    <content type="text">نیو جرسی کا 2021 کا قانون ہر کمیونٹی واٹر سسٹم سے تقاضا کرتا ہے کہ وہ اپنی سروس لائنوں کی فہرست بنائے اور دس سالوں کے اندر، جولائی 2031 تک، تمام سیسے کی لائنیں تبدیل کر دے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>مشی گن نے فلنٹ کے بعد اپنے سیسے اور تانبے کے قاعدے کو کیسے سخت کیا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-michigan-tighten-its-lead-and-copper-rule-after-flint/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>مشی گن کا 2018 کا قاعدہ 20 سالوں کے اندر سیسے کی سروس لائنوں کی مکمل تبدیلی کا تقاضا کرتا ہے، جزوی تبدیلی پر پابندی لگاتا ہے، اور 2025 سے ایکشن لیول کو گھٹا کر 12 ppb کر دیا۔</summary>
+    <content type="text">مشی گن کا 2018 کا قاعدہ 20 سالوں کے اندر سیسے کی سروس لائنوں کی مکمل تبدیلی کا تقاضا کرتا ہے، جزوی تبدیلی پر پابندی لگاتا ہے، اور 2025 سے ایکشن لیول کو گھٹا کر 12 ppb کر دیا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>بھارت نے 2016 میں گھریلو پینٹ میں سیسے کو کیسے محدود کیا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-india-limit-lead-in-household-paint-in-2016/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-india-limit-lead-in-household-paint-in-2016/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>بھارت کے 2016 کے قواعد 90 ppm سے زیادہ سیسے والے گھریلو اور آرائشی پینٹ کی ممانعت کرتے ہیں، اس کا لیبل لگانا لازم قرار دیتے ہیں، اور مجاز اداروں سے سالانہ ٹیسٹنگ کا تقاضا کرتے ہیں۔</summary>
+    <content type="text">بھارت کے 2016 کے قواعد 90 ppm سے زیادہ سیسے والے گھریلو اور آرائشی پینٹ کی ممانعت کرتے ہیں، اس کا لیبل لگانا لازم قرار دیتے ہیں، اور مجاز اداروں سے سالانہ ٹیسٹنگ کا تقاضا کرتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ECHA نے پورے EU میں گولہ بارود میں سیسے پر پابندی کے لیے کیا تجویز پیش کی؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-did-echa-propose-to-restrict-lead-in-ammunition-across-the-eu/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ECHA نے پورے یورپی اتحاد میں شکار اور بیرونی کھیلوں کی فائرنگ کے بیشتر سیسے والے گولہ بارود، اور مچھلی پکڑنے کے وزنوں اور چاروں میں سیسے کو بتدریج ختم کرنے کی تجویز پیش کی۔</summary>
+    <content type="text">ECHA نے پورے یورپی اتحاد میں شکار اور بیرونی کھیلوں کی فائرنگ کے بیشتر سیسے والے گولہ بارود، اور مچھلی پکڑنے کے وزنوں اور چاروں میں سیسے کو بتدریج ختم کرنے کی تجویز پیش کی۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>والدین کیسے جانچ سکتے ہیں کہ آیا کوئی کھلونا سیسے کی وجہ سے واپس منگوایا گیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-parents-check-whether-a-toy-has-been-recalled-for-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>CPSC کے واپسی کے ڈیٹا بیس میں برانڈ اور ماڈل نمبر سے تلاش کریں، اور SaferProducts.gov جانچیں؛ مطابقت ملنے کا مطلب ہے کھلونا استعمال کرنا بند کریں اور بتائے گئے حل پر عمل کریں۔</summary>
+    <content type="text">CPSC کے واپسی کے ڈیٹا بیس میں برانڈ اور ماڈل نمبر سے تلاش کریں، اور SaferProducts.gov جانچیں؛ مطابقت ملنے کا مطلب ہے کھلونا استعمال کرنا بند کریں اور بتائے گئے حل پر عمل کریں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>گھر پر زیورات بنانے اور دھات ڈھالنے سے سیسے کے کیا خطرات پیدا ہوتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-risks-come-from-home-jewellery-making-and-metal-casting/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>گھر پر سیسے والی دھاتوں کو پگھلانا، ڈھالنا، گھسنا اور چمکانا ایسا دھواں اور گرد پیدا کرتا ہے جو وہاں جم جاتی ہے جہاں بچے رہتے، کھاتے اور کھیلتے ہیں۔</summary>
+    <content type="text">گھر پر سیسے والی دھاتوں کو پگھلانا، ڈھالنا، گھسنا اور چمکانا ایسا دھواں اور گرد پیدا کرتا ہے جو وہاں جم جاتی ہے جہاں بچے رہتے، کھاتے اور کھیلتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ماہرین آثار قدیمہ قدیم ہڈیوں اور دانتوں میں سیسہ کیسے ناپتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-archaeologists-measure-lead-in-ancient-bones-and-teeth/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ماہرین آثار قدیمہ دانت کے اینامل میں سیسے کا ارتکاز اور آئسوٹوپ تناسب ناپتے ہیں، بچپن کی نمائش کا ریکارڈ محفوظ کرتے ہوئے جو تدفین کی آلودگی کے خلاف مزاحم ہے۔</summary>
+    <content type="text">ماہرین آثار قدیمہ دانت کے اینامل میں سیسے کا ارتکاز اور آئسوٹوپ تناسب ناپتے ہیں، بچپن کی نمائش کا ریکارڈ محفوظ کرتے ہوئے جو تدفین کی آلودگی کے خلاف مزاحم ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا ورثے کے قواعد کے تحت تاریخی عمارتوں پر سیسے کا رنگ رہ سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-paint-remain-on-historic-buildings-under-heritage-rules/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ہاں: امریکی تحفظ کی رہنمائی سالم سیسے کے رنگ کو وہاں رہنے دیتی ہے جہاں وہ خطرہ نہ ہو، سب کچھ اتارنے کے بجائے خراب سطحوں کا علاج کرتے ہوئے۔</summary>
+    <content type="text">ہاں: امریکی تحفظ کی رہنمائی سالم سیسے کے رنگ کو وہاں رہنے دیتی ہے جہاں وہ خطرہ نہ ہو، سب کچھ اتارنے کے بجائے خراب سطحوں کا علاج کرتے ہوئے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ڈاکٹر سیسے کی نمائش میں زنک پروٹوپورفیرین کیوں جانچتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-do-doctors-check-zinc-protoporphyrin-in-lead-exposure/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیسہ اس انزائم کو روکتا ہے جو ہیم میں آئرن داخل کرتا ہے، اس لیے اس کے بجائے زنک داخل ہوتا ہے؛ بلند زنک پروٹوپورفیرین ہفتوں کی نمایاں نمائش کا اشارہ دیتا ہے۔</summary>
+    <content type="text">سیسہ اس انزائم کو روکتا ہے جو ہیم میں آئرن داخل کرتا ہے، اس لیے اس کے بجائے زنک داخل ہوتا ہے؛ بلند زنک پروٹوپورفیرین ہفتوں کی نمایاں نمائش کا اشارہ دیتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>عام صنعت اور تعمیرات میں سیسے کے لیے OSHA کی قابل اجازت نمائش کی حدیں کیا ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-are-osha-s-permissible-exposure-limits-for-lead-in-general-industry-and-construction/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>OSHA ہوا میں سیسے کو عام صنعت اور تعمیرات دونوں میں 8 گھنٹے میں 50 مائیکروگرام فی مکعب میٹر تک محدود کرتا ہے، کارروائی کی سطح 30 کے ساتھ۔</summary>
+    <content type="text">OSHA ہوا میں سیسے کو عام صنعت اور تعمیرات دونوں میں 8 گھنٹے میں 50 مائیکروگرام فی مکعب میٹر تک محدود کرتا ہے، کارروائی کی سطح 30 کے ساتھ۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>NIOSH ABLES کے ذریعے بڑوں کے خون میں سیسے کی سطحوں کا سراغ کیسے لگاتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-niosh-track-adult-blood-lead-levels-through-ables/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ABLES ریاست پر مبنی نگرانی کا پروگرام ہے: لیبارٹریاں بڑوں کے خون میں سیسے کے نتائج ریاستی محکمہ صحت کو رپورٹ کرتی ہیں، جو رجحانات NIOSH کے ساتھ بانٹتے ہیں۔</summary>
+    <content type="text">ABLES ریاست پر مبنی نگرانی کا پروگرام ہے: لیبارٹریاں بڑوں کے خون میں سیسے کے نتائج ریاستی محکمہ صحت کو رپورٹ کرتی ہیں، جو رجحانات NIOSH کے ساتھ بانٹتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسے کی نمائش کے طبی انتظام کے لیے WHO رہنما خط کیا سفارش کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-the-who-guideline-for-clinical-management-of-lead-exposure-recommend/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>WHO کا 2021 کا رہنما خط سیسے سے متاثر بچوں اور بڑوں میں ذریعہ ہٹانے، غذائیت اور چیلیشن کے لیے خون میں سیسے کی حدیں مقرر کرتا ہے۔</summary>
+    <content type="text">WHO کا 2021 کا رہنما خط سیسے سے متاثر بچوں اور بڑوں میں ذریعہ ہٹانے، غذائیت اور چیلیشن کے لیے خون میں سیسے کی حدیں مقرر کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>CDC سیسے اور دودھ پلانے کے بارے میں کیا مشورہ دیتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-cdc-advise-about-lead-and-breastfeeding/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-cdc-advise-about-lead-and-breastfeeding/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>CDC ماں کے خون میں سیسہ 40 مائیکروگرام فی ڈیسی لیٹر سے نیچے ہونے پر دودھ پلانے، 5 سے شیر خوار کی نگرانی، اور 40 یا اس سے زیادہ پر پمپ کر کے ضائع کرنے کا مشورہ دیتا ہے۔</summary>
+    <content type="text">CDC ماں کے خون میں سیسہ 40 مائیکروگرام فی ڈیسی لیٹر سے نیچے ہونے پر دودھ پلانے، 5 سے شیر خوار کی نگرانی، اور 40 یا اس سے زیادہ پر پمپ کر کے ضائع کرنے کا مشورہ دیتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>بچپن میں سیسے کی زہر آلودگی کے لیے سکسی مر کے ساتھ چیلیشن تھراپی کب استعمال ہوتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/when-is-chelation-therapy-with-succimer-used-for-childhood-lead-poisoning/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>WHO 10 سال یا اس سے کم عمر کے بچے کے لیے خون میں سیسے کی سطح 45 مائیکروگرام فی ڈیسی لیٹر یا اس سے زیادہ پر چیلیشن کی سفارش کرتا ہے؛ سکسی مر معمول کا زبانی ایجنٹ ہے۔</summary>
+    <content type="text">WHO 10 سال یا اس سے کم عمر کے بچے کے لیے خون میں سیسے کی سطح 45 مائیکروگرام فی ڈیسی لیٹر یا اس سے زیادہ پر چیلیشن کی سفارش کرتا ہے؛ سکسی مر معمول کا زبانی ایجنٹ ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Lanphear کے مجموعی تجزیے نے سیسے اور بچوں کے IQ کے بارے میں خیالات کیسے بدلے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-the-lanphear-pooled-analysis-change-views-on-lead-and-childrens-iq/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Lanphear کے 2005 کے مجموعی تجزیے نے دکھایا کہ بچوں کا IQ خون میں سیسے کی کم سطحوں پر سب سے تیزی سے گرتا ہے، کوئی محفوظ حد شناخت نہیں ہوئی۔</summary>
+    <content type="text">Lanphear کے 2005 کے مجموعی تجزیے نے دکھایا کہ بچوں کا IQ خون میں سیسے کی کم سطحوں پر سب سے تیزی سے گرتا ہے، کوئی محفوظ حد شناخت نہیں ہوئی۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>پیرووسکائٹ شمسی ٹیکنالوجی سیسے کا سوال کیوں اٹھاتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-does-perovskite-solar-technology-raise-a-lead-question/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-does-perovskite-solar-technology-raise-a-lead-question/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سب سے مؤثر پیرووسکائٹ شمسی خلیے سیسے کے ہیلائیڈ جاذب کا استعمال کرتے ہیں؛ اگر خراب ماڈیول بارش سے ملے تو حل پذیر سیسے کے مرکبات رس سکتے ہیں۔</summary>
+    <content type="text">سب سے مؤثر پیرووسکائٹ شمسی خلیے سیسے کے ہیلائیڈ جاذب کا استعمال کرتے ہیں؛ اگر خراب ماڈیول بارش سے ملے تو حل پذیر سیسے کے مرکبات رس سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>پرانے CRT ٹیلی ویژن اور مانیٹر کے شیشے میں کتنا سیسہ ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-is-in-old-crt-television-and-monitor-glass/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-is-in-old-crt-television-and-monitor-glass/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایک پرانے رنگین CRT میں پاؤنڈوں سیسہ ہوتا ہے، زیادہ تر اس کے فنل شیشے اور فرٹ میں، اسی لیے EPA ضائع شدہ CRT شیشے کو خطرناک فضلہ کے طور پر منظم کرتی ہے۔</summary>
+    <content type="text">ایک پرانے رنگین CRT میں پاؤنڈوں سیسہ ہوتا ہے، زیادہ تر اس کے فنل شیشے اور فرٹ میں، اسی لیے EPA ضائع شدہ CRT شیشے کو خطرناک فضلہ کے طور پر منظم کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا باغ کے پائپ پینے کے پانی میں سیسہ رسا سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-garden-hoses-leach-lead-into-drinking-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-garden-hoses-leach-lead-into-drinking-water/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ہاں: جانچ میں کچھ PVC باغ کے پائپوں میں سیسہ اور ان میں کھڑے رہنے والے پانی میں 13 سے 20 ppb سیسہ ملا، اس لیے پائپ کا پانی پینے کا پانی نہیں ہے۔</summary>
+    <content type="text">ہاں: جانچ میں کچھ PVC باغ کے پائپوں میں سیسہ اور ان میں کھڑے رہنے والے پانی میں 13 سے 20 ppb سیسہ ملا، اس لیے پائپ کا پانی پینے کا پانی نہیں ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>اسکول کے پینے کے پانی میں سیسے کے لیے EPA کا 3Ts پروگرام کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-the-epa-3ts-programme-for-lead-in-school-drinking-water/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>EPA کا 3Ts — تربیت، جانچ اور کارروائی — ایک رضاکارانہ ٹول کٹ ہے جو اسکولوں اور بچوں کی دیکھ بھال کی سہولتوں کو پینے کے پانی میں سیسہ تلاش کرنے اور اسے ٹھیک کرنے میں مدد دیتی ہے۔</summary>
+    <content type="text">EPA کا 3Ts — تربیت، جانچ اور کارروائی — ایک رضاکارانہ ٹول کٹ ہے جو اسکولوں اور بچوں کی دیکھ بھال کی سہولتوں کو پینے کے پانی میں سیسہ تلاش کرنے اور اسے ٹھیک کرنے میں مدد دیتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ریاستہائے متحدہ کے آبی نظاموں کو اکتوبر 2024 تک سیسے کی سروس لائنوں کی فہرست کیوں بنانی پڑی؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-did-united-states-water-systems-have-to-inventory-lead-service-lines-by-october-2024/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>EPA کی سیسے اور تانبے کے قاعدے کی ترامیم نے آبی نظاموں کے لیے لازم کیا کہ وہ سیسے کے پائپ تلاش کرنے کے لیے 16 اکتوبر 2024 تک ہر سروس لائن کی فہرست بنائیں۔</summary>
+    <content type="text">EPA کی سیسے اور تانبے کے قاعدے کی ترامیم نے آبی نظاموں کے لیے لازم کیا کہ وہ سیسے کے پائپ تلاش کرنے کے لیے 16 اکتوبر 2024 تک ہر سروس لائن کی فہرست بنائیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>NSF/ANSI 61 اور NSF/ANSI 372 پلمبنگ پروڈکٹس میں سیسے کے بارے میں کیا تصدیق کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-do-nsf-ansi-61-and-nsf-ansi-372-certify-about-lead-in-plumbing-products/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>NSF/ANSI 372 پروڈکٹ کے وزنی اوسط سیسے کی مقدار کی تصدیق کرتا ہے؛ NSF/ANSI 61 یہ جانچتا ہے کہ پروڈکٹ درحقیقت پینے کے پانی میں کیا خارج کرتی ہے۔</summary>
+    <content type="text">NSF/ANSI 372 پروڈکٹ کے وزنی اوسط سیسے کی مقدار کی تصدیق کرتا ہے؛ NSF/ANSI 61 یہ جانچتا ہے کہ پروڈکٹ درحقیقت پینے کے پانی میں کیا خارج کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>2011 سے ریاستہائے متحدہ کے قانون کے تحت پلمبنگ کے لیے سیسے سے پاک کا کیا مطلب ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-lead-free-mean-for-plumbing-under-united-states-law-since-2011/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>2011 سے، امریکی قانون میں سیسے سے پاک پلمبنگ کا مطلب ان سطحوں پر جنہیں پانی چھوتا ہے 0.25% سے زیادہ نہ ہونے والا وزنی اوسط سیسہ ہے۔</summary>
+    <content type="text">2011 سے، امریکی قانون میں سیسے سے پاک پلمبنگ کا مطلب ان سطحوں پر جنہیں پانی چھوتا ہے 0.25% سے زیادہ نہ ہونے والا وزنی اوسط سیسہ ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ویتنام سجاوٹی پینٹ کے لیے سیسے کی کیا حد مقرر کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-limit-does-vietnam-set-for-decorative-paint/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ویتنام کا QCVN 08:2020/BCT پینٹ میں سیسے کو اس کے پہلے پانچ سال کے لیے 600 ppm تک محدود کرتا ہے، جو 1 جولائی 2027 سے آگے سخت ہو کر 90 ppm ہو جائے گا۔</summary>
+    <content type="text">ویتنام کا QCVN 08:2020/BCT پینٹ میں سیسے کو اس کے پہلے پانچ سال کے لیے 600 ppm تک محدود کرتا ہے، جو 1 جولائی 2027 سے آگے سخت ہو کر 90 ppm ہو جائے گا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>IPEN دنیا بھر میں فروخت ہونے والے سیسے کے پینٹ کی جانچ کیسے کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-ipen-test-lead-paint-sold-around-the-world/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-ipen-test-lead-paint-sold-around-the-world/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>IPEN کے شراکت دار مقامی دکانوں سے نیا پینٹ خریدتے ہیں اور لیبارٹریوں میں اس کے کل سیسے کی جانچ کرتے ہیں، نتائج کا موازنہ صحت کی ایجنسیوں کی تجویز کردہ 90 ppm حد سے کرتے ہیں۔</summary>
+    <content type="text">IPEN کے شراکت دار مقامی دکانوں سے نیا پینٹ خریدتے ہیں اور لیبارٹریوں میں اس کے کل سیسے کی جانچ کرتے ہیں، نتائج کا موازنہ صحت کی ایجنسیوں کی تجویز کردہ 90 ppm حد سے کرتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ویتنام کے ڈونگ مائی گاؤں میں سیسے کی ری سائیکلنگ نے بچوں کو کیسے نمائش میں ڈالا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-lead-recycling-in-dong-mai-village-in-vietnam-expose-children/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ڈونگ مائی میں، 2011 کے ایک مطالعے میں جانچے گئے ہر بچے کے خون میں سیسے کی سطح زیادہ تھی، اور 28% بچے 45 مائیکروگرام فی ڈیسی لیٹر کے برابر یا اس سے اوپر تھے۔</summary>
+    <content type="text">ڈونگ مائی میں، 2011 کے ایک مطالعے میں جانچے گئے ہر بچے کے خون میں سیسے کی سطح زیادہ تھی، اور 28% بچے 45 مائیکروگرام فی ڈیسی لیٹر کے برابر یا اس سے اوپر تھے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ہرکولینیم، مسوری میں Doe Run سمیلٹر کی بندش نے کیا بدلا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-did-the-doe-run-smelter-closure-in-herculaneum-missouri-change/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Doe Run نے وفاقی رضامندی کے حکم نامے کے تحت 2013 کے آخر تک اپنا ہرکولینیم سیسے کا سمیلٹر بند کر دیا، جس سے وہاں ایک صدی کے بعد بنیادی سیسے کی سمیلٹنگ ختم ہو گئی۔</summary>
+    <content type="text">Doe Run نے وفاقی رضامندی کے حکم نامے کے تحت 2013 کے آخر تک اپنا ہرکولینیم سیسے کا سمیلٹر بند کر دیا، جس سے وہاں ایک صدی کے بعد بنیادی سیسے کی سمیلٹنگ ختم ہو گئی۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایران میں سیسے کی ملاوٹ والی افیون نے استعمال کرنے والوں کو کیسے زہر دیا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-lead-adulterated-opium-poison-users-in-iran/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-lead-adulterated-opium-poison-users-in-iran/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایران میں 2016 میں، وزن بڑھانے کے لیے سیسے کی ملاوٹ والی افیون نے استعمال کرنے والوں کے خون میں سیسہ 1,124 مائیکروگرام فی ڈیسی لیٹر تک پہنچا دیا اور شدید پیٹ درد پیدا کیا۔</summary>
+    <content type="text">ایران میں 2016 میں، وزن بڑھانے کے لیے سیسے کی ملاوٹ والی افیون نے استعمال کرنے والوں کے خون میں سیسہ 1,124 مائیکروگرام فی ڈیسی لیٹر تک پہنچا دیا اور شدید پیٹ درد پیدا کیا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>فن کے مواد میں سیسے کے لیے LHAMA لیبل لگانے کا قاعدہ کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-the-lhama-labelling-rule-for-lead-in-art-materials/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>LHAMA کے تحت، امریکہ میں فروخت ہونے والے فن کے مواد کو ماہر زہریات کے جائزے اور ASTM D-4236 کی مطابقت کے بیان کی ضرورت ہوتی ہے؛ دائمی خطرات پر لیبل لگانا ضروری ہے۔</summary>
+    <content type="text">LHAMA کے تحت، امریکہ میں فروخت ہونے والے فن کے مواد کو ماہر زہریات کے جائزے اور ASTM D-4236 کی مطابقت کے بیان کی ضرورت ہوتی ہے؛ دائمی خطرات پر لیبل لگانا ضروری ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>افغان پریشر کوکرز نے کنگ کاؤنٹی میں سیسے کی وارننگ کیوں پیدا کی؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-did-afghan-pressure-cookers-raise-a-lead-warning-in-king-county/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کنگ کاؤنٹی نے خبردار کیا کہ کچھ درآمد شدہ افغان پریشر کوکرز خوراک میں زیادہ سیسہ خارج کرتے تھے، اور خاندانوں کو انہیں استعمال کرنا بند کرنے کا مشورہ دیا۔</summary>
+    <content type="text">کنگ کاؤنٹی نے خبردار کیا کہ کچھ درآمد شدہ افغان پریشر کوکرز خوراک میں زیادہ سیسہ خارج کرتے تھے، اور خاندانوں کو انہیں استعمال کرنا بند کرنے کا مشورہ دیا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>FDA نے درآمد شدہ املی اور میکسیکن طرز کی کینڈی میں سیسے کے بارے میں کیوں خبردار کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-has-the-fda-warned-about-lead-in-imported-tamarind-and-mexican-style-candy/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>FDA کی رہنمائی چھوٹے بچوں کے اکثر کھانے والی کینڈی میں سیسے کی حد 0.1 ppm مقرر کرتی ہے، جب درآمد شدہ میکسیکن طرز کی کینڈی میں لپیٹنے والے کاغذ، مرچ اور نمک سے سیسہ آیا تھا۔</summary>
+    <content type="text">FDA کی رہنمائی چھوٹے بچوں کے اکثر کھانے والی کینڈی میں سیسے کی حد 0.1 ppm مقرر کرتی ہے، جب درآمد شدہ میکسیکن طرز کی کینڈی میں لپیٹنے والے کاغذ، مرچ اور نمک سے سیسہ آیا تھا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ٹیٹو کی سیاہیوں پر یورپی یونین کی پابندی سیسے کے بارے میں کیا تقاضا کرتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-the-eu-restriction-on-tattoo-inks-require-for-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>4 جنوری 2022 سے، یورپی یونین کے REACH اندراج 75 نے ٹیٹو کی سیاہیوں اور مستقل میک اپ میں سیسے کی حد وزن کے لحاظ سے 0.00007% مقرر کر دی ہے، جو تقریباً 0.7 ppm ہے۔</summary>
+    <content type="text">4 جنوری 2022 سے، یورپی یونین کے REACH اندراج 75 نے ٹیٹو کی سیاہیوں اور مستقل میک اپ میں سیسے کی حد وزن کے لحاظ سے 0.00007% مقرر کر دی ہے، جو تقریباً 0.7 ppm ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایف ڈی اے (FDA) نے بالوں کے رنگوں میں لیڈ ایسیٹیٹ پر پابندی کیوں لگائی؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-did-the-fda-ban-lead-acetate-in-hair-dyes/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایف ڈی اے نے بالوں کے رنگوں میں شامل کیے جانے والے اجزاء کی فہرست سے لیڈ ایسیٹیٹ کو نکال دیا ہے، جس سے ریاستہائے متحدہ میں فروخت ہونے والے بتدریج رنگت بدلنے والے ہیئر ڈائیز میں اس کا استعمال ختم ہو گیا ہے۔</summary>
+    <content type="text">ایف ڈی اے نے بالوں کے رنگوں میں شامل کیے جانے والے اجزاء کی فہرست سے لیڈ ایسیٹیٹ کو نکال دیا ہے، جس سے ریاستہائے متحدہ میں فروخت ہونے والے بتدریج رنگت بدلنے والے ہیئر ڈائیز میں اس کا استعمال ختم ہو گیا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>واشنگتن کی ریاست باورچی خانے کے برتنوں میں سیسے کو کیسے محدود کرتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-washington-state-limit-lead-in-cookware/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-washington-state-limit-lead-in-cookware/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>واشنگتن نے 2026 سے المونیم اور پیتل کے باورچی خانے کے برتنوں میں سیسے کی حد 90 ppm مقرر کی ہے، 2027 سے جان بوجھ کر شامل کیے گئے سیسے پر پابندی عائد کی ہے، اور پھر ہنڈیوں اور توازوں کے لیے مزید سختی کی ہے۔</summary>
+    <content type="text">واشنگتن نے 2026 سے المونیم اور پیتل کے باورچی خانے کے برتنوں میں سیسے کی حد 90 ppm مقرر کی ہے، 2027 سے جان بوجھ کر شامل کیے گئے سیسے پر پابندی عائد کی ہے، اور پھر ہنڈیوں اور توازوں کے لیے مزید سختی کی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیلیفورنیا میں کھانا پکانے کے برتنوں پر سیسے سے متعلق کیا انتباہات درکار ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-warnings-does-california-require-on-cookware/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-warnings-does-california-require-on-cookware/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کیلیفورنیا میں کھانا پکانے کے برتنوں میں سیسے پر پابندی نہیں ہے؛ 2024 سے AB 1200 کے تحت مینوفیکچررز کے لیے یہ لازمی ہے کہ وہ لیبل اور آن لائن جان بوجھ کر شامل کیے گئے سیسے کا نام تحریر کریں۔</summary>
+    <content type="text">کیلیفورنیا میں کھانا پکانے کے برتنوں میں سیسے پر پابندی نہیں ہے؛ 2024 سے AB 1200 کے تحت مینوفیکچررز کے لیے یہ لازمی ہے کہ وہ لیبل اور آن لائن جان بوجھ کر شامل کیے گئے سیسے کا نام تحریر کریں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین کی ویٹ لینڈز (آبی علاقوں) میں سیسے کے چھروں پر پابندی کا کیا تقاضا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-the-eu-ban-on-lead-shot-over-wetlands-require/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کمیشن ریگولیشن (EU) 2021/57 یورپی یونین کی ویٹ لینڈز میں اور ان سے 100 میٹر کے اندر سیسے کے چھروں کے استعمال اور انہیں ساتھ رکھنے پر پابندی عائد کرتی ہے، جس سے آبی پرندوں کا تحفظ ہوتا ہے۔</summary>
+    <content type="text">کمیشن ریگولیشن (EU) 2021/57 یورپی یونین کی ویٹ لینڈز میں اور ان سے 100 میٹر کے اندر سیسے کے چھروں کے استعمال اور انہیں ساتھ رکھنے پر پابندی عائد کرتی ہے، جس سے آبی پرندوں کا تحفظ ہوتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ ری سائیکلنگ میں الیکٹرو وننگ (electrowinning) کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-electrowinning-in-lead-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-electrowinning-in-lead-recycling/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>الیکٹرو وننگ بیٹری پیسٹ یا سکریپ سے لیڈ کو تیزاب میں تحلیل کرتی ہے اور برقی کرنٹ کا استعمال کرتے ہوئے اسے کیتھوڈز پر خالص دھات کی شکل میں جماتی ہے۔</summary>
+    <content type="text">الیکٹرو وننگ بیٹری پیسٹ یا سکریپ سے لیڈ کو تیزاب میں تحلیل کرتی ہے اور برقی کرنٹ کا استعمال کرتے ہوئے اسے کیتھوڈز پر خالص دھات کی شکل میں جماتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>بیٹری ری سائیکلنگ سے پہلے لیڈ پیسٹ کو ڈی سلفورائز کیسے کیا جاتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-is-lead-paste-desulfurized-before-battery-recycling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-is-lead-paste-desulfurized-before-battery-recycling/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ڈی سلفورائزیشن، سمیلٹنگ سے پہلے الکلی کے ذریعے بیٹری پیسٹ میں موجود لیڈ سلفیٹ کو کاربونیٹ یا آکسائیڈ میں تبدیل کرتی ہے، جس سے سلفر کے اخراج میں کمی آتی ہے۔</summary>
+    <content type="text">ڈی سلفورائزیشن، سمیلٹنگ سے پہلے الکلی کے ذریعے بیٹری پیسٹ میں موجود لیڈ سلفیٹ کو کاربونیٹ یا آکسائیڈ میں تبدیل کرتی ہے، جس سے سلفر کے اخراج میں کمی آتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ریلوے سگنلنگ کے نظام لیڈ ایسڈ اسٹینڈ بائی بیٹریوں پر کیوں انحصار کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-do-railway-signalling-systems-rely-on-lead-acid-standby-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ریلوے سگنلنگ میں لیڈ ایسڈ اسٹینڈ بائی بیٹریاں اس لیے استعمال کی جاتی ہیں کیونکہ بجلی کی بندش کے دوران سگنلنگ کا محفوظ رہنا ضروری ہے، اور فلوٹ سروس ثابت شدہ اور قابلِ نگرانی ہے۔</summary>
+    <content type="text">ریلوے سگنلنگ میں لیڈ ایسڈ اسٹینڈ بائی بیٹریاں اس لیے استعمال کی جاتی ہیں کیونکہ بجلی کی بندش کے دوران سگنلنگ کا محفوظ رہنا ضروری ہے، اور فلوٹ سروس ثابت شدہ اور قابلِ نگرانی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ہوائی جہاز کی لیڈ ایسڈ بیٹریاں کار کی بیٹریوں سے کیسے مختلف ہوتی ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-aircraft-lead-acid-batteries-differ-from-car-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ہوائی جہاز کی لیڈ ایسڈ بیٹریاں ایوی ایشن کے معیارات کے مطابق بنائی، وینٹ کی جاتی، ٹیسٹ کی جاتی اور ان کی دیکھ بھال کی جاتی ہے، جس میں صلاحیت (capacity) کے سخت چیک اور تبدیلی کے اصول شامل ہوتے ہیں۔</summary>
+    <content type="text">ہوائی جہاز کی لیڈ ایسڈ بیٹریاں ایوی ایشن کے معیارات کے مطابق بنائی، وینٹ کی جاتی، ٹیسٹ کی جاتی اور ان کی دیکھ بھال کی جاتی ہے، جس میں صلاحیت (capacity) کے سخت چیک اور تبدیلی کے اصول شامل ہوتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>اسٹارٹ-اسٹاپ کار بیٹریوں میں ڈائنامک چارج ایکسیپٹنس کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-dynamic-charge-acceptance-in-start-stop-car-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ڈائنامک چارج ایکسیپٹنس (DCA) اس بات کی پیمائش کرتی ہے کہ بیٹری ری جنریٹو بریکنگ کے مختصر چارج پلسز کو کتنی اچھی طرح جذب کرتی ہے؛ یہ اسٹارٹ-اسٹاپ ایندھن کی بچت کا تعین کرتی ہے۔</summary>
+    <content type="text">ڈائنامک چارج ایکسیپٹنس (DCA) اس بات کی پیمائش کرتی ہے کہ بیٹری ری جنریٹو بریکنگ کے مختصر چارج پلسز کو کتنی اچھی طرح جذب کرتی ہے؛ یہ اسٹارٹ-اسٹاپ ایندھن کی بچت کا تعین کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>فورک لفٹ بیٹریوں کے لیے سنگل پوائنٹ واٹرنگ سسٹم کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-a-single-point-watering-system-for-forklift-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-a-single-point-watering-system-for-forklift-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایک سنگل پوائنٹ واٹرنگ سسٹم فورک لفٹ بیٹری کے تمام سیلز کو لیول والوز کے ساتھ ایک فل پوائنٹ سے جوڑتا ہے، جس سے پانی ڈالنے کا عمل تیز اور محفوظ ہو جاتا ہے۔</summary>
+    <content type="text">ایک سنگل پوائنٹ واٹرنگ سسٹم فورک لفٹ بیٹری کے تمام سیلز کو لیول والوز کے ساتھ ایک فل پوائنٹ سے جوڑتا ہے، جس سے پانی ڈالنے کا عمل تیز اور محفوظ ہو جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ ایسڈ بیٹریوں کو ذخیرہ کرنے کے لیے اسپل کنٹینمنٹ پیلیٹس اور بنڈز کیسے کام کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-spill-containment-pallets-and-bunds-work-for-stored-lead-acid-batteries/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>اسپل پیلیٹس اور بنڈز ثانوی کنٹینمنٹ (حفاظتی رکاوٹ) ہیں جو لیک ہونے والی بیٹریوں سے نکلنے والے تیزاب کو جمع کر لیتے ہیں، تاکہ اسے تلف کرنے تک مٹی اور نالیوں میں جانے سے روکا جا سکے۔</summary>
+    <content type="text">اسپل پیلیٹس اور بنڈز ثانوی کنٹینمنٹ (حفاظتی رکاوٹ) ہیں جو لیک ہونے والی بیٹریوں سے نکلنے والے تیزاب کو جمع کر لیتے ہیں، تاکہ اسے تلف کرنے تک مٹی اور نالیوں میں جانے سے روکا جا سکے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>آبدوزوں میں لیڈ ایسڈ بیٹریاں کیسے استعمال ہوتی ہیں اور وینٹیلیشن کیوں اہم ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-are-lead-acid-batteries-used-on-submarines-and-why-is-ventilation-critical/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>روایتی آبدوزیں زیرِ آب نقل و حرکت کے لیے لیڈ ایسڈ بیٹریوں کے بڑے بینک استعمال کرتی ہیں؛ وینٹیلیشن اس لیے اہم ہے کیونکہ چارجنگ کے دوران ہائیڈروجن اور تیزابی دھند خارج ہوتی ہے۔</summary>
+    <content type="text">روایتی آبدوزیں زیرِ آب نقل و حرکت کے لیے لیڈ ایسڈ بیٹریوں کے بڑے بینک استعمال کرتی ہیں؛ وینٹیلیشن اس لیے اہم ہے کیونکہ چارجنگ کے دوران ہائیڈروجن اور تیزابی دھند خارج ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ڈیٹا سینٹرز اب بھی بیک اپ پاور کے لیے لیڈ-ایسڈ بیٹریوں کا استعمال کیوں کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-do-data-centres-still-use-lead-acid-batteries-for-backup-power/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ڈیٹا سینٹرز اپنی ثابت شدہ وشوسنییتا (reliability)، متوقع خرابی، کم قیمت اور پختہ ری سائیکلنگ کے نظام کی وجہ سے لیڈ-ایسڈ یو پی ایس (UPS) بیٹریاں رکھتے ہیں، حالانکہ لیتھیم-آئن کے متبادل بڑھ رہے ہیں۔</summary>
+    <content type="text">ڈیٹا سینٹرز اپنی ثابت شدہ وشوسنییتا (reliability)، متوقع خرابی، کم قیمت اور پختہ ری سائیکلنگ کے نظام کی وجہ سے لیڈ-ایسڈ یو پی ایس (UPS) بیٹریاں رکھتے ہیں، حالانکہ لیتھیم-آئن کے متبادل بڑھ رہے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>بائی پولر لیڈ ایسڈ بیٹری کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-a-bipolar-lead-acid-battery/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-a-bipolar-lead-acid-battery/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایک بائی پولر لیڈ ایسڈ بیٹری سیلز کو مشترکہ پلیٹوں پر ترتیب دیتی ہے، جس کا ایک رخ مثبت اور دوسرا منفی ہوتا ہے، جو مزاحمت اور وزن کو کم کرتا ہے۔</summary>
+    <content type="text">ایک بائی پولر لیڈ ایسڈ بیٹری سیلز کو مشترکہ پلیٹوں پر ترتیب دیتی ہے، جس کا ایک رخ مثبت اور دوسرا منفی ہوتا ہے، جو مزاحمت اور وزن کو کم کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ ایسڈ بیٹری کا سیپریٹر کس چیز سے بنتا ہے اور یہ کیوں اہم ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-a-lead-acid-battery-separator-made-of-and-why-does-it-matter/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیپریٹرز فلڈڈ بیٹریوں میں مائکرو پورس پولی تھیلین یا اے جی ایم (AGM) ڈیزائن میں گلاس فائبر میٹ پر مشتمل ہوتے ہیں، جو شارٹ سرکٹ کو روکتے ہوئے تیزابی آئنوں کو گزرنے دیتے ہیں۔</summary>
+    <content type="text">سیپریٹرز فلڈڈ بیٹریوں میں مائکرو پورس پولی تھیلین یا اے جی ایم (AGM) ڈیزائن میں گلاس فائبر میٹ پر مشتمل ہوتے ہیں، جو شارٹ سرکٹ کو روکتے ہوئے تیزابی آئنوں کو گزرنے دیتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>برفانی کور (ice cores) رومی دور سے پیٹرول کے دور تک سیسے کی آلودگی کو کیسے ظاہر کرتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-ice-cores-show-lead-pollution-from-roman-times-to-the-petrol-era/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>برفانی کور (ice cores) ہوا میں موجود سیسے کو تاریخ وار تہوں میں محفوظ رکھتے ہیں، جو رومی دور میں دھات پگھلانے اور پھر سیسے والے پیٹرول کے استعمال سے بڑھتی ہوئی آلودگی کو ظاہر کرتے ہیں، اور بعد ازاں اس میں کمی کو بھی دکھاتے ہیں۔</summary>
+    <content type="text">برفانی کور (ice cores) ہوا میں موجود سیسے کو تاریخ وار تہوں میں محفوظ رکھتے ہیں، جو رومی دور میں دھات پگھلانے اور پھر سیسے والے پیٹرول کے استعمال سے بڑھتی ہوئی آلودگی کو ظاہر کرتے ہیں، اور بعد ازاں اس میں کمی کو بھی دکھاتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا سیسہ دریاؤں اور جھیلوں کی تہہ میں موجود تلچھٹ (sediments) میں جمع ہو سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-sediments-at-the-bottom-of-rivers-and-lakes/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: سیسہ ذرات کے ساتھ جڑ کر دریاؤں اور جھیلوں کی تہہ میں بیٹھ جاتا ہے، جہاں یہ دہائیوں تک موجود رہتا ہے اور سیلاب یا ڈریجنگ (تہہ کی کھدائی) کے ذریعے دوبارہ متحرک ہو سکتا ہے۔</summary>
+    <content type="text">جی ہاں: سیسہ ذرات کے ساتھ جڑ کر دریاؤں اور جھیلوں کی تہہ میں بیٹھ جاتا ہے، جہاں یہ دہائیوں تک موجود رہتا ہے اور سیلاب یا ڈریجنگ (تہہ کی کھدائی) کے ذریعے دوبارہ متحرک ہو سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا گندم کے آٹے میں سیسہ (لیڈ) موجود ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/is-there-lead-in-wheat-flour/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/is-there-lead-in-wheat-flour/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>گندم کا آٹا مٹی اور ماحولیاتی اثرات کی وجہ سے سیسے کی معمولی مقدار کا حامل ہو سکتا ہے؛ ایف ڈی اے (FDA) کی نگرانی اس کا سراغ لگاتی ہے، اور ریگولیٹڈ سپلائی میں اس کی سطح کم ہوتی ہے۔</summary>
+    <content type="text">گندم کا آٹا مٹی اور ماحولیاتی اثرات کی وجہ سے سیسے کی معمولی مقدار کا حامل ہو سکتا ہے؛ ایف ڈی اے (FDA) کی نگرانی اس کا سراغ لگاتی ہے، اور ریگولیٹڈ سپلائی میں اس کی سطح کم ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کوڈیکس مصالحہ جات اور دیگر غذائی اشیاء کے لیے سیسے (لیڈ) کی کیا حدیں مقرر کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-limits-does-codex-set-for-spices-and-other-foods/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کوڈیکس کا آلودگی سے متعلق معیار غذائی اشیاء میں سیسے کی زیادہ سے زیادہ مقدار کا تعین کرتا ہے، جو حکومتوں اور تاجروں کو مصالحہ جات اور دیگر اشیاء کے لیے ایک مشترکہ حوالہ فراہم کرتا ہے۔</summary>
+    <content type="text">کوڈیکس کا آلودگی سے متعلق معیار غذائی اشیاء میں سیسے کی زیادہ سے زیادہ مقدار کا تعین کرتا ہے، جو حکومتوں اور تاجروں کو مصالحہ جات اور دیگر اشیاء کے لیے ایک مشترکہ حوالہ فراہم کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایف ڈی اے (FDA) کا &#x27;کلوزر ٹو زیرو&#x27; (Closer to Zero) منصوبہ بچوں کے کھانے میں سیسے (lead) کے لیے ایکشن لیولز کیسے طے کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-fdas-closer-to-zero-plan-set-action-levels-for-lead-in-baby-food/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایف ڈی اے کے &#x27;کلوزر ٹو زیرو&#x27; منصوبے نے بچوں کے زیادہ تر کھانوں کے لیے 10 ppb اور جڑ والی سبزیوں اور خشک اناج کے لیے 20 ppb کے ایکشن لیولز طے کیے ہیں۔</summary>
+    <content type="text">ایف ڈی اے کے &#x27;کلوزر ٹو زیرو&#x27; منصوبے نے بچوں کے زیادہ تر کھانوں کے لیے 10 ppb اور جڑ والی سبزیوں اور خشک اناج کے لیے 20 ppb کے ایکشن لیولز طے کیے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین کے قانون میں خوراک میں سیسے (lead) کی زیادہ سے زیادہ مقدار کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-maximum-levels-for-lead-in-food-does-eu-law-set/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کمیشن ریگولیشن (EU) 2023/915 خوراک کے لحاظ سے سیسے کی زیادہ سے زیادہ مقدار کا تعین کرتی ہے، جو مائع شیر خوار فارمولا میں 0.010 mg/kg سے شروع ہوتی ہے۔</summary>
+    <content type="text">کمیشن ریگولیشن (EU) 2023/915 خوراک کے لحاظ سے سیسے کی زیادہ سے زیادہ مقدار کا تعین کرتی ہے، جو مائع شیر خوار فارمولا میں 0.010 mg/kg سے شروع ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا شراب میں سیسہ (lead) ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/is-there-lead-in-wine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/is-there-lead-in-wine/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>شراب میں مٹی، دھول اور آلات سے سیسے کے معمولی اثرات ہو سکتے ہیں؛ یورپی یونین کا قانون 2022 کی فصل اور اس کے بعد سے شراب میں سیسے کی مقدار کو 0.10 mg/kg تک محدود کرتا ہے۔</summary>
+    <content type="text">شراب میں مٹی، دھول اور آلات سے سیسے کے معمولی اثرات ہو سکتے ہیں؛ یورپی یونین کا قانون 2022 کی فصل اور اس کے بعد سے شراب میں سیسے کی مقدار کو 0.10 mg/kg تک محدود کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا میپل سیرپ میں سیسہ (lead) ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/is-there-lead-in-maple-syrup/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/is-there-lead-in-maple-syrup/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>میپل سیرپ پرانے جستی (galvanised) ڈبوں، سیسے سے ٹانکا لگائے گئے آلات اور ماحولیاتی اثرات سے سیسہ جذب کر سکتا ہے؛ جدید فوڈ گریڈ آلات اس کی سطح کو کم رکھتے ہیں۔</summary>
+    <content type="text">میپل سیرپ پرانے جستی (galvanised) ڈبوں، سیسے سے ٹانکا لگائے گئے آلات اور ماحولیاتی اثرات سے سیسہ جذب کر سکتا ہے؛ جدید فوڈ گریڈ آلات اس کی سطح کو کم رکھتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا کھیل کے میدانوں میں استعمال ہونے والی ربڑ ملچ میں سیسہ (lead) ہو سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-rubber-mulch-on-playgrounds-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-rubber-mulch-on-playgrounds-contain-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ری سائیکل شدہ ٹائروں سے بنی ربڑ ملچ میں سیسہ ہو سکتا ہے؛ کھیل کے میدانوں کے بارے میں فیصلوں میں اس کے ماخذ، حالت، نمائش سے متعلق تحقیق اور متبادل کا جائزہ لیا جانا چاہیے۔</summary>
+    <content type="text">ری سائیکل شدہ ٹائروں سے بنی ربڑ ملچ میں سیسہ ہو سکتا ہے؛ کھیل کے میدانوں کے بارے میں فیصلوں میں اس کے ماخذ، حالت، نمائش سے متعلق تحقیق اور متبادل کا جائزہ لیا جانا چاہیے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>جنگل کی آگ کی راکھ جلنے والے محلوں میں سیسے (lead) کے خطرات کو کیسے بدل دیتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-do-wildfire-ashes-change-lead-risks-in-burned-neighbourhoods/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جلنے والی عمارتوں سے نکلنے والی جنگل کی آگ کی راکھ پینٹ اور گھریلو اشیاء سے سیسے کو مرتکز کر سکتی ہے، اس لیے راکھ اور ملبہ سیسے سے آلودہ ہو سکتا ہے۔</summary>
+    <content type="text">جلنے والی عمارتوں سے نکلنے والی جنگل کی آگ کی راکھ پینٹ اور گھریلو اشیاء سے سیسے کو مرتکز کر سکتی ہے، اس لیے راکھ اور ملبہ سیسے سے آلودہ ہو سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>مٹی کی دھلائی آلودہ زمین سے سیسہ (لیڈ) کو کیسے ختم کرتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-soil-washing-remove-lead-from-contaminated-land/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-soil-washing-remove-lead-from-contaminated-land/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>مٹی کی دھلائی پانی، علیحدگی اور بعض اوقات کیمیائی اخراج کا استعمال کرتی ہے تاکہ سیسے کو تلف کرنے کے لیے ایک چھوٹے باریک حصے میں مرتکز کیا جا سکے۔</summary>
+    <content type="text">مٹی کی دھلائی پانی، علیحدگی اور بعض اوقات کیمیائی اخراج کا استعمال کرتی ہے تاکہ سیسے کو تلف کرنے کے لیے ایک چھوٹے باریک حصے میں مرتکز کیا جا سکے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا پودے فائٹو ریمیڈیشن (phytoremediation) کے ذریعے آلودہ مٹی سے سیسہ (lead) کو ختم کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-plants-remove-lead-from-contaminated-soil-through-phytoremediation/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>پودے مٹی میں سیسے کو مستحکم کر سکتے ہیں اور کچھ پودے اسے آہستہ آہستہ جذب بھی کرتے ہیں، لیکن سیسے کی نقل و حرکت میں کمی کی وجہ سے فائٹو ریمیڈیشن بنیادی طور پر ایک طویل مدتی حفاظتی اقدام ہے۔</summary>
+    <content type="text">پودے مٹی میں سیسے کو مستحکم کر سکتے ہیں اور کچھ پودے اسے آہستہ آہستہ جذب بھی کرتے ہیں، لیکن سیسے کی نقل و حرکت میں کمی کی وجہ سے فائٹو ریمیڈیشن بنیادی طور پر ایک طویل مدتی حفاظتی اقدام ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ (سیسہ) کے خاتمے کے بعد کلیئرنس ٹیسٹنگ کیا ہے اور اسے کسے کرنا چاہیے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-clearance-testing-after-lead-abatement-and-who-should-do-it/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کلیئرنس ٹیسٹنگ لیڈ کے کام کے بعد آزادانہ طور پر دھول کے نمونے لینے کا عمل ہے، جسے ایک تصدیق شدہ انسپکٹر یا رسک اسیسر انجام دیتا ہے جو لیڈ ختم کرنے والی فرم سے آزاد ہو۔</summary>
+    <content type="text">کلیئرنس ٹیسٹنگ لیڈ کے کام کے بعد آزادانہ طور پر دھول کے نمونے لینے کا عمل ہے، جسے ایک تصدیق شدہ انسپکٹر یا رسک اسیسر انجام دیتا ہے جو لیڈ ختم کرنے والی فرم سے آزاد ہو۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایک XRF اینالائزر پینٹ کو ہٹائے بغیر سیسے (lead) کی پیمائش کیسے کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-an-xrf-analyser-measure-lead-in-paint-without-removing-it/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایک XRF اینالائزر پینٹ پر ایکس رے (X-rays) ڈالتا ہے اور سیسے کے ایٹموں سے خارج ہونے والی فلوروسینس کی پیمائش کرتا ہے، جس سے چند سیکنڈ سے چند منٹ کے اندر پینٹ میں موجود سیسے کی مقدار کا پتہ چل جاتا ہے۔</summary>
+    <content type="text">ایک XRF اینالائزر پینٹ پر ایکس رے (X-rays) ڈالتا ہے اور سیسے کے ایٹموں سے خارج ہونے والی فلوروسینس کی پیمائش کرتا ہے، جس سے چند سیکنڈ سے چند منٹ کے اندر پینٹ میں موجود سیسے کی مقدار کا پتہ چل جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>میڈیکیڈ (Medicaid) میں شامل بچوں کا خون میں سیسے (lead) کا ٹیسٹ کن عمروں میں ہونا چاہیے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/at-what-ages-should-medicaid-enrolled-children-receive-blood-lead-tests/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>میڈیکیڈ کے تحت 12 اور 24 ماہ کی عمر میں خون میں سیسے کا ٹیسٹ کروانا لازمی ہے، اس کے علاوہ جن بچوں کا کوئی ریکارڈ موجود نہ ہو، ان کا 24 سے 72 ماہ کی عمر کے درمیان ایک کیچ اپ (catch-up) ٹیسٹ کروانا ضروری ہے۔</summary>
+    <content type="text">میڈیکیڈ کے تحت 12 اور 24 ماہ کی عمر میں خون میں سیسے کا ٹیسٹ کروانا لازمی ہے، اس کے علاوہ جن بچوں کا کوئی ریکارڈ موجود نہ ہو، ان کا 24 سے 72 ماہ کی عمر کے درمیان ایک کیچ اپ (catch-up) ٹیسٹ کروانا ضروری ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا سیسے (lead) کا اثر بچے کی اسکول کے لیے تیاری اور ٹیسٹ کے اسکور پر پڑ سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-a-childs-school-readiness-and-test-scores/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: بچپن میں سیسے کا اثر اسکول کے لیے کم تیاری، کم آئی کیو (IQ) اور معیاری ٹیسٹ کے اسکور سے منسلک ہے، جس کے اثرات خون میں سیسے کی کم سطح پر بھی دیکھے جا سکتے ہیں۔</summary>
+    <content type="text">جی ہاں: بچپن میں سیسے کا اثر اسکول کے لیے کم تیاری، کم آئی کیو (IQ) اور معیاری ٹیسٹ کے اسکور سے منسلک ہے، جس کے اثرات خون میں سیسے کی کم سطح پر بھی دیکھے جا سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ بالغوں میں قلبی موت سے کیسے جڑا ہوا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-is-lead-linked-to-cardiovascular-death-in-adults/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>بڑے کوہورٹ (cohort) مطالعات خون میں سیسے کی کم سطح کو بھی قلبی اموات کی بلند شرح سے جوڑتے ہیں، اور سیسے کو قلبی خطرے کا ایک عنصر تسلیم کیا جاتا ہے۔</summary>
+    <content type="text">بڑے کوہورٹ (cohort) مطالعات خون میں سیسے کی کم سطح کو بھی قلبی اموات کی بلند شرح سے جوڑتے ہیں، اور سیسے کو قلبی خطرے کا ایک عنصر تسلیم کیا جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا طویل مدتی لیڈ (سیسے) کا اثر ہڈیوں کو کمزور اور فریکچر کے خطرے کو بڑھا سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-long-term-lead-exposure-weaken-bones-and-raise-fracture-risk/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>لیڈ زندگی بھر ہڈیوں میں جمع ہوتا رہتا ہے اور بڑی عمر میں ہڈیوں کی کم کثافت اور فریکچر کے زیادہ خطرے سے منسلک ہے۔</summary>
+    <content type="text">لیڈ زندگی بھر ہڈیوں میں جمع ہوتا رہتا ہے اور بڑی عمر میں ہڈیوں کی کم کثافت اور فریکچر کے زیادہ خطرے سے منسلک ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا حمل کے دوران سیسے (lead) کا اثر قبل از وقت پیدائش کے خطرے کو بڑھا سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-exposure-during-pregnancy-raise-the-risk-of-preterm-birth/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: حمل کے دوران سیسے کا اثر قبل از وقت پیدائش کے زیادہ خطرے اور جنین کی نشوونما میں کمی سے منسلک ہے، لہذا اس کے اثرات کو جلد از جلد ختم کیا جانا چاہیے۔</summary>
+    <content type="text">جی ہاں: حمل کے دوران سیسے کا اثر قبل از وقت پیدائش کے زیادہ خطرے اور جنین کی نشوونما میں کمی سے منسلک ہے، لہذا اس کے اثرات کو جلد از جلد ختم کیا جانا چاہیے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسہ (Lead) کا ایکسپوزر بچوں میں توجہ اور ADHD کی علامات کو کیسے متاثر کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-lead-exposure-affect-attention-and-adhd-symptoms-in-children/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیسہ کا ایکسپوزر بچوں میں توجہ کے مسائل، ہائپر ایکٹیویٹی اور ADHD کی علامات سے منسلک ہے، جس کے اثرات کم سطح پر بھی دیکھے گئے ہیں۔</summary>
+    <content type="text">سیسہ کا ایکسپوزر بچوں میں توجہ کے مسائل، ہائپر ایکٹیویٹی اور ADHD کی علامات سے منسلک ہے، جس کے اثرات کم سطح پر بھی دیکھے گئے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>جہاز توڑنے والے کارکنوں کو پرانے رنگ والے اسٹیل کو کاٹتے وقت سیسے (lead) کے کن خطرات کا سامنا کرنا پڑتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-risks-do-shipbreaking-workers-face-when-cutting-old-painted-steel/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جہاز توڑنے والے کارکن جو سیسے والے رنگ کے اسٹیل کو کاٹتے ہیں، وہ سیسے کے دھوئیں اور دھول کو سانس کے ذریعے اندر لے جاتے ہیں، اکثر بہت کم تحفظ کے ساتھ؛ آئی ایل او (ILO) کی رہنمائی مطلوبہ کنٹرولز کا تعین کرتی ہے۔</summary>
+    <content type="text">جہاز توڑنے والے کارکن جو سیسے والے رنگ کے اسٹیل کو کاٹتے ہیں، وہ سیسے کے دھوئیں اور دھول کو سانس کے ذریعے اندر لے جاتے ہیں، اکثر بہت کم تحفظ کے ساتھ؛ آئی ایل او (ILO) کی رہنمائی مطلوبہ کنٹرولز کا تعین کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>پلوں کو رنگ کرنے والوں کو دوبارہ رنگائی کے کام کے دوران سیسے (لیڈ) سے کیسے محفوظ رکھا جاتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-are-bridge-painters-protected-from-lead-during-repainting-work/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>OSHA کا تعمیراتی لیڈ اسٹینڈرڈ، نمائش کے تخمینے، کنٹینمنٹ، وینٹیلیشن، ریسپائریٹرز اور خون میں لیڈ کی نگرانی کے ذریعے پلوں کو رنگ کرنے والوں کی حفاظت کرتا ہے۔</summary>
+    <content type="text">OSHA کا تعمیراتی لیڈ اسٹینڈرڈ، نمائش کے تخمینے، کنٹینمنٹ، وینٹیلیشن، ریسپائریٹرز اور خون میں لیڈ کی نگرانی کے ذریعے پلوں کو رنگ کرنے والوں کی حفاظت کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ریڈی ایٹر مرمت کی دکانیں کارکنوں کے بچوں کے لیے سیسے (lead) سے متاثر ہونے کا خطرہ کیوں ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-are-radiator-repair-shops-a-lead-exposure-risk-for-workers-children/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ریڈی ایٹر کی مرمت کے دوران سیسے کے سولڈر کو گرم کیا جاتا ہے، جس سے دھواں اور گرد پیدا ہوتی ہے جسے کارکن اپنے کپڑوں، جلد اور گاڑیوں کے ذریعے گھر لے جا سکتے ہیں، جس سے ان کے بچے متاثر ہو سکتے ہیں۔</summary>
+    <content type="text">ریڈی ایٹر کی مرمت کے دوران سیسے کے سولڈر کو گرم کیا جاتا ہے، جس سے دھواں اور گرد پیدا ہوتی ہے جسے کارکن اپنے کپڑوں، جلد اور گاڑیوں کے ذریعے گھر لے جا سکتے ہیں، جس سے ان کے بچے متاثر ہو سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا کار ریڈی ایٹر کنڈینسر سے کشید کی گئی شراب پینے والوں کو زہر دے سکتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-lead-in-moonshine-from-car-radiator-condensers-poison-drinkers/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: کار ریڈی ایٹرز اور سیسے (lead) سے ٹانکا لگا کر تیار کردہ آلات کے ذریعے کشید یا ٹھنڈی کی گئی شراب نے بارہا پینے والوں میں سیسے کے شدید زہر کا باعث بنی ہے۔</summary>
+    <content type="text">جی ہاں: کار ریڈی ایٹرز اور سیسے (lead) سے ٹانکا لگا کر تیار کردہ آلات کے ذریعے کشید یا ٹھنڈی کی گئی شراب نے بارہا پینے والوں میں سیسے کے شدید زہر کا باعث بنی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Daw Tway کیا ہے اور یہ روایتی دوا بچوں کو سیسے (lead) کے خطرے سے کیسے دوچار کر سکتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-daw-tway-and-how-can-this-traditional-medicine-expose-children-to-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Daw Tway، میانمار کی ایک روایتی دوا، میں سیسے کی مقدار بہت زیادہ پائی گئی ہے جس کی وجہ سے پناہ گزین خاندانوں کے شیر خوار اور چھوٹے بچے زہر خورانی کا شکار ہوئے ہیں۔</summary>
+    <content type="text">Daw Tway، میانمار کی ایک روایتی دوا، میں سیسے کی مقدار بہت زیادہ پائی گئی ہے جس کی وجہ سے پناہ گزین خاندانوں کے شیر خوار اور چھوٹے بچے زہر خورانی کا شکار ہوئے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ازارکون کیا ہے اور یہ دیسی علاج سیسے (lead) کے زہر کا باعث کیوں بنتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-azarcon-and-why-is-this-folk-remedy-a-lead-poisoning-risk/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ازارکون ایک روایتی نارنجی رنگ کا سفوف ہے جو زیادہ تر لیڈ ٹیٹروکسائیڈ پر مشتمل ہوتا ہے؛ بچوں کو پیٹ کی شکایات کے لیے دیے جانے پر یہ شدید لیڈ پوائزننگ کا سبب بن سکتا ہے۔</summary>
+    <content type="text">ازارکون ایک روایتی نارنجی رنگ کا سفوف ہے جو زیادہ تر لیڈ ٹیٹروکسائیڈ پر مشتمل ہوتا ہے؛ بچوں کو پیٹ کی شکایات کے لیے دیے جانے پر یہ شدید لیڈ پوائزننگ کا سبب بن سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>گیلوینائزڈ لوہے کے پائپ اوپر کی جانب موجود لیڈ (سیسے) کے پائپوں سے لیڈ کیوں جمع کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-can-galvanized-iron-pipes-accumulate-lead-from-upstream-lead-pipes/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>لیڈ کے پائپوں کے بعد آنے والے گیلوینائزڈ پائپ زنک کی تہہ اور زنگ کے اندر لیڈ کو محفوظ کر سکتے ہیں، اور لیڈ پائپ ہٹائے جانے کے برسوں بعد تک اسے خارج کر سکتے ہیں۔</summary>
+    <content type="text">لیڈ کے پائپوں کے بعد آنے والے گیلوینائزڈ پائپ زنک کی تہہ اور زنگ کے اندر لیڈ کو محفوظ کر سکتے ہیں، اور لیڈ پائپ ہٹائے جانے کے برسوں بعد تک اسے خارج کر سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>آرتھوفاسفیٹ کوروژن کنٹرول پینے کے پانی میں سیسے (lead) کو کیسے کم کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-orthophosphate-corrosion-control-reduce-lead-in-drinking-water/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>آرتھوفاسفیٹ کوروژن کنٹرول سیسے کے پائپوں کے اندر ایک حفاظتی معدنی تہہ بناتا ہے، جس سے پینے کے پانی میں حل ہونے والے سیسے کی مقدار کم ہو جاتی ہے۔</summary>
+    <content type="text">آرتھوفاسفیٹ کوروژن کنٹرول سیسے کے پائپوں کے اندر ایک حفاظتی معدنی تہہ بناتا ہے، جس سے پینے کے پانی میں حل ہونے والے سیسے کی مقدار کم ہو جاتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>EPA نے 2024 میں گھروں کے لیے مٹی میں سیسے (لیڈ) کی جانچ کی کیا سطحیں تجویز کیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-soil-lead-screening-levels-did-epa-recommend-for-homes-in-2024/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جنوری 2024 میں EPA نے رہائشی مٹی میں سیسے کی جانچ کی رہنمائی کو کم کر کے 200 ppm کر دیا، اور جہاں بچہ سیسے کے دیگر ذرائع کا بھی سامنا کر رہا ہو وہاں اسے 100 ppm کر دیا۔</summary>
+    <content type="text">جنوری 2024 میں EPA نے رہائشی مٹی میں سیسے کی جانچ کی رہنمائی کو کم کر کے 200 ppm کر دیا، اور جہاں بچہ سیسے کے دیگر ذرائع کا بھی سامنا کر رہا ہو وہاں اسے 100 ppm کر دیا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>گھروں کے لیے EPA کے 2024 کے ڈسٹ-لیڈ (دھول میں سیسہ) کے خطرے اور کلیئرنس کے معیارات کیا ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-are-epas-2024-dust-lead-hazard-and-clearance-standards-for-homes/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>EPA کا 2024 کا اصول فرش یا کھڑکی کی دہلیز کی دھول میں سیسے کی کسی بھی قابلِ رپورٹ مقدار کو خطرہ قرار دیتا ہے اور کلیئرنس کے لیے 5، 40 اور 100 مائیکرو گرام فی مربع فٹ کی حد مقرر کرتا ہے۔</summary>
+    <content type="text">EPA کا 2024 کا اصول فرش یا کھڑکی کی دہلیز کی دھول میں سیسے کی کسی بھی قابلِ رپورٹ مقدار کو خطرہ قرار دیتا ہے اور کلیئرنس کے لیے 5، 40 اور 100 مائیکرو گرام فی مربع فٹ کی حد مقرر کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ریاستہائے متحدہ کے 2024 کے لیڈ اینڈ کاپر رول امپروومنٹس میں کیا تبدیلیاں آئیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-changed-in-the-united-states-lead-and-copper-rule-improvements-of-2024/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>EPA کے 2024 کے لیڈ اینڈ کاپر رول امپروومنٹس کے تحت زیادہ تر سسٹمز کے لیے ضروری ہے کہ وہ دس سال کے اندر لیڈ سروس لائنز کو تبدیل کریں اور ایکشن لیول کو 10 ppb تک کم کریں۔</summary>
+    <content type="text">EPA کے 2024 کے لیڈ اینڈ کاپر رول امپروومنٹس کے تحت زیادہ تر سسٹمز کے لیے ضروری ہے کہ وہ دس سال کے اندر لیڈ سروس لائنز کو تبدیل کریں اور ایکشن لیول کو 10 ppb تک کم کریں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین کا پینے کے پانی کا ہدایت نامہ 2036 کے لیے سیسے (لیڈ) کی کیا حد مقرر کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-lead-limit-does-the-eu-drinking-water-directive-set-for-2036/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ہدایت نامہ (EU) 2020/2184 فی الحال پینے کے پانی میں سیسے کی مقدار کو 10 مائیکرو گرام فی لیٹر پر برقرار رکھتا ہے، جو 2036 سے کم ہو کر 5 مائیکرو گرام فی لیٹر ہو جائے گی۔</summary>
+    <content type="text">ہدایت نامہ (EU) 2020/2184 فی الحال پینے کے پانی میں سیسے کی مقدار کو 10 مائیکرو گرام فی لیٹر پر برقرار رکھتا ہے، جو 2036 سے کم ہو کر 5 مائیکرو گرام فی لیٹر ہو جائے گی۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین نے 2023 میں پی وی سی (PVC) میں سیسے کو کیسے محدود کیا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-did-the-eu-restrict-lead-in-pvc-in-2023/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کمیشن ریگولیشن (EU) 2023/923 پی وی سی میں سیسے کی مقدار کو وزن کے لحاظ سے 0.1 فیصد سے کم تک محدود کرتی ہے، جس سے یورپی یونین کی نئی پی وی سی مصنوعات میں سیسے کے اسٹیبلائزرز کا خاتمہ ہو گیا ہے۔</summary>
+    <content type="text">کمیشن ریگولیشن (EU) 2023/923 پی وی سی میں سیسے کی مقدار کو وزن کے لحاظ سے 0.1 فیصد سے کم تک محدود کرتی ہے، جس سے یورپی یونین کی نئی پی وی سی مصنوعات میں سیسے کے اسٹیبلائزرز کا خاتمہ ہو گیا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>زیورات اور صارفین کی اشیاء میں سیسے (lead) کے حوالے سے REACH کا ضمیمہ XVII کیا پابندیاں عائد کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-reach-annex-xvii-restrict-for-lead-in-jewellery-and-consumer-articles/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>REACH کا ضمیمہ XVII اندراج 63 زیورات اور منہ میں ڈالے جانے کے قابل صارفین کی اشیاء میں وزن کے لحاظ سے 0.05 فیصد سے زیادہ سیسے پر پابندی عائد کرتا ہے، جس میں مخصوص استثنیٰ شامل ہیں۔</summary>
+    <content type="text">REACH کا ضمیمہ XVII اندراج 63 زیورات اور منہ میں ڈالے جانے کے قابل صارفین کی اشیاء میں وزن کے لحاظ سے 0.05 فیصد سے زیادہ سیسے پر پابندی عائد کرتا ہے، جس میں مخصوص استثنیٰ شامل ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین کی کھلونوں کی حفاظت سے متعلق ہدایت کھلونوں سے سیسے کے اخراج کو کیسے محدود کرتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-the-eu-toy-safety-directive-limit-lead-migration-from-toys/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>یورپی یونین کی کھلونوں کی حفاظت سے متعلق ہدایت کھلونوں سے سیسے کے اخراج کو 2.0 mg/kg خشک، 0.5 mg/kg مائع یا چپچپے اور 23 mg/kg کھرچ کر اتارے گئے مواد تک محدود کرتی ہے۔</summary>
+    <content type="text">یورپی یونین کی کھلونوں کی حفاظت سے متعلق ہدایت کھلونوں سے سیسے کے اخراج کو 2.0 mg/kg خشک، 0.5 mg/kg مائع یا چپچپے اور 23 mg/kg کھرچ کر اتارے گئے مواد تک محدود کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>CPSIA کے تحت بچوں کی مصنوعات میں سیسے (lead) کی امریکی حدود کیا ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-are-the-united-states-limits-for-lead-in-childrens-products-under-the-cpsia/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>CPSIA کے تحت، امریکی بچوں کی مصنوعات میں کل سیسہ 100 ppm سے زیادہ نہیں ہونا چاہیے، اور ان پر موجود پینٹ یا سطحی کوٹنگز کی حد 90 ppm مقرر کی گئی ہے۔</summary>
+    <content type="text">CPSIA کے تحت، امریکی بچوں کی مصنوعات میں کل سیسہ 100 ppm سے زیادہ نہیں ہونا چاہیے، اور ان پر موجود پینٹ یا سطحی کوٹنگز کی حد 90 ppm مقرر کی گئی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>2021 میں LeadCare II بلڈ لیڈ ٹیسٹ کٹس کو کیوں واپس منگوایا گیا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-were-leadcare-ii-blood-lead-test-kits-recalled-in-2021/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>LeadCare II کٹس کو 2021 میں اس لیے واپس منگوایا گیا کیونکہ وہ خون میں سیسے (لیڈ) کی غلط طور پر کم سطح ظاہر کر سکتی تھیں، جس سے بچوں اور حمل کے دوران زہر آلودگی کے کیسز کے نظر انداز ہونے کا خطرہ پیدا ہو گیا تھا۔</summary>
+    <content type="text">LeadCare II کٹس کو 2021 میں اس لیے واپس منگوایا گیا کیونکہ وہ خون میں سیسے (لیڈ) کی غلط طور پر کم سطح ظاہر کر سکتی تھیں، جس سے بچوں اور حمل کے دوران زہر آلودگی کے کیسز کے نظر انداز ہونے کا خطرہ پیدا ہو گیا تھا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>2023 میں دار چینی والی سیب کی چٹنی کی واپسی نے والدین کو بچوں کی خوراک میں سیسے (lead) کے بارے میں کیا سکھایا؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-did-the-2023-cinnamon-applesauce-recall-teach-parents-about-lead-in-childrens-food/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>2023 میں، چھوٹے بچوں کے لیے دار چینی والی سیب کی چٹنی کے پیکٹس کو اس وقت واپس منگوا لیا گیا جب بچوں کے خون میں سیسے کی سطح زیادہ پائی گئی؛ اس کی وجہ ملاوٹ شدہ دار چینی تھی۔</summary>
+    <content type="text">2023 میں، چھوٹے بچوں کے لیے دار چینی والی سیب کی چٹنی کے پیکٹس کو اس وقت واپس منگوا لیا گیا جب بچوں کے خون میں سیسے کی سطح زیادہ پائی گئی؛ اس کی وجہ ملاوٹ شدہ دار چینی تھی۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>پارٹنرز لیڈ فری جنریشن اکیڈمی کی ٹریننگ سیشن کیسے منعقد کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-partners-host-a-lead-free-generation-academy-training-session/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>پارٹنرز سامعین، فیکلٹی، سیف گارڈنگ، مقام یا آن لائن انتظامات اور سرٹیفکیٹ کی ایماندارانہ شرائط پر پہلے اتفاق کر کے اکیڈمی کا ٹریننگ سیشن منعقد کر سکتے ہیں۔</summary>
+    <content type="text">پارٹنرز سامعین، فیکلٹی، سیف گارڈنگ، مقام یا آن لائن انتظامات اور سرٹیفکیٹ کی ایماندارانہ شرائط پر پہلے اتفاق کر کے اکیڈمی کا ٹریننگ سیشن منعقد کر سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیکھنے والے اپنی اکیڈمی سرٹیفکیٹ کیسے ڈاؤن لوڈ اور شیئر کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-learners-download-and-share-their-academy-certificate/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-learners-download-and-share-their-academy-certificate/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیکھنے والے اپنے سرٹیفکیٹ کو پی ڈی ایف (PDF) کے طور پر ڈاؤن لوڈ یا پرنٹ کرتے ہیں اور تصدیقی لنک یا کیو آر (QR) کوڈ شیئر کرتے ہیں تاکہ کوئی بھی لائیو رجسٹری اسٹیٹس کو چیک کر سکے۔</summary>
+    <content type="text">سیکھنے والے اپنے سرٹیفکیٹ کو پی ڈی ایف (PDF) کے طور پر ڈاؤن لوڈ یا پرنٹ کرتے ہیں اور تصدیقی لنک یا کیو آر (QR) کوڈ شیئر کرتے ہیں تاکہ کوئی بھی لائیو رجسٹری اسٹیٹس کو چیک کر سکے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>اگر کوئی طالب علم اکیڈمی کا امتحان پاس نہ کر سکے تو کیا ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-happens-if-a-learner-fails-an-academy-exam/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-happens-if-a-learner-fails-an-academy-exam/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جو طالب علم پاس نہیں ہوتا اسے &#x27;ابھی نہیں&#x27; (not-yet) کا نتیجہ ملتا ہے جس میں ان موضوعات کی نشاندہی ہوتی ہے جن کا دوبارہ مطالعہ کرنا ہے، وہ فرضی امتحانات تک رسائی برقرار رکھتا ہے اور سات دن بعد مفت دوبارہ امتحان دے سکتا ہے۔</summary>
+    <content type="text">جو طالب علم پاس نہیں ہوتا اسے &#x27;ابھی نہیں&#x27; (not-yet) کا نتیجہ ملتا ہے جس میں ان موضوعات کی نشاندہی ہوتی ہے جن کا دوبارہ مطالعہ کرنا ہے، وہ فرضی امتحانات تک رسائی برقرار رکھتا ہے اور سات دن بعد مفت دوبارہ امتحان دے سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Lead-Free Generation Academy کا امتحان دوبارہ دینے کا طریقہ کیا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-learners-retake-a-lead-free-generation-academy-exam/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیکھنے والے فاؤنڈیشن کا امتحان کم از کم سات دن کے بعد دوبارہ دے سکتے ہیں، 30 دن میں فی فیکلٹی تین سرکاری کوششوں تک، اور لامحدود فرضی امتحانات کے ساتھ۔</summary>
+    <content type="text">سیکھنے والے فاؤنڈیشن کا امتحان کم از کم سات دن کے بعد دوبارہ دے سکتے ہیں، 30 دن میں فی فیکلٹی تین سرکاری کوششوں تک، اور لامحدود فرضی امتحانات کے ساتھ۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>اعلی اکیڈمی سرٹیفکیٹس ابھی تک کیوں نہیں کھولے گئے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-are-higher-academy-certificates-not-open-yet/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-are-higher-academy-certificates-not-open-yet/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>اعلیٰ اکیڈمی سرٹیفکیٹس ابھی تک اس لیے نہیں کھولے گئے کیونکہ اس سے پہلے ایک نامزد اسسمنٹ بورڈ، شائع شدہ ربرکس (rubrics) اور تحفظ کے انتظامات کا موجود ہونا ضروری ہے۔</summary>
+    <content type="text">اعلیٰ اکیڈمی سرٹیفکیٹس ابھی تک اس لیے نہیں کھولے گئے کیونکہ اس سے پہلے ایک نامزد اسسمنٹ بورڈ، شائع شدہ ربرکس (rubrics) اور تحفظ کے انتظامات کا موجود ہونا ضروری ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>فاؤنڈیشن اور پریکٹیشنر سرٹیفکیٹس میں کیا فرق ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-is-the-difference-between-foundation-and-practitioner-certificates/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>فاؤنڈیشن آن لائن امتحان کے ذریعے جانچے گئے علم کی تصدیق کرتی ہے؛ پریکٹیشنر پورٹ فولیو اور انٹرویو کے ذریعے حقیقی عملی کام کی تصدیق کرے گی، اور یہ ابھی شروع نہیں ہوئی ہے۔</summary>
+    <content type="text">فاؤنڈیشن آن لائن امتحان کے ذریعے جانچے گئے علم کی تصدیق کرتی ہے؛ پریکٹیشنر پورٹ فولیو اور انٹرویو کے ذریعے حقیقی عملی کام کی تصدیق کرے گی، اور یہ ابھی شروع نہیں ہوئی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا آجر عملے کی تربیت کے لیے Lead-Free Generation Academy کا استعمال کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-employers-use-lead-free-generation-academy-for-staff-training/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-employers-use-lead-free-generation-academy-for-staff-training/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: آجر عملے کی تربیت کے لیے اکیڈمی کے پروگرام استعمال کر سکتے ہیں، بشرطیکہ مفت غیر ڈگری سرٹیفکیٹس کو کبھی بھی لائسنس یا ایکریڈیٹیشن کے طور پر پیش نہ کیا جائے۔</summary>
+    <content type="text">جی ہاں: آجر عملے کی تربیت کے لیے اکیڈمی کے پروگرام استعمال کر سکتے ہیں، بشرطیکہ مفت غیر ڈگری سرٹیفکیٹس کو کبھی بھی لائسنس یا ایکریڈیٹیشن کے طور پر پیش نہ کیا جائے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ-فری جنریشن اکیڈمی کا کورس کتنا وقت لیتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-long-does-a-lead-free-generation-academy-course-take/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-long-does-a-lead-free-generation-academy-course-take/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>اکیڈمی کی تعلیم خود رفتار (self-paced) ہے جو چند گھنٹوں سے لے کر کئی ہفتوں تک کے مختصر، درمیانے اور طویل دورانیے پر مشتمل ہے، اور یہ 30 منٹ کے فاؤنڈیشن امتحان سے الگ ہے۔</summary>
+    <content type="text">اکیڈمی کی تعلیم خود رفتار (self-paced) ہے جو چند گھنٹوں سے لے کر کئی ہفتوں تک کے مختصر، درمیانے اور طویل دورانیے پر مشتمل ہے، اور یہ 30 منٹ کے فاؤنڈیشن امتحان سے الگ ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ فری جنریشن اکیڈمی لیڈ کے علاوہ کن موضوعات کا احاطہ کرتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-topics-does-lead-free-generation-academy-cover-beyond-lead/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>لیڈ کے علاوہ، اکیڈمی بچوں کی صحت، اسکولوں، بیٹری کے لائف سائیکل، ویسٹ اور ای پی آر (EPR)، ڈیٹا اور جی آئی ایس (GIS)، تحقیقی مواصلات اور غیر منافع بخش قیادت کا احاطہ کرتی ہے۔</summary>
+    <content type="text">لیڈ کے علاوہ، اکیڈمی بچوں کی صحت، اسکولوں، بیٹری کے لائف سائیکل، ویسٹ اور ای پی آر (EPR)، ڈیٹا اور جی آئی ایس (GIS)، تحقیقی مواصلات اور غیر منافع بخش قیادت کا احاطہ کرتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ فری جنریشن (Lead-Free Generation) کے لیے قارئین کسی موضوع کی تجویز کیسے دے سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-readers-suggest-a-topic-for-lead-free-generation/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>قارئین ای میل کے ذریعے سوال، اس سے کس کی مدد ہوگی اور کسی معلوم ماخذ کے ساتھ موضوع تجویز کر سکتے ہیں؛ تجاویز کو ضرورت، شواہد اور مطابقت کی بنیاد پر جانچا جاتا ہے۔</summary>
+    <content type="text">قارئین ای میل کے ذریعے سوال، اس سے کس کی مدد ہوگی اور کسی معلوم ماخذ کے ساتھ موضوع تجویز کر سکتے ہیں؛ تجاویز کو ضرورت، شواہد اور مطابقت کی بنیاد پر جانچا جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Lead-Free Generation کے مضامین کی اشاعت سے پہلے جانچ کیسے کی جاتی ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-are-lead-free-generation-articles-reviewed-before-publication/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-are-lead-free-generation-articles-reviewed-before-publication/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Lead-Free Generation کے مضامین نامزد ذرائع سے تیار کیے جاتے ہیں، جن میں اعداد و شمار، اہلیت، تحفظ اور دعووں کی جانچ کی جاتی ہے، اور غلطی ہونے پر انہیں نمایاں طور پر درست کیا جاتا ہے۔</summary>
+    <content type="text">Lead-Free Generation کے مضامین نامزد ذرائع سے تیار کیے جاتے ہیں، جن میں اعداد و شمار، اہلیت، تحفظ اور دعووں کی جانچ کی جاتی ہے، اور غلطی ہونے پر انہیں نمایاں طور پر درست کیا جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Lead-Free Generation اپنے کام کے بارے میں کیا شواہد شائع کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-evidence-does-lead-free-generation-publish-about-its-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-evidence-does-lead-free-generation-publish-about-its-work/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Lead-Free Generation اپنی حیثیت، ضوابط اور سرگرمیوں کی رپورٹنگ کو طریقوں، الگ اہداف، ماڈل کردہ تخمینوں اور پیمائش شدہ نتائج کے ساتھ شائع کرتا ہے۔</summary>
+    <content type="text">Lead-Free Generation اپنی حیثیت، ضوابط اور سرگرمیوں کی رپورٹنگ کو طریقوں، الگ اہداف، ماڈل کردہ تخمینوں اور پیمائش شدہ نتائج کے ساتھ شائع کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>Lead-Free Generation ممالک کا انتخاب کس طرح کرتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-does-lead-free-generation-choose-countries-to-work-in/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-does-lead-free-generation-choose-countries-to-work-in/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>Lead-Free Generation بچوں پر سیسے کے بوجھ، مقامی شراکت داروں کی مضبوطی، حکومتی کشادگی اور حقیقی صلاحیت کی بنیاد پر ممالک کا انتخاب کرتا ہے، نہ کہ شہرت کی اہمیت پر۔</summary>
+    <content type="text">Lead-Free Generation بچوں پر سیسے کے بوجھ، مقامی شراکت داروں کی مضبوطی، حکومتی کشادگی اور حقیقی صلاحیت کی بنیاد پر ممالک کا انتخاب کرتا ہے، نہ کہ شہرت کی اہمیت پر۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ سے بچاؤ میں اسکریننگ، کونسلنگ اور ریفرل کا کیا مطلب ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-does-screening-counselling-and-referral-mean-in-lead-prevention/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>اسکریننگ متاثرہ بچوں کی نشاندہی کرتی ہے، کونسلنگ خاندانوں کو عمل کرنے میں مدد دیتی ہے، اور ریفرل انہیں طبی نگہداشت اور ذریعہ کے خاتمے سے جوڑتا ہے؛ ان میں سے کوئی بھی اکیلے کام نہیں کرتا۔</summary>
+    <content type="text">اسکریننگ متاثرہ بچوں کی نشاندہی کرتی ہے، کونسلنگ خاندانوں کو عمل کرنے میں مدد دیتی ہے، اور ریفرل انہیں طبی نگہداشت اور ذریعہ کے خاتمے سے جوڑتا ہے؛ ان میں سے کوئی بھی اکیلے کام نہیں کرتا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>لیڈ فری جنریشن پہلے مرحلے میں بچوں کا ٹیسٹ کیوں نہیں کرتی؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/why-does-lead-free-generation-not-test-children-in-phase-one/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/why-does-lead-free-generation-not-test-children-in-phase-one/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>لیڈ فری جنریشن پہلے مرحلے میں بچوں کا ٹیسٹ اس لیے نہیں کرتی کیونکہ اسکریننگ کے لیے سب سے پہلے کلینیکل گورننس، لیبارٹریز، رضامندی اور علاج کے راستوں کی ضرورت ہوتی ہے۔</summary>
+    <content type="text">لیڈ فری جنریشن پہلے مرحلے میں بچوں کا ٹیسٹ اس لیے نہیں کرتی کیونکہ اسکریننگ کے لیے سب سے پہلے کلینیکل گورننس، لیبارٹریز، رضامندی اور علاج کے راستوں کی ضرورت ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا سابقہ باغات کی مٹی میں پرانے لیڈ-آرسینیٹ اسپرے سے اب بھی سیسہ موجود ہو سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-soil-on-a-former-orchard-still-contain-lead-from-old-lead-arsenate-sprays/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں — بیسویں صدی کے اوائل میں دہائیوں تک باغات میں کیے جانے والے لیڈ-آرسینیٹ اسپرے نے مٹی کی اوپری تہہ میں سیسہ اور آرسینک چھوڑا ہے جو آج بھی رہائشی علاقوں کے لیے مقرر کردہ حفاظتی حد سے زیادہ ہو سکتا ہے۔</summary>
+    <content type="text">جی ہاں — بیسویں صدی کے اوائل میں دہائیوں تک باغات میں کیے جانے والے لیڈ-آرسینیٹ اسپرے نے مٹی کی اوپری تہہ میں سیسہ اور آرسینک چھوڑا ہے جو آج بھی رہائشی علاقوں کے لیے مقرر کردہ حفاظتی حد سے زیادہ ہو سکتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>ایک مقامی چیپٹر اپنی سرگرمیوں کو شفاف طریقے سے کیسے رپورٹ کر سکتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-a-local-chapter-report-its-activities-transparently/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-a-local-chapter-report-its-activities-transparently/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ایک مقامی چیپٹر اپنی سرگرمیوں، مالیات، تحفظِ اطفال اور نتائج کو، کامیابیوں اور ناکامیوں سمیت، ایک مقررہ شیڈول کے مطابق شائع کر کے شفافیت کا مظاہرہ کرتا ہے۔</summary>
+    <content type="text">ایک مقامی چیپٹر اپنی سرگرمیوں، مالیات، تحفظِ اطفال اور نتائج کو، کامیابیوں اور ناکامیوں سمیت، ایک مقررہ شیڈول کے مطابق شائع کر کے شفافیت کا مظاہرہ کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا جسم میں رہ جانے والے گولی کے ٹکڑے برسوں بعد سیسے (لیڈ) کے زہر کا باعث بن سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-bullet-fragments-left-in-the-body-cause-lead-poisoning-years-later/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں — جسم میں رہ جانے والے گولی کے ٹکڑے آہستہ آہستہ تحلیل ہو کر اسے لے جانے والے شخص کو زہر آلود کر سکتے ہیں، بعض اوقات چوٹ لگنے کے برسوں بعد بھی؛ جن لوگوں کے جسم میں ایسے ٹکڑے موجود ہوں اور وہ بلاوجہ علامات کا شکار ہوں، انہیں اپنے معالج کو اس چوٹ کے بارے میں بتانا چاہیے۔</summary>
+    <content type="text">جی ہاں — جسم میں رہ جانے والے گولی کے ٹکڑے آہستہ آہستہ تحلیل ہو کر اسے لے جانے والے شخص کو زہر آلود کر سکتے ہیں، بعض اوقات چوٹ لگنے کے برسوں بعد بھی؛ جن لوگوں کے جسم میں ایسے ٹکڑے موجود ہوں اور وہ بلاوجہ علامات کا شکار ہوں، انہیں اپنے معالج کو اس چوٹ کے بارے میں بتانا چاہیے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>مترجمین کس طرح Lead-Free Generation کی زیادہ سے زیادہ خاندانوں تک پہنچنے میں مدد کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-translators-help-lead-free-generation-reach-more-families/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-translators-help-lead-free-generation-reach-more-families/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>مترجمین درست اور سادہ زبان میں لیڈ (سیسے) سے متعلق رہنمائی کو خاندانوں کی اپنی زبانوں میں منتقل کر کے مدد کرتے ہیں، جس کا اشاعت سے قبل صحت کے امور سے واقف افراد جائزہ لیتے ہیں۔</summary>
+    <content type="text">مترجمین درست اور سادہ زبان میں لیڈ (سیسے) سے متعلق رہنمائی کو خاندانوں کی اپنی زبانوں میں منتقل کر کے مدد کرتے ہیں، جس کا اشاعت سے قبل صحت کے امور سے واقف افراد جائزہ لیتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا پیشہ ور افراد Lead-Free Generation آرگنائزیشن کے لیے آن لائن رضاکارانہ خدمات انجام دے سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/can-professionals-volunteer-online-for-lead-free-generation-organization/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں: پیشہ ور افراد ترجمہ، ایڈیٹنگ، ڈیٹا، ڈیزائن، تحقیق اور رہنمائی (mentoring) کے شعبوں میں آن لائن رضاکارانہ خدمات انجام دے سکتے ہیں، جس میں طے شدہ ڈیلیوریبلز (deliverables) شامل ہوں گے اور بچوں کا کوئی ڈیٹا ہینڈل نہیں کیا جائے گا۔</summary>
+    <content type="text">جی ہاں: پیشہ ور افراد ترجمہ، ایڈیٹنگ، ڈیٹا، ڈیزائن، تحقیق اور رہنمائی (mentoring) کے شعبوں میں آن لائن رضاکارانہ خدمات انجام دے سکتے ہیں، جس میں طے شدہ ڈیلیوریبلز (deliverables) شامل ہوں گے اور بچوں کا کوئی ڈیٹا ہینڈل نہیں کیا جائے گا۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>طلباء سیسے کے زہر سے بچاؤ کے لیے رضاکارانہ کام کیسے کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-students-volunteer-for-lead-poisoning-prevention/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-students-volunteer-for-lead-poisoning-prevention/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>طلباء کیمپس کے پروجیکٹس، ترجمہ، ڈیٹا اور مواصلاتی کاموں اور نگرانی میں کی جانے والی کمیونٹی سرگرمیوں کے ذریعے رضاکارانہ خدمات انجام دے سکتے ہیں، جس میں بچوں کے تحفظ کے اصولوں کا احترام کیا جاتا ہے۔</summary>
+    <content type="text">طلباء کیمپس کے پروجیکٹس، ترجمہ، ڈیٹا اور مواصلاتی کاموں اور نگرانی میں کی جانے والی کمیونٹی سرگرمیوں کے ذریعے رضاکارانہ خدمات انجام دے سکتے ہیں، جس میں بچوں کے تحفظ کے اصولوں کا احترام کیا جاتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا گھر پر سیسے کی گولیاں ڈھالنا یا ری لوڈ کرنا بچوں کے لیے سیسے کے خطرے کا باعث ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/is-casting-or-reloading-lead-bullets-at-home-a-lead-hazard-for-children/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>جی ہاں — گھر پر سیسہ پگھلانا، ڈھالنا اور ری لوڈ کرنا ایسی دھول اور دھوئیں کو جنم دیتا ہے جو ان جگہوں پر بیٹھ جاتا ہے جہاں بچے رہتے ہیں؛ ریاستہائے متحدہ کا CDC گولیوں کی ڈھلائی کو ان مشغلوں میں شمار کرتا ہے جو خاندانوں کو سیسے کے خطرے سے دوچار کرتے ہیں۔</summary>
+    <content type="text">جی ہاں — گھر پر سیسہ پگھلانا، ڈھالنا اور ری لوڈ کرنا ایسی دھول اور دھوئیں کو جنم دیتا ہے جو ان جگہوں پر بیٹھ جاتا ہے جہاں بچے رہتے ہیں؛ ریاستہائے متحدہ کا CDC گولیوں کی ڈھلائی کو ان مشغلوں میں شمار کرتا ہے جو خاندانوں کو سیسے کے خطرے سے دوچار کرتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>رضاکار لیڈ سے محفوظ گھر کی چیک لسٹ کا دورہ کیسے کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-volunteers-run-a-lead-safe-home-checklist-visit/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>رضاکار صرف تربیت، رضامندی، ایک نامزد نگران، تحفظِ اطفال کے اقدامات اور حقیقی ریفرل راستوں کی موجودگی میں ہی لیڈ سے محفوظ گھر کی چیک لسٹ کا دورہ کر سکتے ہیں۔</summary>
+    <content type="text">رضاکار صرف تربیت، رضامندی، ایک نامزد نگران، تحفظِ اطفال کے اقدامات اور حقیقی ریفرل راستوں کی موجودگی میں ہی لیڈ سے محفوظ گھر کی چیک لسٹ کا دورہ کر سکتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کمیونٹی ہیلتھ ورکرز گھر کے دوروں کے دوران سیسے (لیڈ) کے خطرات کی نشاندہی کیسے کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-community-health-workers-identify-lead-risks-during-home-visits/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کمیونٹی ہیلتھ ورکرز گھر کے دوروں کے دوران پینٹ، دھول، مٹی، کام، مٹی کے برتنوں اور گھریلو علاج کے بارے میں منظم مشاہدے اور سوالات کے ذریعے سیسے کے خطرات کی نشاندہی کرتے ہیں۔</summary>
+    <content type="text">کمیونٹی ہیلتھ ورکرز گھر کے دوروں کے دوران پینٹ، دھول، مٹی، کام، مٹی کے برتنوں اور گھریلو علاج کے بارے میں منظم مشاہدے اور سوالات کے ذریعے سیسے کے خطرات کی نشاندہی کرتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>سیسے سے آگاہی کی مہم میں کیا شامل ہونا چاہیے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-should-a-lead-awareness-campaign-include/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-should-a-lead-awareness-campaign-include/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>سیسے سے آگاہی کی مہم کے لیے ایک نامزد مقامی ذریعہ، گھر کے لیے ٹھوس اقدامات، قابل اعتماد پیغام رساں، ٹیسٹنگ کے راستے اور تبدیلی کے شائع شدہ پیمانے ضروری ہیں۔</summary>
+    <content type="text">سیسے سے آگاہی کی مہم کے لیے ایک نامزد مقامی ذریعہ، گھر کے لیے ٹھوس اقدامات، قابل اعتماد پیغام رساں، ٹیسٹنگ کے راستے اور تبدیلی کے شائع شدہ پیمانے ضروری ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>اساتذہ بچوں کو سیسے (lead) سے بچاؤ کے بارے میں کیسے سکھا سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-teachers-teach-children-about-lead-safety/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-teachers-teach-children-about-lead-safety/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>اساتذہ سیسے سے بچاؤ کی تعلیم ہاتھ دھونے، گیلی صفائی کے معمولات، نمونے لیے بغیر خطرے کے ذرائع کی نشاندہی اور والدین کی شمولیت کے ذریعے دیتے ہیں، جو بچوں کی عمر کے مطابق ہوتی ہے۔</summary>
+    <content type="text">اساتذہ سیسے سے بچاؤ کی تعلیم ہاتھ دھونے، گیلی صفائی کے معمولات، نمونے لیے بغیر خطرے کے ذرائع کی نشاندہی اور والدین کی شمولیت کے ذریعے دیتے ہیں، جو بچوں کی عمر کے مطابق ہوتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>صحافی بچوں میں سیسے (lead) کے زہر کے مسئلے کی ذمہ دارانہ کوریج کیسے کر سکتے ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/how-can-journalists-cover-childhood-lead-poisoning-responsibly/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>صحافی بچوں میں سیسے کے زہر کے مسئلے کی کوریج اعداد و شمار کے درست استعمال، بچوں کی شناخت کے تحفظ، بدنامی سے بچنے اور علاج کے طریقوں پر عمل پیرا ہو کر ذمہ داری سے کرتے ہیں۔</summary>
+    <content type="text">صحافی بچوں میں سیسے کے زہر کے مسئلے کی کوریج اعداد و شمار کے درست استعمال، بچوں کی شناخت کے تحفظ، بدنامی سے بچنے اور علاج کے طریقوں پر عمل پیرا ہو کر ذمہ داری سے کرتے ہیں۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>کیا مصنوعی کرسمس ٹریز میں سیسہ (lead) ہوتا ہے؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/is-there-lead-in-artificial-christmas-trees/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/is-there-lead-in-artificial-christmas-trees/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>کچھ پرانے مصنوعی کرسمس ٹریز میں سیسہ سے مستحکم شدہ پی وی سی (PVC) استعمال ہوتا تھا جو سیسہ والی دھول جھاڑ سکتا ہے؛ جدید ریگولیٹڈ ٹریز میں اس کا امکان بہت کم ہے۔</summary>
+    <content type="text">کچھ پرانے مصنوعی کرسمس ٹریز میں سیسہ سے مستحکم شدہ پی وی سی (PVC) استعمال ہوتا تھا جو سیسہ والی دھول جھاڑ سکتا ہے؛ جدید ریگولیٹڈ ٹریز میں اس کا امکان بہت کم ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
+  <entry>
+    <title>یورپی یونین کی 2026–2029 کے لیے کام کی جگہ پر سیسے (lead) کی نئی حدود کیا ہیں؟</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/what-are-the-eu-new-workplace-lead-limits-for-2026-2029/</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary>ہدایت (EU) 2024/869 کام کی جگہ کی ہوا میں سیسے کی حد کو پانچ گنا کم کر کے 0.03 mg/m³ کر دیتی ہے اور خون میں سیسے کی حد کو 70 سے کم کر کے 30، اور پھر 2029 تک 15 مائیکرو گرام فی 100 ملی لیٹر تک لاتی ہے۔</summary>
+    <content type="text">ہدایت (EU) 2024/869 کام کی جگہ کی ہوا میں سیسے کی حد کو پانچ گنا کم کر کے 0.03 mg/m³ کر دیتی ہے اور خون میں سیسے کی حد کو 70 سے کم کر کے 30، اور پھر 2029 تک 15 مائیکرو گرام فی 100 ملی لیٹر تک لاتی ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
   <entry>
     <title>مقامی حکومت Lead-Free Generation Organization کے ساتھ کیسے شراکت داری کر سکتی ہے؟</title>
     <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/how-can-local-government-partner-with-lead-free-generation-organization/" />
