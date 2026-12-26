@@ -2123,6 +2123,7 @@ export async function onRequest(context) {
         .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
       const etag = 'W/"' + etagStrong.slice(1);
       headers.set("etag", etag);
+      headers.set("x-content-etag", etag); // lfgHtmlEtag2127 fallback: edge strips HTML ETag live
       // if-match-412-2026-12-22 (HTML GET): deferred from
       // the generic block; strong comparison against the
       // computed validator, before If-None-Match.
