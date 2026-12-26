@@ -2104,6 +2104,7 @@ export async function onRequest(context) {
     }
     const headers = new Headers(res.headers);
     headers.delete("content-length");
+    headers.delete("content-encoding"); // lfgHtmlEtag2127 fix: body is decoded identity, stale upstream encoding strips ETag at edge
     if (res.status === 200) {
       // html-etag-304-2026-12-22 + lfgHtmlEtag2127 (26/12/2026):
       // this block returns a fresh Response, so Pages' ETag never
