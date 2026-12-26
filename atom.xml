@@ -1,17 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
   <title>Lead-Free Generation Organization — Updates</title>
-  <subtitle>Nine hundred one plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.</subtitle>
+  <subtitle>Nine hundred twenty-six plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.</subtitle>
   <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/" />
   <link href="https://leadfreegeneration.org/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/atom.xml</id>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-26T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Childhood lead poisoning" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>What questions should parents ask when an environmental investigation finds no lead source?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>An elevated blood lead result with no source found is frustrating and worrying; the right questions keep the search honest.</summary>
+    <content type="text">An elevated blood lead result with no source found is frustrating and worrying; the right questions keep the search honest.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What lead testing should foster children receive after placement?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-lead-testing-should-foster-children-receive-after-placement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-lead-testing-should-foster-children-receive-after-placement/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A child entering foster care has often lived with instability; lead testing is a concrete health step that should not be lost in transition.</summary>
+    <content type="text">A child entering foster care has often lived with instability; lead testing is a concrete health step that should not be lost in transition.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How can Head Start programmes reduce lead exposure?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-can-head-start-programmes-reduce-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-can-head-start-programmes-reduce-lead-exposure/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Head Start reaches young children in low-income families daily, making it a powerful setting for lead prevention.</summary>
+    <content type="text">Head Start reaches young children in low-income families daily, making it a powerful setting for lead prevention.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How can WIC clinics help identify lead risks in young children?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Families already trust WIC clinics with feeding their children; that regular contact is also an opportunity to catch lead risk early.</summary>
+    <content type="text">Families already trust WIC clinics with feeding their children; that regular contact is also an opportunity to catch lead risk early.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How are blood lead laboratories proficiency tested?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-are-blood-lead-laboratories-proficiency-tested/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-are-blood-lead-laboratories-proficiency-tested/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A blood lead number guides decisions about a child, so laboratories must show their numbers can be trusted.</summary>
+    <content type="text">A blood lead number guides decisions about a child, so laboratories must show their numbers can be trusted.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How does the IEUBK model predict a child&#x27;s blood lead level?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Regulators cannot test every child in every scenario, so they model how environmental lead becomes blood lead.</summary>
+    <content type="text">Regulators cannot test every child in every scenario, so they model how environmental lead becomes blood lead.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What is a benchmark dose in lead risk assessment?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Regulators need numbers; the benchmark dose is how toxicologists turn messy dose-response data into a defensible starting point.</summary>
+    <content type="text">Regulators need numbers; the benchmark dose is how toxicologists turn messy dose-response data into a defensible starting point.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How do researchers separate lead effects from poverty and housing in IQ studies?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Children with higher lead exposure often face other disadvantages, so proving lead itself lowers IQ required careful science.</summary>
+    <content type="text">Children with higher lead exposure often face other disadvantages, so proving lead itself lowers IQ required careful science.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure affect depression and anxiety in adolescents?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Adolescence is a sensitive period for mental health, and lead&#x27;s effects on the developing brain may extend to mood.</summary>
+    <content type="text">Adolescence is a sensitive period for mental health, and lead&#x27;s effects on the developing brain may extend to mood.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What is the evidence linking lead exposure to amyotrophic lateral sclerosis?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>ALS is a devastating motor neuron disease whose causes are largely unknown; lead is one of many exposures investigated.</summary>
+    <content type="text">ALS is a devastating motor neuron disease whose causes are largely unknown; lead is one of many exposures investigated.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What is the evidence linking lead exposure to Parkinson disease?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Lead damages the nervous system, so a link to Parkinson disease is a reasonable hypothesis; the data remain unsettled.</summary>
+    <content type="text">Lead damages the nervous system, so a link to Parkinson disease is a reasonable hypothesis; the data remain unsettled.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure affect heart rhythm and ECG readings?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Lead&#x27;s cardiovascular harm is real, but the strongest evidence concerns blood pressure, not the electrocardiogram.</summary>
+    <content type="text">Lead&#x27;s cardiovascular harm is real, but the strongest evidence concerns blood pressure, not the electrocardiogram.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What are lead wrist drop and foot drop?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-are-lead-wrist-drop-and-foot-drop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-are-lead-wrist-drop-and-foot-drop/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A hand that cannot lift at the wrist was once a textbook sign of lead poisoning in painters and battery workers.</summary>
+    <content type="text">A hand that cannot lift at the wrist was once a textbook sign of lead poisoning in painters and battery workers.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How does fasting affect lead absorption from food?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-fasting-affect-lead-absorption-from-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-does-fasting-affect-lead-absorption-from-food/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>The same amount of lead in dust or food can deliver a very different dose depending on whether the stomach is empty.</summary>
+    <content type="text">The same amount of lead in dust or food can deliver a very different dose depending on whether the stomach is empty.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can zinc supplements protect children from lead?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-zinc-supplements-protect-children-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-zinc-supplements-protect-children-from-lead/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Because lead displaces zinc in enzymes, zinc supplements sound like a logical shield; the evidence does not support that promise.</summary>
+    <content type="text">Because lead displaces zinc in enzymes, zinc supplements sound like a logical shield; the evidence does not support that promise.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Why is chelation not recommended for low blood lead levels?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Parents naturally ask whether a medicine can take lead out of their child; for low levels, trials show the answer is not helpful.</summary>
+    <content type="text">Parents naturally ask whether a medicine can take lead out of their child; for low levels, trials show the answer is not helpful.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What is dimercaprol and when is it used for severe lead poisoning?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Dimercaprol is one of the oldest antidotes in medicine, and also one of the most demanding to use safely.</summary>
+    <content type="text">Dimercaprol is one of the oldest antidotes in medicine, and also one of the most demanding to use safely.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure affect menstrual cycles and miscarriage risk?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Reproductive effects of lead were recognised in heavily exposed workers long before modern low-level studies began.</summary>
+    <content type="text">Reproductive effects of lead were recognised in heavily exposed workers long before modern low-level studies began.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure cause kidney stones?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-cause-kidney-stones/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-cause-kidney-stones/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Kidney stones are common and usually explained by diet, fluid intake and metabolism; lead is a possible contributor still being studied.</summary>
+    <content type="text">Kidney stones are common and usually explained by diet, fluid intake and metabolism; lead is a possible contributor still being studied.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How does lead affect vitamin D metabolism in the kidneys?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>The kidneys do more than filter blood: they switch vitamin D into its active form, and lead can interfere with that switch.</summary>
+    <content type="text">The kidneys do more than filter blood: they switch vitamin D into its active form, and lead can interfere with that switch.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure affect children&#x27;s motor skills and coordination?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Handwriting, ball skills and balance depend on brain circuits that lead can disturb during development.</summary>
+    <content type="text">Handwriting, ball skills and balance depend on brain circuits that lead can disturb during development.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What does research say about lead exposure and autism?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-does-research-say-about-lead-exposure-and-autism/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-does-research-say-about-lead-exposure-and-autism/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Lead clearly harms neurodevelopment; whether it specifically causes autism is a separate question with a less settled answer.</summary>
+    <content type="text">Lead clearly harms neurodevelopment; whether it specifically causes autism is a separate question with a less settled answer.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>Can lead exposure affect the immune system in children?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/can-lead-exposure-affect-the-immune-system-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/can-lead-exposure-affect-the-immune-system-in-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Lead is best known for harming the developing brain, but laboratory and population studies also point to effects on immune defences.</summary>
+    <content type="text">Lead is best known for harming the developing brain, but laboratory and population studies also point to effects on immune defences.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>What is delta-aminolevulinic acid dehydratase and why does lead inhibit it?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>One enzyme in the pathway that makes haem is so sensitive to lead that its inhibition became a classic marker of exposure.</summary>
+    <content type="text">One enzyme in the pathway that makes haem is so sensitive to lead that its inhibition became a classic marker of exposure.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>How does lead mimic calcium in nerve signalling?</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-lead-mimic-calcium-in-nerve-signalling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/how-does-lead-mimic-calcium-in-nerve-signalling/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Lead is a calcium impostor: it enters pathways built for calcium, then behaves differently once inside.</summary>
+    <content type="text">Lead is a calcium impostor: it enters pathways built for calcium, then behaves differently once inside.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
   <entry>
     <title>How does the oxygen recombination cycle work in a valve-regulated lead-acid battery?</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />

@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Pembaruan",
   "home_page_url": "https://leadfreegeneration.org/id/updates/",
   "feed_url": "https://leadfreegeneration.org/id/feed.json",
-  "description": "Sembilan ratus satu artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
+  "description": "Sembilan ratus dua puluh enam artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
   "language": "id",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/id/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "Pertanyaan apa yang harus diajukan orang tua ketika penyelidikan lingkungan tidak menemukan sumber timbal?",
+      "summary": "Hasil peningkatan timbal dalam darah tanpa sumber yang ditemukan membuat frustrasi dan mengkhawatirkan; pertanyaan yang tepat menjaga pencarian tetap jujur.",
+      "content_text": "Hasil peningkatan timbal dalam darah tanpa sumber yang ditemukan membuat frustrasi dan mengkhawatirkan; pertanyaan yang tepat menjaga pencarian tetap jujur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/id/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "Tes timbal apa yang harus diterima anak asuh setelah penempatan?",
+      "summary": "Seorang anak yang memasuki panti asuhan sering kali hidup dalam ketidakstabilan; pengujian timbal adalah langkah kesehatan konkrit yang tidak boleh hilang dalam masa transisi.",
+      "content_text": "Seorang anak yang memasuki panti asuhan sering kali hidup dalam ketidakstabilan; pengujian timbal adalah langkah kesehatan konkrit yang tidak boleh hilang dalam masa transisi.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "Bagaimana program Head Start dapat mengurangi paparan timbal?",
+      "summary": "Head Start menjangkau anak-anak kecil di keluarga berpenghasilan rendah setiap hari, menjadikannya tempat yang ampuh untuk pencegahan timbal.",
+      "content_text": "Head Start menjangkau anak-anak kecil di keluarga berpenghasilan rendah setiap hari, menjadikannya tempat yang ampuh untuk pencegahan timbal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "Bagaimana klinik WIC dapat membantu mengidentifikasi risiko timbal pada anak kecil?",
+      "summary": "Banyak keluarga sudah mempercayai klinik WIC dalam memberi makan anak-anak mereka; bahwa kontak rutin juga merupakan peluang untuk mengetahui risiko timbal sejak dini.",
+      "content_text": "Banyak keluarga sudah mempercayai klinik WIC dalam memberi makan anak-anak mereka; bahwa kontak rutin juga merupakan peluang untuk mengetahui risiko timbal sejak dini.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/id/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "Bagaimanakah tes kemahiran laboratorium timbal dalam darah?",
+      "summary": "Nomor timbal dalam darah memandu keputusan mengenai seorang anak, sehingga laboratorium harus menunjukkan bahwa nomor tersebut dapat dipercaya.",
+      "content_text": "Nomor timbal dalam darah memandu keputusan mengenai seorang anak, sehingga laboratorium harus menunjukkan bahwa nomor tersebut dapat dipercaya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "Bagaimana model IEUBK memprediksi kadar timbal dalam darah anak?",
+      "summary": "Para pembuat peraturan tidak dapat menguji setiap anak dalam setiap skenario, sehingga mereka membuat model bagaimana timbal yang berasal dari lingkungan menjadi timbal dalam darah.",
+      "content_text": "Para pembuat peraturan tidak dapat menguji setiap anak dalam setiap skenario, sehingga mereka membuat model bagaimana timbal yang berasal dari lingkungan menjadi timbal dalam darah.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "Berapa dosis patokan dalam penilaian risiko timbal?",
+      "summary": "Regulator memerlukan angka; dosis patokan adalah bagaimana ahli toksikologi mengubah data respons dosis yang berantakan menjadi titik awal yang dapat dipertahankan.",
+      "content_text": "Regulator memerlukan angka; dosis patokan adalah bagaimana ahli toksikologi mengubah data respons dosis yang berantakan menjadi titik awal yang dapat dipertahankan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "Bagaimana peneliti memisahkan dampak timbal dari kemiskinan dan perumahan dalam studi IQ?",
+      "summary": "Anak-anak dengan paparan timbal yang lebih tinggi sering kali menghadapi kerugian lain, sehingga diperlukan ilmu pengetahuan yang cermat untuk membuktikan bahwa timbal dapat menurunkan IQ.",
+      "content_text": "Anak-anak dengan paparan timbal yang lebih tinggi sering kali menghadapi kerugian lain, sehingga diperlukan ilmu pengetahuan yang cermat untuk membuktikan bahwa timbal dapat menurunkan IQ.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "Bisakah paparan timbal mempengaruhi depresi dan kecemasan pada remaja?",
+      "summary": "Masa remaja adalah masa sensitif bagi kesehatan mental, dan efek timbal pada perkembangan otak dapat meluas hingga ke suasana hati.",
+      "content_text": "Masa remaja adalah masa sensitif bagi kesehatan mental, dan efek timbal pada perkembangan otak dapat meluas hingga ke suasana hati.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "Apa bukti yang menghubungkan paparan timbal dengan amyotrophic lateral sclerosis?",
+      "summary": "ALS adalah penyakit neuron motorik yang parah dan penyebabnya sebagian besar tidak diketahui; timbal adalah salah satu dari banyak paparan yang diselidiki.",
+      "content_text": "ALS adalah penyakit neuron motorik yang parah dan penyebabnya sebagian besar tidak diketahui; timbal adalah salah satu dari banyak paparan yang diselidiki.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "Apa bukti yang menghubungkan paparan timbal dengan penyakit Parkinson?",
+      "summary": "Timbal merusak sistem saraf, sehingga kaitannya dengan penyakit Parkinson adalah hipotesis yang masuk akal; datanya masih belum terselesaikan.",
+      "content_text": "Timbal merusak sistem saraf, sehingga kaitannya dengan penyakit Parkinson adalah hipotesis yang masuk akal; datanya masih belum terselesaikan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "Dapatkah paparan timbal mempengaruhi irama jantung dan pembacaan EKG?",
+      "summary": "Bahaya timbal terhadap kardiovaskular memang nyata, namun bukti terkuat berkaitan dengan tekanan darah, bukan elektrokardiogram.",
+      "content_text": "Bahaya timbal terhadap kardiovaskular memang nyata, namun bukti terkuat berkaitan dengan tekanan darah, bukan elektrokardiogram.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "Apa itu pergelangan tangan terkulai dan kaki terkulai akibat timbal?",
+      "summary": "Tangan yang tidak bisa diangkat di pergelangan tangan pernah menjadi tanda buku teks tentang keracunan timbal pada pelukis dan pekerja baterai.",
+      "content_text": "Tangan yang tidak bisa diangkat di pergelangan tangan pernah menjadi tanda buku teks tentang keracunan timbal pada pelukis dan pekerja baterai.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "Bagaimana puasa mempengaruhi penyerapan timbal dari makanan?",
+      "summary": "Jumlah timbal yang sama dalam debu atau makanan dapat memberikan dosis yang sangat berbeda tergantung pada kondisi perut kosong.",
+      "content_text": "Jumlah timbal yang sama dalam debu atau makanan dapat memberikan dosis yang sangat berbeda tergantung pada kondisi perut kosong.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "Bisakah suplemen seng melindungi anak-anak dari timbal?",
+      "summary": "Karena timbal menggantikan zinc dalam enzim, suplemen zinc terdengar seperti perisai yang logis; bukti tidak mendukung janji itu.",
+      "content_text": "Karena timbal menggantikan zinc dalam enzim, suplemen zinc terdengar seperti perisai yang logis; bukti tidak mendukung janji itu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/id/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "Mengapa khelasi tidak dianjurkan untuk kadar timbal dalam darah rendah?",
+      "summary": "Orang tua tentu saja bertanya apakah suatu obat dapat menghilangkan timbal pada anak mereka; untuk tingkat rendah, uji coba menunjukkan jawabannya tidak membantu.",
+      "content_text": "Orang tua tentu saja bertanya apakah suatu obat dapat menghilangkan timbal pada anak mereka; untuk tingkat rendah, uji coba menunjukkan jawabannya tidak membantu.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "Apa itu dimercaprol dan kapan digunakan untuk keracunan timbal yang parah?",
+      "summary": "Dimercaprol adalah salah satu obat penawar tertua dalam dunia kedokteran, dan juga salah satu obat yang paling menuntut untuk digunakan dengan aman.",
+      "content_text": "Dimercaprol adalah salah satu obat penawar tertua dalam dunia kedokteran, dan juga salah satu obat yang paling menuntut untuk digunakan dengan aman.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "Bisakah paparan timbal mempengaruhi siklus menstruasi dan risiko keguguran?",
+      "summary": "Efek reproduksi timbal telah diketahui pada pekerja yang terpapar timbal jauh sebelum penelitian modern tingkat rendah dimulai.",
+      "content_text": "Efek reproduksi timbal telah diketahui pada pekerja yang terpapar timbal jauh sebelum penelitian modern tingkat rendah dimulai.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "Apakah paparan timbal bisa menyebabkan batu ginjal?",
+      "summary": "Batu ginjal sering terjadi dan biasanya disebabkan oleh pola makan, asupan cairan, dan metabolisme; memimpin adalah kemungkinan kontributor yang masih dipelajari.",
+      "content_text": "Batu ginjal sering terjadi dan biasanya disebabkan oleh pola makan, asupan cairan, dan metabolisme; memimpin adalah kemungkinan kontributor yang masih dipelajari.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "Bagaimana timbal mempengaruhi metabolisme vitamin D di ginjal?",
+      "summary": "Ginjal melakukan lebih dari sekadar menyaring darah: mereka mengubah vitamin D menjadi bentuk aktifnya, dan timbal dapat mengganggu peralihan tersebut.",
+      "content_text": "Ginjal melakukan lebih dari sekadar menyaring darah: mereka mengubah vitamin D menjadi bentuk aktifnya, dan timbal dapat mengganggu peralihan tersebut.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "Bisakah paparan timbal mempengaruhi keterampilan motorik dan koordinasi anak?",
+      "summary": "Tulisan tangan, keterampilan bola dan keseimbangan bergantung pada sirkuit otak yang dapat mengganggu perkembangannya.",
+      "content_text": "Tulisan tangan, keterampilan bola dan keseimbangan bergantung pada sirkuit otak yang dapat mengganggu perkembangannya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/id/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "Apa pendapat penelitian tentang paparan timbal dan autisme?",
+      "summary": "Timbal jelas merugikan perkembangan saraf; apakah hal itu secara spesifik menyebabkan autisme adalah pertanyaan terpisah dengan jawaban yang kurang pasti.",
+      "content_text": "Timbal jelas merugikan perkembangan saraf; apakah hal itu secara spesifik menyebabkan autisme adalah pertanyaan terpisah dengan jawaban yang kurang pasti.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/id/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "Apakah paparan timbal dapat mempengaruhi sistem kekebalan tubuh pada anak?",
+      "summary": "Timbal terkenal karena membahayakan perkembangan otak, namun penelitian laboratorium dan populasi juga menunjukkan dampaknya terhadap pertahanan kekebalan tubuh.",
+      "content_text": "Timbal terkenal karena membahayakan perkembangan otak, namun penelitian laboratorium dan populasi juga menunjukkan dampaknya terhadap pertahanan kekebalan tubuh.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "Apa itu delta-aminolevulinic acid dehydratase dan mengapa timbal menghambatnya?",
+      "summary": "Salah satu enzim dalam jalur pembuatan heme sangat sensitif terhadap timbal sehingga penghambatannya menjadi penanda klasik paparan.",
+      "content_text": "Salah satu enzim dalam jalur pembuatan heme sangat sensitif terhadap timbal sehingga penghambatannya menjadi penanda klasik paparan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/id/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "Bagaimana timbal meniru kalsium dalam sinyal saraf?",
+      "summary": "Timbal adalah penipu kalsium: ia memasuki jalur yang dibuat untuk kalsium, kemudian berperilaku berbeda saat berada di dalamnya.",
+      "content_text": "Timbal adalah penipu kalsium: ia memasuki jalur yang dibuat untuk kalsium, kemudian berperilaku berbeda saat berada di dalamnya.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/id/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/id/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

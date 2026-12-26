@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — اپ ڈیٹس",
   "home_page_url": "https://leadfreegeneration.org/ur/updates/",
   "feed_url": "https://leadfreegeneration.org/ur/feed.json",
-  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں نو سو ایک وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
+  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں نو سو چھبیس وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
   "language": "ur",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "جب ماحولیاتی تحقیقات کو سیسے کا کوئی ذریعہ نہیں ملتا ہے تو والدین کو کون سے سوالات پوچھنے چاہئیں؟",
+      "summary": "بغیر کسی ذریعہ کے خون میں سیسہ کا بلند نتیجہ مایوس کن اور تشویشناک ہے۔ صحیح سوالات تلاش کو ایماندار رکھتے ہیں۔",
+      "content_text": "بغیر کسی ذریعہ کے خون میں سیسہ کا بلند نتیجہ مایوس کن اور تشویشناک ہے۔ صحیح سوالات تلاش کو ایماندار رکھتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "پلیسمنٹ کے بعد رضاعی بچوں کو سیسہ ٹیسٹ کیا جانا چاہیے؟",
+      "summary": "رضاعی دیکھ بھال میں داخل ہونے والا بچہ اکثر عدم استحکام کے ساتھ رہتا ہے۔ سیسہ ٹیسٹنگ صحت کا ایک ٹھوس قدم ہے جسے منتقلی میں ضائع نہیں ہونا چاہیے۔",
+      "content_text": "رضاعی دیکھ بھال میں داخل ہونے والا بچہ اکثر عدم استحکام کے ساتھ رہتا ہے۔ سیسہ ٹیسٹنگ صحت کا ایک ٹھوس قدم ہے جسے منتقلی میں ضائع نہیں ہونا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "ہیڈ اسٹارٹ پروگرام سیسہ کی نمائش کو کیسے کم کرسکتے ہیں؟",
+      "summary": "ہیڈ سٹارٹ روزانہ کم آمدنی والے خاندانوں میں چھوٹے بچوں تک پہنچتا ہے، جو اسے سیسے کی روک تھام کے لیے ایک طاقتور ترتیب بناتا ہے۔",
+      "content_text": "ہیڈ سٹارٹ روزانہ کم آمدنی والے خاندانوں میں چھوٹے بچوں تک پہنچتا ہے، جو اسے سیسے کی روک تھام کے لیے ایک طاقتور ترتیب بناتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "WIC کلینک چھوٹے بچوں میں سیسہ کے خطرات کی نشاندہی کرنے میں کس طرح مدد کر سکتے ہیں؟",
+      "summary": "خاندان پہلے ہی WIC کلینک پر اپنے بچوں کو کھانا کھلانے پر بھروسہ کرتے ہیں۔ یہ کہ باقاعدہ رابطہ بھی سیسہ رسک کو جلد پکڑنے کا موقع ہے۔",
+      "content_text": "خاندان پہلے ہی WIC کلینک پر اپنے بچوں کو کھانا کھلانے پر بھروسہ کرتے ہیں۔ یہ کہ باقاعدہ رابطہ بھی سیسہ رسک کو جلد پکڑنے کا موقع ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "بلڈ سیسہ لیبارٹریز کی مہارت کی جانچ کیسے کی جاتی ہے؟",
+      "summary": "خون کا سیسہ نمبر ایک بچے کے بارے میں فیصلوں کی رہنمائی کرتا ہے، لہذا لیبارٹریوں کو یہ ظاہر کرنا چاہیے کہ ان کے نمبروں پر بھروسہ کیا جا سکتا ہے۔",
+      "content_text": "خون کا سیسہ نمبر ایک بچے کے بارے میں فیصلوں کی رہنمائی کرتا ہے، لہذا لیبارٹریوں کو یہ ظاہر کرنا چاہیے کہ ان کے نمبروں پر بھروسہ کیا جا سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "IEUBK ماڈل بچے کے خون کے سیسہ کی سطح کی پیشین گوئی کیسے کرتا ہے؟",
+      "summary": "ریگولیٹرز ہر منظر نامے میں ہر بچے کی جانچ نہیں کر سکتے، اس لیے وہ ماڈل بناتے ہیں کہ ماحولیاتی سیسہ کیسے بلڈ سیسہ بن جاتا ہے۔",
+      "content_text": "ریگولیٹرز ہر منظر نامے میں ہر بچے کی جانچ نہیں کر سکتے، اس لیے وہ ماڈل بناتے ہیں کہ ماحولیاتی سیسہ کیسے بلڈ سیسہ بن جاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "سیسہ رسک اسسمنٹ میں بینچ مارک خوراک کیا ہے؟",
+      "summary": "ریگولیٹرز کو نمبرز کی ضرورت ہے۔ بینچ مارک خوراک یہ ہے کہ زہریلے ماہرین کس طرح گندے خوراک کے ردعمل کے ڈیٹا کو ایک قابل دفاع نقطہ آغاز میں تبدیل کرتے ہیں۔",
+      "content_text": "ریگولیٹرز کو نمبرز کی ضرورت ہے۔ بینچ مارک خوراک یہ ہے کہ زہریلے ماہرین کس طرح گندے خوراک کے ردعمل کے ڈیٹا کو ایک قابل دفاع نقطہ آغاز میں تبدیل کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "محققین آئی کیو اسٹڈیز میں سیسہ ایفیکٹس کو غربت اور رہائش سے کیسے الگ کرتے ہیں؟",
+      "summary": "زیادہ سیسہ کی نمائش والے بچوں کو اکثر دیگر نقصانات کا سامنا کرنا پڑتا ہے، لہٰذا سیسہ خود کو ثابت کرنے سے IQ کم ہو جاتا ہے سائنس کو محتاط سائنس کی ضرورت ہوتی ہے۔",
+      "content_text": "زیادہ سیسہ کی نمائش والے بچوں کو اکثر دیگر نقصانات کا سامنا کرنا پڑتا ہے، لہٰذا سیسہ خود کو ثابت کرنے سے IQ کم ہو جاتا ہے سائنس کو محتاط سائنس کی ضرورت ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "کیا سیسہ کی نمائش نوعمروں میں افسردگی اور اضطراب کو متاثر کر سکتی ہے؟",
+      "summary": "نوجوانی ذہنی صحت کے لیے ایک حساس دور ہے، اور ترقی پذیر دماغ پر سیسے کے اثرات موڈ تک پھیل سکتے ہیں۔",
+      "content_text": "نوجوانی ذہنی صحت کے لیے ایک حساس دور ہے، اور ترقی پذیر دماغ پر سیسے کے اثرات موڈ تک پھیل سکتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "امیوٹروفک لیٹرل سکلیروسیس سے سیسہ کی نمائش کو جوڑنے کا ثبوت کیا ہے؟",
+      "summary": "ALS ایک تباہ کن موٹر نیورون بیماری ہے جس کی وجوہات بڑی حد تک نامعلوم ہیں۔ سیسہ تحقیقات کی گئی بہت سے نمائشوں میں سے ایک ہے۔",
+      "content_text": "ALS ایک تباہ کن موٹر نیورون بیماری ہے جس کی وجوہات بڑی حد تک نامعلوم ہیں۔ سیسہ تحقیقات کی گئی بہت سے نمائشوں میں سے ایک ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "پارکنسن کی بیماری سے سیسہ کی نمائش کو جوڑنے کا کیا ثبوت ہے؟",
+      "summary": "سیسہ اعصابی نظام کو نقصان پہنچاتا ہے، اس لیے پارکنسن کی بیماری سے منسلک ہونا ایک معقول مفروضہ ہے۔ ڈیٹا غیر متزلزل رہتا ہے۔",
+      "content_text": "سیسہ اعصابی نظام کو نقصان پہنچاتا ہے، اس لیے پارکنسن کی بیماری سے منسلک ہونا ایک معقول مفروضہ ہے۔ ڈیٹا غیر متزلزل رہتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "کیا سیسہ کی نمائش سے دل کی تال اور ای سی جی ریڈنگ متاثر ہو سکتی ہے؟",
+      "summary": "سیسہ کا قلبی نقصان حقیقی ہے، لیکن سب سے مضبوط ثبوت بلڈ پریشر سے متعلق ہے، الیکٹروکارڈیوگرام سے نہیں۔",
+      "content_text": "سیسہ کا قلبی نقصان حقیقی ہے، لیکن سب سے مضبوط ثبوت بلڈ پریشر سے متعلق ہے، الیکٹروکارڈیوگرام سے نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "سیسہ کلائی ڈراپ اور پاؤں ڈراپ کیا ہیں؟",
+      "summary": "ایک ہاتھ جو کلائی پر نہیں اٹھا سکتا ایک زمانے میں مصوروں اور بیٹری ورکرز میں سیسے کی زہر آلودگی کی درسی کتاب کی علامت تھا۔",
+      "content_text": "ایک ہاتھ جو کلائی پر نہیں اٹھا سکتا ایک زمانے میں مصوروں اور بیٹری ورکرز میں سیسے کی زہر آلودگی کی درسی کتاب کی علامت تھا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "روزہ کھانے سے سیسے کے جذب کو کیسے متاثر کرتا ہے؟",
+      "summary": "مٹی یا کھانے میں سیسہ کی اتنی ہی مقدار اس بات پر منحصر ہے کہ پیٹ خالی ہے یا نہیں۔",
+      "content_text": "مٹی یا کھانے میں سیسہ کی اتنی ہی مقدار اس بات پر منحصر ہے کہ پیٹ خالی ہے یا نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "کیا زنک سپلیمنٹس بچوں کو سیسے سے بچا سکتے ہیں؟",
+      "summary": "چونکہ سیسہ زنک کو خامروں میں جگہ دیتا ہے، زنک سپلیمنٹس ایک منطقی ڈھال کی طرح لگتے ہیں۔ ثبوت اس وعدے کی تائید نہیں کرتے۔",
+      "content_text": "چونکہ سیسہ زنک کو خامروں میں جگہ دیتا ہے، زنک سپلیمنٹس ایک منطقی ڈھال کی طرح لگتے ہیں۔ ثبوت اس وعدے کی تائید نہیں کرتے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "خون میں سیسہ کی کم سطح کے لیے چیلیشن کی سفارش کیوں نہیں کی جاتی؟",
+      "summary": "والدین فطری طور پر پوچھتے ہیں کہ کیا کوئی دوا ان کے بچے سے سیسہ نکال سکتی ہے۔ کم سطحوں کے لیے، ٹرائلز ظاہر کرتے ہیں کہ جواب مددگار نہیں ہے۔",
+      "content_text": "والدین فطری طور پر پوچھتے ہیں کہ کیا کوئی دوا ان کے بچے سے سیسہ نکال سکتی ہے۔ کم سطحوں کے لیے، ٹرائلز ظاہر کرتے ہیں کہ جواب مددگار نہیں ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "dimercaprol کیا ہے اور یہ شدید سیسے کی زہر آلودگی کے لیے کب استعمال ہوتا ہے؟",
+      "summary": "Dimercaprol طب میں سب سے قدیم تریاق ہے، اور محفوظ طریقے سے استعمال کرنے کا سب سے زیادہ مطالبہ بھی ہے۔",
+      "content_text": "Dimercaprol طب میں سب سے قدیم تریاق ہے، اور محفوظ طریقے سے استعمال کرنے کا سب سے زیادہ مطالبہ بھی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "کیا سیسہ کی نمائش ماہواری اور اسقاط حمل کے خطرے کو متاثر کرتی ہے؟",
+      "summary": "سیسہ کے تولیدی اثرات کو بہت زیادہ بے نقاب کارکنوں میں جدید نچلی سطح کے مطالعے شروع ہونے سے بہت پہلے تسلیم کیا گیا تھا۔",
+      "content_text": "سیسہ کے تولیدی اثرات کو بہت زیادہ بے نقاب کارکنوں میں جدید نچلی سطح کے مطالعے شروع ہونے سے بہت پہلے تسلیم کیا گیا تھا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "کیا سیسہ کی نمائش گردے کی پتھری کا سبب بن سکتی ہے؟",
+      "summary": "گردے کی پتھری عام ہوتی ہے اور عام طور پر خوراک، سیال کی مقدار اور میٹابولزم سے اس کی وضاحت ہوتی ہے۔ سیسہ ایک ممکنہ شراکت دار ہے جس کا ابھی بھی مطالعہ کیا جا رہا ہے۔",
+      "content_text": "گردے کی پتھری عام ہوتی ہے اور عام طور پر خوراک، سیال کی مقدار اور میٹابولزم سے اس کی وضاحت ہوتی ہے۔ سیسہ ایک ممکنہ شراکت دار ہے جس کا ابھی بھی مطالعہ کیا جا رہا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "سیسہ کس طرح گردوں میں وٹامن ڈی میٹابولزم کو متاثر کرتا ہے؟",
+      "summary": "گردے خون کو فلٹر کرنے سے زیادہ کام کرتے ہیں: وہ وٹامن ڈی کو اس کی فعال شکل میں تبدیل کرتے ہیں، اور سیسہ اس سوئچ میں مداخلت کر سکتا ہے۔",
+      "content_text": "گردے خون کو فلٹر کرنے سے زیادہ کام کرتے ہیں: وہ وٹامن ڈی کو اس کی فعال شکل میں تبدیل کرتے ہیں، اور سیسہ اس سوئچ میں مداخلت کر سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "کیا سیسہ کی نمائش بچوں کی موٹر اسکلز اور کوآرڈینیشن کو متاثر کرتی ہے؟",
+      "summary": "ہینڈ رائٹنگ، گیند کی مہارت اور توازن دماغی سرکٹس پر منحصر ہے جو ترقی کے دوران سیسہ کو پریشان کر سکتا ہے۔",
+      "content_text": "ہینڈ رائٹنگ، گیند کی مہارت اور توازن دماغی سرکٹس پر منحصر ہے جو ترقی کے دوران سیسہ کو پریشان کر سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "تحقیق سیسہ کی نمائش اور آٹزم کے بارے میں کیا کہتی ہے؟",
+      "summary": "سیسہ واضح طور پر نیورو ڈیولپمنٹ کو نقصان پہنچاتا ہے۔ آیا یہ خاص طور پر آٹزم کا سبب بنتا ہے ایک الگ سوال ہے جس کا کم طے شدہ جواب ہے۔",
+      "content_text": "سیسہ واضح طور پر نیورو ڈیولپمنٹ کو نقصان پہنچاتا ہے۔ آیا یہ خاص طور پر آٹزم کا سبب بنتا ہے ایک الگ سوال ہے جس کا کم طے شدہ جواب ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "کیا سیسہ کی نمائش بچوں میں مدافعتی نظام کو متاثر کر سکتی ہے؟",
+      "summary": "سیسہ ترقی پذیر دماغ کو نقصان پہنچانے کے لیے سب سے زیادہ جانا جاتا ہے، لیکن لیبارٹری اور آبادی کے مطالعے بھی مدافعتی دفاع پر اثرات کی نشاندہی کرتے ہیں۔",
+      "content_text": "سیسہ ترقی پذیر دماغ کو نقصان پہنچانے کے لیے سب سے زیادہ جانا جاتا ہے، لیکن لیبارٹری اور آبادی کے مطالعے بھی مدافعتی دفاع پر اثرات کی نشاندہی کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "ڈیلٹا امینوولینک ایسڈ ڈیہائیڈریٹس کیا ہے اور سیسہ اسے کیوں روکتا ہے؟",
+      "summary": "پاتھ وے میں ایک انزائم جو ہیم بناتا ہے سیسہ کے لیے اتنا حساس ہوتا ہے کہ اس کی روک تھام نمائش کا ایک کلاسک مارکر بن گئی۔",
+      "content_text": "پاتھ وے میں ایک انزائم جو ہیم بناتا ہے سیسہ کے لیے اتنا حساس ہوتا ہے کہ اس کی روک تھام نمائش کا ایک کلاسک مارکر بن گئی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "اعصابی سگنلنگ میں سیسہ کیلشیم کی نقل کیسے کرتا ہے؟",
+      "summary": "سیسہ ایک کیلشیم کا دھوکہ باز ہے: یہ کیلشیم کے لیے بنائے گئے راستوں میں داخل ہوتا ہے، پھر اندر داخل ہونے پر مختلف طریقے سے برتاؤ کرتا ہے۔",
+      "content_text": "سیسہ ایک کیلشیم کا دھوکہ باز ہے: یہ کیلشیم کے لیے بنائے گئے راستوں میں داخل ہوتا ہے، پھر اندر داخل ہونے پر مختلف طریقے سے برتاؤ کرتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/ur/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/ur/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

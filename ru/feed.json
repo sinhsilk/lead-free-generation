@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Обновления",
   "home_page_url": "https://leadfreegeneration.org/ru/updates/",
   "feed_url": "https://leadfreegeneration.org/ru/feed.json",
-  "description": "Девятьсот одна разъяснительная статья простым языком об отравлении свинцом у детей — что это такое. Мы не публикуем непроверенные новости.",
+  "description": "Девятьсот двадцать шесть разъяснительных статей простым языком об отравлении свинцом у детей — что это такое. Мы не публикуем непроверенные новости.",
   "language": "ru",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "Какие вопросы следует задать родителям, если экологическое расследование не выявило источника свинца?",
+      "summary": "Результат повышенного содержания свинца в крови без обнаружения источника вызывает разочарование и беспокойство; правильные вопросы делают поиск честным.",
+      "content_text": "Результат повышенного содержания свинца в крови без обнаружения источника вызывает разочарование и беспокойство; правильные вопросы делают поиск честным.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "Какое тестирование на свинец должны пройти приемные дети после размещения в приемной семье?",
+      "summary": "Ребенок, поступающий в приемную семью, часто живет в условиях нестабильности; тестирование на свинец – это конкретный шаг в области здравоохранения, который не следует упускать из виду в переходный период.",
+      "content_text": "Ребенок, поступающий в приемную семью, часто живет в условиях нестабильности; тестирование на свинец – это конкретный шаг в области здравоохранения, который не следует упускать из виду в переходный период.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "Как программы Head Start могут снизить воздействие свинца?",
+      "summary": "Программа Head Start ежедневно охватывает детей младшего возраста из семей с низким доходом, что делает ее мощной площадкой для профилактики свинца.",
+      "content_text": "Программа Head Start ежедневно охватывает детей младшего возраста из семей с низким доходом, что делает ее мощной площадкой для профилактики свинца.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "Как клиники WIC могут помочь выявить риски, связанные со свинцом, у маленьких детей?",
+      "summary": "Семьи уже доверяют клиникам WIC кормление своих детей; что регулярный контакт также дает возможность заранее выявить риск свинца.",
+      "content_text": "Семьи уже доверяют клиникам WIC кормление своих детей; что регулярный контакт также дает возможность заранее выявить риск свинца.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "Как проверяется квалификация лабораторий по содержанию свинца в крови?",
+      "summary": "Количество свинца в крови определяет решения о ребенке, поэтому лаборатории должны доказать, что этим цифрам можно доверять.",
+      "content_text": "Количество свинца в крови определяет решения о ребенке, поэтому лаборатории должны доказать, что этим цифрам можно доверять.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "Как модель IEUBK прогнозирует уровень свинца в крови ребенка?",
+      "summary": "Регулирующие органы не могут проверять каждого ребенка при каждом сценарии, поэтому они моделируют, как свинец из окружающей среды становится свинцом в крови.",
+      "content_text": "Регулирующие органы не могут проверять каждого ребенка при каждом сценарии, поэтому они моделируют, как свинец из окружающей среды становится свинцом в крови.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "Что такое эталонная доза при оценке риска свинца?",
+      "summary": "Регуляторам нужны цифры; эталонная доза – это то, как токсикологи превращают беспорядочные данные о дозе-эффекте в оправданную отправную точку.",
+      "content_text": "Регуляторам нужны цифры; эталонная доза – это то, как токсикологи превращают беспорядочные данные о дозе-эффекте в оправданную отправную точку.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "Как исследователи отделяют эффекты свинца от бедности и жилья в исследованиях IQ?",
+      "summary": "Дети, подвергшиеся более высокому воздействию свинца, часто сталкиваются с другими недостатками, поэтому доказательство того, что свинец сам по себе снижает IQ, требует тщательной научной работы.",
+      "content_text": "Дети, подвергшиеся более высокому воздействию свинца, часто сталкиваются с другими недостатками, поэтому доказательство того, что свинец сам по себе снижает IQ, требует тщательной научной работы.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "Может ли воздействие свинца повлиять на депрессию и тревогу у подростков?",
+      "summary": "Подростковый возраст — чувствительный период для психического здоровья, и воздействие свинца на развивающийся мозг может распространяться и на настроение.",
+      "content_text": "Подростковый возраст — чувствительный период для психического здоровья, и воздействие свинца на развивающийся мозг может распространяться и на настроение.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "Каковы доказательства, связывающие воздействие свинца с боковым амиотрофическим склерозом?",
+      "summary": "БАС — разрушительное заболевание двигательных нейронов, причины которого в значительной степени неизвестны; свинец является одним из многих исследованных воздействий.",
+      "content_text": "БАС — разрушительное заболевание двигательных нейронов, причины которого в значительной степени неизвестны; свинец является одним из многих исследованных воздействий.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "Каковы доказательства, связывающие воздействие свинца с болезнью Паркинсона?",
+      "summary": "Свинец повреждает нервную систему, поэтому связь с болезнью Паркинсона является разумной гипотезой; данные остаются неурегулированными.",
+      "content_text": "Свинец повреждает нервную систему, поэтому связь с болезнью Паркинсона является разумной гипотезой; данные остаются неурегулированными.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "Может ли воздействие свинца повлиять на сердечный ритм и показания ЭКГ?",
+      "summary": "Вред свинца для сердечно-сосудистой системы реален, но самые убедительные доказательства касаются артериального давления, а не электрокардиограммы.",
+      "content_text": "Вред свинца для сердечно-сосудистой системы реален, но самые убедительные доказательства касаются артериального давления, а не электрокардиограммы.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "Что такое опускание запястья и стопы при отравлении свинцом?",
+      "summary": "Рука, которая не может поднять запястье, когда-то была хрестоматийным признаком отравления свинцом у маляров и аккумуляторщиков.",
+      "content_text": "Рука, которая не может поднять запястье, когда-то была хрестоматийным признаком отравления свинцом у маляров и аккумуляторщиков.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "Как голодание влияет на усвоение свинца из пищи?",
+      "summary": "Одно и то же количество свинца в пыли или пище может содержать разную дозу в зависимости от того, пуст ли желудок.",
+      "content_text": "Одно и то же количество свинца в пыли или пище может содержать разную дозу в зависимости от того, пуст ли желудок.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "Могут ли добавки цинка защитить детей от свинца?",
+      "summary": "Поскольку свинец заменяет цинк в ферментах, добавки цинка звучат как логический щит; доказательства не подтверждают это обещание.",
+      "content_text": "Поскольку свинец заменяет цинк в ферментах, добавки цинка звучат как логический щит; доказательства не подтверждают это обещание.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/ru/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "Почему хелатирование не рекомендуется при низком уровне свинца в крови?",
+      "summary": "Родители, естественно, задаются вопросом, может ли лекарство вывести свинец из организма их ребенка; испытания показывают, что для низких уровней ответ бесполезен.",
+      "content_text": "Родители, естественно, задаются вопросом, может ли лекарство вывести свинец из организма их ребенка; испытания показывают, что для низких уровней ответ бесполезен.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "Что такое димеркапрол и когда его применяют при тяжелом отравлении свинцом?",
+      "summary": "Димеркапрол — один из старейших антидотов в медицине, а также один из самых требовательных к безопасному использованию.",
+      "content_text": "Димеркапрол — один из старейших антидотов в медицине, а также один из самых требовательных к безопасному использованию.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "Может ли воздействие свинца повлиять на менструальный цикл и риск выкидыша?",
+      "summary": "Репродуктивные эффекты свинца были признаны у работников, подвергшихся сильному воздействию, задолго до того, как начались современные исследования низкого уровня.",
+      "content_text": "Репродуктивные эффекты свинца были признаны у работников, подвергшихся сильному воздействию, задолго до того, как начались современные исследования низкого уровня.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "Может ли воздействие свинца вызвать камни в почках?",
+      "summary": "Камни в почках встречаются часто и обычно объясняются диетой, потреблением жидкости и обменом веществ; свинец является возможным источником, который все еще изучается.",
+      "content_text": "Камни в почках встречаются часто и обычно объясняются диетой, потреблением жидкости и обменом веществ; свинец является возможным источником, который все еще изучается.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "Как свинец влияет на метаболизм витамина D в почках?",
+      "summary": "Почки делают больше, чем просто фильтруют кровь: они переводят витамин D в его активную форму, а свинец может помешать этому переключению.",
+      "content_text": "Почки делают больше, чем просто фильтруют кровь: они переводят витамин D в его активную форму, а свинец может помешать этому переключению.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "Может ли воздействие свинца повлиять на моторику и координацию детей?",
+      "summary": "Почерк, навыки владения мячом и баланс зависят от цепей мозга, которые могут нарушаться в процессе развития.",
+      "content_text": "Почерк, навыки владения мячом и баланс зависят от цепей мозга, которые могут нарушаться в процессе развития.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "Что говорят исследования о воздействии свинца и аутизме?",
+      "summary": "Свинец явно вредит развитию нервной системы; вызывает ли это конкретно аутизм – это отдельный вопрос с менее однозначным ответом.",
+      "content_text": "Свинец явно вредит развитию нервной системы; вызывает ли это конкретно аутизм – это отдельный вопрос с менее однозначным ответом.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "Может ли воздействие свинца повлиять на иммунную систему у детей?",
+      "summary": "Свинец наиболее известен тем, что наносит вред развивающемуся мозгу, но лабораторные и популяционные исследования также указывают на его влияние на иммунную защиту.",
+      "content_text": "Свинец наиболее известен тем, что наносит вред развивающемуся мозгу, но лабораторные и популяционные исследования также указывают на его влияние на иммунную защиту.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "Что такое дегидратаза дельта-аминолевулиновой кислоты и почему свинец ингибирует ее?",
+      "summary": "Один фермент на пути образования гема настолько чувствителен к свинцу, что его ингибирование стало классическим маркером воздействия.",
+      "content_text": "Один фермент на пути образования гема настолько чувствителен к свинцу, что его ингибирование стало классическим маркером воздействия.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "Как свинец имитирует кальций в передаче нервных сигналов?",
+      "summary": "Свинец – это обманщик кальция: он проникает в пути, построенные для кальция, а затем внутри ведет себя по-другому.",
+      "content_text": "Свинец – это обманщик кальция: он проникает в пути, построенные для кальция, а затем внутри ведет себя по-другому.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ru/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Отравление свинцом в детстве"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/ru/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/ru/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

@@ -1,17 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="bn">
   <title>Lead-Free Generation Organization — আপডেট</title>
-  <subtitle>শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা নয়শো একটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।</subtitle>
+  <subtitle>শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা নয়শো ছাব্বিশটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।</subtitle>
   <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/" />
   <link href="https://leadfreegeneration.org/bn/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/bn/atom.xml</id>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-26T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="শৈশবে সিসা বিষক্রিয়া" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>যখন পরিবেশগত তদন্তে কোন সীসা উৎস খুঁজে পাওয়া যায় না তখন পিতামাতাদের কি প্রশ্ন করা উচিত?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>একটি উচ্চ রক্তের সীসা ফলাফল কোন উৎস খুঁজে পাওয়া যায় নি হতাশাজনক এবং উদ্বেগজনক; সঠিক প্রশ্ন অনুসন্ধানকে সৎ রাখে।</summary>
+    <content type="text">একটি উচ্চ রক্তের সীসা ফলাফল কোন উৎস খুঁজে পাওয়া যায় নি হতাশাজনক এবং উদ্বেগজনক; সঠিক প্রশ্ন অনুসন্ধানকে সৎ রাখে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>নিয়োগের পরে পালিত শিশুদের কোন সীসা পরীক্ষা করা উচিত?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-lead-testing-should-foster-children-receive-after-placement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-lead-testing-should-foster-children-receive-after-placement/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>পালিত যত্নে প্রবেশ করা একটি শিশু প্রায়ই অস্থিরতার সাথে বসবাস করে; সীসা পরীক্ষা একটি কংক্রিট স্বাস্থ্য পদক্ষেপ যা পরিবর্তনের সময় হারিয়ে যাওয়া উচিত নয়।</summary>
+    <content type="text">পালিত যত্নে প্রবেশ করা একটি শিশু প্রায়ই অস্থিরতার সাথে বসবাস করে; সীসা পরীক্ষা একটি কংক্রিট স্বাস্থ্য পদক্ষেপ যা পরিবর্তনের সময় হারিয়ে যাওয়া উচিত নয়।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কিভাবে হেড স্টার্ট প্রোগ্রাম লিড এক্সপোজার কমাতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-can-head-start-programmes-reduce-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-can-head-start-programmes-reduce-lead-exposure/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>হেড স্টার্ট প্রতিদিন কম আয়ের পরিবারে ছোট বাচ্চাদের কাছে পৌঁছায়, এটিকে সীসা প্রতিরোধের জন্য একটি শক্তিশালী সেটিং করে তোলে।</summary>
+    <content type="text">হেড স্টার্ট প্রতিদিন কম আয়ের পরিবারে ছোট বাচ্চাদের কাছে পৌঁছায়, এটিকে সীসা প্রতিরোধের জন্য একটি শক্তিশালী সেটিং করে তোলে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কিভাবে WIC ক্লিনিকগুলি ছোট শিশুদের মধ্যে সীসা ঝুঁকি সনাক্ত করতে সাহায্য করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>পরিবারগুলি ইতিমধ্যেই তাদের বাচ্চাদের খাওয়ানোর বিষয়ে WIC ক্লিনিকগুলিতে বিশ্বাস করে; যে নিয়মিত যোগাযোগ হল সীসা ঝুঁকি তাড়াতাড়ি ধরার সুযোগ।</summary>
+    <content type="text">পরিবারগুলি ইতিমধ্যেই তাদের বাচ্চাদের খাওয়ানোর বিষয়ে WIC ক্লিনিকগুলিতে বিশ্বাস করে; যে নিয়মিত যোগাযোগ হল সীসা ঝুঁকি তাড়াতাড়ি ধরার সুযোগ।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>রক্তের সীসা পরীক্ষাগারের দক্ষতা কীভাবে পরীক্ষা করা হয়?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-are-blood-lead-laboratories-proficiency-tested/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-are-blood-lead-laboratories-proficiency-tested/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>একটি রক্তের সীসা নম্বর একটি শিশু সম্পর্কে সিদ্ধান্ত নির্দেশ করে, তাই পরীক্ষাগারগুলি অবশ্যই তাদের সংখ্যাগুলিকে বিশ্বাস করা যেতে পারে তা দেখাতে হবে।</summary>
+    <content type="text">একটি রক্তের সীসা নম্বর একটি শিশু সম্পর্কে সিদ্ধান্ত নির্দেশ করে, তাই পরীক্ষাগারগুলি অবশ্যই তাদের সংখ্যাগুলিকে বিশ্বাস করা যেতে পারে তা দেখাতে হবে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কিভাবে IEUBK মডেল একটি শিশুর রক্তের সীসার মাত্রা ভবিষ্যদ্বাণী করে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>নিয়ন্ত্রকরা প্রতিটি পরিস্থিতিতে প্রতিটি শিশুকে পরীক্ষা করতে পারে না, তাই তারা মডেল করে যে কীভাবে পরিবেশগত সীসা রক্তের সীসা হয়ে যায়।</summary>
+    <content type="text">নিয়ন্ত্রকরা প্রতিটি পরিস্থিতিতে প্রতিটি শিশুকে পরীক্ষা করতে পারে না, তাই তারা মডেল করে যে কীভাবে পরিবেশগত সীসা রক্তের সীসা হয়ে যায়।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা ঝুঁকি মূল্যায়ন একটি বেঞ্চমার্ক ডোজ কি?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>নিয়ন্ত্রকদের সংখ্যা প্রয়োজন; বেঞ্চমার্ক ডোজ হল টক্সিকোলজিস্টরা কীভাবে অগোছালো ডোজ-প্রতিক্রিয়া ডেটাকে একটি প্রতিরক্ষাযোগ্য শুরুতে পরিণত করে।</summary>
+    <content type="text">নিয়ন্ত্রকদের সংখ্যা প্রয়োজন; বেঞ্চমার্ক ডোজ হল টক্সিকোলজিস্টরা কীভাবে অগোছালো ডোজ-প্রতিক্রিয়া ডেটাকে একটি প্রতিরক্ষাযোগ্য শুরুতে পরিণত করে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>গবেষকরা কীভাবে আইকিউ স্টাডিতে দারিদ্র্য এবং হাউজিং থেকে সীসা প্রভাবগুলিকে আলাদা করেন?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>উচ্চতর সীসার সংস্পর্শে থাকা শিশুরা প্রায়শই অন্যান্য অসুবিধার সম্মুখীন হয়, তাই সীসা নিজেই প্রমাণ করা আইকিউ কমিয়ে দেয় সতর্ক বিজ্ঞানের প্রয়োজন।</summary>
+    <content type="text">উচ্চতর সীসার সংস্পর্শে থাকা শিশুরা প্রায়শই অন্যান্য অসুবিধার সম্মুখীন হয়, তাই সীসা নিজেই প্রমাণ করা আইকিউ কমিয়ে দেয় সতর্ক বিজ্ঞানের প্রয়োজন।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার কি কিশোর-কিশোরীদের মধ্যে হতাশা এবং উদ্বেগকে প্রভাবিত করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>বয়ঃসন্ধিকাল মানসিক স্বাস্থ্যের জন্য একটি সংবেদনশীল সময়, এবং বিকাশমান মস্তিষ্কে সীসার প্রভাব মেজাজ পর্যন্ত প্রসারিত হতে পারে।</summary>
+    <content type="text">বয়ঃসন্ধিকাল মানসিক স্বাস্থ্যের জন্য একটি সংবেদনশীল সময়, এবং বিকাশমান মস্তিষ্কে সীসার প্রভাব মেজাজ পর্যন্ত প্রসারিত হতে পারে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>অ্যামিওট্রফিক ল্যাটারাল স্ক্লেরোসিসের সাথে সীসার এক্সপোজারকে যুক্ত করার প্রমাণ কী?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>ALS একটি বিধ্বংসী মোটর নিউরন রোগ যার কারণ অনেকাংশে অজানা; সীসা তদন্ত করা অনেক এক্সপোজার এক.</summary>
+    <content type="text">ALS একটি বিধ্বংসী মোটর নিউরন রোগ যার কারণ অনেকাংশে অজানা; সীসা তদন্ত করা অনেক এক্সপোজার এক.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>পারকিনসন রোগের সাথে সীসার এক্সপোজারকে যুক্ত করার প্রমাণ কী?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>সীসা স্নায়ুতন্ত্রের ক্ষতি করে, তাই পারকিনসন রোগের লিঙ্ক একটি যুক্তিসঙ্গত অনুমান; ডেটা অস্থির থাকে।</summary>
+    <content type="text">সীসা স্নায়ুতন্ত্রের ক্ষতি করে, তাই পারকিনসন রোগের লিঙ্ক একটি যুক্তিসঙ্গত অনুমান; ডেটা অস্থির থাকে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার হার্ট ছন্দ এবং ইসিজি রিডিং প্রভাবিত করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>সীসার কার্ডিওভাসকুলার ক্ষতি বাস্তব, কিন্তু শক্তিশালী প্রমাণ হল রক্তচাপ, ইলেক্ট্রোকার্ডিওগ্রাম নয়।</summary>
+    <content type="text">সীসার কার্ডিওভাসকুলার ক্ষতি বাস্তব, কিন্তু শক্তিশালী প্রমাণ হল রক্তচাপ, ইলেক্ট্রোকার্ডিওগ্রাম নয়।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা কব্জি ড্রপ এবং ফুট ড্রপ কি?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-are-lead-wrist-drop-and-foot-drop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-are-lead-wrist-drop-and-foot-drop/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>একটি হাত যা কব্জিতে তুলতে পারে না তা একসময় চিত্রশিল্পী এবং ব্যাটারি কর্মীদের মধ্যে সীসা বিষক্রিয়ার পাঠ্যপুস্তকের চিহ্ন ছিল।</summary>
+    <content type="text">একটি হাত যা কব্জিতে তুলতে পারে না তা একসময় চিত্রশিল্পী এবং ব্যাটারি কর্মীদের মধ্যে সীসা বিষক্রিয়ার পাঠ্যপুস্তকের চিহ্ন ছিল।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কিভাবে উপবাস খাদ্য থেকে সীসা শোষণ প্রভাবিত করে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-fasting-affect-lead-absorption-from-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-does-fasting-affect-lead-absorption-from-food/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>ধুলো বা খাবারে একই পরিমাণ সীসা পেট খালি আছে কিনা তার উপর নির্ভর করে খুব ভিন্ন ডোজ সরবরাহ করতে পারে।</summary>
+    <content type="text">ধুলো বা খাবারে একই পরিমাণ সীসা পেট খালি আছে কিনা তার উপর নির্ভর করে খুব ভিন্ন ডোজ সরবরাহ করতে পারে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>জিঙ্ক সাপ্লিমেন্ট কি শিশুদের সীসা থেকে রক্ষা করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-zinc-supplements-protect-children-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-zinc-supplements-protect-children-from-lead/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>যেহেতু সীসা দস্তাকে এনজাইমে স্থানচ্যুত করে, দস্তার পরিপূরকগুলি একটি যৌক্তিক ঢালের মতো শোনায়; প্রমাণ যে প্রতিশ্রুতি সমর্থন করে না.</summary>
+    <content type="text">যেহেতু সীসা দস্তাকে এনজাইমে স্থানচ্যুত করে, দস্তার পরিপূরকগুলি একটি যৌক্তিক ঢালের মতো শোনায়; প্রমাণ যে প্রতিশ্রুতি সমর্থন করে না.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কম রক্তে সীসার মাত্রার জন্য চিলেশন কেন সুপারিশ করা হয় না?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>পিতামাতারা স্বাভাবিকভাবেই জিজ্ঞাসা করেন যে একটি ওষুধ তাদের সন্তানের সীসা বের করতে পারে কিনা; নিম্ন স্তরের জন্য, পরীক্ষাগুলি দেখায় যে উত্তরটি সহায়ক নয়।</summary>
+    <content type="text">পিতামাতারা স্বাভাবিকভাবেই জিজ্ঞাসা করেন যে একটি ওষুধ তাদের সন্তানের সীসা বের করতে পারে কিনা; নিম্ন স্তরের জন্য, পরীক্ষাগুলি দেখায় যে উত্তরটি সহায়ক নয়।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>dimercaprol কি এবং কখন এটি গুরুতর সীসা বিষক্রিয়ার জন্য ব্যবহার করা হয়?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Dimercaprol ঔষধের প্রাচীনতম প্রতিষেধকগুলির মধ্যে একটি, এবং নিরাপদে ব্যবহার করার জন্য সবচেয়ে দাবিদারগুলির মধ্যে একটি।</summary>
+    <content type="text">Dimercaprol ঔষধের প্রাচীনতম প্রতিষেধকগুলির মধ্যে একটি, এবং নিরাপদে ব্যবহার করার জন্য সবচেয়ে দাবিদারগুলির মধ্যে একটি।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার মাসিক চক্র এবং গর্ভপাতের ঝুঁকি প্রভাবিত করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>আধুনিক নিম্ন-স্তরের অধ্যয়ন শুরু হওয়ার অনেক আগেই সীসার প্রজনন প্রভাব ভারীভাবে উদ্ভাসিত কর্মীদের মধ্যে স্বীকৃত হয়েছিল।</summary>
+    <content type="text">আধুনিক নিম্ন-স্তরের অধ্যয়ন শুরু হওয়ার অনেক আগেই সীসার প্রজনন প্রভাব ভারীভাবে উদ্ভাসিত কর্মীদের মধ্যে স্বীকৃত হয়েছিল।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার কি কিডনিতে পাথর সৃষ্টি করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-cause-kidney-stones/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-cause-kidney-stones/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>কিডনিতে পাথর সাধারণ এবং সাধারণত খাদ্য, তরল গ্রহণ এবং বিপাক দ্বারা ব্যাখ্যা করা হয়; সীসা একটি সম্ভাব্য অবদানকারী এখনও অধ্যয়ন করা হচ্ছে.</summary>
+    <content type="text">কিডনিতে পাথর সাধারণ এবং সাধারণত খাদ্য, তরল গ্রহণ এবং বিপাক দ্বারা ব্যাখ্যা করা হয়; সীসা একটি সম্ভাব্য অবদানকারী এখনও অধ্যয়ন করা হচ্ছে.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা কীভাবে কিডনিতে ভিটামিন ডি বিপাককে প্রভাবিত করে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>কিডনি রক্ত ফিল্টার করার চেয়ে বেশি কাজ করে: তারা ভিটামিন ডিকে সক্রিয় আকারে পরিবর্তন করে এবং সীসা সেই সুইচটিতে হস্তক্ষেপ করতে পারে।</summary>
+    <content type="text">কিডনি রক্ত ফিল্টার করার চেয়ে বেশি কাজ করে: তারা ভিটামিন ডিকে সক্রিয় আকারে পরিবর্তন করে এবং সীসা সেই সুইচটিতে হস্তক্ষেপ করতে পারে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার শিশুদের মোটর দক্ষতা এবং সমন্বয় প্রভাবিত করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>হস্তাক্ষর, বল দক্ষতা এবং ভারসাম্য মস্তিষ্কের সার্কিটের উপর নির্ভর করে যা সীসা বিকাশের সময় বিরক্ত করতে পারে।</summary>
+    <content type="text">হস্তাক্ষর, বল দক্ষতা এবং ভারসাম্য মস্তিষ্কের সার্কিটের উপর নির্ভর করে যা সীসা বিকাশের সময় বিরক্ত করতে পারে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>গবেষণা সীসা এক্সপোজার এবং অটিজম সম্পর্কে কি বলে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-does-research-say-about-lead-exposure-and-autism/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-does-research-say-about-lead-exposure-and-autism/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>সীসা স্পষ্টভাবে নিউরোডেভেলপমেন্টের ক্ষতি করে; এটি বিশেষভাবে অটিজমের কারণ কিনা তা কম স্থির উত্তর সহ একটি পৃথক প্রশ্ন।</summary>
+    <content type="text">সীসা স্পষ্টভাবে নিউরোডেভেলপমেন্টের ক্ষতি করে; এটি বিশেষভাবে অটিজমের কারণ কিনা তা কম স্থির উত্তর সহ একটি পৃথক প্রশ্ন।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>সীসা এক্সপোজার শিশুদের মধ্যে ইমিউন সিস্টেম প্রভাবিত করতে পারে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-the-immune-system-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/can-lead-exposure-affect-the-immune-system-in-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>সীসা বিকাশমান মস্তিষ্কের ক্ষতি করার জন্য সবচেয়ে বেশি পরিচিত, তবে পরীক্ষাগার এবং জনসংখ্যার গবেষণাগুলিও ইমিউন প্রতিরক্ষার উপর প্রভাব নির্দেশ করে।</summary>
+    <content type="text">সীসা বিকাশমান মস্তিষ্কের ক্ষতি করার জন্য সবচেয়ে বেশি পরিচিত, তবে পরীক্ষাগার এবং জনসংখ্যার গবেষণাগুলিও ইমিউন প্রতিরক্ষার উপর প্রভাব নির্দেশ করে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>ডেল্টা-অ্যামিনোলেভুলিনিক অ্যাসিড ডিহাইড্রেটেজ কী এবং কেন সীসা এটিকে বাধা দেয়?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>পাথওয়ের একটি এনজাইম যা হেম তৈরি করে তা সীসার প্রতি এতই সংবেদনশীল যে এর বাধাটি এক্সপোজারের একটি ক্লাসিক মার্কার হয়ে উঠেছে।</summary>
+    <content type="text">পাথওয়ের একটি এনজাইম যা হেম তৈরি করে তা সীসার প্রতি এতই সংবেদনশীল যে এর বাধাটি এক্সপোজারের একটি ক্লাসিক মার্কার হয়ে উঠেছে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
+  <entry>
+    <title>কিভাবে সীসা স্নায়ু সংকেত ক্যালসিয়াম অনুকরণ করে?</title>
+    <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-lead-mimic-calcium-in-nerve-signalling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/bn/updates/how-does-lead-mimic-calcium-in-nerve-signalling/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>সীসা একটি ক্যালসিয়াম প্রতারক: এটি ক্যালসিয়ামের জন্য নির্মিত পথে প্রবেশ করে, তারপর ভিতরে একবার ভিন্নভাবে আচরণ করে।</summary>
+    <content type="text">সীসা একটি ক্যালসিয়াম প্রতারক: এটি ক্যালসিয়ামের জন্য নির্মিত পথে প্রবেশ করে, তারপর ভিতরে একবার ভিন্নভাবে আচরণ করে।</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/bn/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="শৈশবে সিসা বিষক্রিয়া" />
+  </entry>
   <entry>
     <title>ভালভ-নিয়ন্ত্রিত লেড-অ্যাসিড ব্যাটারিতে অক্সিজেন রিকম্বিনেশন চক্র কীভাবে কাজ করে?</title>
     <link rel="alternate" type="text/html" hreflang="bn" href="https://leadfreegeneration.org/bn/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />

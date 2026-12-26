@@ -1,17 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ar">
   <title>Lead-Free Generation Organization — التحديثات</title>
-  <subtitle>تسعمائة وواحد مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
+  <subtitle>تسعمائة وستة وعشرون مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
   <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/" />
   <link href="https://leadfreegeneration.org/ar/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ar/atom.xml</id>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-26T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="تسمم الأطفال بالرصاص" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>ما هي الأسئلة التي يجب على الآباء طرحها عندما لا يجد التحقيق البيئي مصدرًا للرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تعتبر نتيجة ارتفاع مستوى الرصاص في الدم دون العثور على مصدر أمرًا محبطًا ومقلقًا؛ الأسئلة الصحيحة تجعل البحث صادقًا.</summary>
+    <content type="text">تعتبر نتيجة ارتفاع مستوى الرصاص في الدم دون العثور على مصدر أمرًا محبطًا ومقلقًا؛ الأسئلة الصحيحة تجعل البحث صادقًا.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو اختبار الرصاص الذي يجب أن يحصل عليه الأطفال بالتبني بعد الإيداع؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-testing-should-foster-children-receive-after-placement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-testing-should-foster-children-receive-after-placement/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>غالبًا ما يعيش الطفل الذي يدخل الحضانة في حالة من عدم الاستقرار؛ يعد اختبار الرصاص خطوة صحية ملموسة لا ينبغي أن تضيع أثناء المرحلة الانتقالية.</summary>
+    <content type="text">غالبًا ما يعيش الطفل الذي يدخل الحضانة في حالة من عدم الاستقرار؛ يعد اختبار الرصاص خطوة صحية ملموسة لا ينبغي أن تضيع أثناء المرحلة الانتقالية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن لبرامج Head Start أن تقلل من التعرض للرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-head-start-programmes-reduce-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-head-start-programmes-reduce-lead-exposure/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>يصل برنامج Head Start إلى الأطفال الصغار في الأسر ذات الدخل المنخفض يوميًا، مما يجعله مكانًا قويًا للوقاية من الرصاص.</summary>
+    <content type="text">يصل برنامج Head Start إلى الأطفال الصغار في الأسر ذات الدخل المنخفض يوميًا، مما يجعله مكانًا قويًا للوقاية من الرصاص.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن لعيادات WIC المساعدة في تحديد مخاطر الرصاص لدى الأطفال الصغار؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تثق العائلات بالفعل في عيادات WIC لإطعام أطفالها؛ يعد هذا الاتصال المنتظم أيضًا فرصة للتعرف على مخاطر الرصاص مبكرًا.</summary>
+    <content type="text">تثق العائلات بالفعل في عيادات WIC لإطعام أطفالها؛ يعد هذا الاتصال المنتظم أيضًا فرصة للتعرف على مخاطر الرصاص مبكرًا.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يتم اختبار كفاءة مختبرات الرصاص في الدم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-are-blood-lead-laboratories-proficiency-tested/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-are-blood-lead-laboratories-proficiency-tested/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>يوجه رقم الرصاص في الدم القرارات المتعلقة بالطفل، لذلك يجب أن تظهر المختبرات أنه يمكن الوثوق بأرقامهم.</summary>
+    <content type="text">يوجه رقم الرصاص في الدم القرارات المتعلقة بالطفل، لذلك يجب أن تظهر المختبرات أنه يمكن الوثوق بأرقامهم.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يتنبأ نموذج IEUBK بمستوى الرصاص في دم الطفل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>لا يمكن للجهات التنظيمية اختبار كل طفل في كل السيناريوهات، لذا فهم يضعون نموذجًا لكيفية تحول الرصاص البيئي إلى رصاص في الدم.</summary>
+    <content type="text">لا يمكن للجهات التنظيمية اختبار كل طفل في كل السيناريوهات، لذا فهم يضعون نموذجًا لكيفية تحول الرصاص البيئي إلى رصاص في الدم.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي الجرعة المرجعية في تقييم مخاطر الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>يحتاج المنظمون إلى أرقام؛ الجرعة المرجعية هي الطريقة التي يحول بها علماء السموم بيانات الاستجابة للجرعة الفوضوية إلى نقطة بداية يمكن الدفاع عنها.</summary>
+    <content type="text">يحتاج المنظمون إلى أرقام؛ الجرعة المرجعية هي الطريقة التي يحول بها علماء السموم بيانات الاستجابة للجرعة الفوضوية إلى نقطة بداية يمكن الدفاع عنها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يفصل الباحثون تأثيرات الرصاص عن الفقر والإسكان في دراسات معدل الذكاء؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>غالبًا ما يواجه الأطفال الذين يتعرضون بشكل أكبر للرصاص عيوبًا أخرى، لذا فإن إثبات أن الرصاص في حد ذاته يخفض معدل الذكاء يتطلب علمًا دقيقًا.</summary>
+    <content type="text">غالبًا ما يواجه الأطفال الذين يتعرضون بشكل أكبر للرصاص عيوبًا أخرى، لذا فإن إثبات أن الرصاص في حد ذاته يخفض معدل الذكاء يتطلب علمًا دقيقًا.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يؤثر التعرض للرصاص على الاكتئاب والقلق لدى المراهقين؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تعتبر فترة المراهقة فترة حساسة للصحة العقلية، وقد تمتد تأثيرات الرصاص على الدماغ النامي إلى الحالة المزاجية.</summary>
+    <content type="text">تعتبر فترة المراهقة فترة حساسة للصحة العقلية، وقد تمتد تأثيرات الرصاص على الدماغ النامي إلى الحالة المزاجية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الدليل الذي يربط التعرض للرصاص بالتصلب الجانبي الضموري؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>التصلب الجانبي الضموري هو مرض مدمر يصيب الخلايا العصبية الحركية وأسبابه غير معروفة إلى حد كبير. الرصاص هو واحد من العديد من حالات التعرض التي تم التحقيق فيها.</summary>
+    <content type="text">التصلب الجانبي الضموري هو مرض مدمر يصيب الخلايا العصبية الحركية وأسبابه غير معروفة إلى حد كبير. الرصاص هو واحد من العديد من حالات التعرض التي تم التحقيق فيها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الدليل الذي يربط التعرض للرصاص بمرض باركنسون؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>يؤدي الرصاص إلى إتلاف الجهاز العصبي، لذا فإن الارتباط بمرض باركنسون يعد فرضية معقولة؛ تظل البيانات غير مستقرة.</summary>
+    <content type="text">يؤدي الرصاص إلى إتلاف الجهاز العصبي، لذا فإن الارتباط بمرض باركنسون يعد فرضية معقولة؛ تظل البيانات غير مستقرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يؤثر التعرض للرصاص على ضربات القلب وقراءات تخطيط القلب؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>إن الضرر الذي يسببه الرصاص على القلب والأوعية الدموية حقيقي، ولكن الدليل الأقوى يتعلق بضغط الدم، وليس بمخطط كهربية القلب.</summary>
+    <content type="text">إن الضرر الذي يسببه الرصاص على القلب والأوعية الدموية حقيقي، ولكن الدليل الأقوى يتعلق بضغط الدم، وليس بمخطط كهربية القلب.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي هبوط المعصم الرصاصي وانخفاض القدم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-are-lead-wrist-drop-and-foot-drop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-are-lead-wrist-drop-and-foot-drop/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>كانت اليد التي لا تستطيع رفعها عند المعصم علامة كتابية على التسمم بالرصاص لدى الرسامين وعمال البطاريات.</summary>
+    <content type="text">كانت اليد التي لا تستطيع رفعها عند المعصم علامة كتابية على التسمم بالرصاص لدى الرسامين وعمال البطاريات.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يؤثر الصيام على امتصاص الرصاص من الطعام؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-fasting-affect-lead-absorption-from-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-fasting-affect-lead-absorption-from-food/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>نفس الكمية من الرصاص الموجودة في الغبار أو الطعام يمكن أن توفر جرعة مختلفة تمامًا اعتمادًا على ما إذا كانت المعدة فارغة.</summary>
+    <content type="text">نفس الكمية من الرصاص الموجودة في الغبار أو الطعام يمكن أن توفر جرعة مختلفة تمامًا اعتمادًا على ما إذا كانت المعدة فارغة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لمكملات الزنك حماية الأطفال من الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-zinc-supplements-protect-children-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-zinc-supplements-protect-children-from-lead/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>ونظرًا لأن الرصاص يحل محل الزنك في الإنزيمات، فإن مكملات الزنك تبدو وكأنها درع منطقي؛ الأدلة لا تدعم هذا الوعد.</summary>
+    <content type="text">ونظرًا لأن الرصاص يحل محل الزنك في الإنزيمات، فإن مكملات الزنك تبدو وكأنها درع منطقي؛ الأدلة لا تدعم هذا الوعد.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>لماذا لا ينصح بالاستخلاب في حالة انخفاض مستويات الرصاص في الدم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>من الطبيعي أن يتساءل الآباء عما إذا كان الدواء يمكن أن يزيل الرصاص من طفلهم؛ بالنسبة للمستويات المنخفضة، تظهر التجارب أن الإجابة ليست مفيدة.</summary>
+    <content type="text">من الطبيعي أن يتساءل الآباء عما إذا كان الدواء يمكن أن يزيل الرصاص من طفلهم؛ بالنسبة للمستويات المنخفضة، تظهر التجارب أن الإجابة ليست مفيدة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الديمركابرول ومتى يستخدم للتسمم الشديد بالرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>يعد الديمركابرول أحد أقدم الترياقات في الطب، وأيضًا من أكثرها تطلبًا للحذر لاستخدامه بأمان.</summary>
+    <content type="text">يعد الديمركابرول أحد أقدم الترياقات في الطب، وأيضًا من أكثرها تطلبًا للحذر لاستخدامه بأمان.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يؤثر التعرض للرصاص على الدورة الشهرية وخطر الإجهاض؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تم التعرف على التأثيرات الإنجابية للرصاص لدى العمال المعرضين بشدة قبل وقت طويل من بدء الدراسات الحديثة ذات المستوى المنخفض.</summary>
+    <content type="text">تم التعرف على التأثيرات الإنجابية للرصاص لدى العمال المعرضين بشدة قبل وقت طويل من بدء الدراسات الحديثة ذات المستوى المنخفض.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل التعرض للرصاص يسبب حصوات الكلى؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-cause-kidney-stones/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-cause-kidney-stones/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>حصوات الكلى شائعة وعادةً ما يتم تفسيرها بالنظام الغذائي وتناول السوائل والتمثيل الغذائي؛ الرصاص هو مساهم محتمل لا يزال قيد الدراسة.</summary>
+    <content type="text">حصوات الكلى شائعة وعادةً ما يتم تفسيرها بالنظام الغذائي وتناول السوائل والتمثيل الغذائي؛ الرصاص هو مساهم محتمل لا يزال قيد الدراسة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يؤثر الرصاص على استقلاب فيتامين د في الكلى؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تقوم الكلى بأكثر من مجرد تصفية الدم: فهي تحول فيتامين د إلى شكله النشط، ويمكن أن يتداخل الرصاص مع هذا التبديل.</summary>
+    <content type="text">تقوم الكلى بأكثر من مجرد تصفية الدم: فهي تحول فيتامين د إلى شكله النشط، ويمكن أن يتداخل الرصاص مع هذا التبديل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يؤثر التعرض للرصاص على المهارات الحركية والتنسيق لدى الأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>تعتمد الكتابة اليدوية ومهارات الكرة والتوازن على دوائر الدماغ التي يمكن أن تزعج أثناء النمو.</summary>
+    <content type="text">تعتمد الكتابة اليدوية ومهارات الكرة والتوازن على دوائر الدماغ التي يمكن أن تزعج أثناء النمو.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يقول البحث عن التعرض للرصاص والتوحد؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-does-research-say-about-lead-exposure-and-autism/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-does-research-say-about-lead-exposure-and-autism/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>من الواضح أن الرصاص يضر بالنمو العصبي؛ ما إذا كان يسبب مرض التوحد على وجه التحديد هو سؤال منفصل مع إجابة أقل حسما.</summary>
+    <content type="text">من الواضح أن الرصاص يضر بالنمو العصبي؛ ما إذا كان يسبب مرض التوحد على وجه التحديد هو سؤال منفصل مع إجابة أقل حسما.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يؤثر التعرض للرصاص على الجهاز المناعي لدى الأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-the-immune-system-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-exposure-affect-the-immune-system-in-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>ومن المعروف أن الرصاص يضر بالدماغ النامي، لكن الدراسات المخبرية والسكانية تشير أيضًا إلى آثاره على الدفاعات المناعية.</summary>
+    <content type="text">ومن المعروف أن الرصاص يضر بالدماغ النامي، لكن الدراسات المخبرية والسكانية تشير أيضًا إلى آثاره على الدفاعات المناعية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو ديهيدراتيز حمض دلتا أمينوليفولينيك ولماذا يثبطه الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>أحد الإنزيمات الموجودة في المسار الذي يصنع الهيم حساس جدًا للرصاص لدرجة أن تثبيطه أصبح علامة كلاسيكية للتعرض.</summary>
+    <content type="text">أحد الإنزيمات الموجودة في المسار الذي يصنع الهيم حساس جدًا للرصاص لدرجة أن تثبيطه أصبح علامة كلاسيكية للتعرض.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يحاكي الرصاص الكالسيوم في الإشارات العصبية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-lead-mimic-calcium-in-nerve-signalling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-lead-mimic-calcium-in-nerve-signalling/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>الرصاص محتال للكالسيوم: فهو يدخل في المسارات المخصصة للكالسيوم، ثم يتصرف بشكل مختلف بمجرد دخوله.</summary>
+    <content type="text">الرصاص محتال للكالسيوم: فهو يدخل في المسارات المخصصة للكالسيوم، ثم يتصرف بشكل مختلف بمجرد دخوله.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
   <entry>
     <title>كيف تعمل دورة إعادة اتحاد الأكسجين في بطارية رصاص حمضية منظمة بصمام؟</title>
     <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />

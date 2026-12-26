@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Updates",
   "home_page_url": "https://leadfreegeneration.org/updates/",
   "feed_url": "https://leadfreegeneration.org/feed.json",
-  "description": "Nine hundred one plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
+  "description": "Nine hundred twenty-six plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
   "language": "en",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "What questions should parents ask when an environmental investigation finds no lead source?",
+      "summary": "An elevated blood lead result with no source found is frustrating and worrying; the right questions keep the search honest.",
+      "content_text": "An elevated blood lead result with no source found is frustrating and worrying; the right questions keep the search honest.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "What lead testing should foster children receive after placement?",
+      "summary": "A child entering foster care has often lived with instability; lead testing is a concrete health step that should not be lost in transition.",
+      "content_text": "A child entering foster care has often lived with instability; lead testing is a concrete health step that should not be lost in transition.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "How can Head Start programmes reduce lead exposure?",
+      "summary": "Head Start reaches young children in low-income families daily, making it a powerful setting for lead prevention.",
+      "content_text": "Head Start reaches young children in low-income families daily, making it a powerful setting for lead prevention.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "How can WIC clinics help identify lead risks in young children?",
+      "summary": "Families already trust WIC clinics with feeding their children; that regular contact is also an opportunity to catch lead risk early.",
+      "content_text": "Families already trust WIC clinics with feeding their children; that regular contact is also an opportunity to catch lead risk early.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "How are blood lead laboratories proficiency tested?",
+      "summary": "A blood lead number guides decisions about a child, so laboratories must show their numbers can be trusted.",
+      "content_text": "A blood lead number guides decisions about a child, so laboratories must show their numbers can be trusted.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "How does the IEUBK model predict a child's blood lead level?",
+      "summary": "Regulators cannot test every child in every scenario, so they model how environmental lead becomes blood lead.",
+      "content_text": "Regulators cannot test every child in every scenario, so they model how environmental lead becomes blood lead.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "What is a benchmark dose in lead risk assessment?",
+      "summary": "Regulators need numbers; the benchmark dose is how toxicologists turn messy dose-response data into a defensible starting point.",
+      "content_text": "Regulators need numbers; the benchmark dose is how toxicologists turn messy dose-response data into a defensible starting point.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "How do researchers separate lead effects from poverty and housing in IQ studies?",
+      "summary": "Children with higher lead exposure often face other disadvantages, so proving lead itself lowers IQ required careful science.",
+      "content_text": "Children with higher lead exposure often face other disadvantages, so proving lead itself lowers IQ required careful science.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "Can lead exposure affect depression and anxiety in adolescents?",
+      "summary": "Adolescence is a sensitive period for mental health, and lead's effects on the developing brain may extend to mood.",
+      "content_text": "Adolescence is a sensitive period for mental health, and lead's effects on the developing brain may extend to mood.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "What is the evidence linking lead exposure to amyotrophic lateral sclerosis?",
+      "summary": "ALS is a devastating motor neuron disease whose causes are largely unknown; lead is one of many exposures investigated.",
+      "content_text": "ALS is a devastating motor neuron disease whose causes are largely unknown; lead is one of many exposures investigated.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "What is the evidence linking lead exposure to Parkinson disease?",
+      "summary": "Lead damages the nervous system, so a link to Parkinson disease is a reasonable hypothesis; the data remain unsettled.",
+      "content_text": "Lead damages the nervous system, so a link to Parkinson disease is a reasonable hypothesis; the data remain unsettled.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "Can lead exposure affect heart rhythm and ECG readings?",
+      "summary": "Lead's cardiovascular harm is real, but the strongest evidence concerns blood pressure, not the electrocardiogram.",
+      "content_text": "Lead's cardiovascular harm is real, but the strongest evidence concerns blood pressure, not the electrocardiogram.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "What are lead wrist drop and foot drop?",
+      "summary": "A hand that cannot lift at the wrist was once a textbook sign of lead poisoning in painters and battery workers.",
+      "content_text": "A hand that cannot lift at the wrist was once a textbook sign of lead poisoning in painters and battery workers.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "How does fasting affect lead absorption from food?",
+      "summary": "The same amount of lead in dust or food can deliver a very different dose depending on whether the stomach is empty.",
+      "content_text": "The same amount of lead in dust or food can deliver a very different dose depending on whether the stomach is empty.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "Can zinc supplements protect children from lead?",
+      "summary": "Because lead displaces zinc in enzymes, zinc supplements sound like a logical shield; the evidence does not support that promise.",
+      "content_text": "Because lead displaces zinc in enzymes, zinc supplements sound like a logical shield; the evidence does not support that promise.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "Why is chelation not recommended for low blood lead levels?",
+      "summary": "Parents naturally ask whether a medicine can take lead out of their child; for low levels, trials show the answer is not helpful.",
+      "content_text": "Parents naturally ask whether a medicine can take lead out of their child; for low levels, trials show the answer is not helpful.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "What is dimercaprol and when is it used for severe lead poisoning?",
+      "summary": "Dimercaprol is one of the oldest antidotes in medicine, and also one of the most demanding to use safely.",
+      "content_text": "Dimercaprol is one of the oldest antidotes in medicine, and also one of the most demanding to use safely.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "Can lead exposure affect menstrual cycles and miscarriage risk?",
+      "summary": "Reproductive effects of lead were recognised in heavily exposed workers long before modern low-level studies began.",
+      "content_text": "Reproductive effects of lead were recognised in heavily exposed workers long before modern low-level studies began.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "Can lead exposure cause kidney stones?",
+      "summary": "Kidney stones are common and usually explained by diet, fluid intake and metabolism; lead is a possible contributor still being studied.",
+      "content_text": "Kidney stones are common and usually explained by diet, fluid intake and metabolism; lead is a possible contributor still being studied.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "How does lead affect vitamin D metabolism in the kidneys?",
+      "summary": "The kidneys do more than filter blood: they switch vitamin D into its active form, and lead can interfere with that switch.",
+      "content_text": "The kidneys do more than filter blood: they switch vitamin D into its active form, and lead can interfere with that switch.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "Can lead exposure affect children's motor skills and coordination?",
+      "summary": "Handwriting, ball skills and balance depend on brain circuits that lead can disturb during development.",
+      "content_text": "Handwriting, ball skills and balance depend on brain circuits that lead can disturb during development.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "What does research say about lead exposure and autism?",
+      "summary": "Lead clearly harms neurodevelopment; whether it specifically causes autism is a separate question with a less settled answer.",
+      "content_text": "Lead clearly harms neurodevelopment; whether it specifically causes autism is a separate question with a less settled answer.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "Can lead exposure affect the immune system in children?",
+      "summary": "Lead is best known for harming the developing brain, but laboratory and population studies also point to effects on immune defences.",
+      "content_text": "Lead is best known for harming the developing brain, but laboratory and population studies also point to effects on immune defences.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "What is delta-aminolevulinic acid dehydratase and why does lead inhibit it?",
+      "summary": "One enzyme in the pathway that makes haem is so sensitive to lead that its inhibition became a classic marker of exposure.",
+      "content_text": "One enzyme in the pathway that makes haem is so sensitive to lead that its inhibition became a classic marker of exposure.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "How does lead mimic calcium in nerve signalling?",
+      "summary": "Lead is a calcium impostor: it enters pathways built for calcium, then behaves differently once inside.",
+      "content_text": "Lead is a calcium impostor: it enters pathways built for calcium, then behaves differently once inside.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

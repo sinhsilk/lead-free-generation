@@ -1,17 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="es">
   <title>Lead-Free Generation Organization — Novedades</title>
-  <subtitle>Novecientos un artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</subtitle>
+  <subtitle>Novecientos veintiséis artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</subtitle>
   <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/" />
   <link href="https://leadfreegeneration.org/es/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/es/atom.xml</id>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-26T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Envenenamiento infantil por plomo" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>¿Qué preguntas deberían hacer los padres cuando una investigación ambiental no encuentra ninguna fuente de plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Un resultado elevado de plomo en sangre sin que se encuentre una fuente es frustrante y preocupante; las preguntas correctas mantienen la búsqueda honesta.</summary>
+    <content type="text">Un resultado elevado de plomo en sangre sin que se encuentre una fuente es frustrante y preocupante; las preguntas correctas mantienen la búsqueda honesta.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué pruebas de detección de plomo deben realizarse a los niños de crianza después de su colocación?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-lead-testing-should-foster-children-receive-after-placement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-lead-testing-should-foster-children-receive-after-placement/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Un niño que ingresa en un hogar de crianza a menudo ha vivido con inestabilidad; Las pruebas de plomo son un paso sanitario concreto que no debe perderse en la transición.</summary>
+    <content type="text">Un niño que ingresa en un hogar de crianza a menudo ha vivido con inestabilidad; Las pruebas de plomo son un paso sanitario concreto que no debe perderse en la transición.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo pueden los programas Head Start reducir la exposición al plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-can-head-start-programmes-reduce-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-can-head-start-programmes-reduce-lead-exposure/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Head Start llega diariamente a niños pequeños de familias de bajos ingresos, lo que lo convierte en un entorno poderoso para la prevención del plomo.</summary>
+    <content type="text">Head Start llega diariamente a niños pequeños de familias de bajos ingresos, lo que lo convierte en un entorno poderoso para la prevención del plomo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo pueden las clínicas de WIC ayudar a identificar los riesgos del plomo en los niños pequeños?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Las familias ya confían en las clínicas de WIC para alimentar a sus hijos; que el contacto regular también es una oportunidad para detectar tempranamente el riesgo de plomo.</summary>
+    <content type="text">Las familias ya confían en las clínicas de WIC para alimentar a sus hijos; que el contacto regular también es una oportunidad para detectar tempranamente el riesgo de plomo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo se prueba la competencia de los laboratorios de plomo en sangre?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-are-blood-lead-laboratories-proficiency-tested/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-are-blood-lead-laboratories-proficiency-tested/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Un número de plomo en sangre guía las decisiones sobre un niño, por lo que los laboratorios deben demostrar que se puede confiar en sus números.</summary>
+    <content type="text">Un número de plomo en sangre guía las decisiones sobre un niño, por lo que los laboratorios deben demostrar que se puede confiar en sus números.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo predice el modelo IEUBK el nivel de plomo en sangre de un niño?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los reguladores no pueden realizar pruebas a todos los niños en todos los escenarios, por lo que modelan cómo el plomo ambiental se convierte en plomo en la sangre.</summary>
+    <content type="text">Los reguladores no pueden realizar pruebas a todos los niños en todos los escenarios, por lo que modelan cómo el plomo ambiental se convierte en plomo en la sangre.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es una dosis de referencia en la evaluación del riesgo de plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los reguladores necesitan números; la dosis de referencia es la forma en que los toxicólogos convierten datos confusos de dosis-respuesta en un punto de partida defendible.</summary>
+    <content type="text">Los reguladores necesitan números; la dosis de referencia es la forma en que los toxicólogos convierten datos confusos de dosis-respuesta en un punto de partida defendible.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo separan los investigadores los efectos del plomo de la pobreza y la vivienda en los estudios de coeficiente intelectual?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los niños con una mayor exposición al plomo a menudo enfrentan otras desventajas, por lo que demostrar que el plomo en sí reduce el coeficiente intelectual requirió una ciencia cuidadosa.</summary>
+    <content type="text">Los niños con una mayor exposición al plomo a menudo enfrentan otras desventajas, por lo que demostrar que el plomo en sí reduce el coeficiente intelectual requirió una ciencia cuidadosa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo afectar la depresión y la ansiedad en los adolescentes?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>La adolescencia es un período sensible para la salud mental y los efectos del plomo en el cerebro en desarrollo pueden extenderse al estado de ánimo.</summary>
+    <content type="text">La adolescencia es un período sensible para la salud mental y los efectos del plomo en el cerebro en desarrollo pueden extenderse al estado de ánimo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuál es la evidencia que vincula la exposición al plomo con la esclerosis lateral amiotrófica?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>La ELA es una enfermedad devastadora de la neurona motora cuyas causas se desconocen en gran medida; El plomo es una de las muchas exposiciones investigadas.</summary>
+    <content type="text">La ELA es una enfermedad devastadora de la neurona motora cuyas causas se desconocen en gran medida; El plomo es una de las muchas exposiciones investigadas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cuál es la evidencia que relaciona la exposición al plomo con la enfermedad de Parkinson?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>El plomo daña el sistema nervioso, por lo que un vínculo con la enfermedad de Parkinson es una hipótesis razonable; los datos siguen sin estar resueltos.</summary>
+    <content type="text">El plomo daña el sistema nervioso, por lo que un vínculo con la enfermedad de Parkinson es una hipótesis razonable; los datos siguen sin estar resueltos.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo afectar el ritmo cardíaco y las lecturas del ECG?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>El daño cardiovascular del plomo es real, pero la evidencia más sólida se refiere a la presión arterial, no al electrocardiograma.</summary>
+    <content type="text">El daño cardiovascular del plomo es real, pero la evidencia más sólida se refiere a la presión arterial, no al electrocardiograma.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué son la caída de muñeca y de pie por plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-are-lead-wrist-drop-and-foot-drop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-are-lead-wrist-drop-and-foot-drop/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Una mano que no puede levantarse a la altura de la muñeca fue alguna vez un signo de envenenamiento por plomo en los pintores y trabajadores de baterías.</summary>
+    <content type="text">Una mano que no puede levantarse a la altura de la muñeca fue alguna vez un signo de envenenamiento por plomo en los pintores y trabajadores de baterías.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo afecta el ayuno a la absorción de plomo de los alimentos?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-fasting-affect-lead-absorption-from-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-does-fasting-affect-lead-absorption-from-food/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>La misma cantidad de plomo en el polvo o en los alimentos puede producir una dosis muy diferente dependiendo de si el estómago está vacío.</summary>
+    <content type="text">La misma cantidad de plomo en el polvo o en los alimentos puede producir una dosis muy diferente dependiendo de si el estómago está vacío.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Pueden los suplementos de zinc proteger a los niños del plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-zinc-supplements-protect-children-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-zinc-supplements-protect-children-from-lead/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Debido a que el plomo desplaza al zinc en las enzimas, los suplementos de zinc parecen un escudo lógico; la evidencia no respalda esa promesa.</summary>
+    <content type="text">Debido a que el plomo desplaza al zinc en las enzimas, los suplementos de zinc parecen un escudo lógico; la evidencia no respalda esa promesa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Por qué no se recomienda la quelación para niveles bajos de plomo en sangre?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Naturalmente, los padres se preguntan si un medicamento puede eliminar el plomo de su hijo; para niveles bajos, los ensayos muestran que la respuesta no es útil.</summary>
+    <content type="text">Naturalmente, los padres se preguntan si un medicamento puede eliminar el plomo de su hijo; para niveles bajos, los ensayos muestran que la respuesta no es útil.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es el dimercaprol y cuándo se utiliza para la intoxicación grave por plomo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>El dimercaprol es uno de los antídotos más antiguos de la medicina, y también uno de los más exigentes a la hora de utilizarlo de forma segura.</summary>
+    <content type="text">El dimercaprol es uno de los antídotos más antiguos de la medicina, y también uno de los más exigentes a la hora de utilizarlo de forma segura.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo afectar los ciclos menstruales y el riesgo de aborto espontáneo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los efectos reproductivos del plomo se reconocieron en trabajadores muy expuestos mucho antes de que comenzaran los estudios modernos de bajo nivel.</summary>
+    <content type="text">Los efectos reproductivos del plomo se reconocieron en trabajadores muy expuestos mucho antes de que comenzaran los estudios modernos de bajo nivel.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo causar cálculos renales?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-cause-kidney-stones/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-cause-kidney-stones/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los cálculos renales son comunes y generalmente se explican por la dieta, la ingesta de líquidos y el metabolismo; El plomo es un posible contribuyente que aún se está estudiando.</summary>
+    <content type="text">Los cálculos renales son comunes y generalmente se explican por la dieta, la ingesta de líquidos y el metabolismo; El plomo es un posible contribuyente que aún se está estudiando.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo afecta el plomo al metabolismo de la vitamina D en los riñones?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Los riñones hacen más que filtrar la sangre: cambian la vitamina D a su forma activa y el plomo puede interferir con ese cambio.</summary>
+    <content type="text">Los riñones hacen más que filtrar la sangre: cambian la vitamina D a su forma activa y el plomo puede interferir con ese cambio.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo afectar las habilidades motoras y la coordinación de los niños?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>La escritura, la habilidad con el balón y el equilibrio dependen de circuitos cerebrales que pueden alterarse durante el desarrollo.</summary>
+    <content type="text">La escritura, la habilidad con el balón y el equilibrio dependen de circuitos cerebrales que pueden alterarse durante el desarrollo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué dicen las investigaciones sobre la exposición al plomo y el autismo?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-does-research-say-about-lead-exposure-and-autism/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-does-research-say-about-lead-exposure-and-autism/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>El plomo perjudica claramente el desarrollo neurológico; Si causa específicamente autismo es una pregunta separada con una respuesta menos establecida.</summary>
+    <content type="text">El plomo perjudica claramente el desarrollo neurológico; Si causa específicamente autismo es una pregunta separada con una respuesta menos establecida.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Puede la exposición al plomo afectar el sistema inmunológico de los niños?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-the-immune-system-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/can-lead-exposure-affect-the-immune-system-in-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Se sabe que el plomo daña el cerebro en desarrollo, pero los estudios de laboratorio y de población también señalan efectos sobre las defensas inmunitarias.</summary>
+    <content type="text">Se sabe que el plomo daña el cerebro en desarrollo, pero los estudios de laboratorio y de población también señalan efectos sobre las defensas inmunitarias.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Qué es la deshidratasa del ácido delta-aminolevulínico y por qué el plomo la inhibe?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Una enzima en la vía que produce hemo es tan sensible al plomo que su inhibición se convirtió en un marcador clásico de exposición.</summary>
+    <content type="text">Una enzima en la vía que produce hemo es tan sensible al plomo que su inhibición se convirtió en un marcador clásico de exposición.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
+  <entry>
+    <title>¿Cómo imita el plomo el calcio en la señalización nerviosa?</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-lead-mimic-calcium-in-nerve-signalling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/es/updates/how-does-lead-mimic-calcium-in-nerve-signalling/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>El plomo es un impostor del calcio: entra en vías construidas para el calcio y luego se comporta de manera diferente una vez dentro.</summary>
+    <content type="text">El plomo es un impostor del calcio: entra en vías construidas para el calcio y luego se comporta de manera diferente una vez dentro.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/es/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamiento infantil por plomo" />
+  </entry>
   <entry>
     <title>¿Cómo funciona el ciclo de recombinación de oxígeno en una batería de plomo-ácido regulada por válvula?</title>
     <link rel="alternate" type="text/html" hreflang="es" href="https://leadfreegeneration.org/es/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />

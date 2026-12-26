@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Actualités",
   "home_page_url": "https://leadfreegeneration.org/fr/updates/",
   "feed_url": "https://leadfreegeneration.org/fr/feed.json",
-  "description": "Neuf cent un articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
+  "description": "Neuf cent vingt-six articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
   "language": "fr",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "Quelles questions les parents devraient-ils poser lorsqu'une enquête environnementale ne trouve aucune source de plomb ?",
+      "summary": "Un résultat de plombémie élevé sans source trouvée est frustrant et inquiétant ; les bonnes questions maintiennent la recherche honnête.",
+      "content_text": "Un résultat de plombémie élevé sans source trouvée est frustrant et inquiétant ; les bonnes questions maintiennent la recherche honnête.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "Quels tests de plomb les enfants placés en famille d’accueil devraient-ils subir après leur placement ?",
+      "summary": "Un enfant placé en famille d’accueil a souvent vécu dans l’instabilité ; Les tests de plomb constituent une étape concrète en matière de santé qui ne doit pas être perdue pendant la transition.",
+      "content_text": "Un enfant placé en famille d’accueil a souvent vécu dans l’instabilité ; Les tests de plomb constituent une étape concrète en matière de santé qui ne doit pas être perdue pendant la transition.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "Comment les programmes Head Start peuvent-ils réduire l’exposition au plomb ?",
+      "summary": "Head Start atteint quotidiennement les jeunes enfants des familles à faible revenu, ce qui en fait un cadre puissant pour la prévention du plomb.",
+      "content_text": "Head Start atteint quotidiennement les jeunes enfants des familles à faible revenu, ce qui en fait un cadre puissant pour la prévention du plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "Comment les cliniques WIC peuvent-elles aider à identifier les risques liés au plomb chez les jeunes enfants ?",
+      "summary": "Les familles font déjà confiance aux cliniques WIC pour nourrir leurs enfants ; ce contact régulier est également une opportunité de détecter rapidement les risques liés au plomb.",
+      "content_text": "Les familles font déjà confiance aux cliniques WIC pour nourrir leurs enfants ; ce contact régulier est également une opportunité de détecter rapidement les risques liés au plomb.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "Comment les compétences des laboratoires de plombémie sont-elles testées ?",
+      "summary": "Un numéro de plombémie guide les décisions concernant un enfant, les laboratoires doivent donc montrer que leurs chiffres sont fiables.",
+      "content_text": "Un numéro de plombémie guide les décisions concernant un enfant, les laboratoires doivent donc montrer que leurs chiffres sont fiables.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "Comment le modèle IEUBK prédit-il la plombémie d'un enfant ?",
+      "summary": "Les régulateurs ne peuvent pas tester chaque enfant dans tous les scénarios, ils modélisent donc comment le plomb environnemental se transforme en plomb sanguin.",
+      "content_text": "Les régulateurs ne peuvent pas tester chaque enfant dans tous les scénarios, ils modélisent donc comment le plomb environnemental se transforme en plomb sanguin.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "Qu’est-ce qu’une dose de référence dans l’évaluation des risques liés au plomb ?",
+      "summary": "Les régulateurs ont besoin de chiffres ; la dose de référence est la manière dont les toxicologues transforment les données dose-réponse désordonnées en un point de départ défendable.",
+      "content_text": "Les régulateurs ont besoin de chiffres ; la dose de référence est la manière dont les toxicologues transforment les données dose-réponse désordonnées en un point de départ défendable.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "Comment les chercheurs séparent-ils les effets du plomb de la pauvreté et du logement dans les études sur le QI ?",
+      "summary": "Les enfants fortement exposés au plomb sont souvent confrontés à d’autres désavantages, donc prouver que le plomb lui-même diminue le QI nécessite une science minutieuse.",
+      "content_text": "Les enfants fortement exposés au plomb sont souvent confrontés à d’autres désavantages, donc prouver que le plomb lui-même diminue le QI nécessite une science minutieuse.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "L’exposition au plomb peut-elle affecter la dépression et l’anxiété chez les adolescents ?",
+      "summary": "L'adolescence est une période sensible pour la santé mentale, et les effets du plomb sur le développement du cerveau peuvent s'étendre à l'humeur.",
+      "content_text": "L'adolescence est une période sensible pour la santé mentale, et les effets du plomb sur le développement du cerveau peuvent s'étendre à l'humeur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "Quelles sont les preuves liant l’exposition au plomb à la sclérose latérale amyotrophique ?",
+      "summary": "La SLA est une maladie dévastatrice des motoneurones dont les causes sont largement inconnues ; le plomb est l’une des nombreuses expositions étudiées.",
+      "content_text": "La SLA est une maladie dévastatrice des motoneurones dont les causes sont largement inconnues ; le plomb est l’une des nombreuses expositions étudiées.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "Quelles sont les preuves liant l’exposition au plomb à la maladie de Parkinson ?",
+      "summary": "Le plomb endommage le système nerveux, un lien avec la maladie de Parkinson est donc une hypothèse raisonnable ; les données restent incertaines.",
+      "content_text": "Le plomb endommage le système nerveux, un lien avec la maladie de Parkinson est donc une hypothèse raisonnable ; les données restent incertaines.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "L’exposition au plomb peut-elle affecter le rythme cardiaque et les lectures ECG ?",
+      "summary": "Les dommages cardiovasculaires du plomb sont réels, mais les preuves les plus solides concernent la pression artérielle et non l'électrocardiogramme.",
+      "content_text": "Les dommages cardiovasculaires du plomb sont réels, mais les preuves les plus solides concernent la pression artérielle et non l'électrocardiogramme.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "Que sont le poignet tombant et le pied tombant dus au plomb ?",
+      "summary": "Une main qui ne peut pas soulever le poignet était autrefois un signe classique d'empoisonnement au plomb chez les peintres et les ouvriers en batterie.",
+      "content_text": "Une main qui ne peut pas soulever le poignet était autrefois un signe classique d'empoisonnement au plomb chez les peintres et les ouvriers en batterie.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "Comment le jeûne affecte-t-il l’absorption du plomb provenant des aliments ?",
+      "summary": "Une même quantité de plomb dans la poussière ou dans les aliments peut délivrer une dose très différente selon que l'estomac est vide ou non.",
+      "content_text": "Une même quantité de plomb dans la poussière ou dans les aliments peut délivrer une dose très différente selon que l'estomac est vide ou non.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "Les suppléments de zinc peuvent-ils protéger les enfants du plomb ?",
+      "summary": "Étant donné que le plomb remplace le zinc dans les enzymes, les suppléments de zinc semblent être un bouclier logique ; les preuves ne soutiennent pas cette promesse.",
+      "content_text": "Étant donné que le plomb remplace le zinc dans les enzymes, les suppléments de zinc semblent être un bouclier logique ; les preuves ne soutiennent pas cette promesse.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "Pourquoi la chélation n’est-elle pas recommandée en cas de faibles taux de plomb dans le sang ?",
+      "summary": "Les parents se demandent naturellement si un médicament peut éliminer le plomb de leur enfant ; pour les faibles niveaux, les essais montrent que la réponse n’est pas utile.",
+      "content_text": "Les parents se demandent naturellement si un médicament peut éliminer le plomb de leur enfant ; pour les faibles niveaux, les essais montrent que la réponse n’est pas utile.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "Qu'est-ce que le dimercaprol et quand est-il utilisé en cas d'intoxication grave au plomb ?",
+      "summary": "Le dimercaprol est l’un des antidotes les plus anciens en médecine, mais aussi l’un des plus exigeants à utiliser en toute sécurité.",
+      "content_text": "Le dimercaprol est l’un des antidotes les plus anciens en médecine, mais aussi l’un des plus exigeants à utiliser en toute sécurité.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "L’exposition au plomb peut-elle affecter les cycles menstruels et le risque de fausse couche ?",
+      "summary": "Les effets du plomb sur la reproduction ont été reconnus chez les travailleurs fortement exposés bien avant le début des études modernes sur de faibles concentrations.",
+      "content_text": "Les effets du plomb sur la reproduction ont été reconnus chez les travailleurs fortement exposés bien avant le début des études modernes sur de faibles concentrations.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "L’exposition au plomb peut-elle provoquer des calculs rénaux ?",
+      "summary": "Les calculs rénaux sont fréquents et s’expliquent généralement par l’alimentation, l’apport hydrique et le métabolisme ; le plomb est un contributeur possible encore à l’étude.",
+      "content_text": "Les calculs rénaux sont fréquents et s’expliquent généralement par l’alimentation, l’apport hydrique et le métabolisme ; le plomb est un contributeur possible encore à l’étude.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "Comment le plomb affecte-t-il le métabolisme de la vitamine D dans les reins ?",
+      "summary": "Les reins font plus que filtrer le sang : ils transforment la vitamine D en sa forme active, et le plomb peut interférer avec ce changement.",
+      "content_text": "Les reins font plus que filtrer le sang : ils transforment la vitamine D en sa forme active, et le plomb peut interférer avec ce changement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "L'exposition au plomb peut-elle affecter la motricité et la coordination des enfants ?",
+      "summary": "L'écriture manuscrite, les compétences avec le ballon et l'équilibre dépendent de circuits cérébraux que le plomb peut perturber au cours du développement.",
+      "content_text": "L'écriture manuscrite, les compétences avec le ballon et l'équilibre dépendent de circuits cérébraux que le plomb peut perturber au cours du développement.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "Que dit la recherche sur l’exposition au plomb et l’autisme ?",
+      "summary": "Le plomb nuit clairement au développement neurologique ; La question de savoir si cela provoque spécifiquement l'autisme est une question distincte avec une réponse moins tranchée.",
+      "content_text": "Le plomb nuit clairement au développement neurologique ; La question de savoir si cela provoque spécifiquement l'autisme est une question distincte avec une réponse moins tranchée.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "L’exposition au plomb peut-elle affecter le système immunitaire des enfants ?",
+      "summary": "Le plomb est surtout connu pour nuire au développement du cerveau, mais des études en laboratoire et en population soulignent également des effets sur les défenses immunitaires.",
+      "content_text": "Le plomb est surtout connu pour nuire au développement du cerveau, mais des études en laboratoire et en population soulignent également des effets sur les défenses immunitaires.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "Qu’est-ce que l’acide delta-aminolévulinique déshydratase et pourquoi le plomb l’inhibe-t-il ?",
+      "summary": "Une enzyme dans la voie qui produit l’hème est si sensible au plomb que son inhibition est devenue un marqueur classique d’exposition.",
+      "content_text": "Une enzyme dans la voie qui produit l’hème est si sensible au plomb que son inhibition est devenue un marqueur classique d’exposition.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "Comment le plomb imite-t-il le calcium dans la signalisation nerveuse ?",
+      "summary": "Le plomb est un imposteur du calcium : il pénètre dans les voies construites pour le calcium, puis se comporte différemment une fois à l'intérieur.",
+      "content_text": "Le plomb est un imposteur du calcium : il pénètre dans les voies construites pour le calcium, puis se comporte différemment une fois à l'intérieur.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/fr/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/fr/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

@@ -1,17 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="pt-BR">
   <title>Lead-Free Generation Organization — Atualizações</title>
-  <subtitle>Novecentos e um artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.</subtitle>
+  <subtitle>Novecentos e vinte e seis artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.</subtitle>
   <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/" />
   <link href="https://leadfreegeneration.org/pt/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/pt/atom.xml</id>
-  <updated>2026-12-25T00:00:00+00:00</updated>
+  <updated>2026-12-26T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Envenenamento infantil por chumbo" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Que perguntas os pais devem fazer quando uma investigação ambiental não encontra nenhuma fonte de chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Um resultado elevado de chumbo no sangue sem nenhuma fonte encontrada é frustrante e preocupante; as perguntas certas mantêm a pesquisa honesta.</summary>
+    <content type="text">Um resultado elevado de chumbo no sangue sem nenhuma fonte encontrada é frustrante e preocupante; as perguntas certas mantêm a pesquisa honesta.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Que testes de chumbo as crianças adotadas devem receber após a colocação?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-lead-testing-should-foster-children-receive-after-placement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-lead-testing-should-foster-children-receive-after-placement/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Uma criança que entra em um orfanato muitas vezes convive com instabilidade; o teste de chumbo é uma etapa concreta de saúde que não deve ser perdida na transição.</summary>
+    <content type="text">Uma criança que entra em um orfanato muitas vezes convive com instabilidade; o teste de chumbo é uma etapa concreta de saúde que não deve ser perdida na transição.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como os programas Head Start podem reduzir a exposição ao chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-can-head-start-programmes-reduce-lead-exposure/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-can-head-start-programmes-reduce-lead-exposure/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O Head Start atinge diariamente crianças pequenas de famílias de baixa renda, tornando-se um cenário poderoso para a prevenção do chumbo.</summary>
+    <content type="text">O Head Start atinge diariamente crianças pequenas de famílias de baixa renda, tornando-se um cenário poderoso para a prevenção do chumbo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como as clínicas WIC podem ajudar a identificar riscos de chumbo em crianças pequenas?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>As famílias já confiam nas clínicas WIC para alimentar os seus filhos; que o contato regular também é uma oportunidade para detectar precocemente o risco do chumbo.</summary>
+    <content type="text">As famílias já confiam nas clínicas WIC para alimentar os seus filhos; que o contato regular também é uma oportunidade para detectar precocemente o risco do chumbo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como é testada a proficiência dos laboratórios de chumbo no sangue?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-are-blood-lead-laboratories-proficiency-tested/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-are-blood-lead-laboratories-proficiency-tested/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Um número de chumbo no sangue orienta as decisões sobre uma criança, portanto os laboratórios devem mostrar que seus números são confiáveis.</summary>
+    <content type="text">Um número de chumbo no sangue orienta as decisões sobre uma criança, portanto os laboratórios devem mostrar que seus números são confiáveis.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como o modelo IEUBK prevê o nível de chumbo no sangue de uma criança?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os reguladores não podem testar todas as crianças em todos os cenários, por isso modelam como o chumbo ambiental se transforma em chumbo no sangue.</summary>
+    <content type="text">Os reguladores não podem testar todas as crianças em todos os cenários, por isso modelam como o chumbo ambiental se transforma em chumbo no sangue.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Qual é uma dose de referência na avaliação de risco de chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os reguladores precisam de números; a dose de referência é a forma como os toxicologistas transformam dados confusos de dose-resposta num ponto de partida defensável.</summary>
+    <content type="text">Os reguladores precisam de números; a dose de referência é a forma como os toxicologistas transformam dados confusos de dose-resposta num ponto de partida defensável.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como é que os investigadores separam os efeitos do chumbo da pobreza e da habitação nos estudos de QI?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>As crianças com maior exposição ao chumbo enfrentam frequentemente outras desvantagens, pelo que provar que o próprio chumbo reduz o QI exigiu uma ciência cuidadosa.</summary>
+    <content type="text">As crianças com maior exposição ao chumbo enfrentam frequentemente outras desvantagens, pelo que provar que o próprio chumbo reduz o QI exigiu uma ciência cuidadosa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode afetar a depressão e a ansiedade em adolescentes?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A adolescência é um período sensível para a saúde mental e os efeitos do chumbo no cérebro em desenvolvimento podem estender-se ao humor.</summary>
+    <content type="text">A adolescência é um período sensível para a saúde mental e os efeitos do chumbo no cérebro em desenvolvimento podem estender-se ao humor.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Quais são as evidências que ligam a exposição ao chumbo à esclerose lateral amiotrófica?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A ELA é uma doença devastadora dos neurônios motores cujas causas são amplamente desconhecidas; o chumbo é uma das muitas exposições investigadas.</summary>
+    <content type="text">A ELA é uma doença devastadora dos neurônios motores cujas causas são amplamente desconhecidas; o chumbo é uma das muitas exposições investigadas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Quais são as evidências que ligam a exposição ao chumbo à doença de Parkinson?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O chumbo danifica o sistema nervoso, portanto uma ligação com a doença de Parkinson é uma hipótese razoável; os dados permanecem instáveis.</summary>
+    <content type="text">O chumbo danifica o sistema nervoso, portanto uma ligação com a doença de Parkinson é uma hipótese razoável; os dados permanecem instáveis.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode afetar o ritmo cardíaco e as leituras de ECG?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os danos cardiovasculares do chumbo são reais, mas as evidências mais fortes dizem respeito à pressão arterial e não ao eletrocardiograma.</summary>
+    <content type="text">Os danos cardiovasculares do chumbo são reais, mas as evidências mais fortes dizem respeito à pressão arterial e não ao eletrocardiograma.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>O que são a queda do pulso e a queda do pé causadas pelo chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-are-lead-wrist-drop-and-foot-drop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-are-lead-wrist-drop-and-foot-drop/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Uma mão que não consegue levantar o pulso já foi um sinal clássico de envenenamento por chumbo em pintores e bateristas.</summary>
+    <content type="text">Uma mão que não consegue levantar o pulso já foi um sinal clássico de envenenamento por chumbo em pintores e bateristas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como o jejum afeta a absorção de chumbo dos alimentos?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-fasting-affect-lead-absorption-from-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-does-fasting-affect-lead-absorption-from-food/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A mesma quantidade de chumbo na poeira ou nos alimentos pode fornecer uma dose muito diferente dependendo se o estômago está vazio.</summary>
+    <content type="text">A mesma quantidade de chumbo na poeira ou nos alimentos pode fornecer uma dose muito diferente dependendo se o estômago está vazio.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Os suplementos de zinco podem proteger as crianças do chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-zinc-supplements-protect-children-from-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-zinc-supplements-protect-children-from-lead/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Como o chumbo substitui o zinco nas enzimas, os suplementos de zinco parecem um escudo lógico; a evidência não apóia essa promessa.</summary>
+    <content type="text">Como o chumbo substitui o zinco nas enzimas, os suplementos de zinco parecem um escudo lógico; a evidência não apóia essa promessa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Por que a quelação não é recomendada para níveis baixos de chumbo no sangue?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os pais perguntam naturalmente se um medicamento pode eliminar o chumbo dos seus filhos; para níveis baixos, os ensaios mostram que a resposta não é útil.</summary>
+    <content type="text">Os pais perguntam naturalmente se um medicamento pode eliminar o chumbo dos seus filhos; para níveis baixos, os ensaios mostram que a resposta não é útil.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>O que é dimercaprol e quando é usado para intoxicação grave por chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O dimercaprol é um dos antídotos mais antigos da medicina e também um dos mais exigentes para uso seguro.</summary>
+    <content type="text">O dimercaprol é um dos antídotos mais antigos da medicina e também um dos mais exigentes para uso seguro.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode afetar os ciclos menstruais e o risco de aborto espontâneo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os efeitos reprodutivos do chumbo foram reconhecidos em trabalhadores fortemente expostos muito antes do início dos estudos modernos de baixo nível.</summary>
+    <content type="text">Os efeitos reprodutivos do chumbo foram reconhecidos em trabalhadores fortemente expostos muito antes do início dos estudos modernos de baixo nível.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode causar pedras nos rins?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-cause-kidney-stones/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-cause-kidney-stones/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Pedras nos rins são comuns e geralmente explicadas pela dieta, ingestão de líquidos e metabolismo; lead é um possível contribuidor ainda em estudo.</summary>
+    <content type="text">Pedras nos rins são comuns e geralmente explicadas pela dieta, ingestão de líquidos e metabolismo; lead é um possível contribuidor ainda em estudo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como o chumbo afeta o metabolismo da vitamina D nos rins?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Os rins fazem mais do que filtrar o sangue: eles transformam a vitamina D em sua forma ativa, e o chumbo pode interferir nessa mudança.</summary>
+    <content type="text">Os rins fazem mais do que filtrar o sangue: eles transformam a vitamina D em sua forma ativa, e o chumbo pode interferir nessa mudança.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode afetar as habilidades motoras e a coordenação das crianças?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>A caligrafia, as habilidades com a bola e o equilíbrio dependem de circuitos cerebrais que o chumbo pode perturbar durante o desenvolvimento.</summary>
+    <content type="text">A caligrafia, as habilidades com a bola e o equilíbrio dependem de circuitos cerebrais que o chumbo pode perturbar durante o desenvolvimento.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>O que a pesquisa diz sobre a exposição ao chumbo e o autismo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-does-research-say-about-lead-exposure-and-autism/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-does-research-say-about-lead-exposure-and-autism/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O chumbo prejudica claramente o neurodesenvolvimento; se causa especificamente o autismo é uma questão separada com uma resposta menos definida.</summary>
+    <content type="text">O chumbo prejudica claramente o neurodesenvolvimento; se causa especificamente o autismo é uma questão separada com uma resposta menos definida.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>A exposição ao chumbo pode afetar o sistema imunológico das crianças?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-the-immune-system-in-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/can-lead-exposure-affect-the-immune-system-in-children/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O chumbo é mais conhecido por prejudicar o cérebro em desenvolvimento, mas estudos laboratoriais e populacionais também apontam para efeitos nas defesas imunitárias.</summary>
+    <content type="text">O chumbo é mais conhecido por prejudicar o cérebro em desenvolvimento, mas estudos laboratoriais e populacionais também apontam para efeitos nas defesas imunitárias.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>O que é a desidratase do ácido delta-aminolevulínico e por que o chumbo a inibe?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>Uma enzima na via que produz o heme é tão sensível ao chumbo que a sua inibição se tornou um marcador clássico de exposição.</summary>
+    <content type="text">Uma enzima na via que produz o heme é tão sensível ao chumbo que a sua inibição se tornou um marcador clássico de exposição.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como o chumbo imita o cálcio na sinalização nervosa?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-lead-mimic-calcium-in-nerve-signalling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-does-lead-mimic-calcium-in-nerve-signalling/</id>
+    <published>2026-12-26T00:00:00+00:00</published>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <summary>O chumbo é um impostor do cálcio: ele entra nas vias construídas para o cálcio e depois se comporta de maneira diferente quando entra.</summary>
+    <content type="text">O chumbo é um impostor do cálcio: ele entra nas vias construídas para o cálcio e depois se comporta de maneira diferente quando entra.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
   <entry>
     <title>Como funciona o ciclo de recombinação de oxigênio em uma bateria de chumbo-ácido regulada por válvula?</title>
     <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/" />

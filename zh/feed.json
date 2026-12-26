@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — 最新动态",
   "home_page_url": "https://leadfreegeneration.org/zh/updates/",
   "feed_url": "https://leadfreegeneration.org/zh/feed.json",
-  "description": "九百零一篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
+  "description": "九百二十六篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
   "language": "zh-CN",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "当环境调查未发现铅来源时，家长应该提出哪些问题？",
+      "summary": "血铅升高却找不到来源，令人沮丧和担忧；正确的问题可以使搜索保持诚实。",
+      "content_text": "血铅升高却找不到来源，令人沮丧和担忧；正确的问题可以使搜索保持诚实。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "寄养儿童在安置后应接受哪些铅检测？",
+      "summary": "进入寄养家庭的孩子往往生活不稳定；铅检测是一个具体的健康步骤，在转型过程中不应被忽视。",
+      "content_text": "进入寄养家庭的孩子往往生活不稳定；铅检测是一个具体的健康步骤，在转型过程中不应被忽视。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "Head Start 计划如何减少铅暴露？",
+      "summary": "Head Start 每天都会惠及低收入家庭的幼儿，使其成为铅预防的有力环境。",
+      "content_text": "Head Start 每天都会惠及低收入家庭的幼儿，使其成为铅预防的有力环境。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "WIC 诊所如何帮助识别幼儿的铅风险？",
+      "summary": "家庭已经信任 WIC 诊所为孩子提供食物；定期联系也是尽早发现铅风险的机会。",
+      "content_text": "家庭已经信任 WIC 诊所为孩子提供食物；定期联系也是尽早发现铅风险的机会。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "血铅实验室如何进行能力测试？",
+      "summary": "血铅值可以指导有关儿童的决定，因此实验室必须证明其数据是可信的。",
+      "content_text": "血铅值可以指导有关儿童的决定，因此实验室必须证明其数据是可信的。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "IEUBK 模型如何预测儿童的血铅水平？",
+      "summary": "监管机构无法在每种情况下对每个儿童进行测试，因此他们模拟了环境铅如何变成血铅。",
+      "content_text": "监管机构无法在每种情况下对每个儿童进行测试，因此他们模拟了环境铅如何变成血铅。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "铅风险评估的基准剂量是多少？",
+      "summary": "监管机构需要数字；基准剂量是毒理学家如何将混乱的剂量反应数据转变为可靠的起点的方法。",
+      "content_text": "监管机构需要数字；基准剂量是毒理学家如何将混乱的剂量反应数据转变为可靠的起点的方法。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "在智商研究中，研究人员如何区分铅效应与贫困和住房的影响？",
+      "summary": "铅暴露量较高的儿童通常会面临其他不利因素，因此需要仔细的科学研究来证明铅本身会降低智商。",
+      "content_text": "铅暴露量较高的儿童通常会面临其他不利因素，因此需要仔细的科学研究来证明铅本身会降低智商。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "铅暴露会影响青少年的抑郁和焦虑吗？",
+      "summary": "青春期是心理健康的敏感时期，铅对大脑发育的影响可能会延伸到情绪上。",
+      "content_text": "青春期是心理健康的敏感时期，铅对大脑发育的影响可能会延伸到情绪上。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "有哪些证据表明铅暴露与肌萎缩侧索硬化症有关？",
+      "summary": "ALS 是一种毁灭性的运动神经元疾病，其病因尚不清楚。铅是调查的众多暴露之一。",
+      "content_text": "ALS 是一种毁灭性的运动神经元疾病，其病因尚不清楚。铅是调查的众多暴露之一。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "有哪些证据表明铅暴露与帕金森病有关？",
+      "summary": "铅会损害神经系统，因此与帕金森病的联系是一个合理的假设；数据仍未确定。",
+      "content_text": "铅会损害神经系统，因此与帕金森病的联系是一个合理的假设；数据仍未确定。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "铅暴露会影响心律和心电图读数吗？",
+      "summary": "铅对心血管的危害是真实存在的，但最有力的证据是血压，而不是心电图。",
+      "content_text": "铅对心血管的危害是真实存在的，但最有力的证据是血压，而不是心电图。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "什么是铅引起的腕下垂和足下垂？",
+      "summary": "手腕无法抬起曾经是油漆工和电池工人铅中毒的典型症状。",
+      "content_text": "手腕无法抬起曾经是油漆工和电池工人铅中毒的典型症状。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "禁食如何影响食物中铅的吸收？",
+      "summary": "灰尘或食物中相同量的铅可以提供截然不同的剂量，具体取决于胃是否是空的。",
+      "content_text": "灰尘或食物中相同量的铅可以提供截然不同的剂量，具体取决于胃是否是空的。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "锌补充剂可以保护儿童免受铅侵害吗？",
+      "summary": "由于铅会取代酶中的锌，因此锌补充剂听起来像是一个合乎逻辑的盾牌。证据并不支持这一承诺。",
+      "content_text": "由于铅会取代酶中的锌，因此锌补充剂听起来像是一个合乎逻辑的盾牌。证据并不支持这一承诺。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "为什么不建议螯合用于低血铅水平？",
+      "summary": "父母自然会问药物是否可以去除孩子体内的铅；对于低水平，试验表明答案没有帮助。",
+      "content_text": "父母自然会问药物是否可以去除孩子体内的铅；对于低水平，试验表明答案没有帮助。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "什么是二巯基丙醇？何时使用它治疗严重铅中毒？",
+      "summary": "二聚己醇是医学上最古老的解毒剂之一，也是安全使用要求最高的解毒剂之一。",
+      "content_text": "二聚己醇是医学上最古老的解毒剂之一，也是安全使用要求最高的解毒剂之一。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "铅暴露会影响月经周期和流产风险吗？",
+      "summary": "早在现代低水平研究开始之前，铅对重度暴露工人的生殖影响就已被认识到。",
+      "content_text": "早在现代低水平研究开始之前，铅对重度暴露工人的生殖影响就已被认识到。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "铅暴露会导致肾结石吗？",
+      "summary": "肾结石很常见，通常是由饮食、液体摄入和新陈代谢造成的。铅是一个可能的贡献者，仍在研究中。",
+      "content_text": "肾结石很常见，通常是由饮食、液体摄入和新陈代谢造成的。铅是一个可能的贡献者，仍在研究中。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "铅如何影响肾脏中的维生素 D 代谢？",
+      "summary": "肾脏的作用不仅仅是过滤血液：它们将维生素 D 转化为活性形式，而铅会干扰这种转换。",
+      "content_text": "肾脏的作用不仅仅是过滤血液：它们将维生素 D 转化为活性形式，而铅会干扰这种转换。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "铅暴露会影响儿童的运动技能和协调性吗？",
+      "summary": "书写、球技和平衡取决于铅在发育过程中可能扰乱的大脑回路。",
+      "content_text": "书写、球技和平衡取决于铅在发育过程中可能扰乱的大脑回路。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "研究对铅暴露和自闭症有何看法？",
+      "summary": "铅明显损害神经发育；它是否特别导致自闭症是一个单独的问题，其答案尚未确定。",
+      "content_text": "铅明显损害神经发育；它是否特别导致自闭症是一个单独的问题，其答案尚未确定。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "铅暴露会影响儿童的免疫系统吗？",
+      "summary": "众所周知，铅会损害发育中的大脑，但实验室和人群研究也指出铅对免疫防御的影响。",
+      "content_text": "众所周知，铅会损害发育中的大脑，但实验室和人群研究也指出铅对免疫防御的影响。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "什么是 δ-氨基乙酰丙酸脱水酶？为什么铅会抑制它？",
+      "summary": "制造血红素途径中的一种酶对铅非常敏感，以至于它的抑制成为暴露的经典标志。",
+      "content_text": "制造血红素途径中的一种酶对铅非常敏感，以至于它的抑制成为暴露的经典标志。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "铅如何在神经信号传导中模仿钙？",
+      "summary": "铅是钙的冒名者：它进入为钙而建的通道，然后在进入后表现不同。",
+      "content_text": "铅是钙的冒名者：它进入为钙而建的通道，然后在进入后表现不同。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/zh/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/zh/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",

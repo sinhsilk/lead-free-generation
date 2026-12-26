@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — अपडेट",
   "home_page_url": "https://leadfreegeneration.org/hi/updates/",
   "feed_url": "https://leadfreegeneration.org/hi/feed.json",
-  "description": "बचपन में सीसा विषाक्तता पर नौ सौ एक सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
+  "description": "बचपन में सीसा विषाक्तता पर नौ सौ छब्बीस सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
   "language": "hi",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,531 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
+      "title": "जब पर्यावरण जांच में कोई सीसा स्रोत नहीं मिलता है तो माता-पिता को क्या प्रश्न पूछना चाहिए?",
+      "summary": "बिना किसी स्रोत के बढ़े हुए रक्त सीसे का परिणाम निराशाजनक और चिंताजनक है; सही प्रश्न खोज को ईमानदार रखते हैं।",
+      "content_text": "बिना किसी स्रोत के बढ़े हुए रक्त सीसे का परिणाम निराशाजनक और चिंताजनक है; सही प्रश्न खोज को ईमानदार रखते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-lead-testing-should-foster-children-receive-after-placement/",
+      "title": "प्लेसमेंट के बाद पालक बच्चों को क्या सीसा परीक्षण मिलना चाहिए?",
+      "summary": "पालक देखभाल में प्रवेश करने वाला बच्चा अक्सर अस्थिरता के साथ रहता है; सीसा परीक्षण एक ठोस स्वास्थ्य कदम है जिसे संक्रमण में नहीं खोना चाहिए।",
+      "content_text": "पालक देखभाल में प्रवेश करने वाला बच्चा अक्सर अस्थिरता के साथ रहता है; सीसा परीक्षण एक ठोस स्वास्थ्य कदम है जिसे संक्रमण में नहीं खोना चाहिए।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-head-start-programmes-reduce-lead-exposure/",
+      "title": "हेड स्टार्ट प्रोग्राम सीसा एक्सपोज़र को कैसे कम कर सकते हैं?",
+      "summary": "हेड स्टार्ट रोजाना कम आय वाले परिवारों के छोटे बच्चों तक पहुंचता है, जिससे यह सीसा की रोकथाम के लिए एक शक्तिशाली सेटिंग बन जाता है।",
+      "content_text": "हेड स्टार्ट रोजाना कम आय वाले परिवारों के छोटे बच्चों तक पहुंचता है, जिससे यह सीसा की रोकथाम के लिए एक शक्तिशाली सेटिंग बन जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-can-wic-clinics-help-identify-lead-risks-in-young-children/",
+      "title": "WIC क्लीनिक छोटे बच्चों में सीसे के खतरों की पहचान करने में कैसे मदद कर सकते हैं?",
+      "summary": "परिवार पहले से ही अपने बच्चों को खाना खिलाने के मामले में WIC क्लीनिकों पर भरोसा करते हैं; नियमित संपर्क भी सीसा जोखिम को जल्दी पकड़ने का एक अवसर है।",
+      "content_text": "परिवार पहले से ही अपने बच्चों को खाना खिलाने के मामले में WIC क्लीनिकों पर भरोसा करते हैं; नियमित संपर्क भी सीसा जोखिम को जल्दी पकड़ने का एक अवसर है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-are-blood-lead-laboratories-proficiency-tested/",
+      "title": "रक्त-सीसा प्रयोगशालाओं की दक्षता का परीक्षण कैसे किया जाता है?",
+      "summary": "रक्त सीसा संख्या एक बच्चे के बारे में निर्णयों का मार्गदर्शन करती है, इसलिए प्रयोगशालाओं को यह दिखाना होगा कि उनकी संख्याओं पर भरोसा किया जा सकता है।",
+      "content_text": "रक्त सीसा संख्या एक बच्चे के बारे में निर्णयों का मार्गदर्शन करती है, इसलिए प्रयोगशालाओं को यह दिखाना होगा कि उनकी संख्याओं पर भरोसा किया जा सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-the-ieubk-model-predict-a-childs-blood-lead-level/",
+      "title": "IEUBK मॉडल बच्चे के रक्त में सीसे के स्तर की भविष्यवाणी कैसे करता है?",
+      "summary": "नियामक हर परिदृश्य में हर बच्चे का परीक्षण नहीं कर सकते हैं, इसलिए वे मॉडल बनाते हैं कि कैसे पर्यावरणीय सीसा रक्त में सीसा बन जाता है।",
+      "content_text": "नियामक हर परिदृश्य में हर बच्चे का परीक्षण नहीं कर सकते हैं, इसलिए वे मॉडल बनाते हैं कि कैसे पर्यावरणीय सीसा रक्त में सीसा बन जाता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-a-benchmark-dose-in-lead-risk-assessment/",
+      "title": "सीसा जोखिम मूल्यांकन में बेंचमार्क खुराक क्या है?",
+      "summary": "नियामकों को संख्याओं की आवश्यकता है; बेंचमार्क खुराक यह है कि कैसे विष विज्ञानी अव्यवस्थित खुराक-प्रतिक्रिया डेटा को एक रक्षात्मक प्रारंभिक बिंदु में बदल देते हैं।",
+      "content_text": "नियामकों को संख्याओं की आवश्यकता है; बेंचमार्क खुराक यह है कि कैसे विष विज्ञानी अव्यवस्थित खुराक-प्रतिक्रिया डेटा को एक रक्षात्मक प्रारंभिक बिंदु में बदल देते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-do-researchers-separate-lead-effects-from-poverty-and-housing-in-iq-studies/",
+      "title": "आईक्यू अध्ययनों में शोधकर्ता गरीबी और आवास से सीसे के प्रभावों को कैसे अलग करते हैं?",
+      "summary": "अधिक सीसे के संपर्क में आने वाले बच्चों को अक्सर अन्य नुकसानों का सामना करना पड़ता है, इसलिए यह साबित करना कि सीसा ही आईक्यू को कम करता है, सावधानीपूर्वक विज्ञान की आवश्यकता है।",
+      "content_text": "अधिक सीसे के संपर्क में आने वाले बच्चों को अक्सर अन्य नुकसानों का सामना करना पड़ता है, इसलिए यह साबित करना कि सीसा ही आईक्यू को कम करता है, सावधानीपूर्वक विज्ञान की आवश्यकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-depression-and-anxiety-in-adolescents/",
+      "title": "क्या सीसे के संपर्क से किशोरों में अवसाद और चिंता प्रभावित हो सकती है?",
+      "summary": "किशोरावस्था मानसिक स्वास्थ्य के लिए एक संवेदनशील अवधि है, और विकासशील मस्तिष्क पर सीसे का प्रभाव मूड तक बढ़ सकता है।",
+      "content_text": "किशोरावस्था मानसिक स्वास्थ्य के लिए एक संवेदनशील अवधि है, और विकासशील मस्तिष्क पर सीसे का प्रभाव मूड तक बढ़ सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-evidence-linking-lead-exposure-to-amyotrophic-lateral-sclerosis/",
+      "title": "एमियोट्रोफ़िक लेटरल स्क्लेरोसिस से सीसे के संपर्क को जोड़ने वाले साक्ष्य क्या हैं?",
+      "summary": "एएलएस एक विनाशकारी मोटर न्यूरॉन बीमारी है जिसके कारण काफी हद तक अज्ञात हैं; सीसा जांच किए गए कई जोखिमों में से एक है।",
+      "content_text": "एएलएस एक विनाशकारी मोटर न्यूरॉन बीमारी है जिसके कारण काफी हद तक अज्ञात हैं; सीसा जांच किए गए कई जोखिमों में से एक है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-the-evidence-linking-lead-exposure-to-parkinson-disease/",
+      "title": "पार्किंसंस रोग से सीसे के संपर्क को जोड़ने वाले साक्ष्य क्या हैं?",
+      "summary": "सीसा तंत्रिका तंत्र को नुकसान पहुंचाता है, इसलिए पार्किंसंस रोग से संबंध एक उचित परिकल्पना है; डेटा अस्थिर रहता है.",
+      "content_text": "सीसा तंत्रिका तंत्र को नुकसान पहुंचाता है, इसलिए पार्किंसंस रोग से संबंध एक उचित परिकल्पना है; डेटा अस्थिर रहता है.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-heart-rhythm-and-ecg-readings/",
+      "title": "क्या सीसे के संपर्क से हृदय की लय और ईसीजी रीडिंग प्रभावित हो सकती है?",
+      "summary": "सीसे का हृदय संबंधी नुकसान वास्तविक है, लेकिन सबसे मजबूत सबूत रक्तचाप से संबंधित है, इलेक्ट्रोकार्डियोग्राम से नहीं।",
+      "content_text": "सीसे का हृदय संबंधी नुकसान वास्तविक है, लेकिन सबसे मजबूत सबूत रक्तचाप से संबंधित है, इलेक्ट्रोकार्डियोग्राम से नहीं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-are-lead-wrist-drop-and-foot-drop/",
+      "title": "सीसा रिस्ट ड्रॉप और फ़ुट ड्रॉप क्या हैं?",
+      "summary": "एक हाथ जो कलाई पर नहीं उठ सकता, वह एक बार चित्रकारों और बैटरी श्रमिकों में सीसा विषाक्तता का एक पाठ्यपुस्तक संकेत था।",
+      "content_text": "एक हाथ जो कलाई पर नहीं उठ सकता, वह एक बार चित्रकारों और बैटरी श्रमिकों में सीसा विषाक्तता का एक पाठ्यपुस्तक संकेत था।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-fasting-affect-lead-absorption-from-food/",
+      "title": "उपवास भोजन से सीसे के अवशोषण को कैसे प्रभावित करता है?",
+      "summary": "धूल या भोजन में सीसे की समान मात्रा पेट खाली होने के आधार पर बहुत भिन्न खुराक दे सकती है।",
+      "content_text": "धूल या भोजन में सीसे की समान मात्रा पेट खाली होने के आधार पर बहुत भिन्न खुराक दे सकती है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-zinc-supplements-protect-children-from-lead/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-zinc-supplements-protect-children-from-lead/",
+      "title": "क्या जिंक की खुराक बच्चों को सीसे से बचा सकती है?",
+      "summary": "क्योंकि सीसा एंजाइमों में जिंक को विस्थापित करता है, जिंक की खुराक एक तार्किक ढाल की तरह लगती है; साक्ष्य उस वादे का समर्थन नहीं करते.",
+      "content_text": "क्योंकि सीसा एंजाइमों में जिंक को विस्थापित करता है, जिंक की खुराक एक तार्किक ढाल की तरह लगती है; साक्ष्य उस वादे का समर्थन नहीं करते.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "url": "https://leadfreegeneration.org/hi/updates/why-is-chelation-not-recommended-for-low-blood-lead-levels/",
+      "title": "निम्न रक्त सीसा स्तर के लिए केलेशन की अनुशंसा क्यों नहीं की जाती है?",
+      "summary": "माता-पिता स्वाभाविक रूप से पूछते हैं कि क्या कोई दवा उनके बच्चे का सीसा ख़त्म कर सकती है; निम्न स्तरों के लिए, परीक्षणों से पता चलता है कि उत्तर सहायक नहीं है।",
+      "content_text": "माता-पिता स्वाभाविक रूप से पूछते हैं कि क्या कोई दवा उनके बच्चे का सीसा ख़त्म कर सकती है; निम्न स्तरों के लिए, परीक्षणों से पता चलता है कि उत्तर सहायक नहीं है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-dimercaprol-and-when-is-it-used-for-severe-lead-poisoning/",
+      "title": "डिमरकैप्रोल क्या है और इसका उपयोग गंभीर सीसा विषाक्तता के लिए कब किया जाता है?",
+      "summary": "डिमर्कैप्रोल चिकित्सा में सबसे पुराने एंटीडोट्स में से एक है, और सुरक्षित रूप से उपयोग करने के लिए सबसे अधिक मांग वाले एंटीडोट्स में से एक है।",
+      "content_text": "डिमर्कैप्रोल चिकित्सा में सबसे पुराने एंटीडोट्स में से एक है, और सुरक्षित रूप से उपयोग करने के लिए सबसे अधिक मांग वाले एंटीडोट्स में से एक है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-menstrual-cycles-and-miscarriage-risk/",
+      "title": "क्या सीसे के संपर्क में आने से मासिक धर्म चक्र और गर्भपात का खतरा प्रभावित हो सकता है?",
+      "summary": "आधुनिक निम्न-स्तरीय अध्ययन शुरू होने से बहुत पहले सीसे के प्रजनन प्रभावों को अत्यधिक उजागर श्रमिकों में पहचाना गया था।",
+      "content_text": "आधुनिक निम्न-स्तरीय अध्ययन शुरू होने से बहुत पहले सीसे के प्रजनन प्रभावों को अत्यधिक उजागर श्रमिकों में पहचाना गया था।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-cause-kidney-stones/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-cause-kidney-stones/",
+      "title": "क्या सीसे के संपर्क में आने से गुर्दे की पथरी हो सकती है?",
+      "summary": "गुर्दे की पथरी आम है और आमतौर पर इसे आहार, तरल पदार्थ के सेवन और चयापचय द्वारा समझाया जाता है; सीसा एक संभावित योगदानकर्ता है जिसका अभी भी अध्ययन किया जा रहा है।",
+      "content_text": "गुर्दे की पथरी आम है और आमतौर पर इसे आहार, तरल पदार्थ के सेवन और चयापचय द्वारा समझाया जाता है; सीसा एक संभावित योगदानकर्ता है जिसका अभी भी अध्ययन किया जा रहा है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-lead-affect-vitamin-d-metabolism-in-the-kidneys/",
+      "title": "सीसा गुर्दे में विटामिन डी चयापचय को कैसे प्रभावित करता है?",
+      "summary": "गुर्दे रक्त को फ़िल्टर करने के अलावा और भी बहुत कुछ करते हैं: वे विटामिन डी को उसके सक्रिय रूप में बदलते हैं, और सीसा उस स्विच में हस्तक्षेप कर सकता है।",
+      "content_text": "गुर्दे रक्त को फ़िल्टर करने के अलावा और भी बहुत कुछ करते हैं: वे विटामिन डी को उसके सक्रिय रूप में बदलते हैं, और सीसा उस स्विच में हस्तक्षेप कर सकता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-childrens-motor-skills-and-coordination/",
+      "title": "क्या सीसा के संपर्क में आने से बच्चों के मोटर कौशल और समन्वय प्रभावित हो सकते हैं?",
+      "summary": "लिखावट, गेंद कौशल और संतुलन मस्तिष्क सर्किट पर निर्भर करते हैं जो विकास के दौरान परेशान कर सकते हैं।",
+      "content_text": "लिखावट, गेंद कौशल और संतुलन मस्तिष्क सर्किट पर निर्भर करते हैं जो विकास के दौरान परेशान कर सकते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-does-research-say-about-lead-exposure-and-autism/",
+      "title": "सीसा एक्सपोज़र और ऑटिज्म के बारे में शोध क्या कहता है?",
+      "summary": "सीसा स्पष्ट रूप से तंत्रिका विकास को हानि पहुँचाता है; क्या यह विशेष रूप से ऑटिज़्म का कारण बनता है, यह एक अलग प्रश्न है जिसका उत्तर कम व्यवस्थित है।",
+      "content_text": "सीसा स्पष्ट रूप से तंत्रिका विकास को हानि पहुँचाता है; क्या यह विशेष रूप से ऑटिज़्म का कारण बनता है, यह एक अलग प्रश्न है जिसका उत्तर कम व्यवस्थित है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "url": "https://leadfreegeneration.org/hi/updates/can-lead-exposure-affect-the-immune-system-in-children/",
+      "title": "क्या सीसे के संपर्क से बच्चों की प्रतिरक्षा प्रणाली प्रभावित हो सकती है?",
+      "summary": "सीसा विकासशील मस्तिष्क को नुकसान पहुंचाने के लिए जाना जाता है, लेकिन प्रयोगशाला और जनसंख्या अध्ययन भी प्रतिरक्षा सुरक्षा पर प्रभाव की ओर इशारा करते हैं।",
+      "content_text": "सीसा विकासशील मस्तिष्क को नुकसान पहुंचाने के लिए जाना जाता है, लेकिन प्रयोगशाला और जनसंख्या अध्ययन भी प्रतिरक्षा सुरक्षा पर प्रभाव की ओर इशारा करते हैं।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "url": "https://leadfreegeneration.org/hi/updates/what-is-delta-aminolevulinic-acid-dehydratase-and-why-does-lead-inhibit-it/",
+      "title": "डेल्टा-एमिनोलेवुलिनिक एसिड डिहाइड्रैटेज़ क्या है और सीसा इसे क्यों रोकता है?",
+      "summary": "हेम बनाने वाले मार्ग में एक एंजाइम सीसे के प्रति इतना संवेदनशील है कि इसका अवरोध जोखिम का एक क्लासिक मार्कर बन गया है।",
+      "content_text": "हेम बनाने वाले मार्ग में एक एंजाइम सीसे के प्रति इतना संवेदनशील है कि इसका अवरोध जोखिम का एक क्लासिक मार्कर बन गया है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "url": "https://leadfreegeneration.org/hi/updates/how-does-lead-mimic-calcium-in-nerve-signalling/",
+      "title": "तंत्रिका सिग्नलिंग में सीसा कैल्शियम की नकल कैसे करता है?",
+      "summary": "सीसा एक कैल्शियम धोखेबाज है: यह कैल्शियम के लिए बने मार्गों में प्रवेश करता है, फिर अंदर जाने पर अलग व्यवहार करता है।",
+      "content_text": "सीसा एक कैल्शियम धोखेबाज है: यह कैल्शियम के लिए बने मार्गों में प्रवेश करता है, फिर अंदर जाने पर अलग व्यवहार करता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "date_modified": "2026-12-26T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/hi/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
       "url": "https://leadfreegeneration.org/hi/updates/how-does-the-oxygen-recombination-cycle-work-in-a-valve-regulated-lead-acid-battery/",
