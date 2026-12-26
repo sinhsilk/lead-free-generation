@@ -1975,9 +1975,7 @@ export async function onRequest(context) {
           .test(url.pathname);
       const isHtmlPath = (res.headers.get("content-type")
         || "").includes("text/html");
-      if (isFeedPath ||
-          (isHtmlPath &&
-           context.request.method === "GET")) {
+      if (isFeedPath || isHtmlPath) {
         ifMatchDeferred = true;
       } else if (res.headers.get("etag")) {
         if (!ifMatchList.includes(res.headers.get("etag")))
@@ -2015,6 +2013,10 @@ export async function onRequest(context) {
       (() => {
         const list = inmListHeader.split(",")
           .map((v) => v.trim());
+        // lfgHtmlEtag2127: HTML defers even "*" to the block below
+        // so the 304 carries the computed weak ETag.
+        if ((res.headers.get("content-type") || "")
+              .includes("text/html")) return false;
         if (list.includes("*")) return true;
         const servedEtag = res.headers.get("etag");
         if (!servedEtag ||
@@ -2042,10 +2044,23 @@ export async function onRequest(context) {
   // bar and caret, so they take the bridge too (press-caret-2026-12-21).
   // Remove this block once a full build from the fixed source is
   // live everywhere.
-  if (context.request.method === "GET" &&
-      (res.status === 200 || res.status === 404) &&
+  if (((context.request.method === "GET" &&
+        (res.status === 200 || res.status === 404)) ||
+       (context.request.method === "HEAD" && res.status === 200)) &&
       (res.headers.get("content-type") || "").includes("text/html")) {
-    const origHtml = await res.text();
+    // lfgHtmlEtag2127: HEAD mirrors GET -- fetch the asset body,
+    // run the same transforms/validator, answer headers only.
+    let origHtml;
+    if (context.request.method === "HEAD") {
+      const assetRes = context.env && context.env.ASSETS
+        ? await context.env.ASSETS.fetch(
+            new Request(url, { method: "GET" }))
+        : null;
+      if (!assetRes || assetRes.status !== 200) return res;
+      origHtml = await assetRes.text();
+    } else {
+      origHtml = await res.text();
+    }
     let html = origHtml;
     // head-rel-i18n-2026-12-21: pages built before the source fix
     // carry EN head rel hrefs (/privacy/, /terms/, /faq/) in every
@@ -2090,17 +2105,22 @@ export async function onRequest(context) {
     const headers = new Headers(res.headers);
     headers.delete("content-length");
     if (res.status === 200) {
-      // html-etag-304-2026-12-22: this block returns a fresh
-      // Response, so Pages' ETag never reaches the client and every
-      // must-revalidate revalidation re-downloads the full page.
-      // Strong validator over the final bytes actually served;
-      // matching If-None-Match (exact, weak, list or *) answers 304.
-      // 404 stays no-store without a validator; HEAD never enters
-      // this GET-only block.
+      // html-etag-304-2026-12-22 + lfgHtmlEtag2127 (26/12/2026):
+      // this block returns a fresh Response, so Pages' ETag never
+      // reaches the client; the strong validator computed here was
+      // also stripped live by edge compression transforms, so HTML
+      // carried no ETag at all (12/12 homes, GET identity/gzip/br
+      // and HEAD). Serve a WEAK validator over the final bytes --
+      // weak ETags survive content-encoding transforms (the CSS
+      // weak ETag already does live). Matching If-None-Match
+      // (exact, weak, list or *) answers 304 carrying the ETag;
+      // If-Match uses strong comparison against the strong form of
+      // the same hash. 404 stays without a validator.
       const digest = await crypto.subtle.digest(
         "SHA-256", new TextEncoder().encode(finalHtml));
-      const etag = '"' + [...new Uint8Array(digest)]
+      const etagStrong = '"' + [...new Uint8Array(digest)]
         .map((b) => b.toString(16).padStart(2, "0")).join("") + '"';
+      const etag = 'W/"' + etagStrong.slice(1);
       headers.set("etag", etag);
       // if-match-412-2026-12-22 (HTML GET): deferred from
       // the generic block; strong comparison against the
@@ -2109,7 +2129,7 @@ export async function onRequest(context) {
         context.request.headers.get("if-match");
       if (htmlIfMatch &&
           !htmlIfMatch.split(",").map((v) => v.trim())
-            .some((v) => v === "*" || v === etag)) {
+            .some((v) => v === "*" || v === etagStrong)) {
         const h = new Headers(headers);
         h.delete("content-encoding");
         h.set("content-type", "text/plain; charset=utf-8");
@@ -2121,7 +2141,8 @@ export async function onRequest(context) {
       const inm = context.request.headers.get("if-none-match");
       if (inm && inm.split(",").some((v) => {
             v = v.trim();
-            return v === "*" || v === etag || v === "W/" + etag;
+            return v === "*" ||
+              v.replace(/^W\//, "") === etagStrong;
           })) {
         return new Response(null,
           { status: 304, statusText: "Not Modified", headers });
@@ -2129,8 +2150,12 @@ export async function onRequest(context) {
     } else {
       headers.delete("etag");
     }
-    return new Response(finalHtml, { status: res.status,
-      statusText: res.statusText, headers });
+    if (context.request.method === "HEAD")
+      headers.set("content-length",
+        String(new TextEncoder().encode(finalHtml).length));
+    return new Response(
+      context.request.method === "HEAD" ? null : finalHtml,
+      { status: res.status, statusText: res.statusText, headers });
   }
   // og-share-clean-2026-12-22 (feeds): RSS/Atom/JSON items carry
   // the same query-suffixed image URL (enclosure/media/banner);
