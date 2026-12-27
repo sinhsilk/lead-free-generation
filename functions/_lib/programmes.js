@@ -64,6 +64,15 @@ export const NAMED_PROGRAMMES = {
   VNLD: { faculty: "ENV", name: "Protecting Viet Nam's Children from Lead: Recognising Lead Sources and Safe Action", accent: "#0f766e", level: "foundation",
     country: "VN", lang: "vi", name_vi: "Bảo vệ trẻ em Việt Nam khỏi chì — Đào tạo nhận diện nguồn chì và hành động an toàn",
     cert_title_vi: "Chứng nhận hoàn thành chương trình Bảo vệ trẻ em Việt Nam khỏi chì — Đào tạo nhận diện nguồn chì và hành động an toàn" }, // vn-programme-20261227
+  LSSK: { faculty: "EDU", name: "Lead-Safe Schools and Kindergartens", accent: "#1e4d3a", level: "foundation",
+    country: "VN", lang: "vi", name_vi: "Trường học và trường mầm non an toàn với chì",
+    cert_title_vi: "Chứng nhận hoàn thành chương trình Trường học và trường mầm non an toàn với chì" }, // vn3-programmes-20261227
+  ULAB: { faculty: "BAT", name: "Used Lead-Acid Battery Collection, Storage and Transport Safety", accent: "#3a3a3a", level: "foundation",
+    country: "VN", lang: "vi", name_vi: "An toàn thu gom, lưu trữ và vận chuyển ắc quy chì-axit đã qua sử dụng",
+    cert_title_vi: "Chứng nhận hoàn thành chương trình An toàn thu gom, lưu trữ và vận chuyển ắc quy chì-axit đã qua sử dụng" }, // vn3-programmes-20261227
+  LPHR: { faculty: "ENE", name: "Lead Paint and Lead-Safe Home Renovation", accent: "#b45309", level: "foundation",
+    country: "VN", lang: "vi", name_vi: "Sơn chì và cải tạo nhà an toàn với chì",
+    cert_title_vi: "Chứng nhận hoàn thành chương trình Sơn chì và cải tạo nhà an toàn với chì" }, // vn3-programmes-20261227
 };
 export function namedCertTitle(code) {
   const lv = NAMED_PROGRAMMES[code].level;
@@ -154,7 +163,7 @@ const TRK = Object.keys(TRACKS).join("|");
 const NAMED = Object.keys(NAMED_PROGRAMMES).join("|");
 export const CERT_RE = new RegExp(
   "^LFG-(?:(?:" + FAC + ")-\\d{8}-(?:FND|PRC|COO|TRA|ADV)" +
-  "|(?:BAT|CAR|ENE|ENV|ESG|GIS|WST)-(?:" + NAMED + ")-\\d{8}-(?:FND|PRC|COO)" +
+  "|(?:BAT|CAR|EDU|ENE|ENV|ESG|GIS|WST)-(?:" + NAMED + ")-\\d{8}-(?:FND|PRC|COO)" +
   "|(?:" + PWY + ")-\\d{8}-PWY" +
   "|(?:" + TRK + ")-\\d{8}-TRK)-[A-Z2-9]{8}$");
 export const FOUNDATION_RE = new RegExp(
@@ -162,7 +171,7 @@ export const FOUNDATION_RE = new RegExp(
 
 // Parse a certificate code into {kind, programmeCode, levelSlug} or null.
 export function parseCode(code) {
-  const nm = /^LFG-(BAT|CAR|ENE|ENV|ESG|GIS|WST)-([A-Z0-9]+)-\d{8}-(FND|PRC|COO)-[A-Z2-9]{8}$/.exec(code || "");
+  const nm = /^LFG-(BAT|CAR|EDU|ENE|ENV|ESG|GIS|WST)-([A-Z0-9]+)-\d{8}-(FND|PRC|COO)-[A-Z2-9]{8}$/.exec(code || "");
   if (nm && CERT_RE.test(code) && NAMED_PROGRAMMES[nm[2]] && NAMED_PROGRAMMES[nm[2]].faculty === nm[1] && ({ foundation: "FND", practitioner: "PRC", coordinator: "COO" }[NAMED_PROGRAMMES[nm[2]].level || "foundation"] === nm[3]))
     return { kind: "programme", programmeCode: nm[2], faculty: nm[1], levelSlug: NAMED_PROGRAMMES[nm[2]].level || "foundation" };
   const m = /^LFG-([A-Z]{3})-\d{8}-([A-Z]{3})-[A-Z2-9]{8}$/.exec(code || "");
