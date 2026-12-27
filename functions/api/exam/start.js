@@ -7,7 +7,8 @@
 import { BANKS } from "../../_lib/exam-bank.js";
 import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
 import { ENV_PROG_BANKS } from "../../_lib/env-wave23-bank.js";
-const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS };
+import { VN_PROG_BANKS } from "../../_lib/vn-programme-bank.js"; // vn-programme-20261227
+const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS, ...VN_PROG_BANKS };
 import { NAMED_PROGRAMMES } from "../../_lib/programmes.js";
 import { json, shuffle, randomToken, registry, FACULTIES } from "../../_lib/exam-common.js";
 import { attemptGate } from "../../_lib/assessment.js";
@@ -22,7 +23,7 @@ export async function onRequestPost(context) {
   const who = await requireAccount(kv, request, env);
   if (!who) return json({ error: "login_required" }, 401);
   const name = who.acct.name;
-  const qlang = body && body.qlang === "vi" ? "vi" : "en";
+  let qlang = body && body.qlang === "vi" ? "vi" : "en";
   if (name.length < 2 || name.length > 80 || /[<>]/.test(name)) {
     return json({ error: "bad_name" }, 400);
   }
@@ -30,6 +31,9 @@ export async function onRequestPost(context) {
   const programme = NAMED_PROGRAMMES[body.faculty] ? body.faculty : null;
   if (!programme && !FACULTIES[body.faculty]) return json({ error: "bad_faculty" }, 400);
   const faculty = programme ? NAMED_PROGRAMMES[programme].faculty : body.faculty;
+  // vn-programme-20261227: a lang:"vi" country programme is examined in
+  // Vietnamese only, enforced server-side whatever the client asks.
+  if (programme && NAMED_PROGRAMMES[programme].lang === "vi") qlang = "vi";
   const BANK = programme ? ALL_PROG_BANKS[programme] : BANKS[faculty];
   if (!BANK) return json({ error: "bad_faculty" }, 400);
 
@@ -46,7 +50,8 @@ export async function onRequestPost(context) {
     const inMod = BANK.filter((q) => q.module === m);
     const safety = shuffle(inMod.filter((q) => q.safety));
     const rest = shuffle(inMod.filter((q) => !q.safety));
-    picked.push(safety[0], ...rest.slice(0, perModule[m - 1] - 1));
+    picked.push(safety[0], ...rest.slice(0, perModule[m - 1] - 1),
+      ...safety.slice(1, Math.max(1, perModule[m - 1] - rest.length))); // vn-programme-20261227 fill
   }
   const questions = [];
   const perms = {};

@@ -61,6 +61,9 @@ export const NAMED_PROGRAMMES = {
   CHCC: { faculty: "ENV", name: "Chemical Safety and Regulatory Compliance Coordination", accent: "#0f766e", level: "coordinator" },
   CDIS: { faculty: "WST", name: "Circular Design and Industrial Symbiosis", accent: "#5a3d1e", level: "coordinator" },
   EMLQ: { faculty: "GIS", name: "Environmental Monitoring, Sampling and Laboratory Quality Assurance", accent: "#0f4c4c", level: "practitioner" },
+  VNLD: { faculty: "ENV", name: "Protecting Viet Nam's Children from Lead: Recognising Lead Sources and Safe Action", accent: "#0f766e", level: "foundation",
+    country: "VN", lang: "vi", name_vi: "Bảo vệ trẻ em Việt Nam khỏi chì — Đào tạo nhận diện nguồn chì và hành động an toàn",
+    cert_title_vi: "Chứng nhận hoàn thành chương trình Bảo vệ trẻ em Việt Nam khỏi chì — Đào tạo nhận diện nguồn chì và hành động an toàn" }, // vn-programme-20261227
 };
 export function namedCertTitle(code) {
   const lv = NAMED_PROGRAMMES[code].level;
@@ -70,6 +73,20 @@ export function namedCertTitle(code) {
   return pre + NAMED_PROGRAMMES[code].name;
 }
 
+
+// cert-bilingual-en-vi-20261227: a Viet Nam country programme declares
+// country: "VN" plus name_vi / cert_title_vi on its NAMED_PROGRAMMES
+// entry. Its lessons, exam and page stay Vietnamese only, but the
+// certificate face is bilingual English-Vietnamese (thay chot 12:03
+// 27/12/2026). certFaceFieldsForProgramme returns the record fields the
+// issuer must store so every later render (dashboard, verify) keeps the
+// bilingual face; {} for every other programme.
+export function certFaceFieldsForProgramme(code) {
+  const p = NAMED_PROGRAMMES[code];
+  if (!p || p.country !== "VN") return {};
+  return { country: "VN", cert_bilingual: "en-vi",
+    programme_vi: p.name_vi || null, cert_title_vi: p.cert_title_vi || null };
+}
 
 // level slug -> code segment, display level, validity years, previous level
 export const LEVELS = {

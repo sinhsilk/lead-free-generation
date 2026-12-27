@@ -8,9 +8,10 @@
 import { BANKS } from "../../_lib/exam-bank.js";
 import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
 import { ENV_PROG_BANKS } from "../../_lib/env-wave23-bank.js";
-const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS };
+import { VN_PROG_BANKS } from "../../_lib/vn-programme-bank.js"; // vn-programme-20261227
+const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS, ...VN_PROG_BANKS };
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
-import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle } from "../../_lib/programmes.js";
+import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle, certFaceFieldsForProgramme } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
 import { linkCertificate, recordAttempt } from "../../_lib/account.js";
 
@@ -90,6 +91,7 @@ export async function onRequestPost(context) {
     date: now.toISOString().slice(0, 10),
     expiry: expiry.toISOString().slice(0, 10),
     status: programme && NAMED_PROGRAMMES[programme].level && NAMED_PROGRAMMES[programme].level !== "foundation" ? "pending_portfolio" : "valid",
+    ...certFaceFieldsForProgramme(programme), // cert-bilingual-en-vi-20261227
     acct: sess.acctId || null, email: sess.email || null,
   };
   if (/\btest\b|test learner|notification check/i.test(record.name || "")) {

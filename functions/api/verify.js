@@ -33,6 +33,11 @@ export async function onRequestGet(context) {
     cert_title: certTitleFor(r, code), accent: accentFor(r, code),
     constituents: r.constituents || null,
     expiry: r.expiry || null, status: r.status || "valid",
+    // cert-bilingual-en-vi-20261227: bilingual face fields, no score.
+    country: r.country || null,
+    cert_bilingual: r.cert_bilingual || null,
+    programme_vi: r.programme_vi || null,
+    cert_title_vi: r.cert_title_vi || null,
     revoked_date: r.revoked_date || null,
   };
   if (r.status === "pending_portfolio")
