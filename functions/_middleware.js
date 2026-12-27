@@ -280,7 +280,11 @@ function htmlRedirect(pathname) {
     // /sitemap/ page (no extension) are never touched; press/ and
     // api/ are excluded above.
     if (last.replace(/_/g, "-").includes("sitemap") &&
-        !(seg.length === 1 && last === "sitemap" && ext === "xml"))
+        !(seg.length === 1 && last === "sitemap" && ext === "xml") &&
+        // 27/12/2026: real sitemap parts sitemap-1.xml.. (index at
+        // /sitemap.xml after the one-file sitemap passed the
+        // Cloudflare Pages 25 MiB file limit) must serve, not fold.
+        !(seg.length === 1 && /^sitemap-\d+$/.test(last) && ext === "xml"))
       return "/sitemap.xml";
     if (last.includes(".") || seg[0] === "assets") return null;
     if (seg.length === 1 &&
