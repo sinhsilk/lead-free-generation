@@ -301,6 +301,8 @@ function htmlRedirect(pathname) {
       "manifest.json": 1,
       "rss.xml": 1, "index.xml": 1 };
     if (rootish && realFile[last + "." + ext]) return null;
+    if (seg.length === 1 && /^sitemap-\d+$/.test(last) && ext === "xml")
+      return null; // real sitemap part, 27/12/2026 split
     if (last.replace(/_/g, "-") === "sitemap-index") return "/sitemap.xml";
     if ((last === "feed" || last === "rss" || last === "atom") && !rootish)
       return "/" + seg.slice(0, -1).join("/") + "/";
@@ -310,7 +312,8 @@ function htmlRedirect(pathname) {
   if (last === "404" || last === "offline") return base;
   if (last === "feed" || last === "rss") return base + ".xml";
   if (last === "atom") return base + ".xml";
-  if (last.replace(/_/g, "-").includes("sitemap"))
+  if (last.replace(/_/g, "-").includes("sitemap") &&
+      !(seg.length === 1 && /^sitemap-\d+$/.test(last) && ext === "xml"))
     return "/sitemap.xml"; // sitemap-variants-2026-12-21
   if (MACHINE_ROOT[last]) return MACHINE_ROOT[last];
   if (last === "wp-login") return "/academy/dashboard/";
