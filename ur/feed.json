@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — اپ ڈیٹس",
   "home_page_url": "https://leadfreegeneration.org/ur/updates/",
   "feed_url": "https://leadfreegeneration.org/ur/feed.json",
-  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں نو سو چھبیس وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
+  "description": "بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں ایک ہزار ایک وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔",
   "language": "ur",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,1581 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/",
+      "title": "کیا سیسہ کینچووں میں جمع ہو کر غذائی زنجیروں میں داخل ہو سکتا ہے؟",
+      "summary": "جی ہاں: کینچوے مٹی سے سیسہ جذب کرتے ہیں، اور جو پرندے اور ممالیہ انہیں کھاتے ہیں وہ اس سیسہ کو حاصل کر سکتے ہیں، حالانکہ غذائی زنجیر میں آگے بڑھتے ہوئے اس کی منتقلی عام طور پر کمزور پڑ جاتی ہے۔",
+      "content_text": "جی ہاں: کینچوے مٹی سے سیسہ جذب کرتے ہیں، اور جو پرندے اور ممالیہ انہیں کھاتے ہیں وہ اس سیسہ کو حاصل کر سکتے ہیں، حالانکہ غذائی زنجیر میں آگے بڑھتے ہوئے اس کی منتقلی عام طور پر کمزور پڑ جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/",
+      "title": "کمیونٹی کی صفائی کے دوران رنگین ملبے کی صفائی کرتے وقت رضاکاروں کو کیسے محفوظ رکھا جانا چاہیے؟",
+      "summary": "رضاکار کارکنوں کی طرح سیسہ سے بچاؤ کے اسی نظم و ضبط کے مستحق ہیں: پہلے جائزہ لیں، دھول کو کنٹرول کریں، ہاتھ دھوئیں اور بچوں کو ملبے سے دور رکھیں۔",
+      "content_text": "رضاکار کارکنوں کی طرح سیسہ سے بچاؤ کے اسی نظم و ضبط کے مستحق ہیں: پہلے جائزہ لیں، دھول کو کنٹرول کریں، ہاتھ دھوئیں اور بچوں کو ملبے سے دور رکھیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/",
+      "title": "پرانی جلتی ہوئی عمارتوں میں فائر فائٹرز کو سیسہ کے کن خطرات کا سامنا ہوتا ہے؟",
+      "summary": "پرانی عمارت میں لگنے والی آگ سیسہ والے پینٹ، پائپوں اور ذخیرہ شدہ مواد کو دھویں اور راکھ میں تبدیل کر دیتی ہے جسے فائر فائٹرز سانس کے ذریعے اندر لے جاتے ہیں اور اپنے سامان پر اٹھائے پھرتے ہیں۔",
+      "content_text": "پرانی عمارت میں لگنے والی آگ سیسہ والے پینٹ، پائپوں اور ذخیرہ شدہ مواد کو دھویں اور راکھ میں تبدیل کر دیتی ہے جسے فائر فائٹرز سانس کے ذریعے اندر لے جاتے ہیں اور اپنے سامان پر اٹھائے پھرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/",
+      "title": "ٹریڈ یونینیں کام کی جگہ پر سیسہ کے ایکسپوژر کو کم کرنے میں کیسے مدد کر سکتی ہیں؟",
+      "summary": "یونینیں خون میں سیسہ کے انفرادی نتائج کو اجتماعی ثبوت میں بدلتی ہیں، کنٹرول کے لیے بات چیت کرتی ہیں اور سیسہ کے بارے میں آواز اٹھانے والے کارکنوں کا تحفظ کرتی ہیں۔",
+      "content_text": "یونینیں خون میں سیسہ کے انفرادی نتائج کو اجتماعی ثبوت میں بدلتی ہیں، کنٹرول کے لیے بات چیت کرتی ہیں اور سیسہ کے بارے میں آواز اٹھانے والے کارکنوں کا تحفظ کرتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-an-action-level-in-occupational-lead-standards/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-an-action-level-in-occupational-lead-standards/",
+      "title": "پیشہ ورانہ سیسہ کے معیارات میں ایکشن لیول (action level) کیا ہے؟",
+      "summary": "ایکشن لیول وہ نمائش ہے جو قانونی حد تک پہنچنے سے پہلے نگرانی، جانچ پڑتال اور تربیت کے فرائض کو شروع کر دیتی ہے۔",
+      "content_text": "ایکشن لیول وہ نمائش ہے جو قانونی حد تک پہنچنے سے پہلے نگرانی، جانچ پڑتال اور تربیت کے فرائض کو شروع کر دیتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/",
+      "title": "آجر کارکنوں کے لیے ہوا میں سیسہ کے اخراج کی پیمائش کیسے کرتے ہیں؟",
+      "summary": "کارکن کے سانس لینے کے زون میں، پوری شفٹ کے دوران ذاتی ایئر سیمپلنگ کے ذریعے سیسہ کے اخراج کی پیمائش تعمیل اور کنٹرول کے لیے کی جاتی ہے۔",
+      "content_text": "کارکن کے سانس لینے کے زون میں، پوری شفٹ کے دوران ذاتی ایئر سیمپلنگ کے ذریعے سیسہ کے اخراج کی پیمائش تعمیل اور کنٹرول کے لیے کی جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/",
+      "title": "سیسہ کی دھول کے کام کے لیے کس ریسپریٹر فٹ ٹیسٹنگ کی ضرورت ہے؟",
+      "summary": "ایک ریسپریٹر جو چہرے پر سیل نہیں ہوتا وہ سیسہ کی دھول سے تحفظ نہیں دیتا، اس لیے فٹ ٹیسٹنگ سیسہ کے کام کا ایک بنیادی حصہ ہے، نہ کہ کاغذی کارروائی۔",
+      "content_text": "ایک ریسپریٹر جو چہرے پر سیل نہیں ہوتا وہ سیسہ کی دھول سے تحفظ نہیں دیتا، اس لیے فٹ ٹیسٹنگ سیسہ کے کام کا ایک بنیادی حصہ ہے، نہ کہ کاغذی کارروائی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-does-an-osha-lead-medical-surveillance-programme-include/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-does-an-osha-lead-medical-surveillance-programme-include/",
+      "title": "OSHA کے سیسہ کے میڈیکل سرویلنس پروگرام میں کیا شامل ہے؟",
+      "summary": "سیسہ کے لیے OSHA کی میڈیکل سرویلنس خون میں سیسہ کی جانچ، طبی معائنوں اور ورکر کی معلومات کو یکجا کرتی ہے، جو پیمائش شدہ ایکسپوزر سے شروع ہوتی ہے۔",
+      "content_text": "سیسہ کے لیے OSHA کی میڈیکل سرویلنس خون میں سیسہ کی جانچ، طبی معائنوں اور ورکر کی معلومات کو یکجا کرتی ہے، جو پیمائش شدہ ایکسپوزر سے شروع ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/",
+      "title": "جن ورکرز کے خون میں سیسہ کی مقدار زیادہ ہو، ان کے لیے میڈیکل ریموول پروٹیکشن (طبی اخراج سے تحفظ) کیا ہے؟",
+      "summary": "میڈیکل ریموول پروٹیکشن ایک ورکر کو سیسہ کے ایکسپوزر سے دور کرتی ہے جبکہ تنخواہ اور سنیارٹی کا تحفظ کرتی ہے، تاکہ صحت کا تحفظ ورکر کے لیے سزا نہ بن جائے۔",
+      "content_text": "میڈیکل ریموول پروٹیکشن ایک ورکر کو سیسہ کے ایکسپوزر سے دور کرتی ہے جبکہ تنخواہ اور سنیارٹی کا تحفظ کرتی ہے، تاکہ صحت کا تحفظ ورکر کے لیے سزا نہ بن جائے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/",
+      "title": "کیا سیسہ کی دھول کارکن کی کار اور بچوں کی سیٹ کو آلودہ کر سکتی ہے؟",
+      "summary": "ہاں: کام کے کپڑوں اور جوتوں پر لگی سیسہ کی دھول کار کی پوشش اور بچوں کی سیٹوں میں جم جاتی ہے، جہاں چھوٹے ہاتھ اور منہ اسے ڈھونڈ لیتے ہیں۔",
+      "content_text": "ہاں: کام کے کپڑوں اور جوتوں پر لگی سیسہ کی دھول کار کی پوشش اور بچوں کی سیٹوں میں جم جاتی ہے، جہاں چھوٹے ہاتھ اور منہ اسے ڈھونڈ لیتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/why-should-lead-workers-shower-and-change-before-going-home/",
+      "url": "https://leadfreegeneration.org/ur/updates/why-should-lead-workers-shower-and-change-before-going-home/",
+      "title": "سیسہ کے کارکنوں کو گھر جانے سے پہلے نہانا اور کپڑے کیوں بدلنے چاہئیں؟",
+      "summary": "کام پر نہانا اور کپڑے بدلنا سیسہ کی دھول کو جلد، بالوں اور کپڑوں پر گھر تک پہنچنے سے روکتا ہے تاکہ ساتھیوں اور بچوں کو محفوظ رکھا جا سکے۔",
+      "content_text": "کام پر نہانا اور کپڑے بدلنا سیسہ کی دھول کو جلد، بالوں اور کپڑوں پر گھر تک پہنچنے سے روکتا ہے تاکہ ساتھیوں اور بچوں کو محفوظ رکھا جا سکے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-hygiene-facilities-should-a-lead-workplace-provide/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-hygiene-facilities-should-a-lead-workplace-provide/",
+      "title": "سیسہ والے کام کی جگہ پر کون سی حفظان صحت کی سہولیات فراہم کی جانی چاہئیں؟",
+      "summary": "دھونا، نہانا اور کپڑے بدلنے کی سہولیات بذات خود سیسہ کو کنٹرول کرنے کا ذریعہ ہیں، کیونکہ یہ ہاتھ سے منہ تک اور گھر تک پہنچنے والے راستوں کو توڑ دیتی ہیں۔",
+      "content_text": "دھونا، نہانا اور کپڑے بدلنے کی سہولیات بذات خود سیسہ کو کنٹرول کرنے کا ذریعہ ہیں، کیونکہ یہ ہاتھ سے منہ تک اور گھر تک پہنچنے والے راستوں کو توڑ دیتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/",
+      "title": "بیٹری پلانٹ کے کارکن پلیٹ کاسٹنگ میں سیسہ کی دھول کو کیسے کنٹرول کرتے ہیں؟",
+      "summary": "پلیٹ کاسٹنگ پگھلے ہوئے سیسہ، آکسائیڈ ڈراس اور خشک تراش کو ملاتی ہے، اس لیے پلانٹس اسے انکلوژر، نکالنے اور سخت حفظان صحت کے ساتھ کنٹرول کرتے ہیں۔",
+      "content_text": "پلیٹ کاسٹنگ پگھلے ہوئے سیسہ، آکسائیڈ ڈراس اور خشک تراش کو ملاتی ہے، اس لیے پلانٹس اسے انکلوژر، نکالنے اور سخت حفظان صحت کے ساتھ کنٹرول کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/",
+      "title": "سمیلٹر مینٹیننس ورکرز کو شٹ ڈاؤن کے دوران سیسہ کے کن خطرات کا سامنا کرنا پڑتا ہے؟",
+      "summary": "شٹ ڈاؤن کا کام بھٹیوں، نالیوں اور فلٹرز کو کھولتا ہے جنہوں نے مہینوں سے سیسہ جمع کیا ہوتا ہے، جس سے مینٹیننس عملہ مرتکز باقیات کے سامنے آ جاتا ہے۔",
+      "content_text": "شٹ ڈاؤن کا کام بھٹیوں، نالیوں اور فلٹرز کو کھولتا ہے جنہوں نے مہینوں سے سیسہ جمع کیا ہوتا ہے، جس سے مینٹیننس عملہ مرتکز باقیات کے سامنے آ جاتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/",
+      "title": "کان کنوں کو زیر زمین اور ملنگ کے دوران سیسہ کے کن خطرات کا سامنا کرنا پڑتا ہے؟",
+      "summary": "کان کن زیر زمین دھات کی دھول میں اور پھر مل میں مرتکز دھول کی شکل میں سیسہ کا سامنا کرتے ہیں، جہاں حفظان صحت اور وینٹیلیشن خوراک کا زیادہ تر تعین کرتی ہے۔",
+      "content_text": "کان کن زیر زمین دھات کی دھول میں اور پھر مل میں مرتکز دھول کی شکل میں سیسہ کا سامنا کرتے ہیں، جہاں حفظان صحت اور وینٹیلیشن خوراک کا زیادہ تر تعین کرتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/",
+      "title": "پرنٹنگ اور ٹائپ سیٹنگ کے کارکنوں کو سیسہ کے ٹائپ سے سیسہ کے کیا خطرات لاحق ہوتے ہیں؟",
+      "summary": "سیسہ کے ٹائپ کو سارا دن ایک ایک ٹکڑا کر کے سنبھالا جاتا ہے، اس لیے پرنٹرز کی نمائش تاریخی طور پر چھپے ہوئے صفحے کے بجائے ہاتھوں، دھول اور پگھلنے والے برتن سے ہوتی تھی۔",
+      "content_text": "سیسہ کے ٹائپ کو سارا دن ایک ایک ٹکڑا کر کے سنبھالا جاتا ہے، اس لیے پرنٹرز کی نمائش تاریخی طور پر چھپے ہوئے صفحے کے بجائے ہاتھوں، دھول اور پگھلنے والے برتن سے ہوتی تھی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/",
+      "title": "پرانے سیسہ کے غلاف والی کیبلز سے کیبل سپلائسرز کو سیسہ کے کیا خطرات لاحق ہوتے ہیں؟",
+      "summary": "سیسہ کے غلاف والی بجلی اور ٹیلی کام کی کیبلز سپلائسرز کے ہاتھوں کو پوری شفٹ کے دوران آکسائیڈ زدہ سیسہ پر رکھتی ہیں، اکثر مین ہولز اور خندقوں میں۔",
+      "content_text": "سیسہ کے غلاف والی بجلی اور ٹیلی کام کی کیبلز سپلائسرز کے ہاتھوں کو پوری شفٹ کے دوران آکسائیڈ زدہ سیسہ پر رکھتی ہیں، اکثر مین ہولز اور خندقوں میں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/",
+      "title": "پرانے سیسہ کے پائپ ہٹاتے وقت پلمبرز کو سیسہ سے کیا خطرات لاحق ہوتے ہیں؟",
+      "summary": "سیسہ کے پائپ کو ہٹانے سے تنگ اور گرد آلود جگہوں پر دھول اور ملبہ پیدا ہوتا ہے، اور پلمبر کے ہاتھ پائپ سے سیسہ کو خوراک اور گھر تک لے جاتے ہیں۔",
+      "content_text": "سیسہ کے پائپ کو ہٹانے سے تنگ اور گرد آلود جگہوں پر دھول اور ملبہ پیدا ہوتا ہے، اور پلمبر کے ہاتھ پائپ سے سیسہ کو خوراک اور گھر تک لے جاتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/",
+      "title": "اسٹینڈ گلاس کے فنکار سیسہ کی پٹی (lead came) اور سولڈر سے سیسہ کے کن خطرات کا سامنا کرتے ہیں؟",
+      "summary": "سیسہ کی پٹی اور سیسہ کا سولڈر گھنٹوں ہاتھوں کی پہنچ میں استعمال ہوتے ہیں، اس لیے زیادہ تر اسٹینڈ گلاس فنکاروں کے لیے دھوئیں سے زیادہ ہاتھوں کا رابطہ اور ورکشاپ کی دھول اہمیت رکھتی ہے۔",
+      "content_text": "سیسہ کی پٹی اور سیسہ کا سولڈر گھنٹوں ہاتھوں کی پہنچ میں استعمال ہوتے ہیں، اس لیے زیادہ تر اسٹینڈ گلاس فنکاروں کے لیے دھوئیں سے زیادہ ہاتھوں کا رابطہ اور ورکشاپ کی دھول اہمیت رکھتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/",
+      "title": "مٹی کے برتن بنانے والے چھوٹے ورکشاپس میں سیسہ کے کن خطرات کا سامنا کرتے ہیں؟",
+      "summary": "گلیز میں موجود سیسہ کے مرکبات خشک پاؤڈر کے طور پر ہوا میں شامل ہو جاتے ہیں اور مٹی کے برتن بنانے والی چھوٹی ورکشاپس میں بینچوں، فرشوں اور ہاتھوں پر دھول کی صورت میں جم جاتے ہیں۔",
+      "content_text": "گلیز میں موجود سیسہ کے مرکبات خشک پاؤڈر کے طور پر ہوا میں شامل ہو جاتے ہیں اور مٹی کے برتن بنانے والی چھوٹی ورکشاپس میں بینچوں، فرشوں اور ہاتھوں پر دھول کی صورت میں جم جاتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-cable-burning-in-electronic-waste-release-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-cable-burning-in-electronic-waste-release-lead/",
+      "title": "الیکٹرانک کچرے میں کیبل جلانے سے سیسہ کیسے خارج ہوتا ہے؟",
+      "summary": "تانبا حاصل کرنے کے لیے کیبل کی انسولیشن کو جلانے سے سیسہ کے اسٹیبلائزرز اور سولڈر کی باقیات دھویں، راکھ اور آگ کے ارد گرد آلودہ مٹی میں تبدیل ہو جاتی ہیں۔",
+      "content_text": "تانبا حاصل کرنے کے لیے کیبل کی انسولیشن کو جلانے سے سیسہ کے اسٹیبلائزرز اور سولڈر کی باقیات دھویں، راکھ اور آگ کے ارد گرد آلودہ مٹی میں تبدیل ہو جاتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/",
+      "title": "پینٹ شدہ اسٹیل کو ٹارچ سے کاٹتے وقت سکریپ میٹل ورکرز کو سیسہ کے کن خطرات کا سامنا کرنا پڑتا ہے؟",
+      "summary": "سکریپ یارڈز میں آنے والے اسٹیل کی کوٹنگ کی تاریخ عام طور پر نامعلوم ہوتی ہے، اس لیے پینٹ شدہ دھات کو ٹارچ سے کاٹنے کو سیسہ کے ممکنہ کام کے طور پر لیا جانا چاہیے جب تک کہ اس کا اندازہ نہ لگایا جائے۔",
+      "content_text": "سکریپ یارڈز میں آنے والے اسٹیل کی کوٹنگ کی تاریخ عام طور پر نامعلوم ہوتی ہے، اس لیے پینٹ شدہ دھات کو ٹارچ سے کاٹنے کو سیسہ کے ممکنہ کام کے طور پر لیا جانا چاہیے جب تک کہ اس کا اندازہ نہ لگایا جائے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/",
+      "title": "شوٹنگ رینج کے بیک اسٹاپ کی صفائی سے سیسہ کے کیا خطرات لاحق ہوتے ہیں؟",
+      "summary": "بیک اسٹاپ کی صفائی عمارت میں سب سے زیادہ مرتکز سیسہ کو ہلا دیتی ہے، اس لیے یہ اکثر رینج میں سب سے زیادہ نمائش والا کام ہوتا ہے۔",
+      "content_text": "بیک اسٹاپ کی صفائی عمارت میں سب سے زیادہ مرتکز سیسہ کو ہلا دیتی ہے، اس لیے یہ اکثر رینج میں سب سے زیادہ نمائش والا کام ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/",
+      "title": "انڈور فائرنگ رینجز کو سیسہ کی دھول اور وینٹیلیشن کو کیسے کنٹرول کرنا چاہیے؟",
+      "summary": "رینج کی اچھی وینٹیلیشن ہوا کو ایک سمت میں، شوٹرز کے چہروں سے دور رکھتی ہے، اور اس پر کاغذ پر بھروسہ کرنے کے بجائے باقاعدگی سے پیمائش کی جاتی ہے۔",
+      "content_text": "رینج کی اچھی وینٹیلیشن ہوا کو ایک سمت میں، شوٹرز کے چہروں سے دور رکھتی ہے، اور اس پر کاغذ پر بھروسہ کرنے کے بجائے باقاعدگی سے پیمائش کی جاتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/",
+      "title": "انڈور شوٹنگ رینج کے انسٹرکٹرز کو سیسہ کے کن خطرات کا سامنا ہے؟",
+      "summary": "انسٹرکٹرز سب سے زیادہ گھنٹوں تک دوسرے لوگوں کی شوٹنگ کے قریب ترین کھڑے ہوتے ہیں، اس لیے ان کے سیسہ کے نمائش عام طور پر کبھی کبھار شوٹنگ کرنے والوں سے زیادہ ہوتی ہے۔",
+      "content_text": "انسٹرکٹرز سب سے زیادہ گھنٹوں تک دوسرے لوگوں کی شوٹنگ کے قریب ترین کھڑے ہوتے ہیں، اس لیے ان کے سیسہ کے نمائش عام طور پر کبھی کبھار شوٹنگ کرنے والوں سے زیادہ ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/",
+      "title": "درآمدی انتباہات سرحدوں پر سیسہ سے آلودہ خوراک اور کاسمیٹکس کو کیسے روکتے ہیں؟",
+      "summary": "درآمدی انتباہات سرحدی حکام کو درج شدہ فرموں کی مصنوعات کو ہر کھیپ کی جانچ کیے بغیر حراست میں لینے کی اجازت دیتے ہیں، جس سے ثبوت کا بوجھ درآمد کنندہ پر منتقل ہو جاتا ہے جب تک کہ تعمیل کا مظاہرہ نہ کیا جائے۔",
+      "content_text": "درآمدی انتباہات سرحدی حکام کو درج شدہ فرموں کی مصنوعات کو ہر کھیپ کی جانچ کیے بغیر حراست میں لینے کی اجازت دیتے ہیں، جس سے ثبوت کا بوجھ درآمد کنندہ پر منتقل ہو جاتا ہے جب تک کہ تعمیل کا مظاہرہ نہ کیا جائے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "title": "صارفین یہ کیسے چیک کر سکتے ہیں کہ آیا کسی مصالحے میں سیسہ کی جانچ کی گئی ہے؟",
+      "summary": "آپ باورچی خانے میں مصالحے کی جانچ نہیں کر سکتے؛ آپ لاٹ کی سطح پر لیبارٹری کے ثبوت مانگ سکتے ہیں، ریکالز اور درآمدی انتباہات کو چیک کر سکتے ہیں، اور ان برانڈز کو ترجیح دے سکتے ہیں جو جانچ کے نتائج شائع کرتے ہیں۔",
+      "content_text": "آپ باورچی خانے میں مصالحے کی جانچ نہیں کر سکتے؛ آپ لاٹ کی سطح پر لیبارٹری کے ثبوت مانگ سکتے ہیں، ریکالز اور درآمدی انتباہات کو چیک کر سکتے ہیں، اور ان برانڈز کو ترجیح دے سکتے ہیں جو جانچ کے نتائج شائع کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "title": "کیا درآمد شدہ جلد کو گورا کرنے والی کریموں میں سیسہ موجود ہو سکتا ہے؟",
+      "summary": "جی ہاں۔ پارا جلد کو گورا کرنے والی کریموں میں بدنام زمانہ جزو ہے، لیکن ریگولیٹرز کچھ درآمد شدہ مصنوعات میں سیسہ بھی پاتے ہیں، ساتھ ہی غائب لیبل اور غیر منظور شدہ ادویات کے اجزاء بھی۔",
+      "content_text": "جی ہاں۔ پارا جلد کو گورا کرنے والی کریموں میں بدنام زمانہ جزو ہے، لیکن ریگولیٹرز کچھ درآمد شدہ مصنوعات میں سیسہ بھی پاتے ہیں، ساتھ ہی غائب لیبل اور غیر منظور شدہ ادویات کے اجزاء بھی۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "title": "لٹارگیریو (litargirio) کیا ہے اور یہ لوک علاج میں کیسے استعمال ہوتا ہے؟",
+      "summary": "لٹارگیریو ایک پیلا-نارنجی پاؤڈر ہے، بنیادی طور پر سیسہ مونو آکسائیڈ، جو ڈومینیکن اور دیگر کیریبین لوک رواج میں ڈیوڈورنٹ، اینٹی فنگل اور زخموں کے علاج کے طور پر استعمال ہوتا ہے۔",
+      "content_text": "لٹارگیریو ایک پیلا-نارنجی پاؤڈر ہے، بنیادی طور پر سیسہ مونو آکسائیڈ، جو ڈومینیکن اور دیگر کیریبین لوک رواج میں ڈیوڈورنٹ، اینٹی فنگل اور زخموں کے علاج کے طور پر استعمال ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "title": "پے-لو-آہ (pay-loo-ah) اور با-باو-سان (ba-baw-san) کیا ہیں اور انہوں نے سیسہ کا زہر کیوں پھیلایا ہے؟",
+      "summary": "پے-لو-آہ اور با-باو-سان چھوٹے بچوں کو بخار، خارش اور پیٹ کے درد کے لیے دیے جانے والے روایتی علاج ہیں؛ کچھ تیاریوں میں سیسہ شامل ہوتا ہے، اور مریض شیر خوار بچے ہوتے ہیں۔",
+      "content_text": "پے-لو-آہ اور با-باو-سان چھوٹے بچوں کو بخار، خارش اور پیٹ کے درد کے لیے دیے جانے والے روایتی علاج ہیں؛ کچھ تیاریوں میں سیسہ شامل ہوتا ہے، اور مریض شیر خوار بچے ہوتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "title": "سندور کیا ہے اور اس میں سیسہ کب ہو سکتا ہے؟",
+      "summary": "سندور بالوں کی مانگ میں لگایا جانے والا سرخ پاؤڈر ہے، جو روایتی طور پر شادی شدہ ہندو اور کچھ سکھ خواتین لگاتی ہیں؛ کچھ مصنوعات سیسہ کے مرکبات کے ساتھ بہت زیادہ ارتکاز میں یہ رنگ حاصل کرتی ہیں۔",
+      "content_text": "سندور بالوں کی مانگ میں لگایا جانے والا سرخ پاؤڈر ہے، جو روایتی طور پر شادی شدہ ہندو اور کچھ سکھ خواتین لگاتی ہیں؛ کچھ مصنوعات سیسہ کے مرکبات کے ساتھ بہت زیادہ ارتکاز میں یہ رنگ حاصل کرتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "title": "سرمہ کیا ہے اور یہ بچوں کو سیسہ سے کیسے متاثر کر سکتا ہے؟",
+      "summary": "سرمہ آنکھوں کا ایک روایتی کاسمیٹک ہے، جسے کوہل یا کاجل بھی کہا جاتا ہے، جو کچھ فارمولیشنز میں سیسہ سلفائیڈ سے بنایا جاتا ہے؛ بچوں پر لگایا جانے والا یہ ہاتھوں، آنسوؤں اور رگڑنے کے ذریعے منہ تک پہنچتا ہے۔",
+      "content_text": "سرمہ آنکھوں کا ایک روایتی کاسمیٹک ہے، جسے کوہل یا کاجل بھی کہا جاتا ہے، جو کچھ فارمولیشنز میں سیسہ سلفائیڈ سے بنایا جاتا ہے؛ بچوں پر لگایا جانے والا یہ ہاتھوں، آنسوؤں اور رگڑنے کے ذریعے منہ تک پہنچتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "title": "والدین کو سیکنڈ ہینڈ جھولے (crib) یا اونچی کرسی (high chair) کے لیے سیسہ کی کیا جانچ کرنی چاہیے؟",
+      "summary": "مینوفیکچرر اور ماڈل کی شناخت کریں، واپسی (recalls) تلاش کریں، پینٹ اور ہارڈویئر کا معائنہ کریں، اور ایسی ناقابل شناخت، پرانی یا خراب پینٹ شدہ فرنیچر سے دور رہیں جسے بچہ چبا سکتا ہے۔",
+      "content_text": "مینوفیکچرر اور ماڈل کی شناخت کریں، واپسی (recalls) تلاش کریں، پینٹ اور ہارڈویئر کا معائنہ کریں، اور ایسی ناقابل شناخت، پرانی یا خراب پینٹ شدہ فرنیچر سے دور رہیں جسے بچہ چبا سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "title": "کیا سیسہ پلاسٹک کے فوڈ کنٹینرز سے گرم خوراک میں منتقل ہو سکتا ہے؟",
+      "summary": "سیسہ فوڈ گریڈ پلاسٹک کا عام جزو نہیں ہے، لیکن ری سائیکل شدہ یا رنگین پلاسٹک اور سیسہ سے مستحکم پی وی سی (PVC) سیسہ خارج کر سکتے ہیں، اور گرمی، تیزابیت اور ٹوٹ پھوٹ منتقلی کو بڑھاتے ہیں۔",
+      "content_text": "سیسہ فوڈ گریڈ پلاسٹک کا عام جزو نہیں ہے، لیکن ری سائیکل شدہ یا رنگین پلاسٹک اور سیسہ سے مستحکم پی وی سی (PVC) سیسہ خارج کر سکتے ہیں، اور گرمی، تیزابیت اور ٹوٹ پھوٹ منتقلی کو بڑھاتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "title": "کیا ری سائیکل شدہ کاغذ اور گتے کی پیکیجنگ سے سیسہ خوراک میں داخل ہو سکتا ہے؟",
+      "summary": "ہاں، اصولی طور پر: ری سائیکل شدہ ریشے سیاہی، چپکنے والے مادوں اور سابقہ استعمال سے سیسہ لے جا سکتے ہیں، اور خوراک میں منتقلی ممکن ہے، حالانکہ کمپلائنٹ پیکیجنگ میں ماپی گئی منتقلی عام طور پر بہت کم ہوتی ہے۔",
+      "content_text": "ہاں، اصولی طور پر: ری سائیکل شدہ ریشے سیاہی، چپکنے والے مادوں اور سابقہ استعمال سے سیسہ لے جا سکتے ہیں، اور خوراک میں منتقلی ممکن ہے، حالانکہ کمپلائنٹ پیکیجنگ میں ماپی گئی منتقلی عام طور پر بہت کم ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-beer-and-spirits/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-beer-and-spirits/",
+      "title": "کیا بیئر اور اسپرٹ میں سیسہ ہوتا ہے؟",
+      "summary": "بیئر اور اسپرٹ میں پانی، اناج، آلات اور غیر قانونی کشید کے عمل میں سیسہ سے ٹانکا لگائے گئے آلات (stills) سے سیسہ کے معمولی اثرات ہو سکتے ہیں؛ ریگولیٹڈ مصنوعات میں یہ مقدار عام طور پر کم ہوتی ہے، جبکہ غیر رسمی اسپرٹ ایک سنگین خطرہ ہے۔",
+      "content_text": "بیئر اور اسپرٹ میں پانی، اناج، آلات اور غیر قانونی کشید کے عمل میں سیسہ سے ٹانکا لگائے گئے آلات (stills) سے سیسہ کے معمولی اثرات ہو سکتے ہیں؛ ریگولیٹڈ مصنوعات میں یہ مقدار عام طور پر کم ہوتی ہے، جبکہ غیر رسمی اسپرٹ ایک سنگین خطرہ ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "title": "کیا کوکو پاؤڈر اور پینے والی چاکلیٹ میں سیسہ ہوتا ہے؟",
+      "summary": "جی ہاں — کوکو مصنوعات سیسہ کے زیادہ مستقل غذائی ذرائع میں سے ہیں، جس میں سیسہ بنیادی طور پر خمیر، خشک کرنے، نقل و حمل اور تیاری کے دوران داخل ہوتا ہے نہ کہ خود پھلی سے۔",
+      "content_text": "جی ہاں — کوکو مصنوعات سیسہ کے زیادہ مستقل غذائی ذرائع میں سے ہیں، جس میں سیسہ بنیادی طور پر خمیر، خشک کرنے، نقل و حمل اور تیاری کے دوران داخل ہوتا ہے نہ کہ خود پھلی سے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "title": "کیا زیتون کے تیل اور کھانا پکانے والے تیل میں سیسہ ہوتا ہے؟",
+      "summary": "تیل میں پھل، بیج، مٹی کی دھول اور پروسیسنگ کے آلات سے سیسہ کے نشانات آ سکتے ہیں؛ یورپی یونین چکنائی اور تیل میں سیسہ کی حد مقرر کرتی ہے، اور عام پکوان کی مقدار کل مقدار میں بہت کم حصہ ڈالتی ہے۔",
+      "content_text": "تیل میں پھل، بیج، مٹی کی دھول اور پروسیسنگ کے آلات سے سیسہ کے نشانات آ سکتے ہیں؛ یورپی یونین چکنائی اور تیل میں سیسہ کی حد مقرر کرتی ہے، اور عام پکوان کی مقدار کل مقدار میں بہت کم حصہ ڈالتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "title": "کیا دودھ، پنیر اور دہی میں سیسہ ہوتا ہے؟",
+      "summary": "سادہ دودھ میں عام طور پر سیسہ کی بہت کم مقدار ہوتی ہے، جو اکثر پتہ چلنے کی حد سے نیچے ہوتی ہے؛ پنیر اور دہی دودھ کے ٹھوس اجزاء کو مرتکز کرتے ہیں اور اس میں پروسیسنگ اور ذائقہ بڑھانے والے اجزاء شامل کرتے ہیں جو مقدار کو معمولی حد تک بڑھا سکتے ہیں۔",
+      "content_text": "سادہ دودھ میں عام طور پر سیسہ کی بہت کم مقدار ہوتی ہے، جو اکثر پتہ چلنے کی حد سے نیچے ہوتی ہے؛ پنیر اور دہی دودھ کے ٹھوس اجزاء کو مرتکز کرتے ہیں اور اس میں پروسیسنگ اور ذائقہ بڑھانے والے اجزاء شامل کرتے ہیں جو مقدار کو معمولی حد تک بڑھا سکتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "title": "کیا ناشتے کے اناج اور جئی کی مصنوعات میں سیسہ ہوتا ہے؟",
+      "summary": "اناج غذائی سیسہ کا ایک معمول کا، کم سطح کا ذریعہ ہیں کیونکہ اناج روزانہ بڑی مقدار میں کھائے جاتے ہیں؛ جئی کی مصنوعات اس سے مستثنیٰ نہیں ہیں، اور فورٹیفیکیشن اور ذائقہ دار اجزاء اپنے نشانات کا اضافہ کرتے ہیں۔",
+      "content_text": "اناج غذائی سیسہ کا ایک معمول کا، کم سطح کا ذریعہ ہیں کیونکہ اناج روزانہ بڑی مقدار میں کھائے جاتے ہیں؛ جئی کی مصنوعات اس سے مستثنیٰ نہیں ہیں، اور فورٹیفیکیشن اور ذائقہ دار اجزاء اپنے نشانات کا اضافہ کرتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "title": "کیا گری دار میوے، بیج اور مونگ پھلی کے مکھن میں سیسہ ہوتا ہے؟",
+      "summary": "کچھ گری دار میوے، بیج اور مونگ پھلی کے مکھن میں سیسہ کم سطح پر قابل شناخت ہے، جو مٹی اور پروسیسنگ کی عکاسی کرتا ہے؛ اس زمرے میں کیڈمیم اکثر بڑی تشویش کا باعث ہوتا ہے، لیکن سیسہ پھر بھی کل غذا میں شمار ہوتا ہے۔",
+      "content_text": "کچھ گری دار میوے، بیج اور مونگ پھلی کے مکھن میں سیسہ کم سطح پر قابل شناخت ہے، جو مٹی اور پروسیسنگ کی عکاسی کرتا ہے؛ اس زمرے میں کیڈمیم اکثر بڑی تشویش کا باعث ہوتا ہے، لیکن سیسہ پھر بھی کل غذا میں شمار ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "url": "https://leadfreegeneration.org/ur/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "title": "کیا خشک میوہ جات اور فروٹ اسنیکس میں سیسہ ہوتا ہے؟",
+      "summary": "خشک میوہ جات میں سیسہ کی معمولی مقدار عام طور پر پائی جاتی ہے کیونکہ خشک ہونے کا عمل تازہ پھل اور اس کے ماحول سے حاصل ہونے والی ہر چیز کو مرتکز کر دیتا ہے؛ سطحیں پھل، اصل اور پروسیسنگ کے لحاظ سے بہت مختلف ہوتی ہیں۔",
+      "content_text": "خشک میوہ جات میں سیسہ کی معمولی مقدار عام طور پر پائی جاتی ہے کیونکہ خشک ہونے کا عمل تازہ پھل اور اس کے ماحول سے حاصل ہونے والی ہر چیز کو مرتکز کر دیتا ہے؛ سطحیں پھل، اصل اور پروسیسنگ کے لحاظ سے بہت مختلف ہوتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "title": "کیا کیٹل، کافی میکر یا ایسپریسو مشین سے سیسہ رس سکتا ہے؟",
+      "summary": "جی ہاں، جہاں سیسہ والا پیتل یا سولڈر گرم پانی کو چھوتا ہے، خاص طور پر کھڑے رہنے یا ڈیسکیلنگ کے بعد؛ اچھی طرح سے بنائے گئے جدید آلات عام طور پر بہت کم اخراج کرتے ہیں، لیکن ڈیزائن اور عادات فیصلہ کرتی ہیں۔",
+      "content_text": "جی ہاں، جہاں سیسہ والا پیتل یا سولڈر گرم پانی کو چھوتا ہے، خاص طور پر کھڑے رہنے یا ڈیسکیلنگ کے بعد؛ اچھی طرح سے بنائے گئے جدید آلات عام طور پر بہت کم اخراج کرتے ہیں، لیکن ڈیزائن اور عادات فیصلہ کرتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "title": "اسکولوں کو ہفتے کے آخر اور چھٹیوں کے بعد پلمبنگ کو کیسے فلش کرنا چاہیے؟",
+      "summary": "EPA کا 3Ts فلشنگ طریقہ کار کھڑے پانی کو آؤٹ لیٹ بہ آؤٹ لیٹ صاف کرتا ہے — سب سے دور کے نل پہلے، فوارے اور کچن کے نل الگ الگ — اور اسے لاگ میں درج کرتا ہے۔",
+      "content_text": "EPA کا 3Ts فلشنگ طریقہ کار کھڑے پانی کو آؤٹ لیٹ بہ آؤٹ لیٹ صاف کرتا ہے — سب سے دور کے نل پہلے، فوارے اور کچن کے نل الگ الگ — اور اسے لاگ میں درج کرتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "title": "بچوں کی دیکھ بھال کے مرکز میں سیسہ ہٹانے والے فلٹر کو کس طرح کی دیکھ بھال کی ضرورت ہوتی ہے؟",
+      "summary": "ایک تصدیق شدہ فلٹر بچوں کی حفاظت تبھی کرتا ہے جب اس کا کارتوس درست تاریخ کا ہو، صحیح طریقے سے نصب ہو اور واقعی استعمال ہو رہا ہو؛ بچوں کی دیکھ بھال کے مرکز میں اس کا مطلب ہے ایک نامزد مالک، ایک لاگ بک اور شیلف پر اضافی پرزے موجود ہوں۔",
+      "content_text": "ایک تصدیق شدہ فلٹر بچوں کی حفاظت تبھی کرتا ہے جب اس کا کارتوس درست تاریخ کا ہو، صحیح طریقے سے نصب ہو اور واقعی استعمال ہو رہا ہو؛ بچوں کی دیکھ بھال کے مرکز میں اس کا مطلب ہے ایک نامزد مالک، ایک لاگ بک اور شیلف پر اضافی پرزے موجود ہوں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "title": "تسلسلی (sequential) پانی کی سیمپلنگ گھریلو پلمبنگ میں سیسہ کو کیسے تلاش کرتی ہے؟",
+      "summary": "ایک کے بعد ایک بوتلوں کی قطار بھرنا حجم کو فاصلے میں بدل دیتا ہے: ہر بوتل میں وہ پانی ہوتا ہے جو پائپ کے یکے بعد دیگرے دور کے حصے میں کھڑا رہا۔",
+      "content_text": "ایک کے بعد ایک بوتلوں کی قطار بھرنا حجم کو فاصلے میں بدل دیتا ہے: ہر بوتل میں وہ پانی ہوتا ہے جو پائپ کے یکے بعد دیگرے دور کے حصے میں کھڑا رہا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "title": "فرسٹ ڈرا (first-draw) پانی کا نمونہ لینا کیا ہے اور جمود کا وقت کیوں اہمیت رکھتا ہے؟",
+      "summary": "فرسٹ ڈرا نمونہ نل سے نکلنے والا پہلا پانی ہوتا ہے جب وہ غیر استعمال شدہ کھڑا رہا ہو؛ کھڑے رہنے کا وقت اس بات کو کنٹرول کرتا ہے کہ پانی کو کتنا سیسہ اٹھانے کا موقع ملا ہے۔",
+      "content_text": "فرسٹ ڈرا نمونہ نل سے نکلنے والا پہلا پانی ہوتا ہے جب وہ غیر استعمال شدہ کھڑا رہا ہو؛ کھڑے رہنے کا وقت اس بات کو کنٹرول کرتا ہے کہ پانی کو کتنا سیسہ اٹھانے کا موقع ملا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "title": "ایک خاندان پانی میں سیسہ کی رپورٹ کو مائیکرو گرام فی لیٹر میں کیسے پڑھ سکتا ہے؟",
+      "summary": "پانی کے لیے مائیکرو گرام فی لیٹر اور پارٹس پر بلین ایک ہی پیمانہ ہیں؛ نمبر کے پیچھے نمونہ لینے کے حالات اتنے ہی اہم ہیں جتنا کہ یہ دیکھنا کہ آیا یہ کسی معیار سے اوپر ہے یا نیچے۔",
+      "content_text": "پانی کے لیے مائیکرو گرام فی لیٹر اور پارٹس پر بلین ایک ہی پیمانہ ہیں؛ نمبر کے پیچھے نمونہ لینے کے حالات اتنے ہی اہم ہیں جتنا کہ یہ دیکھنا کہ آیا یہ کسی معیار سے اوپر ہے یا نیچے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "title": "لیبارٹریز دھول کے وائپس، مٹی اور پینٹ کے ٹکڑوں میں سیسہ کی پیمائش کیسے کرتی ہیں؟",
+      "summary": "لیبارٹریز نمونے کو تیزاب میں تحلیل کرتی ہیں، پھر ICP-MS جیسے آلات سے سیسہ کے ایٹموں کو گنتی ہیں؛ ایکریڈیشن، بلینکس اور رپورٹ کردہ اکائیاں ہیڈ لائن نمبر جتنی ہی اہم ہیں۔",
+      "content_text": "لیبارٹریز نمونے کو تیزاب میں تحلیل کرتی ہیں، پھر ICP-MS جیسے آلات سے سیسہ کے ایٹموں کو گنتی ہیں؛ ایکریڈیشن، بلینکس اور رپورٹ کردہ اکائیاں ہیڈ لائن نمبر جتنی ہی اہم ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "title": "مٹی میں حیاتیاتی طور پر قابل رسائی (bioaccessible) سیسہ کیا ہے اور اس کی پیمائش کیسے کی جاتی ہے؟",
+      "summary": "حیاتیاتی طور پر قابل رسائی سیسہ مٹی کے سیسہ کا وہ حصہ ہے جو معدے کی نقل کرنے کے لیے بنائے گئے لیبارٹری سیال میں تحلیل ہو جاتا ہے؛ یہ خطرے کا اندازہ لگانے والوں کو جذب کا تخمینہ لگانے میں مدد کرتا ہے، لیکن یہ کل سیسہ کے برابر نہیں ہے۔",
+      "content_text": "حیاتیاتی طور پر قابل رسائی سیسہ مٹی کے سیسہ کا وہ حصہ ہے جو معدے کی نقل کرنے کے لیے بنائے گئے لیبارٹری سیال میں تحلیل ہو جاتا ہے؛ یہ خطرے کا اندازہ لگانے والوں کو جذب کا تخمینہ لگانے میں مدد کرتا ہے، لیکن یہ کل سیسہ کے برابر نہیں ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "title": "کیا فاسفیٹ کا علاج مٹی میں سیسہ کی حیاتیاتی دستیابی (bioavailability) کو کم کر سکتا ہے؟",
+      "summary": "فاسفیٹ شامل کرنے سے مٹی میں موجود سیسہ کو بہت کم حل پذیر معدنی شکلوں میں تبدیل کیا جا سکتا ہے۔ یہ ثبوت حقیقی لیکن مشروط ہے: مقدار، مکسنگ، مٹی کی کیمیا اور فالو اپ اس بات کا فیصلہ کرتے ہیں کہ آیا یہ کسی مخصوص جگہ پر کام کرتا ہے یا نہیں۔",
+      "content_text": "فاسفیٹ شامل کرنے سے مٹی میں موجود سیسہ کو بہت کم حل پذیر معدنی شکلوں میں تبدیل کیا جا سکتا ہے۔ یہ ثبوت حقیقی لیکن مشروط ہے: مقدار، مکسنگ، مٹی کی کیمیا اور فالو اپ اس بات کا فیصلہ کرتے ہیں کہ آیا یہ کسی مخصوص جگہ پر کام کرتا ہے یا نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "title": "مٹی کا pH پودوں اور بچوں کے لیے سیسہ کی دستیابی کو کیسے متاثر کرتا ہے؟",
+      "summary": "تیزابی مٹی سیسہ کو پودوں اور مٹی کے پانی میں زیادہ آزادانہ طور پر حرکت کرنے دیتی ہے؛ نیوٹرل مٹی اسے زیادہ مضبوطی سے پکڑتی ہے۔ pH دستیابی کو تبدیل کرتا ہے، کبھی بھی موجود سیسہ کی کل مقدار کو نہیں۔",
+      "content_text": "تیزابی مٹی سیسہ کو پودوں اور مٹی کے پانی میں زیادہ آزادانہ طور پر حرکت کرنے دیتی ہے؛ نیوٹرل مٹی اسے زیادہ مضبوطی سے پکڑتی ہے۔ pH دستیابی کو تبدیل کرتا ہے، کبھی بھی موجود سیسہ کی کل مقدار کو نہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "title": "کون سے پودے فوڈ چین میں داخل ہوئے بغیر سیسہ والی مٹی کو مستحکم کر سکتے ہیں؟",
+      "summary": "گھنی، غیر خوردنی گراؤنڈ کور سیسہ والی مٹی کو اپنی جگہ پر رکھ سکتی ہے، دھول اور کٹاؤ کو کم کر سکتی ہے، اور بچوں کو ننگی زمین سے دور رکھ سکتی ہے — بشرطیکہ کوئی پودوں کو نہ کھائے اور کور کی دیکھ بھال کی جائے۔",
+      "content_text": "گھنی، غیر خوردنی گراؤنڈ کور سیسہ والی مٹی کو اپنی جگہ پر رکھ سکتی ہے، دھول اور کٹاؤ کو کم کر سکتی ہے، اور بچوں کو ننگی زمین سے دور رکھ سکتی ہے — بشرطیکہ کوئی پودوں کو نہ کھائے اور کور کی دیکھ بھال کی جائے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "title": "کیا لینڈ اسکیپ فیبرک بچوں کو سیسہ والی مٹی کے رابطے میں آنے سے روک سکتا ہے؟",
+      "summary": "لینڈ اسکیپ فیبرک اکیلے ایک کمزور حل ہے۔ ڈھانپے جانے، دیکھ بھال کرنے اور ملچ، گھاس یا فرش کے ساتھ ملانے پر، یہ ایک رکاوٹ کا حصہ بن سکتا ہے؛ کھلا چھوڑ دینے پر، یہ پھٹ جاتا ہے، اوپر اٹھ جاتا ہے اور مٹی کو گزرنے دیتا ہے۔",
+      "content_text": "لینڈ اسکیپ فیبرک اکیلے ایک کمزور حل ہے۔ ڈھانپے جانے، دیکھ بھال کرنے اور ملچ، گھاس یا فرش کے ساتھ ملانے پر، یہ ایک رکاوٹ کا حصہ بن سکتا ہے؛ کھلا چھوڑ دینے پر، یہ پھٹ جاتا ہے، اوپر اٹھ جاتا ہے اور مٹی کو گزرنے دیتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "title": "سیسہ سے آلودہ مٹی کے اوپر اونچی کیاریاں (raised beds) کیسے بنائی جانی چاہئیں؟",
+      "summary": "ایک اونچی کیاری علیحدگی کے اصول پر کام کرتی ہے: اوپر صاف مٹی، نیچے آلودہ مٹی، اور ایک رکاوٹ اور ایسی عادات جو بچوں اور مالیوں کے کام کرنے کے دوران دونوں کو ملنے سے روکتی ہیں۔",
+      "content_text": "ایک اونچی کیاری علیحدگی کے اصول پر کام کرتی ہے: اوپر صاف مٹی، نیچے آلودہ مٹی، اور ایک رکاوٹ اور ایسی عادات جو بچوں اور مالیوں کے کام کرنے کے دوران دونوں کو ملنے سے روکتی ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "title": "مرکب مٹی کے نمونے (Composite soil sampling) کیا ہیں اور یہ کب گرم جگہ (hot spot) کو چھپا سکتے ہیں؟",
+      "summary": "ایک مرکب نمونہ مٹی کو کئی پوائنٹس سے ملا کر ایک لیبارٹری نتیجہ دیتا ہے۔ ایک یکساں علاقے کے اندر استعمال ہونے پر یہ ایمانداری سے پیسے بچاتا ہے؛ مختلف علاقوں میں استعمال ہونے پر یہ ایک گرم جگہ کو اوسط میں چھپا سکتا ہے۔",
+      "content_text": "ایک مرکب نمونہ مٹی کو کئی پوائنٹس سے ملا کر ایک لیبارٹری نتیجہ دیتا ہے۔ ایک یکساں علاقے کے اندر استعمال ہونے پر یہ ایمانداری سے پیسے بچاتا ہے؛ مختلف علاقوں میں استعمال ہونے پر یہ ایک گرم جگہ کو اوسط میں چھپا سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "title": "رہائشی سیسہ کی تحقیقات کے لیے مٹی کے نمونے کیسے جمع کیے جاتے ہیں؟",
+      "summary": "مٹی کا اچھا نمونہ لینے کا عمل کھدائی کے آلے کے استعمال سے پہلے ہی طے کر لیا جاتا ہے: جہاں بچے کھیلتے ہیں، جہاں پینٹ ٹپکتا ہے، جہاں خوراک اگتی ہے — ان سب کے نمونے الگ الگ، درست گہرائی پر، اور ایسے ریکارڈ کے ساتھ لیے جاتے ہیں جس کی کوئی بھی پیروی کر سکے۔",
+      "content_text": "مٹی کا اچھا نمونہ لینے کا عمل کھدائی کے آلے کے استعمال سے پہلے ہی طے کر لیا جاتا ہے: جہاں بچے کھیلتے ہیں، جہاں پینٹ ٹپکتا ہے، جہاں خوراک اگتی ہے — ان سب کے نمونے الگ الگ، درست گہرائی پر، اور ایسے ریکارڈ کے ساتھ لیے جاتے ہیں جس کی کوئی بھی پیروی کر سکے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "title": "سیسہ کا انسپکٹر ایسی کیا چیز دیکھتا ہے جو گھر پر ٹیسٹ کرنے والی کٹ نہیں دکھا سکتی؟",
+      "summary": "گھر کی کٹ ایک سطح پر ایک جھاڑو (swab) کا جواب دیتی ہے۔ ایک انسپکٹر پوری عمارت کو پڑھتا ہے: ہر تہہ، ہر رگڑ والی سطح، دھول، مٹی اور وہ پیٹرن جو انہیں جوڑتا ہے۔",
+      "content_text": "گھر کی کٹ ایک سطح پر ایک جھاڑو (swab) کا جواب دیتی ہے۔ ایک انسپکٹر پوری عمارت کو پڑھتا ہے: ہر تہہ، ہر رگڑ والی سطح، دھول، مٹی اور وہ پیٹرن جو انہیں جوڑتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "title": "سیسہ کے خطرے کا تخمینہ (risk assessment) کیا ہے اور یہ معائنے (inspection) سے کیسے مختلف ہے؟",
+      "summary": "معائنہ یہ معلوم کرتا ہے کہ سیسہ والا پینٹ کہاں ہے۔ خطرے کا تخمینہ یہ معلوم کرتا ہے کہ سیسہ بچے تک کہاں پہنچ سکتا ہے — خراب پینٹ، دھول اور مٹی — اور اس کے بارے میں سب سے پہلے کیا کرنا چاہیے۔",
+      "content_text": "معائنہ یہ معلوم کرتا ہے کہ سیسہ والا پینٹ کہاں ہے۔ خطرے کا تخمینہ یہ معلوم کرتا ہے کہ سیسہ بچے تک کہاں پہنچ سکتا ہے — خراب پینٹ، دھول اور مٹی — اور اس کے بارے میں سب سے پہلے کیا کرنا چاہیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "title": "کیا پڑوس میں ہونے والی تزئین و آرائش سے سیسہ کی دھول آپ کے گھر میں داخل ہو سکتی ہے؟",
+      "summary": "جی ہاں — کھلی کھڑکیوں، جوتوں اور کپڑوں کے ذریعے، اور ایسی دھول کے طور پر جو راستوں، باغوں اور کھیل کے سامان پر جم جاتی ہے۔ آپ کے پڑوسی کا ٹھیکیدار جو کام غلط طریقے سے کرتا ہے وہ آپ کے فرش کی دھول بن سکتا ہے۔",
+      "content_text": "جی ہاں — کھلی کھڑکیوں، جوتوں اور کپڑوں کے ذریعے، اور ایسی دھول کے طور پر جو راستوں، باغوں اور کھیل کے سامان پر جم جاتی ہے۔ آپ کے پڑوسی کا ٹھیکیدار جو کام غلط طریقے سے کرتا ہے وہ آپ کے فرش کی دھول بن سکتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "title": "سیسہ کے کام میں HEPA-فلٹر شدہ ایئر سکریبرز کیسے استعمال ہوتے ہیں؟",
+      "summary": "ایک ایئر سکریبر کمرے کی ہوا کو HEPA فلٹر کے ذریعے کھینچتا ہے اور اسے صاف واپس کرتا ہے۔ سیسہ کے کام میں یہ کنٹینمنٹ اور صفائی میں مدد کرتا ہے — یہ کبھی بھی کسی کی جگہ نہیں لیتا۔",
+      "content_text": "ایک ایئر سکریبر کمرے کی ہوا کو HEPA فلٹر کے ذریعے کھینچتا ہے اور اسے صاف واپس کرتا ہے۔ سیسہ کے کام میں یہ کنٹینمنٹ اور صفائی میں مدد کرتا ہے — یہ کبھی بھی کسی کی جگہ نہیں لیتا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "title": "سیسہ کی تخفیف (abatement) کے دوران منفی دباؤ کیا کام کرتا ہے؟",
+      "summary": "منفی دباؤ ہوا کو باہر جانے کے بجائے کام کے علاقے میں بہنے پر مجبور کرتا ہے، تاکہ سیسہ کی دھول کو باقی عمارت میں دھکیلنے کے بجائے فلٹر شدہ ایگزاسٹ کی طرف کھینچا جا سکے۔",
+      "content_text": "منفی دباؤ ہوا کو باہر جانے کے بجائے کام کے علاقے میں بہنے پر مجبور کرتا ہے، تاکہ سیسہ کی دھول کو باقی عمارت میں دھکیلنے کے بجائے فلٹر شدہ ایگزاسٹ کی طرف کھینچا جا سکے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "title": "ٹھیکیدار بیرونی سیسہ پینٹ کے کام کے لیے کنٹینمنٹ (روک تھام) کا انتظام کیسے کرتے ہیں؟",
+      "summary": "بیرونی کنٹینمنٹ ایک زمینی شیٹ، ایک حد اور ایک نظم و ضبط ہے: گرنے والی ہر چیز کو پکڑیں، لوگوں کو دور رکھیں، اور ہوا کو اسے پھیلانے سے روکیں۔",
+      "content_text": "بیرونی کنٹینمنٹ ایک زمینی شیٹ، ایک حد اور ایک نظم و ضبط ہے: گرنے والی ہر چیز کو پکڑیں، لوگوں کو دور رکھیں، اور ہوا کو اسے پھیلانے سے روکیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "title": "پرانی کھڑکیاں تبدیل کرنے کے لیے سیسے سے محفوظ کام کا طریقہ کیا ہے؟",
+      "summary": "کھڑکی کی تبدیلی بالکل انہی پرزوں کو ہلاتی ہے جن میں سیسے کا پینٹ اور سیسے کی دھول ہونے کا سب سے زیادہ امکان ہوتا ہے۔ سیسے سے محفوظ طریقہ اس دھول کو روکتا ہے، پرزوں کو احتیاط سے ہٹاتا ہے اور ثابت کرتا ہے کہ بعد میں کمرہ صاف ہے۔",
+      "content_text": "کھڑکی کی تبدیلی بالکل انہی پرزوں کو ہلاتی ہے جن میں سیسے کا پینٹ اور سیسے کی دھول ہونے کا سب سے زیادہ امکان ہوتا ہے۔ سیسے سے محفوظ طریقہ اس دھول کو روکتا ہے، پرزوں کو احتیاط سے ہٹاتا ہے اور ثابت کرتا ہے کہ بعد میں کمرہ صاف ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "title": "کیا لکڑی کا چولہا یا انگیٹھی پینٹ والی لکڑی کی راکھ سے سیسے کی دھول پھیلا سکتی ہے؟",
+      "summary": "پینٹ والی لکڑی جلانے سے سیسہ ختم نہیں ہوتا۔ سیسہ دھوئیں میں، راکھ میں، اور اس دھول میں چلا جاتا ہے جو راکھ کے بیلچے سے اٹھانے، گرنے یا باغ میں پھیلانے سے بنتی ہے۔",
+      "content_text": "پینٹ والی لکڑی جلانے سے سیسہ ختم نہیں ہوتا۔ سیسہ دھوئیں میں، راکھ میں، اور اس دھول میں چلا جاتا ہے جو راکھ کے بیلچے سے اٹھانے، گرنے یا باغ میں پھیلانے سے بنتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "url": "https://leadfreegeneration.org/ur/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "title": "کیا کھڑکی کے نچلے حصوں (troughs) میں سیسہ جمع ہو سکتا ہے حالانکہ پینٹ بالکل ٹھیک نظر آتا ہو؟",
+      "summary": "جی ہاں۔ کھڑکی کا نچلا حصہ (trough) — وہ نالی جہاں کھڑکی کا پٹ بیٹھتا ہے — رگڑ، موسم اور باہر کی ہوا سے دھول جمع کرتا ہے، اور یہ کمرے میں سیسے کی دھول کی سب سے زیادہ مقدار کو اپنے اندر رکھ سکتا ہے جبکہ دیوار کا پینٹ بالکل ٹھیک نظر آ رہا ہوتا ہے۔",
+      "content_text": "جی ہاں۔ کھڑکی کا نچلا حصہ (trough) — وہ نالی جہاں کھڑکی کا پٹ بیٹھتا ہے — رگڑ، موسم اور باہر کی ہوا سے دھول جمع کرتا ہے، اور یہ کمرے میں سیسے کی دھول کی سب سے زیادہ مقدار کو اپنے اندر رکھ سکتا ہے جبکہ دیوار کا پینٹ بالکل ٹھیک نظر آ رہا ہوتا ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "title": "گھر خریدار کو صرف پینٹ ہی نہیں، مٹی میں سیسہ کے بارے میں کیا پوچھنا چاہیے؟",
+      "summary": "خریدار پینٹ کے بارے میں پوچھتے ہیں اور صحن کو بھول جاتے ہیں۔ مٹی میں سیسہ فیصلہ کرتا ہے کہ بچے کہاں کھیل سکتے ہیں، سبزیاں کہاں اگ سکتی ہیں اور مستقبل میں صفائی پر کیا لاگت آ سکتی ہے، اس لیے یہ اپنے سوالات کا مستحق ہے۔",
+      "content_text": "خریدار پینٹ کے بارے میں پوچھتے ہیں اور صحن کو بھول جاتے ہیں۔ مٹی میں سیسہ فیصلہ کرتا ہے کہ بچے کہاں کھیل سکتے ہیں، سبزیاں کہاں اگ سکتی ہیں اور مستقبل میں صفائی پر کیا لاگت آ سکتی ہے، اس لیے یہ اپنے سوالات کا مستحق ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "title": "کرایہ دار مکان مالک یا انسپکٹر کے لیے پینٹ کے چھلکے اترنے کی دستاویز کیسے کر سکتے ہیں؟",
+      "summary": "ایک تاریخ والی تصویر، ایک ماپا ہوا مقام اور ایک تحریری درخواست شکایت کو ریکارڈ میں بدل دیتی ہے۔ جو کرایہ دار پینٹ کے چھلکے اترنے کی احتیاط سے دستاویز کرتے ہیں، وہ مکان مالک یا انسپکٹر کے لیے کارروائی کرنا بہت آسان بنا دیتے ہیں۔",
+      "content_text": "ایک تاریخ والی تصویر، ایک ماپا ہوا مقام اور ایک تحریری درخواست شکایت کو ریکارڈ میں بدل دیتی ہے۔ جو کرایہ دار پینٹ کے چھلکے اترنے کی احتیاط سے دستاویز کرتے ہیں، وہ مکان مالک یا انسپکٹر کے لیے کارروائی کرنا بہت آسان بنا دیتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "title": "گھر کے مالک کو سیسہ (lead abatement) کے خاتمے کے بعد کون سے ریکارڈ رکھنے چاہئیں؟",
+      "summary": "خاتمے کے بعد، کاغذی کارروائی تحفظ کا حصہ ہے۔ یہ ثابت کرتی ہے کہ کیا کیا گیا، کہاں، کس نے کیا اور آیا گھر کلیئرنس میں کامیاب رہا — خاندان کے لیے، مستقبل کے کارکنوں کے لیے اور اگلے مالک کے لیے۔",
+      "content_text": "خاتمے کے بعد، کاغذی کارروائی تحفظ کا حصہ ہے۔ یہ ثابت کرتی ہے کہ کیا کیا گیا، کہاں، کس نے کیا اور آیا گھر کلیئرنس میں کامیاب رہا — خاندان کے لیے، مستقبل کے کارکنوں کے لیے اور اگلے مالک کے لیے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "title": "پینٹ کا استحکام کیا ہے اور یہ تخفیف (abatement) سے کیسے مختلف ہے؟",
+      "summary": "استحکام ایک خراب شدہ سطح کی مرمت اور دوبارہ پینٹ کرتا ہے تاکہ وہ دھول بنانا بند کر دے۔ تخفیف مستقل طور پر سیسہ کے خطرے کو ختم کرتی ہے۔ دونوں کی اپنی جگہ ہے؛ انہیں خلط ملط کرنے سے غلط توقعات اور غلط کاغذی کارروائی پیدا ہوتی ہے۔",
+      "content_text": "استحکام ایک خراب شدہ سطح کی مرمت اور دوبارہ پینٹ کرتا ہے تاکہ وہ دھول بنانا بند کر دے۔ تخفیف مستقل طور پر سیسہ کے خطرے کو ختم کرتی ہے۔ دونوں کی اپنی جگہ ہے؛ انہیں خلط ملط کرنے سے غلط توقعات اور غلط کاغذی کارروائی پیدا ہوتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "title": "سیسہ والے پینٹ کے استحکام سے پہلے ایک خاندان کو کمرے کی تیاری کیسے کرنی چاہیے؟",
+      "summary": "اچھی تیاری اس بات کا فیصلہ کرتی ہے کہ آیا پینٹ کا استحکام سیسہ کی دھول کو روکتا ہے یا اسے پورے گھر میں پھیلا دیتا ہے۔ خاندان کا حصہ زیادہ تر ورکر کے آنے سے پہلے مکمل ہو جاتا ہے: خالی کریں، ڈھانپیں، سیل کریں اور بچوں کو دور رکھیں۔",
+      "content_text": "اچھی تیاری اس بات کا فیصلہ کرتی ہے کہ آیا پینٹ کا استحکام سیسہ کی دھول کو روکتا ہے یا اسے پورے گھر میں پھیلا دیتا ہے۔ خاندان کا حصہ زیادہ تر ورکر کے آنے سے پہلے مکمل ہو جاتا ہے: خالی کریں، ڈھانپیں، سیل کریں اور بچوں کو دور رکھیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "title": "دروازوں اور درازوں پر رگڑ والی سطحیں سیسہ کی دھول کیسے پیدا کرتی ہیں؟",
+      "summary": "ایک دروازہ جو پھنس جاتا ہے، ایک دراز جو رگڑ کھاتی ہے، ایک کھڑکی جو اپنے فریم میں جھٹکے لیتی ہے: ہر حرکت پرانے سیسہ والے پینٹ کو باریک دھول میں تبدیل کر سکتی ہے جو وہاں جمع ہو جاتی ہے جہاں بچے گھٹنوں کے بل چلتے اور کھیلتے ہیں۔",
+      "content_text": "ایک دروازہ جو پھنس جاتا ہے، ایک دراز جو رگڑ کھاتی ہے، ایک کھڑکی جو اپنے فریم میں جھٹکے لیتی ہے: ہر حرکت پرانے سیسہ والے پینٹ کو باریک دھول میں تبدیل کر سکتی ہے جو وہاں جمع ہو جاتی ہے جہاں بچے گھٹنوں کے بل چلتے اور کھیلتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "title": "سیسہ والے پینٹ پر پابندی کے بعد تعمیر کیے گئے گھر میں سیسہ کے کون سے خطرات چھپ سکتے ہیں؟",
+      "summary": "ایک نیا گھر ایک مشہور ذریعہ — پرانا سیسہ والا پینٹ — کو ہٹا دیتا ہے، لیکن ہر ذریعہ کو نہیں۔ مٹی، پانی کی فٹنگ، درآمد شدہ مصنوعات، مشاغل اور کہیں اور سے لائی گئی دھول اب بھی دروازے سے سیسہ لا سکتی ہے۔",
+      "content_text": "ایک نیا گھر ایک مشہور ذریعہ — پرانا سیسہ والا پینٹ — کو ہٹا دیتا ہے، لیکن ہر ذریعہ کو نہیں۔ مٹی، پانی کی فٹنگ، درآمد شدہ مصنوعات، مشاغل اور کہیں اور سے لائی گئی دھول اب بھی دروازے سے سیسہ لا سکتی ہے۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "url": "https://leadfreegeneration.org/ur/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "title": "اسکول کے نرسیں خون میں سیسہ کی بلند سطح کے نتیجے پر کیسے فالو اپ کر سکتے ہیں؟",
+      "summary": "ایک اسکول نرس جو کسی بچے کے خون میں سیسہ کی بلند سطح کے بارے میں جانتی ہے، وہ خاندان، معالج اور محکمہ صحت کے درمیان کھڑی ہوتی ہے۔ نرس کا کام رابطہ اور فالو تھرو ہے: تصدیق کریں، رجوع کریں، دستاویز کریں اور چیک کرتے رہیں کہ ہر قدم مکمل ہوا۔",
+      "content_text": "ایک اسکول نرس جو کسی بچے کے خون میں سیسہ کی بلند سطح کے بارے میں جانتی ہے، وہ خاندان، معالج اور محکمہ صحت کے درمیان کھڑی ہوتی ہے۔ نرس کا کام رابطہ اور فالو تھرو ہے: تصدیق کریں، رجوع کریں، دستاویز کریں اور چیک کرتے رہیں کہ ہر قدم مکمل ہوا۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ur/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "url": "https://leadfreegeneration.org/ur/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "title": "لائسنس دینے سے پہلے چائلڈ کیئر سینٹرز کو سیسہ کی کون سی جانچ مکمل کرنی چاہیے؟",
+      "summary": "پہلے بچے کے آنے سے پہلے، ایک چائلڈ کیئر سینٹر اپنے پینٹ، دھول، پانی اور مٹی کی جانچ کر سکتا ہے، اور جو کچھ پایا اسے لکھ سکتا ہے۔ لائسنسنگ کے اصول جگہ کے لحاظ سے مختلف ہوتے ہیں، لیکن سیسہ کے بارے میں وہ سوالات جو ایک محتاط آپریٹر پوچھتا ہے، ہر جگہ تقریباً ایک جیسے ہوتے ہیں۔",
+      "content_text": "پہلے بچے کے آنے سے پہلے، ایک چائلڈ کیئر سینٹر اپنے پینٹ، دھول، پانی اور مٹی کی جانچ کر سکتا ہے، اور جو کچھ پایا اسے لکھ سکتا ہے۔ لائسنسنگ کے اصول جگہ کے لحاظ سے مختلف ہوتے ہیں، لیکن سیسہ کے بارے میں وہ سوالات جو ایک محتاط آپریٹر پوچھتا ہے، ہر جگہ تقریباً ایک جیسے ہوتے ہیں۔",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ur/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "بچوں میں سیسے کا زہر"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/ur/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
       "url": "https://leadfreegeneration.org/ur/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",

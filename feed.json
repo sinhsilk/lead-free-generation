@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Updates",
   "home_page_url": "https://leadfreegeneration.org/updates/",
   "feed_url": "https://leadfreegeneration.org/feed.json",
-  "description": "Nine hundred twenty-six plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
+  "description": "One thousand one plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.",
   "language": "en",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,1581 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/",
+      "title": "Can lead accumulate in earthworms and enter food webs?",
+      "summary": "Yes: earthworms take up lead from soil, and birds and mammals that eat them can receive that lead, although transfer usually weakens up the food chain.",
+      "content_text": "Yes: earthworms take up lead from soil, and birds and mammals that eat them can receive that lead, although transfer usually weakens up the food chain.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/",
+      "url": "https://leadfreegeneration.org/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/",
+      "title": "How should volunteers be protected during community clean-ups of painted debris?",
+      "summary": "Volunteers deserve the same lead discipline as workers: assess first, control dust, wash hands and keep children away from debris.",
+      "content_text": "Volunteers deserve the same lead discipline as workers: assess first, control dust, wash hands and keep children away from debris.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/",
+      "title": "What lead risks do firefighters face in older burning buildings?",
+      "summary": "Fire in an older building burns lead paint, pipes and stored materials into smoke and ash that firefighters inhale and carry on their gear.",
+      "content_text": "Fire in an older building burns lead paint, pipes and stored materials into smoke and ash that firefighters inhale and carry on their gear.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/",
+      "url": "https://leadfreegeneration.org/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/",
+      "title": "How can trade unions help reduce lead exposure at work?",
+      "summary": "Unions turn individual blood lead results into collective evidence, negotiate controls and protect workers who speak up about lead.",
+      "content_text": "Unions turn individual blood lead results into collective evidence, negotiate controls and protect workers who speak up about lead.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-an-action-level-in-occupational-lead-standards/",
+      "url": "https://leadfreegeneration.org/updates/what-is-an-action-level-in-occupational-lead-standards/",
+      "title": "What is an action level in occupational lead standards?",
+      "summary": "An action level is the exposure that switches on monitoring, surveillance and training duties before the legal limit itself is reached.",
+      "content_text": "An action level is the exposure that switches on monitoring, surveillance and training duties before the legal limit itself is reached.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/",
+      "url": "https://leadfreegeneration.org/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/",
+      "title": "How do employers measure airborne lead exposure for workers?",
+      "summary": "Personal air sampling in the worker's breathing zone, over the full shift, is how lead exposure is measured for compliance and control.",
+      "content_text": "Personal air sampling in the worker's breathing zone, over the full shift, is how lead exposure is measured for compliance and control.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/",
+      "url": "https://leadfreegeneration.org/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/",
+      "title": "What respirator fit testing is needed for lead dust work?",
+      "summary": "A respirator that does not seal to the face does not protect against lead dust, so fit testing is a core part of lead work, not paperwork.",
+      "content_text": "A respirator that does not seal to the face does not protect against lead dust, so fit testing is a core part of lead work, not paperwork.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-does-an-osha-lead-medical-surveillance-programme-include/",
+      "url": "https://leadfreegeneration.org/updates/what-does-an-osha-lead-medical-surveillance-programme-include/",
+      "title": "What does an OSHA lead medical surveillance programme include?",
+      "summary": "OSHA medical surveillance for lead combines blood lead testing, medical examinations and worker information, triggered by measured exposure.",
+      "content_text": "OSHA medical surveillance for lead combines blood lead testing, medical examinations and worker information, triggered by measured exposure.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/",
+      "url": "https://leadfreegeneration.org/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/",
+      "title": "What is medical removal protection for workers with high blood lead?",
+      "summary": "Medical removal protection moves a worker away from lead exposure while protecting pay and seniority, so health protection does not punish the worker.",
+      "content_text": "Medical removal protection moves a worker away from lead exposure while protecting pay and seniority, so health protection does not punish the worker.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/",
+      "title": "Can lead dust contaminate a worker's car and child seat?",
+      "summary": "Yes: lead dust carried on work clothes and shoes settles into car upholstery and child seats, where small hands and mouths find it.",
+      "content_text": "Yes: lead dust carried on work clothes and shoes settles into car upholstery and child seats, where small hands and mouths find it.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-should-lead-workers-shower-and-change-before-going-home/",
+      "url": "https://leadfreegeneration.org/updates/why-should-lead-workers-shower-and-change-before-going-home/",
+      "title": "Why should lead workers shower and change before going home?",
+      "summary": "Showering and changing at work stop lead dust travelling home on skin, hair and clothes to partners and children.",
+      "content_text": "Showering and changing at work stop lead dust travelling home on skin, hair and clothes to partners and children.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-hygiene-facilities-should-a-lead-workplace-provide/",
+      "url": "https://leadfreegeneration.org/updates/what-hygiene-facilities-should-a-lead-workplace-provide/",
+      "title": "What hygiene facilities should a lead workplace provide?",
+      "summary": "Washing, showering and changing facilities are lead controls in their own right, because they break the hand-to-mouth and take-home pathways.",
+      "content_text": "Washing, showering and changing facilities are lead controls in their own right, because they break the hand-to-mouth and take-home pathways.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/",
+      "url": "https://leadfreegeneration.org/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/",
+      "title": "How do battery plant workers control lead dust in plate casting?",
+      "summary": "Plate casting combines molten lead, oxide dross and dry trimming, so plants control it with enclosure, extraction and strict hygiene.",
+      "content_text": "Plate casting combines molten lead, oxide dross and dry trimming, so plants control it with enclosure, extraction and strict hygiene.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/",
+      "title": "What lead risks do smelter maintenance workers face during shutdowns?",
+      "summary": "Shutdown work opens furnaces, ducts and filters that have collected lead for months, exposing maintenance crews to concentrated residues.",
+      "content_text": "Shutdown work opens furnaces, ducts and filters that have collected lead for months, exposing maintenance crews to concentrated residues.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/",
+      "title": "What lead risks do lead miners face underground and in milling?",
+      "summary": "Miners meet lead in ore dust underground and again as concentrated dust in the mill, with hygiene and ventilation deciding much of the dose.",
+      "content_text": "Miners meet lead in ore dust underground and again as concentrated dust in the mill, with hygiene and ventilation deciding much of the dose.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/",
+      "title": "What lead risks do printing and typesetting workers face from lead type?",
+      "summary": "Lead type is handled piece by piece all day, so printers' exposure historically came from hands, dust and the melting pot rather than the printed page.",
+      "content_text": "Lead type is handled piece by piece all day, so printers' exposure historically came from hands, dust and the melting pot rather than the printed page.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/",
+      "title": "What lead risks do cable splicers face from old lead-sheathed cables?",
+      "summary": "Lead-sheathed power and telecom cables put splicers' hands on oxidised lead for entire shifts, often in manholes and trenches.",
+      "content_text": "Lead-sheathed power and telecom cables put splicers' hands on oxidised lead for entire shifts, often in manholes and trenches.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/",
+      "title": "What lead risks do plumbers face when removing old lead pipes?",
+      "summary": "Removing lead pipe creates dust and debris in confined, dusty spaces, and the plumber's hands carry lead from the pipe to food and home.",
+      "content_text": "Removing lead pipe creates dust and debris in confined, dusty spaces, and the plumber's hands carry lead from the pipe to food and home.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/",
+      "title": "What lead risks do stained-glass artists face from lead came and solder?",
+      "summary": "Lead came and lead solder are handled at arm's length for hours, so hand contact and workshop dust matter more than fume for most stained-glass artists.",
+      "content_text": "Lead came and lead solder are handled at arm's length for hours, so hand contact and workshop dust matter more than fume for most stained-glass artists.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/",
+      "title": "What lead risks do pottery glazers face in small workshops?",
+      "summary": "Lead compounds in glazes become airborne as dry powder and settle as dust on benches, floors and hands in small pottery workshops.",
+      "content_text": "Lead compounds in glazes become airborne as dry powder and settle as dust on benches, floors and hands in small pottery workshops.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-cable-burning-in-electronic-waste-release-lead/",
+      "url": "https://leadfreegeneration.org/updates/how-does-cable-burning-in-electronic-waste-release-lead/",
+      "title": "How does cable burning in electronic waste release lead?",
+      "summary": "Burning cable insulation to recover copper turns lead stabilisers and solder residues into smoke, ash and contaminated soil around the fire.",
+      "content_text": "Burning cable insulation to recover copper turns lead stabilisers and solder residues into smoke, ash and contaminated soil around the fire.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/",
+      "title": "What lead risks do scrap metal workers face when torch-cutting painted steel?",
+      "summary": "In scrap yards the coating history of incoming steel is usually unknown, so torch-cutting painted metal must be treated as potential lead work until assessed.",
+      "content_text": "In scrap yards the coating history of incoming steel is usually unknown, so torch-cutting painted metal must be treated as potential lead work until assessed.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/",
+      "title": "What lead risks come from cleaning a shooting range backstop?",
+      "summary": "Backstop cleaning disturbs the most concentrated lead in the building, so it is often the highest-exposure job at a range.",
+      "content_text": "Backstop cleaning disturbs the most concentrated lead in the building, so it is often the highest-exposure job at a range.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/",
+      "url": "https://leadfreegeneration.org/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/",
+      "title": "How should indoor firing ranges control lead dust and ventilation?",
+      "summary": "Good range ventilation moves air in one direction, away from shooters' faces, and is measured regularly instead of trusted on paper.",
+      "content_text": "Good range ventilation moves air in one direction, away from shooters' faces, and is measured regularly instead of trusted on paper.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/",
+      "title": "What lead risks do indoor shooting range instructors face?",
+      "summary": "Instructors stand closest to other people's shooting for the longest hours, so their lead exposure is usually higher than that of occasional shooters.",
+      "content_text": "Instructors stand closest to other people's shooting for the longest hours, so their lead exposure is usually higher than that of occasional shooters.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/",
+      "url": "https://leadfreegeneration.org/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/",
+      "title": "How do import alerts stop lead-contaminated food and cosmetics at borders?",
+      "summary": "Import alerts let border officials detain listed firms' products without examining every shipment, shifting the burden of proof to the importer until compliance is demonstrated.",
+      "content_text": "Import alerts let border officials detain listed firms' products without examining every shipment, shifting the burden of proof to the importer until compliance is demonstrated.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "title": "How can consumers check whether a spice was tested for lead?",
+      "summary": "You cannot test a spice in the kitchen; you can ask for lot-level laboratory evidence, check recalls and import alerts, and favour brands that publish testing.",
+      "content_text": "You cannot test a spice in the kitchen; you can ask for lot-level laboratory evidence, check recalls and import alerts, and favour brands that publish testing.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "title": "Can lead be present in imported skin-lightening creams?",
+      "summary": "Yes. Mercury is the notorious ingredient in skin-lightening creams, but regulators also find lead in some imported products, alongside missing labels and unapproved drug ingredients.",
+      "content_text": "Yes. Mercury is the notorious ingredient in skin-lightening creams, but regulators also find lead in some imported products, alongside missing labels and unapproved drug ingredients.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "url": "https://leadfreegeneration.org/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "title": "What is litargirio and how is it used in folk remedies?",
+      "summary": "Litargirio is a yellow-orange powder, essentially lead monoxide, used in Dominican and other Caribbean folk practice as a deodorant, antifungal and wound treatment.",
+      "content_text": "Litargirio is a yellow-orange powder, essentially lead monoxide, used in Dominican and other Caribbean folk practice as a deodorant, antifungal and wound treatment.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "title": "What are pay-loo-ah and ba-baw-san and why have they caused lead poisoning?",
+      "summary": "Pay-loo-ah and ba-baw-san are traditional remedies given to young children for fever, rash and colic; some preparations contain lead, and the patients are infants.",
+      "content_text": "Pay-loo-ah and ba-baw-san are traditional remedies given to young children for fever, rash and colic; some preparations contain lead, and the patients are infants.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "url": "https://leadfreegeneration.org/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "title": "What is sindoor and when can it contain lead?",
+      "summary": "Sindoor is the red powder worn in the hair parting, traditionally by married Hindu and some Sikh women; some products achieve the colour with lead compounds at very high concentrations.",
+      "content_text": "Sindoor is the red powder worn in the hair parting, traditionally by married Hindu and some Sikh women; some products achieve the colour with lead compounds at very high concentrations.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "title": "What is surma and how can it expose children to lead?",
+      "summary": "Surma is a traditional eye cosmetic, also called kohl or kajal, that in some formulations is made from lead sulfide; applied to children, it reaches mouths via hands, tears and rubbing.",
+      "content_text": "Surma is a traditional eye cosmetic, also called kohl or kajal, that in some formulations is made from lead sulfide; applied to children, it reaches mouths via hands, tears and rubbing.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "title": "What lead checks should parents make for a second-hand crib or high chair?",
+      "summary": "Identify the maker and model, search recalls, inspect paint and hardware, and walk away from unidentifiable, old or damaged painted furniture a baby will chew.",
+      "content_text": "Identify the maker and model, search recalls, inspect paint and hardware, and walk away from unidentifiable, old or damaged painted furniture a baby will chew.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "title": "Can lead migrate from plastic food containers into hot food?",
+      "summary": "Lead is not a normal ingredient of food-grade plastic, but recycled or pigmented plastics and lead-stabilised PVC can release lead, and heat, acidity and wear increase migration.",
+      "content_text": "Lead is not a normal ingredient of food-grade plastic, but recycled or pigmented plastics and lead-stabilised PVC can release lead, and heat, acidity and wear increase migration.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "title": "Can lead enter food from recycled paper and cardboard packaging?",
+      "summary": "Yes, in principle: recycled fibres can carry lead from inks, adhesives and prior uses, and migration into food is possible, though measured transfer in compliant packaging is usually very low.",
+      "content_text": "Yes, in principle: recycled fibres can carry lead from inks, adhesives and prior uses, and migration into food is possible, though measured transfer in compliant packaging is usually very low.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-beer-and-spirits/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-beer-and-spirits/",
+      "title": "Is there lead in beer and spirits?",
+      "summary": "Beer and spirits can contain trace lead from water, grain, equipment and, in illicit distilling, lead-soldered stills; regulated products are usually low, while informal spirits are the serious hazard.",
+      "content_text": "Beer and spirits can contain trace lead from water, grain, equipment and, in illicit distilling, lead-soldered stills; regulated products are usually low, while informal spirits are the serious hazard.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "title": "Is there lead in cocoa powder and drinking chocolate?",
+      "summary": "Yes — cocoa products are among the more consistent dietary lead sources, with lead entering mainly during fermentation, drying, transport and manufacture rather than from the bean itself.",
+      "content_text": "Yes — cocoa products are among the more consistent dietary lead sources, with lead entering mainly during fermentation, drying, transport and manufacture rather than from the bean itself.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "title": "Is there lead in olive oil and cooking oils?",
+      "summary": "Oils can carry trace lead from fruit, seed, soil dust and processing equipment; the EU caps lead in fats and oils, and ordinary culinary amounts contribute little to total intake.",
+      "content_text": "Oils can carry trace lead from fruit, seed, soil dust and processing equipment; the EU caps lead in fats and oils, and ordinary culinary amounts contribute little to total intake.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "title": "Is there lead in milk, cheese and yoghurt?",
+      "summary": "Plain milk usually carries very low lead levels, often below detection; cheese and yoghurt concentrate milk solids and add processing and flavouring ingredients that can raise levels modestly.",
+      "content_text": "Plain milk usually carries very low lead levels, often below detection; cheese and yoghurt concentrate milk solids and add processing and flavouring ingredients that can raise levels modestly.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "title": "Is there lead in breakfast cereals and oat products?",
+      "summary": "Cereals are a routine, low-level source of dietary lead because grains are eaten daily in quantity; oat products are not exempt, and fortification and flavourings add their own trace contributions.",
+      "content_text": "Cereals are a routine, low-level source of dietary lead because grains are eaten daily in quantity; oat products are not exempt, and fortification and flavourings add their own trace contributions.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "title": "Is there lead in nuts, seeds and peanut butter?",
+      "summary": "Lead is detectable at low levels in some nuts, seeds and peanut butter, reflecting soil and processing; cadmium is often the larger concern in this category, but lead still counts toward the total diet.",
+      "content_text": "Lead is detectable at low levels in some nuts, seeds and peanut butter, reflecting soil and processing; cadmium is often the larger concern in this category, but lead still counts toward the total diet.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "title": "Is there lead in dried fruit and fruit snacks?",
+      "summary": "Small amounts of lead are commonly detected in dried fruit because drying concentrates whatever the fresh fruit and its environment contributed; levels vary widely by fruit, origin and processing.",
+      "content_text": "Small amounts of lead are commonly detected in dried fruit because drying concentrates whatever the fresh fruit and its environment contributed; levels vary widely by fruit, origin and processing.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "title": "Can lead leach from a kettle, coffee maker or espresso machine?",
+      "summary": "Yes, where lead-bearing brass or solder touches hot water, especially after standing or descaling; well-made modern appliances usually release little, but design and habits decide.",
+      "content_text": "Yes, where lead-bearing brass or solder touches hot water, especially after standing or descaling; well-made modern appliances usually release little, but design and habits decide.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "url": "https://leadfreegeneration.org/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "title": "How should schools flush plumbing after weekends and holidays?",
+      "summary": "EPA's 3Ts flushing practice clears standing water outlet by outlet — furthest taps first, fountains and kitchen taps individually — and records it in a log.",
+      "content_text": "EPA's 3Ts flushing practice clears standing water outlet by outlet — furthest taps first, fountains and kitchen taps individually — and records it in a log.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "url": "https://leadfreegeneration.org/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "title": "What maintenance does a lead-removing filter need in a childcare centre?",
+      "summary": "A certified filter only protects children while its cartridge is in date, correctly installed and actually used; in a childcare centre that means a named owner, a log and spares on the shelf.",
+      "content_text": "A certified filter only protects children while its cartridge is in date, correctly installed and actually used; in a childcare centre that means a named owner, a log and spares on the shelf.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "url": "https://leadfreegeneration.org/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "title": "How does sequential water sampling locate lead in household plumbing?",
+      "summary": "Filling a row of bottles one after another turns volume into distance: each bottle holds water that stood in a successively more distant section of pipe.",
+      "content_text": "Filling a row of bottles one after another turns volume into distance: each bottle holds water that stood in a successively more distant section of pipe.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "url": "https://leadfreegeneration.org/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "title": "What is first-draw water sampling and why does stagnation time matter?",
+      "summary": "A first-draw sample is the first water out of the tap after it has stood unused; the standing time controls how much lead the water has had a chance to pick up.",
+      "content_text": "A first-draw sample is the first water out of the tap after it has stood unused; the standing time controls how much lead the water has had a chance to pick up.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "url": "https://leadfreegeneration.org/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "title": "How can a family read a water lead report in micrograms per litre?",
+      "summary": "Micrograms per litre and parts per billion are the same scale for water; the sampling conditions behind the number matter as much as whether it sits above or below a benchmark.",
+      "content_text": "Micrograms per litre and parts per billion are the same scale for water; the sampling conditions behind the number matter as much as whether it sits above or below a benchmark.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "url": "https://leadfreegeneration.org/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "title": "How do laboratories measure lead in dust wipes, soil and paint chips?",
+      "summary": "Laboratories digest the sample in acid, then count lead atoms with instruments such as ICP-MS; accreditation, blanks and the reported units matter as much as the headline number.",
+      "content_text": "Laboratories digest the sample in acid, then count lead atoms with instruments such as ICP-MS; accreditation, blanks and the reported units matter as much as the headline number.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "url": "https://leadfreegeneration.org/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "title": "What is bioaccessible lead in soil and how is it measured?",
+      "summary": "Bioaccessible lead is the share of soil lead that dissolves in a laboratory fluid designed to imitate the stomach; it helps risk assessors estimate absorption, but it is not the same as total lead.",
+      "content_text": "Bioaccessible lead is the share of soil lead that dissolves in a laboratory fluid designed to imitate the stomach; it helps risk assessors estimate absorption, but it is not the same as total lead.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "url": "https://leadfreegeneration.org/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "title": "Can phosphate treatment reduce lead bioavailability in soil?",
+      "summary": "Adding phosphate can convert soil lead into far less soluble mineral forms. The evidence is real but conditional: dose, mixing, soil chemistry and follow-up decide whether it works on a given site.",
+      "content_text": "Adding phosphate can convert soil lead into far less soluble mineral forms. The evidence is real but conditional: dose, mixing, soil chemistry and follow-up decide whether it works on a given site.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "url": "https://leadfreegeneration.org/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "title": "How does soil pH affect lead availability to plants and children?",
+      "summary": "Acid soil lets lead move more freely into plants and soil water; neutral soil holds it tighter. pH changes availability, never the total amount of lead present.",
+      "content_text": "Acid soil lets lead move more freely into plants and soil water; neutral soil holds it tighter. pH changes availability, never the total amount of lead present.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "url": "https://leadfreegeneration.org/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "title": "What plants can stabilise lead soil without entering the food chain?",
+      "summary": "Dense, non-edible ground cover can hold lead soil in place, cut dust and erosion, and keep children off bare ground — provided nobody eats the plants and the cover is maintained.",
+      "content_text": "Dense, non-edible ground cover can hold lead soil in place, cut dust and erosion, and keep children off bare ground — provided nobody eats the plants and the cover is maintained.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "url": "https://leadfreegeneration.org/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "title": "Can landscape fabric stop children contacting lead soil?",
+      "summary": "Landscape fabric alone is a thin answer. Covered, maintained and combined with mulch, grass or paving, it can be part of a barrier; left exposed, it tears, lifts and lets soil through.",
+      "content_text": "Landscape fabric alone is a thin answer. Covered, maintained and combined with mulch, grass or paving, it can be part of a barrier; left exposed, it tears, lifts and lets soil through.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "url": "https://leadfreegeneration.org/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "title": "How should raised beds be built over lead-contaminated soil?",
+      "summary": "A raised bed works by separation: clean soil above, contaminated soil below, and a barrier and habits that keep the two from mixing while children and gardeners work.",
+      "content_text": "A raised bed works by separation: clean soil above, contaminated soil below, and a barrier and habits that keep the two from mixing while children and gardeners work.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "url": "https://leadfreegeneration.org/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "title": "What is composite soil sampling and when can it hide a hot spot?",
+      "summary": "A composite sample mixes soil from several points into one laboratory result. Used within one uniform area it saves money honestly; used across unlike areas it can average a hot spot into invisibility.",
+      "content_text": "A composite sample mixes soil from several points into one laboratory result. Used within one uniform area it saves money honestly; used across unlike areas it can average a hot spot into invisibility.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "url": "https://leadfreegeneration.org/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "title": "How are soil samples collected for a residential lead investigation?",
+      "summary": "Good soil sampling is planned before the trowel comes out: where children play, where paint drips, where food grows — sampled separately, at the right depth, with a record anyone can follow.",
+      "content_text": "Good soil sampling is planned before the trowel comes out: where children play, where paint drips, where food grows — sampled separately, at the right depth, with a record anyone can follow.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "url": "https://leadfreegeneration.org/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "title": "What does a lead inspector look for that a home test kit cannot show?",
+      "summary": "A home kit answers one swab on one surface. An inspector reads the whole building: every layer, every friction surface, dust, soil and the pattern that connects them.",
+      "content_text": "A home kit answers one swab on one surface. An inspector reads the whole building: every layer, every friction surface, dust, soil and the pattern that connects them.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "title": "What is a lead risk assessment and how does it differ from an inspection?",
+      "summary": "An inspection finds where lead paint is. A risk assessment finds where lead is likely to reach a child — deteriorated paint, dust and soil — and what to do about it first.",
+      "content_text": "An inspection finds where lead paint is. A risk assessment finds where lead is likely to reach a child — deteriorated paint, dust and soil — and what to do about it first.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "title": "Can lead dust from a neighbouring renovation enter your home?",
+      "summary": "Yes — through open windows, on shoes and clothing, and as dust that settles on paths, gardens and play equipment. What a neighbour's contractor does badly can become your floor dust.",
+      "content_text": "Yes — through open windows, on shoes and clothing, and as dust that settles on paths, gardens and play equipment. What a neighbour's contractor does badly can become your floor dust.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "url": "https://leadfreegeneration.org/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "title": "How are HEPA-filtered air scrubbers used in lead work?",
+      "summary": "An air scrubber pulls room air through a HEPA filter and returns it cleaner. In lead work it supports containment and cleaning — it never replaces either.",
+      "content_text": "An air scrubber pulls room air through a HEPA filter and returns it cleaner. In lead work it supports containment and cleaning — it never replaces either.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "url": "https://leadfreegeneration.org/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "title": "What does negative pressure do during lead abatement?",
+      "summary": "Negative pressure makes air flow into the work area instead of out of it, so lead dust is pulled toward filtered exhaust rather than pushed into the rest of the building.",
+      "content_text": "Negative pressure makes air flow into the work area instead of out of it, so lead dust is pulled toward filtered exhaust rather than pushed into the rest of the building.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "url": "https://leadfreegeneration.org/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "title": "How do contractors set up containment for exterior lead paint work?",
+      "summary": "Exterior containment is a ground sheet, a boundary and a discipline: catch everything that falls, keep people out, and stop wind from doing the distribution.",
+      "content_text": "Exterior containment is a ground sheet, a boundary and a discipline: catch everything that falls, keep people out, and stop wind from doing the distribution.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "title": "What is a lead-safe work practice for replacing old windows?",
+      "summary": "Window replacement disturbs exactly the components most likely to carry lead paint and lead dust. Lead-safe practice contains that dust, removes components gently and proves the room is clean afterwards.",
+      "content_text": "Window replacement disturbs exactly the components most likely to carry lead paint and lead dust. Lead-safe practice contains that dust, removes components gently and proves the room is clean afterwards.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "url": "https://leadfreegeneration.org/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "title": "Can a wood stove or fireplace spread lead dust from painted wood ash?",
+      "summary": "Burning painted wood does not destroy lead. The lead ends up in smoke, in ash, and in the dust that ash becomes when it is shovelled, spilled or spread on a garden.",
+      "content_text": "Burning painted wood does not destroy lead. The lead ends up in smoke, in ash, and in the dust that ash becomes when it is shovelled, spilled or spread on a garden.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "title": "Can lead accumulate in window troughs even when paint looks intact?",
+      "summary": "Yes. The trough — the channel where a sash window sits — collects dust from friction, weathering and outdoor air, and it can hold the highest lead dust levels in the room while the wall paint looks perfect.",
+      "content_text": "Yes. The trough — the channel where a sash window sits — collects dust from friction, weathering and outdoor air, and it can hold the highest lead dust levels in the room while the wall paint looks perfect.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "url": "https://leadfreegeneration.org/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "title": "What should a homebuyer ask about lead in soil, not only paint?",
+      "summary": "Buyers ask about paint and forget the yard. Soil lead decides where children can play, where vegetables can grow and what a future cleanup might cost, so it deserves its own questions.",
+      "content_text": "Buyers ask about paint and forget the yard. Soil lead decides where children can play, where vegetables can grow and what a future cleanup might cost, so it deserves its own questions.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "url": "https://leadfreegeneration.org/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "title": "How can tenants document peeling paint for a landlord or inspector?",
+      "summary": "A dated photograph, a measured location and a written request turn a complaint into a record. Tenants who document peeling paint carefully make it far easier for a landlord or inspector to act.",
+      "content_text": "A dated photograph, a measured location and a written request turn a complaint into a record. Tenants who document peeling paint carefully make it far easier for a landlord or inspector to act.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "url": "https://leadfreegeneration.org/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "title": "What records should a homeowner keep after lead abatement?",
+      "summary": "After abatement, the paperwork is part of the protection. It proves what was done, where, by whom and whether the home passed clearance — for the family, for future workers and for the next owner.",
+      "content_text": "After abatement, the paperwork is part of the protection. It proves what was done, where, by whom and whether the home passed clearance — for the family, for future workers and for the next owner.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "url": "https://leadfreegeneration.org/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "title": "What is paint stabilisation and how does it differ from abatement?",
+      "summary": "Stabilisation repairs and repaints a deteriorated surface so it stops making dust. Abatement permanently eliminates the lead hazard. Both have a place; confusing them leads to wrong expectations and wrong paperwork.",
+      "content_text": "Stabilisation repairs and repaints a deteriorated surface so it stops making dust. Abatement permanently eliminates the lead hazard. Both have a place; confusing them leads to wrong expectations and wrong paperwork.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "url": "https://leadfreegeneration.org/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "title": "How should a family prepare a room before lead paint stabilisation?",
+      "summary": "Good preparation decides whether paint stabilisation contains lead dust or spreads it through the home. The family's part is mostly done before the worker arrives: empty, cover, seal and keep children out.",
+      "content_text": "Good preparation decides whether paint stabilisation contains lead dust or spreads it through the home. The family's part is mostly done before the worker arrives: empty, cover, seal and keep children out.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "url": "https://leadfreegeneration.org/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "title": "How do friction surfaces on doors and drawers generate lead dust?",
+      "summary": "A door that sticks, a drawer that grinds, a window that judders in its frame: each movement can shave old lead paint into fine dust that settles where children crawl and play.",
+      "content_text": "A door that sticks, a drawer that grinds, a window that judders in its frame: each movement can shave old lead paint into fine dust that settles where children crawl and play.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "title": "What lead risks can hide in a home built after lead paint was banned?",
+      "summary": "A newer home removes one famous source — old lead paint — but not every source. Soil, water fittings, imported products, hobbies and dust carried in from elsewhere can still bring lead through the door.",
+      "content_text": "A newer home removes one famous source — old lead paint — but not every source. Soil, water fittings, imported products, hobbies and dust carried in from elsewhere can still bring lead through the door.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "url": "https://leadfreegeneration.org/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "title": "How can school nurses follow up an elevated blood lead result?",
+      "summary": "A school nurse who learns of a child's raised blood lead result sits between the family, the clinician and the health department. The nurse's job is connection and follow-through: confirm, refer, document and keep checking that each step happened.",
+      "content_text": "A school nurse who learns of a child's raised blood lead result sits between the family, the clinician and the health department. The nurse's job is connection and follow-through: confirm, refer, document and keep checking that each step happened.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "url": "https://leadfreegeneration.org/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "title": "What lead checks should childcare centres complete before licensing?",
+      "summary": "Before the first child arrives, a childcare centre can check its paint, dust, water and soil, and write down what it found. Licensing rules differ by place, but the lead questions a careful operator asks are much the same everywhere.",
+      "content_text": "Before the first child arrives, a childcare centre can check its paint, dust, water and soil, and write down what it found. Licensing rules differ by place, but the lead questions a careful operator asks are much the same everywhere.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
       "url": "https://leadfreegeneration.org/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
@@ -7747,8 +9322,8 @@
       "id": "https://leadfreegeneration.org/updates/how-is-lead-free-generation-organization-governed/",
       "url": "https://leadfreegeneration.org/updates/how-is-lead-free-generation-organization-governed/",
       "title": "How is Lead-Free Generation Organization governed?",
-      "summary": "Lead-Free Generation Organization is founder-led today and is not yet independently registered: it is a programme hosted by the RIDES Ho Chi Minh City Branch under science and technology activity certificate A-1684, with no board, charter or conflict-of-interest register yet, and it receives no donations or grants directly. This article states plainly who decides what now, and what governance structures do not exist yet.",
-      "content_text": "Lead-Free Generation Organization is founder-led today and is not yet independently registered: it is a programme hosted by the RIDES Ho Chi Minh City Branch under science and technology activity certificate A-1684, with no board, charter or conflict-of-interest register yet, and it receives no donations or grants directly. This article states plainly who decides what now, and what governance structures do not exist yet.",
+      "summary": "This article states plainly who decides what now, and what governance structures do not exist yet.",
+      "content_text": "This article states plainly who decides what now, and what governance structures do not exist yet.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-21T00:00:00+00:00",
@@ -9469,8 +11044,8 @@
       "id": "https://leadfreegeneration.org/updates/how-can-parent-associations-and-community-health-volunteers-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/updates/how-can-parent-associations-and-community-health-volunteers-partner-with-lead-free-generation-organization/",
       "title": "How can parent associations and community health volunteers partner with Lead-Free Generation Organization?",
-      "summary": "A parent association brings the school-gate network; community health volunteers bring the household visit. Either can explore working with Lead-Free Generation Organization by email — starting from zero signed pilot partners, a hosted programme that is not yet independently registered, and no direct work with children until the safeguarding gate is complete.",
-      "content_text": "A parent association brings the school-gate network; community health volunteers bring the household visit. Either can explore working with Lead-Free Generation Organization by email — starting from zero signed pilot partners, a hosted programme that is not yet independently registered, and no direct work with children until the safeguarding gate is complete.",
+      "summary": "A parent association brings the school-gate network; community health volunteers bring the household visit. Either can explore working with Lead-Free Generation Organization by email.",
+      "content_text": "A parent association brings the school-gate network; community health volunteers bring the household visit. Either can explore working with Lead-Free Generation Organization by email.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-21T00:00:00+00:00",
@@ -9532,8 +11107,8 @@
       "id": "https://leadfreegeneration.org/updates/is-lead-free-generation-organization-a-registered-nonprofit/",
       "url": "https://leadfreegeneration.org/updates/is-lead-free-generation-organization-a-registered-nonprofit/",
       "title": "Is Lead-Free Generation Organization a registered nonprofit?",
-      "summary": "No. Lead-Free Generation Organization is not yet registered as an independent nonprofit in any country; it is a programme hosted by the RIDES Ho Chi Minh City Branch (certificate A-1684), and it cannot yet receive donations or grants directly.",
-      "content_text": "No. Lead-Free Generation Organization is not yet registered as an independent nonprofit in any country; it is a programme hosted by the RIDES Ho Chi Minh City Branch (certificate A-1684), and it cannot yet receive donations or grants directly.",
+      "summary": "Lead-Free Generation — Keeping Lead Out of Children's Blood, a programme that protects children from lead poisoning through information and education, founded by Prof Duong Van Sinh.",
+      "content_text": "Lead-Free Generation — Keeping Lead Out of Children's Blood, a programme that protects children from lead poisoning through information and education, founded by Prof Duong Van Sinh.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-21T00:00:00+00:00",
@@ -12451,8 +14026,8 @@
       "id": "https://leadfreegeneration.org/updates/how-can-companies-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/updates/how-can-companies-partner-with-lead-free-generation-organization/",
       "title": "How can companies partner with Lead-Free Generation Organization?",
-      "summary": "Companies can partner through practical, written, deliverable-based cooperation — safer products and workplaces, employee learning, supply-chain checks, community material and technical help — under honest terms: the organisation is not yet independently registered, cannot yet receive donations or grants directly, and currently has no signed pilot partners.",
-      "content_text": "Companies can partner through practical, written, deliverable-based cooperation — safer products and workplaces, employee learning, supply-chain checks, community material and technical help — under honest terms: the organisation is not yet independently registered, cannot yet receive donations or grants directly, and currently has no signed pilot partners.",
+      "summary": "Companies can partner through practical, written, deliverable-based cooperation.",
+      "content_text": "Companies can partner through practical, written, deliverable-based cooperation.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-20T00:00:00+00:00",
@@ -12472,8 +14047,8 @@
       "id": "https://leadfreegeneration.org/updates/how-can-schools-partner-with-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/updates/how-can-schools-partner-with-lead-free-generation-organization/",
       "title": "How can schools partner with Lead-Free Generation Organization?",
-      "summary": "Schools can explore partnership by writing to contact@leadfreegeneration.org — with the honest starting point stated first: Lead-Free Generation Organization is not yet independently registered, it is hosted by the Ho Chi Minh City Branch of RIDES under certificate A-1684, signed pilot partners currently number zero, and no direct work with children begins until the safeguarding gate is complete.",
-      "content_text": "Schools can explore partnership by writing to contact@leadfreegeneration.org — with the honest starting point stated first: Lead-Free Generation Organization is not yet independently registered, it is hosted by the Ho Chi Minh City Branch of RIDES under certificate A-1684, signed pilot partners currently number zero, and no direct work with children begins until the safeguarding gate is complete.",
+      "summary": "Schools can explore partnership by writing to contact@leadfreegeneration.org.",
+      "content_text": "Schools can explore partnership by writing to contact@leadfreegeneration.org.",
       "image": "https://leadfreegeneration.org/assets/og-share.png",
       "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
       "date_published": "2026-12-20T00:00:00+00:00",

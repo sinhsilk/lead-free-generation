@@ -1,17 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="pt-BR">
   <title>Lead-Free Generation Organization — Atualizações</title>
-  <subtitle>Novecentos e vinte e seis artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.</subtitle>
+  <subtitle>Mil e um artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.</subtitle>
   <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/" />
   <link href="https://leadfreegeneration.org/pt/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/pt/atom.xml</id>
-  <updated>2026-12-26T00:00:00+00:00</updated>
+  <updated>2026-12-27T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Envenenamento infantil por chumbo" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>O que deve um comprador de casa perguntar sobre chumbo no solo, não apenas na tinta?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Os compradores perguntam sobre a tinta e esquecem-se do jardim. O chumbo no solo decide onde as crianças podem brincar, onde os vegetais podem crescer e quanto pode custar uma futura limpeza, por isso merece as suas próprias perguntas.</summary>
+    <content type="text">Os compradores perguntam sobre a tinta e esquecem-se do jardim. O chumbo no solo decide onde as crianças podem brincar, onde os vegetais podem crescer e quanto pode custar uma futura limpeza, por isso merece as suas próprias perguntas.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como podem os inquilinos documentar tinta a descascar para um senhorio ou inspetor?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Uma fotografia datada, uma localização medida e um pedido por escrito transformam uma reclamação num registo. Os inquilinos que documentam cuidadosamente a tinta a descascar tornam muito mais fácil para um senhorio ou inspetor agir.</summary>
+    <content type="text">Uma fotografia datada, uma localização medida e um pedido por escrito transformam uma reclamação num registo. Os inquilinos que documentam cuidadosamente a tinta a descascar tornam muito mais fácil para um senhorio ou inspetor agir.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Que registos deve um proprietário guardar após a remoção de chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-records-should-a-homeowner-keep-after-lead-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-records-should-a-homeowner-keep-after-lead-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Após a remoção, a documentação faz parte da proteção. Comprova o que foi feito, onde, por quem e se a casa passou na limpeza — para a família, para futuros trabalhadores e para o próximo proprietário.</summary>
+    <content type="text">Após a remoção, a documentação faz parte da proteção. Comprova o que foi feito, onde, por quem e se a casa passou na limpeza — para a família, para futuros trabalhadores e para o próximo proprietário.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>O que é a estabilização de tinta e como difere do abate?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>A estabilização repara e repinta uma superfície deteriorada para que pare de produzir pó. O abate elimina permanentemente o perigo de chumbo. Ambos têm o seu lugar; confundi-los leva a expectativas erradas e documentação errada.</summary>
+    <content type="text">A estabilização repara e repinta uma superfície deteriorada para que pare de produzir pó. O abate elimina permanentemente o perigo de chumbo. Ambos têm o seu lugar; confundi-los leva a expectativas erradas e documentação errada.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como deve uma família preparar uma divisão antes da estabilização da tinta com chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Uma boa preparação decide se a estabilização da tinta contém o pó de chumbo ou se o espalha pela casa. A parte da família é feita maioritariamente antes de o trabalhador chegar: esvaziar, cobrir, vedar e manter as crianças fora.</summary>
+    <content type="text">Uma boa preparação decide se a estabilização da tinta contém o pó de chumbo ou se o espalha pela casa. A parte da família é feita maioritariamente antes de o trabalhador chegar: esvaziar, cobrir, vedar e manter as crianças fora.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como é que as superfícies de fricção em portas e gavetas geram pó de chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Uma porta que emperra, uma gaveta que range, uma janela que trepida na sua moldura: cada movimento pode raspar a tinta antiga com chumbo transformando-a em pó fino que se deposita onde as crianças gatinham e brincam.</summary>
+    <content type="text">Uma porta que emperra, uma gaveta que range, uma janela que trepida na sua moldura: cada movimento pode raspar a tinta antiga com chumbo transformando-a em pó fino que se deposita onde as crianças gatinham e brincam.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Que riscos de chumbo podem esconder-se numa casa construída após a proibição da tinta com chumbo?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Uma casa mais recente elimina uma fonte famosa — a tinta com chumbo antiga — mas não todas as fontes. O solo, as canalizações de água, os produtos importados, os passatempos e o pó trazido de outros locais ainda podem trazer chumbo através da porta.</summary>
+    <content type="text">Uma casa mais recente elimina uma fonte famosa — a tinta com chumbo antiga — mas não todas as fontes. O solo, as canalizações de água, os produtos importados, os passatempos e o pó trazido de outros locais ainda podem trazer chumbo através da porta.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Como podem os enfermeiros escolares acompanhar um resultado elevado de chumbo no sangue?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Um enfermeiro escolar que toma conhecimento do resultado elevado de chumbo no sangue de uma criança situa-se entre a família, o clínico e o departamento de saúde. O trabalho do enfermeiro é a ligação e o acompanhamento: confirmar, encaminhar, documentar e continuar a verificar se cada passo aconteceu.</summary>
+    <content type="text">Um enfermeiro escolar que toma conhecimento do resultado elevado de chumbo no sangue de uma criança situa-se entre a família, o clínico e o departamento de saúde. O trabalho do enfermeiro é a ligação e o acompanhamento: confirmar, encaminhar, documentar e continuar a verificar se cada passo aconteceu.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
+  <entry>
+    <title>Que verificações de chumbo devem os centros de acolhimento de crianças realizar antes do licenciamento?</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/pt/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Antes da chegada da primeira criança, um centro de acolhimento pode verificar a sua tinta, pó, água e solo, e escrever o que encontrou. As regras de licenciamento diferem consoante o local, mas as questões sobre chumbo que um operador cuidadoso coloca são praticamente as mesmas em todo o lado.</summary>
+    <content type="text">Antes da chegada da primeira criança, um centro de acolhimento pode verificar a sua tinta, pó, água e solo, e escrever o que encontrou. As regras de licenciamento diferem consoante o local, mas as questões sobre chumbo que um operador cuidadoso coloca são praticamente as mesmas em todo o lado.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/pt/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Envenenamento infantil por chumbo" />
+  </entry>
   <entry>
     <title>Que perguntas os pais devem fazer quando uma investigação ambiental não encontra nenhuma fonte de chumbo?</title>
     <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://leadfreegeneration.org/pt/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />

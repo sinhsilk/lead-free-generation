@@ -1,17 +1,1067 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="vi">
   <title>Lead-Free Generation Organization — Cập nhật</title>
-  <subtitle>Chín trăm hai mươi sáu bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
+  <subtitle>Một nghìn lẻ một bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
   <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/" />
   <link href="https://leadfreegeneration.org/vi/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/vi/atom.xml</id>
-  <updated>2026-12-26T00:00:00+00:00</updated>
+  <updated>2026-12-27T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Ngộ độc chì ở trẻ em" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Chì có thể tích tụ trong giun đất và đi vào chuỗi thức ăn không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-accumulate-in-earthworms-and-enter-food-webs/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có: giun đất hấp thụ chì từ đất, và các loài chim và động vật có vú ăn chúng có thể nhận được lượng chì đó, mặc dù sự chuyển giao thường yếu dần lên theo chuỗi thức ăn.</summary>
+    <content type="text">Có: giun đất hấp thụ chì từ đất, và các loài chim và động vật có vú ăn chúng có thể nhận được lượng chì đó, mặc dù sự chuyển giao thường yếu dần lên theo chuỗi thức ăn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tình nguyện viên nên được bảo vệ như thế nào trong các đợt dọn dẹp cộng đồng các mảnh vụn có sơn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-volunteers-be-protected-during-community-clean-ups-of-painted-debris/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Tình nguyện viên xứng đáng được áp dụng kỷ luật về chì giống như công nhân: đánh giá trước, kiểm soát bụi, rửa tay và giữ trẻ em tránh xa mảnh vụn.</summary>
+    <content type="text">Tình nguyện viên xứng đáng được áp dụng kỷ luật về chì giống như công nhân: đánh giá trước, kiểm soát bụi, rửa tay và giữ trẻ em tránh xa mảnh vụn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Lính cứu hỏa phải đối mặt với những rủi ro nào từ chì trong các tòa nhà cũ đang cháy?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-firefighters-face-in-older-burning-buildings/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Hỏa hoạn trong một tòa nhà cũ đốt cháy sơn chì, đường ống và các vật liệu được lưu trữ thành khói và tro bụi mà lính cứu hỏa hít phải và mang theo trên thiết bị của họ.</summary>
+    <content type="text">Hỏa hoạn trong một tòa nhà cũ đốt cháy sơn chì, đường ống và các vật liệu được lưu trữ thành khói và tro bụi mà lính cứu hỏa hít phải và mang theo trên thiết bị của họ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các công đoàn có thể giúp giảm phơi nhiễm chì tại nơi làm việc như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-can-trade-unions-help-reduce-lead-exposure-at-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các công đoàn biến kết quả chì trong máu cá nhân thành bằng chứng tập thể, đàm phán các biện pháp kiểm soát và bảo vệ những người lao động lên tiếng về chì.</summary>
+    <content type="text">Các công đoàn biến kết quả chì trong máu cá nhân thành bằng chứng tập thể, đàm phán các biện pháp kiểm soát và bảo vệ những người lao động lên tiếng về chì.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Mức hành động trong các tiêu chuẩn về chì trong nghề nghiệp là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-an-action-level-in-occupational-lead-standards/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-an-action-level-in-occupational-lead-standards/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Mức hành động là mức độ phơi nhiễm kích hoạt các nhiệm vụ giám sát, theo dõi và đào tạo trước khi đạt đến giới hạn pháp lý.</summary>
+    <content type="text">Mức hành động là mức độ phơi nhiễm kích hoạt các nhiệm vụ giám sát, theo dõi và đào tạo trước khi đạt đến giới hạn pháp lý.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Người sử dụng lao động đo lường mức độ phơi nhiễm chì trong không khí đối với người lao động như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-employers-measure-airborne-lead-exposure-for-workers/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Lấy mẫu không khí cá nhân trong vùng thở của người lao động, trong suốt ca làm việc, là cách đo lường mức độ phơi nhiễm chì để tuân thủ và kiểm soát.</summary>
+    <content type="text">Lấy mẫu không khí cá nhân trong vùng thở của người lao động, trong suốt ca làm việc, là cách đo lường mức độ phơi nhiễm chì để tuân thủ và kiểm soát.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Cần kiểm tra độ khít của mặt nạ phòng độc nào cho công việc có bụi chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-respirator-fit-testing-is-needed-for-lead-dust-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một chiếc mặt nạ phòng độc không ôm khít vào mặt sẽ không bảo vệ được khỏi bụi chì, vì vậy kiểm tra độ khít là một phần cốt lõi của công việc liên quan đến chì, không phải là thủ tục giấy tờ.</summary>
+    <content type="text">Một chiếc mặt nạ phòng độc không ôm khít vào mặt sẽ không bảo vệ được khỏi bụi chì, vì vậy kiểm tra độ khít là một phần cốt lõi của công việc liên quan đến chì, không phải là thủ tục giấy tờ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chương trình giám sát y tế về chì của OSHA bao gồm những gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-does-an-osha-lead-medical-surveillance-programme-include/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-does-an-osha-lead-medical-surveillance-programme-include/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Giám sát y tế của OSHA đối với chì kết hợp xét nghiệm chì trong máu, khám sức khỏe và thông tin cho người lao động, được kích hoạt bởi mức phơi nhiễm đo được.</summary>
+    <content type="text">Giám sát y tế của OSHA đối với chì kết hợp xét nghiệm chì trong máu, khám sức khỏe và thông tin cho người lao động, được kích hoạt bởi mức phơi nhiễm đo được.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bảo vệ loại bỏ y tế đối với người lao động có nồng độ chì trong máu cao là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-medical-removal-protection-for-workers-with-high-blood-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Bảo vệ loại bỏ y tế giúp chuyển người lao động ra khỏi môi trường tiếp xúc với chì trong khi vẫn bảo vệ tiền lương và thâm niên, để việc bảo vệ sức khỏe không gây thiệt thòi cho người lao động.</summary>
+    <content type="text">Bảo vệ loại bỏ y tế giúp chuyển người lao động ra khỏi môi trường tiếp xúc với chì trong khi vẫn bảo vệ tiền lương và thâm niên, để việc bảo vệ sức khỏe không gây thiệt thòi cho người lao động.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bụi chì có thể làm nhiễm bẩn xe hơi và ghế ngồi trẻ em của người lao động không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-dust-contaminate-a-workers-car-and-child-seat/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có: bụi chì bám trên quần áo và giày dép làm việc lắng đọng vào bọc ghế xe hơi và ghế ngồi trẻ em, nơi bàn tay và miệng nhỏ bé của trẻ có thể tiếp xúc.</summary>
+    <content type="text">Có: bụi chì bám trên quần áo và giày dép làm việc lắng đọng vào bọc ghế xe hơi và ghế ngồi trẻ em, nơi bàn tay và miệng nhỏ bé của trẻ có thể tiếp xúc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Tại sao người lao động làm việc với chì nên tắm rửa và thay đồ trước khi về nhà?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/why-should-lead-workers-shower-and-change-before-going-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/why-should-lead-workers-shower-and-change-before-going-home/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc tắm rửa và thay đồ tại nơi làm việc ngăn chặn bụi chì theo chân người lao động về nhà trên da, tóc và quần áo, gây ảnh hưởng đến bạn đời và con cái.</summary>
+    <content type="text">Việc tắm rửa và thay đồ tại nơi làm việc ngăn chặn bụi chì theo chân người lao động về nhà trên da, tóc và quần áo, gây ảnh hưởng đến bạn đời và con cái.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Nơi làm việc với chì cần cung cấp những cơ sở vật chất vệ sinh nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-hygiene-facilities-should-a-lead-workplace-provide/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-hygiene-facilities-should-a-lead-workplace-provide/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các cơ sở rửa tay, tắm rửa và thay đồ là những biện pháp kiểm soát chì đúng nghĩa, vì chúng cắt đứt các con đường lây nhiễm từ tay lên miệng và mang về nhà.</summary>
+    <content type="text">Các cơ sở rửa tay, tắm rửa và thay đồ là những biện pháp kiểm soát chì đúng nghĩa, vì chúng cắt đứt các con đường lây nhiễm từ tay lên miệng và mang về nhà.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Công nhân nhà máy pin kiểm soát bụi chì trong quá trình đúc tấm cực như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-battery-plant-workers-control-lead-dust-in-plate-casting/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Quá trình đúc tấm cực kết hợp chì nóng chảy, xỉ oxit và cắt tỉa khô, vì vậy các nhà máy kiểm soát nó bằng cách bao kín, hút bụi và vệ sinh nghiêm ngặt.</summary>
+    <content type="text">Quá trình đúc tấm cực kết hợp chì nóng chảy, xỉ oxit và cắt tỉa khô, vì vậy các nhà máy kiểm soát nó bằng cách bao kín, hút bụi và vệ sinh nghiêm ngặt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro từ chì mà công nhân bảo trì lò luyện kim phải đối mặt trong thời gian ngừng hoạt động là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-smelter-maintenance-workers-face-during-shutdowns/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Công việc trong thời gian ngừng hoạt động bao gồm mở các lò nung, đường ống và bộ lọc đã tích tụ chì trong nhiều tháng, khiến các đội bảo trì tiếp xúc với các dư lượng cô đặc.</summary>
+    <content type="text">Công việc trong thời gian ngừng hoạt động bao gồm mở các lò nung, đường ống và bộ lọc đã tích tụ chì trong nhiều tháng, khiến các đội bảo trì tiếp xúc với các dư lượng cô đặc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro từ chì mà thợ mỏ phải đối mặt dưới lòng đất và trong quá trình nghiền quặng là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-lead-miners-face-underground-and-in-milling/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Thợ mỏ tiếp xúc với chì trong bụi quặng dưới lòng đất và một lần nữa dưới dạng bụi cô đặc tại nhà máy nghiền, với việc vệ sinh và thông gió quyết định phần lớn liều lượng tiếp xúc.</summary>
+    <content type="text">Thợ mỏ tiếp xúc với chì trong bụi quặng dưới lòng đất và một lần nữa dưới dạng bụi cô đặc tại nhà máy nghiền, với việc vệ sinh và thông gió quyết định phần lớn liều lượng tiếp xúc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Công nhân in ấn và sắp chữ phải đối mặt với những rủi ro chì nào từ chữ chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-printing-and-typesetting-workers-face-from-lead-type/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Chữ chì được xử lý từng mảnh suốt cả ngày, vì vậy sự phơi nhiễm của thợ in trong lịch sử đến từ bàn tay, bụi và nồi nấu chảy thay vì từ trang in.</summary>
+    <content type="text">Chữ chì được xử lý từng mảnh suốt cả ngày, vì vậy sự phơi nhiễm của thợ in trong lịch sử đến từ bàn tay, bụi và nồi nấu chảy thay vì từ trang in.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Thợ nối cáp phải đối mặt với những rủi ro chì nào từ các loại cáp cũ bọc chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-cable-splicers-face-from-old-lead-sheathed-cables/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Cáp điện và viễn thông bọc chì khiến tay của thợ nối cáp tiếp xúc với chì bị oxy hóa trong suốt ca làm việc, thường là trong các hố ga và rãnh.</summary>
+    <content type="text">Cáp điện và viễn thông bọc chì khiến tay của thợ nối cáp tiếp xúc với chì bị oxy hóa trong suốt ca làm việc, thường là trong các hố ga và rãnh.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Thợ sửa ống nước phải đối mặt với những rủi ro chì nào khi tháo dỡ các đường ống chì cũ?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-plumbers-face-when-removing-old-lead-pipes/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc tháo dỡ ống chì tạo ra bụi và mảnh vụn trong không gian chật hẹp, đầy bụi bặm, và bàn tay của thợ sửa ống nước mang chì từ đường ống đến thức ăn và nhà ở.</summary>
+    <content type="text">Việc tháo dỡ ống chì tạo ra bụi và mảnh vụn trong không gian chật hẹp, đầy bụi bặm, và bàn tay của thợ sửa ống nước mang chì từ đường ống đến thức ăn và nhà ở.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro về chì mà các nghệ sĩ làm kính màu đối mặt từ nẹp chì và chất hàn là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Nẹp chì và chất hàn chì được xử lý bằng tay trong nhiều giờ, vì vậy tiếp xúc bằng tay và bụi trong xưởng quan trọng hơn khói đối với hầu hết các nghệ sĩ làm kính màu.</summary>
+    <content type="text">Nẹp chì và chất hàn chì được xử lý bằng tay trong nhiều giờ, vì vậy tiếp xúc bằng tay và bụi trong xưởng quan trọng hơn khói đối với hầu hết các nghệ sĩ làm kính màu.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro về chì mà người làm gốm đối mặt trong các xưởng nhỏ là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các hợp chất chì trong men gốm bay vào không khí dưới dạng bột khô và lắng đọng thành bụi trên bàn, sàn nhà và tay trong các xưởng gốm nhỏ.</summary>
+    <content type="text">Các hợp chất chì trong men gốm bay vào không khí dưới dạng bột khô và lắng đọng thành bụi trên bàn, sàn nhà và tay trong các xưởng gốm nhỏ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Việc đốt dây cáp trong rác thải điện tử giải phóng chì như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-does-cable-burning-in-electronic-waste-release-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-does-cable-burning-in-electronic-waste-release-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc đốt lớp cách điện của dây cáp để thu hồi đồng biến các chất ổn định chì và cặn hàn thành khói, tro và đất bị nhiễm bẩn xung quanh nơi đốt.</summary>
+    <content type="text">Việc đốt lớp cách điện của dây cáp để thu hồi đồng biến các chất ổn định chì và cặn hàn thành khói, tro và đất bị nhiễm bẩn xung quanh nơi đốt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Công nhân phế liệu phải đối mặt với những rủi ro chì nào khi cắt thép sơn bằng mỏ hàn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Tại các bãi phế liệu, lịch sử lớp phủ của thép nhập vào thường không rõ ràng, vì vậy việc cắt kim loại sơn bằng mỏ hàn phải được coi là công việc tiềm ẩn nguy cơ chì cho đến khi được đánh giá.</summary>
+    <content type="text">Tại các bãi phế liệu, lịch sử lớp phủ của thép nhập vào thường không rõ ràng, vì vậy việc cắt kim loại sơn bằng mỏ hàn phải được coi là công việc tiềm ẩn nguy cơ chì cho đến khi được đánh giá.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro về chì nào phát sinh từ việc làm sạch bẫy đạn tại trường bắn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc làm sạch bẫy đạn làm xáo trộn lượng chì tập trung nhất trong tòa nhà, vì vậy đây thường là công việc có mức độ phơi nhiễm cao nhất tại trường bắn.</summary>
+    <content type="text">Việc làm sạch bẫy đạn làm xáo trộn lượng chì tập trung nhất trong tòa nhà, vì vậy đây thường là công việc có mức độ phơi nhiễm cao nhất tại trường bắn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các trường bắn trong nhà nên kiểm soát bụi chì và thông gió như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Hệ thống thông gió tốt tại trường bắn sẽ luân chuyển không khí theo một hướng, tránh xa khuôn mặt của người bắn, và được đo đạc định kỳ thay vì chỉ tin tưởng vào các giấy tờ trên lý thuyết.</summary>
+    <content type="text">Hệ thống thông gió tốt tại trường bắn sẽ luân chuyển không khí theo một hướng, tránh xa khuôn mặt của người bắn, và được đo đạc định kỳ thay vì chỉ tin tưởng vào các giấy tờ trên lý thuyết.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các huấn luyện viên tại trường bắn trong nhà phải đối mặt với những rủi ro chì nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các huấn luyện viên đứng gần nhất với hoạt động bắn súng của người khác trong thời gian dài nhất, vì vậy mức độ phơi nhiễm chì của họ thường cao hơn so với những người bắn súng không thường xuyên.</summary>
+    <content type="text">Các huấn luyện viên đứng gần nhất với hoạt động bắn súng của người khác trong thời gian dài nhất, vì vậy mức độ phơi nhiễm chì của họ thường cao hơn so với những người bắn súng không thường xuyên.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các cảnh báo nhập khẩu ngăn chặn thực phẩm và mỹ phẩm nhiễm chì tại biên giới như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các cảnh báo nhập khẩu cho phép nhân viên biên giới tạm giữ sản phẩm của các công ty được liệt kê mà không cần kiểm tra từng lô hàng, chuyển gánh nặng chứng minh cho nhà nhập khẩu cho đến khi sự tuân thủ được chứng minh.</summary>
+    <content type="text">Các cảnh báo nhập khẩu cho phép nhân viên biên giới tạm giữ sản phẩm của các công ty được liệt kê mà không cần kiểm tra từng lô hàng, chuyển gánh nặng chứng minh cho nhà nhập khẩu cho đến khi sự tuân thủ được chứng minh.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Người tiêu dùng làm thế nào để kiểm tra xem một loại gia vị đã được kiểm tra chì hay chưa?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Bạn không thể kiểm tra gia vị trong nhà bếp; bạn có thể yêu cầu bằng chứng phòng thí nghiệm theo cấp độ lô, kiểm tra các thông báo thu hồi và cảnh báo nhập khẩu, đồng thời ưu tiên các thương hiệu công khai kết quả kiểm tra.</summary>
+    <content type="text">Bạn không thể kiểm tra gia vị trong nhà bếp; bạn có thể yêu cầu bằng chứng phòng thí nghiệm theo cấp độ lô, kiểm tra các thông báo thu hồi và cảnh báo nhập khẩu, đồng thời ưu tiên các thương hiệu công khai kết quả kiểm tra.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì có thể có trong các loại kem làm trắng da nhập khẩu không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-imported-skin-lightening-creams/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-imported-skin-lightening-creams/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có. Thủy ngân là thành phần khét tiếng trong các loại kem làm trắng da, nhưng các cơ quan quản lý cũng tìm thấy chì trong một số sản phẩm nhập khẩu, cùng với nhãn mác bị thiếu và các thành phần thuốc không được phê duyệt.</summary>
+    <content type="text">Có. Thủy ngân là thành phần khét tiếng trong các loại kem làm trắng da, nhưng các cơ quan quản lý cũng tìm thấy chì trong một số sản phẩm nhập khẩu, cùng với nhãn mác bị thiếu và các thành phần thuốc không được phê duyệt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Litargirio là gì và nó được sử dụng như thế nào trong các phương thuốc dân gian?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Litargirio là một loại bột màu vàng cam, về cơ bản là chì monoxit, được sử dụng trong thực hành dân gian của người Dominica và các cộng đồng Caribe khác như một chất khử mùi, chống nấm và điều trị vết thương.</summary>
+    <content type="text">Litargirio là một loại bột màu vàng cam, về cơ bản là chì monoxit, được sử dụng trong thực hành dân gian của người Dominica và các cộng đồng Caribe khác như một chất khử mùi, chống nấm và điều trị vết thương.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Pay-loo-ah và ba-baw-san là gì và tại sao chúng gây ngộ độc chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Pay-loo-ah và ba-baw-san là các phương thuốc truyền thống được dùng cho trẻ nhỏ để trị sốt, phát ban và đau bụng; một số chế phẩm có chứa chì, và bệnh nhân là trẻ sơ sinh.</summary>
+    <content type="text">Pay-loo-ah và ba-baw-san là các phương thuốc truyền thống được dùng cho trẻ nhỏ để trị sốt, phát ban và đau bụng; một số chế phẩm có chứa chì, và bệnh nhân là trẻ sơ sinh.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Sindoor là gì và khi nào nó có thể chứa chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-sindoor-and-when-can-it-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-sindoor-and-when-can-it-contain-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Sindoor là loại bột màu đỏ được bôi ở đường rẽ ngôi tóc, theo truyền thống được phụ nữ Hindu và một số phụ nữ Sikh đã kết hôn sử dụng; một số sản phẩm đạt được màu sắc này bằng các hợp chất chì ở nồng độ rất cao.</summary>
+    <content type="text">Sindoor là loại bột màu đỏ được bôi ở đường rẽ ngôi tóc, theo truyền thống được phụ nữ Hindu và một số phụ nữ Sikh đã kết hôn sử dụng; một số sản phẩm đạt được màu sắc này bằng các hợp chất chì ở nồng độ rất cao.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Surma là gì và làm thế nào nó có thể khiến trẻ em tiếp xúc với chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-surma-and-how-can-it-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-surma-and-how-can-it-expose-children-to-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Surma là một loại mỹ phẩm trang điểm mắt truyền thống, còn được gọi là kohl hoặc kajal, trong một số công thức được làm từ chì sunfua; khi bôi cho trẻ em, nó xâm nhập vào miệng qua tay, nước mắt và việc dụi mắt.</summary>
+    <content type="text">Surma là một loại mỹ phẩm trang điểm mắt truyền thống, còn được gọi là kohl hoặc kajal, trong một số công thức được làm từ chì sunfua; khi bôi cho trẻ em, nó xâm nhập vào miệng qua tay, nước mắt và việc dụi mắt.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Cha mẹ nên kiểm tra chì như thế nào đối với cũi hoặc ghế ăn dặm cũ?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Xác định nhà sản xuất và kiểu máy, tìm kiếm các thông báo thu hồi, kiểm tra sơn và phần cứng, đồng thời tránh xa các đồ nội thất được sơn không rõ nguồn gốc, cũ hoặc bị hư hỏng mà trẻ có thể gặm.</summary>
+    <content type="text">Xác định nhà sản xuất và kiểu máy, tìm kiếm các thông báo thu hồi, kiểm tra sơn và phần cứng, đồng thời tránh xa các đồ nội thất được sơn không rõ nguồn gốc, cũ hoặc bị hư hỏng mà trẻ có thể gặm.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì có thể di chuyển từ hộp đựng thực phẩm bằng nhựa vào thực phẩm nóng không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Chì không phải là thành phần bình thường của nhựa cấp thực phẩm, nhưng nhựa tái chế hoặc có sắc tố và PVC được ổn định bằng chì có thể giải phóng chì, và nhiệt, tính axit và sự mài mòn làm tăng sự di chuyển.</summary>
+    <content type="text">Chì không phải là thành phần bình thường của nhựa cấp thực phẩm, nhưng nhựa tái chế hoặc có sắc tố và PVC được ổn định bằng chì có thể giải phóng chì, và nhiệt, tính axit và sự mài mòn làm tăng sự di chuyển.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì có thể xâm nhập vào thực phẩm từ bao bì giấy và bìa cứng tái chế không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có, về nguyên tắc: sợi tái chế có thể mang chì từ mực in, chất kết dính và các mục đích sử dụng trước đó, và sự di chuyển vào thực phẩm là có thể, mặc dù sự chuyển dịch được đo lường trong bao bì tuân thủ thường rất thấp.</summary>
+    <content type="text">Có, về nguyên tắc: sợi tái chế có thể mang chì từ mực in, chất kết dính và các mục đích sử dụng trước đó, và sự di chuyển vào thực phẩm là có thể, mặc dù sự chuyển dịch được đo lường trong bao bì tuân thủ thường rất thấp.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong bia và rượu mạnh không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-beer-and-spirits/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-beer-and-spirits/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Bia và rượu mạnh có thể chứa một lượng chì vết từ nước, ngũ cốc, thiết bị và trong trường hợp chưng cất bất hợp pháp là các thiết bị chưng cất được hàn bằng chì; các sản phẩm được quản lý thường có hàm lượng thấp, trong khi rượu không chính thống là mối nguy hiểm nghiêm trọng.</summary>
+    <content type="text">Bia và rượu mạnh có thể chứa một lượng chì vết từ nước, ngũ cốc, thiết bị và trong trường hợp chưng cất bất hợp pháp là các thiết bị chưng cất được hàn bằng chì; các sản phẩm được quản lý thường có hàm lượng thấp, trong khi rượu không chính thống là mối nguy hiểm nghiêm trọng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong bột ca cao và sô-cô-la uống không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có — các sản phẩm ca cao nằm trong số các nguồn chì trong chế độ ăn uống nhất quán hơn, với chì xâm nhập chủ yếu trong quá trình lên men, sấy khô, vận chuyển và sản xuất thay vì từ chính hạt ca cao.</summary>
+    <content type="text">Có — các sản phẩm ca cao nằm trong số các nguồn chì trong chế độ ăn uống nhất quán hơn, với chì xâm nhập chủ yếu trong quá trình lên men, sấy khô, vận chuyển và sản xuất thay vì từ chính hạt ca cao.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong dầu ô liu và dầu ăn không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-olive-oil-and-cooking-oils/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-olive-oil-and-cooking-oils/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Dầu có thể mang theo chì vết từ trái cây, hạt, bụi đất và thiết bị chế biến; EU giới hạn chì trong chất béo và dầu, và lượng dùng trong nấu ăn thông thường đóng góp rất ít vào tổng lượng hấp thụ.</summary>
+    <content type="text">Dầu có thể mang theo chì vết từ trái cây, hạt, bụi đất và thiết bị chế biến; EU giới hạn chì trong chất béo và dầu, và lượng dùng trong nấu ăn thông thường đóng góp rất ít vào tổng lượng hấp thụ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong sữa, phô mai và sữa chua không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-milk-cheese-and-yoghurt/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-milk-cheese-and-yoghurt/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Sữa tươi thường có hàm lượng chì rất thấp, thường dưới ngưỡng phát hiện; phô mai và sữa chua làm cô đặc chất rắn trong sữa và bổ sung các thành phần chế biến và hương liệu có thể làm tăng nhẹ hàm lượng chì.</summary>
+    <content type="text">Sữa tươi thường có hàm lượng chì rất thấp, thường dưới ngưỡng phát hiện; phô mai và sữa chua làm cô đặc chất rắn trong sữa và bổ sung các thành phần chế biến và hương liệu có thể làm tăng nhẹ hàm lượng chì.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong ngũ cốc ăn sáng và các sản phẩm từ yến mạch không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-breakfast-cereals-and-oat-products/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-breakfast-cereals-and-oat-products/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Ngũ cốc là một nguồn chì trong chế độ ăn uống thường xuyên, ở mức thấp vì ngũ cốc được ăn hàng ngày với số lượng lớn; các sản phẩm từ yến mạch không được miễn trừ, và việc tăng cường vi chất và hương liệu bổ sung thêm các đóng góp vết của riêng chúng.</summary>
+    <content type="text">Ngũ cốc là một nguồn chì trong chế độ ăn uống thường xuyên, ở mức thấp vì ngũ cốc được ăn hàng ngày với số lượng lớn; các sản phẩm từ yến mạch không được miễn trừ, và việc tăng cường vi chất và hương liệu bổ sung thêm các đóng góp vết của riêng chúng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong các loại hạt, hạt giống và bơ đậu phộng không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Chì có thể phát hiện được ở mức thấp trong một số loại hạt, hạt giống và bơ đậu phộng, phản ánh đất và quá trình chế biến; cadmium thường là mối quan tâm lớn hơn trong danh mục này, nhưng chì vẫn tính vào tổng chế độ ăn uống.</summary>
+    <content type="text">Chì có thể phát hiện được ở mức thấp trong một số loại hạt, hạt giống và bơ đậu phộng, phản ánh đất và quá trình chế biến; cadmium thường là mối quan tâm lớn hơn trong danh mục này, nhưng chì vẫn tính vào tổng chế độ ăn uống.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Có chì trong trái cây sấy khô và đồ ăn nhẹ từ trái cây không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một lượng nhỏ chì thường được phát hiện trong trái cây sấy khô vì quá trình sấy làm cô đặc bất cứ thứ gì mà trái cây tươi và môi trường của nó đã hấp thụ; hàm lượng thay đổi rất nhiều tùy theo loại trái cây, nguồn gốc và quá trình chế biến.</summary>
+    <content type="text">Một lượng nhỏ chì thường được phát hiện trong trái cây sấy khô vì quá trình sấy làm cô đặc bất cứ thứ gì mà trái cây tươi và môi trường của nó đã hấp thụ; hàm lượng thay đổi rất nhiều tùy theo loại trái cây, nguồn gốc và quá trình chế biến.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì có thể rò rỉ từ ấm đun nước, máy pha cà phê hoặc máy pha espresso không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có, ở những nơi đồng thau hoặc mối hàn chứa chì tiếp xúc với nước nóng, đặc biệt là sau khi để lâu hoặc tẩy cặn; các thiết bị hiện đại được chế tạo tốt thường giải phóng rất ít, nhưng thiết kế và thói quen sử dụng mới là yếu tố quyết định.</summary>
+    <content type="text">Có, ở những nơi đồng thau hoặc mối hàn chứa chì tiếp xúc với nước nóng, đặc biệt là sau khi để lâu hoặc tẩy cặn; các thiết bị hiện đại được chế tạo tốt thường giải phóng rất ít, nhưng thiết kế và thói quen sử dụng mới là yếu tố quyết định.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các trường học nên xả nước hệ thống ống nước sau cuối tuần và ngày lễ như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Thực hành xả nước 3Ts của EPA làm sạch nước đọng từng vòi một — các vòi xa nhất trước, vòi phun nước và vòi bếp riêng lẻ — và ghi lại vào nhật ký.</summary>
+    <content type="text">Thực hành xả nước 3Ts của EPA làm sạch nước đọng từng vòi một — các vòi xa nhất trước, vòi phun nước và vòi bếp riêng lẻ — và ghi lại vào nhật ký.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Cần bảo trì gì cho bộ lọc loại bỏ chì tại các trung tâm chăm sóc trẻ em?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một bộ lọc đạt chuẩn chỉ bảo vệ trẻ em khi lõi lọc còn hạn sử dụng, được lắp đặt đúng cách và thực sự được sử dụng; tại trung tâm chăm sóc trẻ em, điều đó có nghĩa là phải có người chịu trách nhiệm, nhật ký theo dõi và lõi lọc dự phòng sẵn có.</summary>
+    <content type="text">Một bộ lọc đạt chuẩn chỉ bảo vệ trẻ em khi lõi lọc còn hạn sử dụng, được lắp đặt đúng cách và thực sự được sử dụng; tại trung tâm chăm sóc trẻ em, điều đó có nghĩa là phải có người chịu trách nhiệm, nhật ký theo dõi và lõi lọc dự phòng sẵn có.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Lấy mẫu nước tuần tự xác định chì trong hệ thống ống nước gia đình như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Đổ đầy một hàng chai cái này đến cái kia biến khối lượng thành khoảng cách: mỗi chai chứa nước đã đọng trong một phần đường ống xa dần.</summary>
+    <content type="text">Đổ đầy một hàng chai cái này đến cái kia biến khối lượng thành khoảng cách: mỗi chai chứa nước đã đọng trong một phần đường ống xa dần.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Lấy mẫu nước lần đầu là gì và tại sao thời gian đọng nước lại quan trọng?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Mẫu lấy lần đầu là lượng nước đầu tiên chảy ra từ vòi sau khi nó không được sử dụng; thời gian đọng nước kiểm soát lượng chì mà nước có cơ hội hấp thụ.</summary>
+    <content type="text">Mẫu lấy lần đầu là lượng nước đầu tiên chảy ra từ vòi sau khi nó không được sử dụng; thời gian đọng nước kiểm soát lượng chì mà nước có cơ hội hấp thụ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Làm thế nào một gia đình có thể đọc báo cáo về chì trong nước tính bằng microgam trên lít?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Microgam trên lít và phần tỷ là cùng một thang đo đối với nước; các điều kiện lấy mẫu đằng sau con số này cũng quan trọng như việc nó nằm trên hay dưới một tiêu chuẩn.</summary>
+    <content type="text">Microgam trên lít và phần tỷ là cùng một thang đo đối với nước; các điều kiện lấy mẫu đằng sau con số này cũng quan trọng như việc nó nằm trên hay dưới một tiêu chuẩn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các phòng thí nghiệm đo chì trong khăn lau bụi, đất và mảnh sơn như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Các phòng thí nghiệm phân hủy mẫu trong axit, sau đó đếm các nguyên tử chì bằng các thiết bị như ICP-MS; việc công nhận, các mẫu trắng và các đơn vị được báo cáo quan trọng không kém con số tiêu đề.</summary>
+    <content type="text">Các phòng thí nghiệm phân hủy mẫu trong axit, sau đó đếm các nguyên tử chì bằng các thiết bị như ICP-MS; việc công nhận, các mẫu trắng và các đơn vị được báo cáo quan trọng không kém con số tiêu đề.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì sinh khả dụng trong đất là gì và nó được đo lường như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Chì sinh khả dụng là phần chì trong đất hòa tan trong một loại dịch phòng thí nghiệm được thiết kế để bắt chước dạ dày; nó giúp các nhà đánh giá rủi ro ước tính sự hấp thụ, nhưng nó không giống với tổng lượng chì.</summary>
+    <content type="text">Chì sinh khả dụng là phần chì trong đất hòa tan trong một loại dịch phòng thí nghiệm được thiết kế để bắt chước dạ dày; nó giúp các nhà đánh giá rủi ro ước tính sự hấp thụ, nhưng nó không giống với tổng lượng chì.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Việc xử lý bằng phốt phát có thể làm giảm khả năng sinh khả dụng của chì trong đất không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc bổ sung phốt phát có thể chuyển đổi chì trong đất thành các dạng khoáng chất ít hòa tan hơn nhiều. Bằng chứng là có thật nhưng có điều kiện: liều lượng, cách trộn, hóa tính của đất và việc theo dõi sẽ quyết định liệu phương pháp này có hiệu quả tại một địa điểm cụ thể hay không.</summary>
+    <content type="text">Việc bổ sung phốt phát có thể chuyển đổi chì trong đất thành các dạng khoáng chất ít hòa tan hơn nhiều. Bằng chứng là có thật nhưng có điều kiện: liều lượng, cách trộn, hóa tính của đất và việc theo dõi sẽ quyết định liệu phương pháp này có hiệu quả tại một địa điểm cụ thể hay không.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Độ pH của đất ảnh hưởng thế nào đến khả năng hòa tan của chì đối với cây cối và trẻ em?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Đất axit làm cho chì di chuyển tự do hơn vào cây cối và nước trong đất; đất trung tính giữ chì chặt hơn. Thay đổi độ pH làm thay đổi khả năng hòa tan, không bao giờ làm thay đổi tổng lượng chì hiện có.</summary>
+    <content type="text">Đất axit làm cho chì di chuyển tự do hơn vào cây cối và nước trong đất; đất trung tính giữ chì chặt hơn. Thay đổi độ pH làm thay đổi khả năng hòa tan, không bao giờ làm thay đổi tổng lượng chì hiện có.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Loài cây nào có thể ổn định đất nhiễm chì mà không đi vào chuỗi thức ăn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Cây che phủ mặt đất dày, không ăn được có thể giữ đất nhiễm chì tại chỗ, giảm bụi và xói mòn, đồng thời ngăn trẻ em tiếp xúc với đất trần — với điều kiện không ai ăn các loại cây này và lớp phủ được bảo trì.</summary>
+    <content type="text">Cây che phủ mặt đất dày, không ăn được có thể giữ đất nhiễm chì tại chỗ, giảm bụi và xói mòn, đồng thời ngăn trẻ em tiếp xúc với đất trần — với điều kiện không ai ăn các loại cây này và lớp phủ được bảo trì.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Vải địa kỹ thuật có thể ngăn trẻ em tiếp xúc với đất nhiễm chì không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-landscape-fabric-stop-children-contacting-lead-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-landscape-fabric-stop-children-contacting-lead-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Chỉ dùng vải địa kỹ thuật là một giải pháp không triệt để. Khi được che phủ, bảo trì và kết hợp với lớp phủ, cỏ hoặc lát nền, nó có thể là một phần của rào cản; nếu để lộ thiên, nó sẽ bị rách, bong lên và để đất lọt qua.</summary>
+    <content type="text">Chỉ dùng vải địa kỹ thuật là một giải pháp không triệt để. Khi được che phủ, bảo trì và kết hợp với lớp phủ, cỏ hoặc lát nền, nó có thể là một phần của rào cản; nếu để lộ thiên, nó sẽ bị rách, bong lên và để đất lọt qua.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các luống cao nên được xây dựng như thế nào trên đất bị nhiễm chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một luống cao hoạt động bằng cách tách biệt: đất sạch bên trên, đất bị ô nhiễm bên dưới, và một rào cản cùng các thói quen ngăn không cho hai loại đất này trộn lẫn trong khi trẻ em và người làm vườn làm việc.</summary>
+    <content type="text">Một luống cao hoạt động bằng cách tách biệt: đất sạch bên trên, đất bị ô nhiễm bên dưới, và một rào cản cùng các thói quen ngăn không cho hai loại đất này trộn lẫn trong khi trẻ em và người làm vườn làm việc.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Lấy mẫu đất tổng hợp là gì và khi nào nó có thể che giấu một điểm nóng?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một mẫu tổng hợp trộn đất từ nhiều điểm thành một kết quả phòng thí nghiệm. Được sử dụng trong một khu vực đồng nhất, nó tiết kiệm chi phí một cách trung thực; được sử dụng trên các khu vực không giống nhau, nó có thể lấy trung bình một điểm nóng thành vô hình.</summary>
+    <content type="text">Một mẫu tổng hợp trộn đất từ nhiều điểm thành một kết quả phòng thí nghiệm. Được sử dụng trong một khu vực đồng nhất, nó tiết kiệm chi phí một cách trung thực; được sử dụng trên các khu vực không giống nhau, nó có thể lấy trung bình một điểm nóng thành vô hình.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các mẫu đất được thu thập như thế nào cho một cuộc điều tra về chì trong khu dân cư?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Việc lấy mẫu đất tốt cần được lên kế hoạch trước khi bắt đầu đào: nơi trẻ em chơi, nơi sơn nhỏ giọt, nơi trồng thực phẩm — được lấy mẫu riêng biệt, ở độ sâu phù hợp, với hồ sơ mà bất kỳ ai cũng có thể theo dõi.</summary>
+    <content type="text">Việc lấy mẫu đất tốt cần được lên kế hoạch trước khi bắt đầu đào: nơi trẻ em chơi, nơi sơn nhỏ giọt, nơi trồng thực phẩm — được lấy mẫu riêng biệt, ở độ sâu phù hợp, với hồ sơ mà bất kỳ ai cũng có thể theo dõi.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Thanh tra viên chì tìm kiếm điều gì mà bộ dụng cụ kiểm tra tại nhà không thể hiển thị?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một bộ dụng cụ tại nhà trả lời một lần quẹt trên một bề mặt. Một thanh tra viên đọc toàn bộ tòa nhà: mọi lớp, mọi bề mặt ma sát, bụi, đất và mô hình kết nối chúng.</summary>
+    <content type="text">Một bộ dụng cụ tại nhà trả lời một lần quẹt trên một bề mặt. Một thanh tra viên đọc toàn bộ tòa nhà: mọi lớp, mọi bề mặt ma sát, bụi, đất và mô hình kết nối chúng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Đánh giá rủi ro chì là gì và nó khác với kiểm tra như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Kiểm tra giúp tìm ra vị trí có sơn chì. Đánh giá rủi ro giúp tìm ra nơi chì có khả năng tiếp cận trẻ em — sơn bị hư hỏng, bụi và đất — và những việc cần làm trước tiên.</summary>
+    <content type="text">Kiểm tra giúp tìm ra vị trí có sơn chì. Đánh giá rủi ro giúp tìm ra nơi chì có khả năng tiếp cận trẻ em — sơn bị hư hỏng, bụi và đất — và những việc cần làm trước tiên.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Bụi chì từ công trình cải tạo nhà hàng xóm có thể bay vào nhà bạn không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có — qua cửa sổ mở, trên giày dép, quần áo và dưới dạng bụi lắng đọng trên lối đi, vườn tược và thiết bị vui chơi. Những gì nhà thầu của hàng xóm làm không tốt có thể trở thành bụi trên sàn nhà bạn.</summary>
+    <content type="text">Có — qua cửa sổ mở, trên giày dép, quần áo và dưới dạng bụi lắng đọng trên lối đi, vườn tược và thiết bị vui chơi. Những gì nhà thầu của hàng xóm làm không tốt có thể trở thành bụi trên sàn nhà bạn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Máy lọc không khí HEPA được sử dụng như thế nào trong công việc liên quan đến chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Máy lọc không khí kéo không khí trong phòng qua bộ lọc HEPA và trả lại không khí sạch hơn. Trong công việc liên quan đến chì, nó hỗ trợ việc ngăn chặn và làm sạch — nó không bao giờ thay thế cả hai.</summary>
+    <content type="text">Máy lọc không khí kéo không khí trong phòng qua bộ lọc HEPA và trả lại không khí sạch hơn. Trong công việc liên quan đến chì, nó hỗ trợ việc ngăn chặn và làm sạch — nó không bao giờ thay thế cả hai.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Áp suất âm có tác dụng gì trong quá trình xử lý chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-does-negative-pressure-do-during-lead-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-does-negative-pressure-do-during-lead-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Áp suất âm làm cho không khí chảy vào khu vực làm việc thay vì chảy ra ngoài, vì vậy bụi chì bị kéo về phía khí thải đã lọc thay vì bị đẩy vào phần còn lại của tòa nhà.</summary>
+    <content type="text">Áp suất âm làm cho không khí chảy vào khu vực làm việc thay vì chảy ra ngoài, vì vậy bụi chì bị kéo về phía khí thải đã lọc thay vì bị đẩy vào phần còn lại của tòa nhà.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các nhà thầu thiết lập khu vực ngăn chặn cho công việc sơn chì ngoại thất như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Ngăn chặn ngoại thất bao gồm tấm phủ mặt đất, ranh giới và kỷ luật: hứng mọi thứ rơi xuống, ngăn người vào và ngăn gió phát tán bụi.</summary>
+    <content type="text">Ngăn chặn ngoại thất bao gồm tấm phủ mặt đất, ranh giới và kỷ luật: hứng mọi thứ rơi xuống, ngăn người vào và ngăn gió phát tán bụi.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Thực hành công việc an toàn với chì để thay thế cửa sổ cũ là gì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Thay thế cửa sổ làm xáo trộn chính các bộ phận có khả năng chứa sơn chì và bụi chì nhất. Thực hành an toàn với chì ngăn chặn bụi đó, tháo dỡ các bộ phận một cách nhẹ nhàng và chứng minh căn phòng sạch sẽ sau đó.</summary>
+    <content type="text">Thay thế cửa sổ làm xáo trộn chính các bộ phận có khả năng chứa sơn chì và bụi chì nhất. Thực hành an toàn với chì ngăn chặn bụi đó, tháo dỡ các bộ phận một cách nhẹ nhàng và chứng minh căn phòng sạch sẽ sau đó.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Lò sưởi củi hoặc lò sưởi trong nhà có thể làm phát tán bụi chì từ tro gỗ sơn không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Đốt gỗ sơn không tiêu diệt được chì. Chì kết thúc trong khói, trong tro và trong bụi mà tro trở thành khi nó được xúc, làm đổ hoặc rải trên vườn.</summary>
+    <content type="text">Đốt gỗ sơn không tiêu diệt được chì. Chì kết thúc trong khói, trong tro và trong bụi mà tro trở thành khi nó được xúc, làm đổ hoặc rải trên vườn.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chì có thể tích tụ trong rãnh cửa sổ ngay cả khi lớp sơn trông vẫn còn nguyên vẹn không?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Có. Rãnh cửa — khe nơi đặt khung cửa sổ — thu gom bụi từ ma sát, thời tiết và không khí ngoài trời, và nó có thể chứa mức bụi chì cao nhất trong phòng trong khi lớp sơn tường trông vẫn hoàn hảo.</summary>
+    <content type="text">Có. Rãnh cửa — khe nơi đặt khung cửa sổ — thu gom bụi từ ma sát, thời tiết và không khí ngoài trời, và nó có thể chứa mức bụi chì cao nhất trong phòng trong khi lớp sơn tường trông vẫn hoàn hảo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Người mua nhà nên hỏi gì về chì trong đất, không chỉ là sơn?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Người mua thường hỏi về sơn mà quên mất sân vườn. Chì trong đất quyết định nơi trẻ em có thể chơi, nơi rau có thể phát triển và chi phí làm sạch trong tương lai có thể là bao nhiêu, vì vậy nó xứng đáng có những câu hỏi riêng.</summary>
+    <content type="text">Người mua thường hỏi về sơn mà quên mất sân vườn. Chì trong đất quyết định nơi trẻ em có thể chơi, nơi rau có thể phát triển và chi phí làm sạch trong tương lai có thể là bao nhiêu, vì vậy nó xứng đáng có những câu hỏi riêng.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Người thuê nhà có thể ghi lại tình trạng sơn bong tróc cho chủ nhà hoặc thanh tra viên như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một bức ảnh có ghi ngày tháng, vị trí được đo đạc và yêu cầu bằng văn bản sẽ biến một lời phàn nàn thành một hồ sơ. Những người thuê nhà ghi lại tình trạng sơn bong tróc một cách cẩn thận sẽ giúp chủ nhà hoặc thanh tra viên hành động dễ dàng hơn nhiều.</summary>
+    <content type="text">Một bức ảnh có ghi ngày tháng, vị trí được đo đạc và yêu cầu bằng văn bản sẽ biến một lời phàn nàn thành một hồ sơ. Những người thuê nhà ghi lại tình trạng sơn bong tróc một cách cẩn thận sẽ giúp chủ nhà hoặc thanh tra viên hành động dễ dàng hơn nhiều.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Chủ nhà nên lưu giữ những hồ sơ nào sau khi xử lý chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-records-should-a-homeowner-keep-after-lead-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-records-should-a-homeowner-keep-after-lead-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Sau khi xử lý, các giấy tờ này là một phần của sự bảo vệ. Chúng chứng minh những gì đã được thực hiện, ở đâu, bởi ai và liệu ngôi nhà có vượt qua bước nghiệm thu hay không — cho gia đình, cho những người thợ trong tương lai và cho chủ sở hữu tiếp theo.</summary>
+    <content type="text">Sau khi xử lý, các giấy tờ này là một phần của sự bảo vệ. Chúng chứng minh những gì đã được thực hiện, ở đâu, bởi ai và liệu ngôi nhà có vượt qua bước nghiệm thu hay không — cho gia đình, cho những người thợ trong tương lai và cho chủ sở hữu tiếp theo.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Ổn định sơn là gì và nó khác với loại bỏ như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Ổn định sơn sửa chữa và sơn lại bề mặt bị xuống cấp để nó ngừng tạo ra bụi. Loại bỏ giúp loại bỏ vĩnh viễn mối nguy hiểm từ chì. Cả hai đều có vai trò riêng; nhầm lẫn giữa chúng dẫn đến những kỳ vọng sai lầm và giấy tờ sai lệch.</summary>
+    <content type="text">Ổn định sơn sửa chữa và sơn lại bề mặt bị xuống cấp để nó ngừng tạo ra bụi. Loại bỏ giúp loại bỏ vĩnh viễn mối nguy hiểm từ chì. Cả hai đều có vai trò riêng; nhầm lẫn giữa chúng dẫn đến những kỳ vọng sai lầm và giấy tờ sai lệch.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Một gia đình nên chuẩn bị phòng như thế nào trước khi ổn định sơn chì?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Sự chuẩn bị tốt quyết định việc ổn định sơn có ngăn chặn được bụi chì hay làm phát tán nó khắp nhà. Phần việc của gia đình chủ yếu được thực hiện trước khi công nhân đến: dọn trống, che phủ, bịt kín và giữ trẻ em ở bên ngoài.</summary>
+    <content type="text">Sự chuẩn bị tốt quyết định việc ổn định sơn có ngăn chặn được bụi chì hay làm phát tán nó khắp nhà. Phần việc của gia đình chủ yếu được thực hiện trước khi công nhân đến: dọn trống, che phủ, bịt kín và giữ trẻ em ở bên ngoài.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các bề mặt ma sát trên cửa ra vào và cửa sổ tạo ra bụi chì như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một cánh cửa bị kẹt, một ngăn kéo bị rít, một cửa sổ bị rung lắc trong khung: mỗi chuyển động đều có thể bào mòn lớp sơn chì cũ thành bụi mịn, lắng đọng ở những nơi trẻ em bò và chơi đùa.</summary>
+    <content type="text">Một cánh cửa bị kẹt, một ngăn kéo bị rít, một cửa sổ bị rung lắc trong khung: mỗi chuyển động đều có thể bào mòn lớp sơn chì cũ thành bụi mịn, lắng đọng ở những nơi trẻ em bò và chơi đùa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Những rủi ro về chì nào có thể ẩn giấu trong một ngôi nhà được xây dựng sau khi sơn chì bị cấm?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một ngôi nhà mới hơn loại bỏ một nguồn nổi tiếng — sơn chì cũ — nhưng không phải mọi nguồn. Đất, phụ kiện nước, sản phẩm nhập khẩu, sở thích và bụi mang từ nơi khác đến vẫn có thể đưa chì vào nhà.</summary>
+    <content type="text">Một ngôi nhà mới hơn loại bỏ một nguồn nổi tiếng — sơn chì cũ — nhưng không phải mọi nguồn. Đất, phụ kiện nước, sản phẩm nhập khẩu, sở thích và bụi mang từ nơi khác đến vẫn có thể đưa chì vào nhà.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Y tá trường học có thể theo dõi kết quả chì trong máu cao như thế nào?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Một y tá trường học biết về kết quả chì trong máu cao của một đứa trẻ đóng vai trò kết nối giữa gia đình, bác sĩ lâm sàng và sở y tế. Công việc của y tá là kết nối và theo dõi: xác nhận, giới thiệu, ghi lại và tiếp tục kiểm tra xem mỗi bước đã được thực hiện hay chưa.</summary>
+    <content type="text">Một y tá trường học biết về kết quả chì trong máu cao của một đứa trẻ đóng vai trò kết nối giữa gia đình, bác sĩ lâm sàng và sở y tế. Công việc của y tá là kết nối và theo dõi: xác nhận, giới thiệu, ghi lại và tiếp tục kiểm tra xem mỗi bước đã được thực hiện hay chưa.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
+  <entry>
+    <title>Các trung tâm chăm sóc trẻ em cần hoàn thành những kiểm tra chì nào trước khi cấp phép?</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Trước khi đứa trẻ đầu tiên đến, một trung tâm chăm sóc trẻ em có thể kiểm tra sơn, bụi, nước và đất của mình, đồng thời ghi lại những gì đã tìm thấy. Các quy định cấp phép khác nhau tùy theo từng địa phương, nhưng những câu hỏi về chì mà một người điều hành cẩn thận đặt ra thì hầu như giống nhau ở mọi nơi.</summary>
+    <content type="text">Trước khi đứa trẻ đầu tiên đến, một trung tâm chăm sóc trẻ em có thể kiểm tra sơn, bụi, nước và đất của mình, đồng thời ghi lại những gì đã tìm thấy. Các quy định cấp phép khác nhau tùy theo từng địa phương, nhưng những câu hỏi về chì mà một người điều hành cẩn thận đặt ra thì hầu như giống nhau ở mọi nơi.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
   <entry>
     <title>Cha mẹ nên hỏi những câu hỏi gì khi cuộc điều tra môi trường không tìm thấy nguồn chì?</title>
     <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />
@@ -5173,8 +6223,8 @@
     <id>https://leadfreegeneration.org/vi/updates/how-is-lead-free-generation-organization-governed/</id>
     <published>2026-12-21T00:00:00+00:00</published>
     <updated>2026-12-21T00:00:00+00:00</updated>
-    <summary>Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</summary>
-    <content type="text">Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</content>
+    <summary>Bài này nói thẳng ai quyết định việc gì hiện nay, và những cấu trúc quản trị nào chưa tồn tại.</summary>
+    <content type="text">Bài này nói thẳng ai quyết định việc gì hiện nay, và những cấu trúc quản trị nào chưa tồn tại.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>
@@ -6321,8 +7371,8 @@
     <id>https://leadfreegeneration.org/vi/updates/how-can-parent-associations-and-community-health-volunteers-partner-with-lead-free-generation-organization/</id>
     <published>2026-12-21T00:00:00+00:00</published>
     <updated>2026-12-21T00:00:00+00:00</updated>
-    <summary>Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</summary>
-    <content type="text">Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</content>
+    <summary>Hội phụ huynh mang mạng lưới cổng trường; tình nguyện viên y tế cộng đồng mang chuyến thăm hộ gia đình. Cả hai có thể tìm hiểu hợp tác với Lead-Free Generation Organization qua email.</summary>
+    <content type="text">Hội phụ huynh mang mạng lưới cổng trường; tình nguyện viên y tế cộng đồng mang chuyến thăm hộ gia đình. Cả hai có thể tìm hiểu hợp tác với Lead-Free Generation Organization qua email.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>
@@ -6363,8 +7413,8 @@
     <id>https://leadfreegeneration.org/vi/updates/is-lead-free-generation-organization-a-registered-nonprofit/</id>
     <published>2026-12-21T00:00:00+00:00</published>
     <updated>2026-12-21T00:00:00+00:00</updated>
-    <summary>Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</summary>
-    <content type="text">Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</content>
+    <summary>Không. Lead-Free Generation Organization chưa đăng ký là tổ chức phi lợi nhuận độc lập ở bất kỳ quốc gia nào; đây là chương trình do Chi nhánh TP.</summary>
+    <content type="text">Không. Lead-Free Generation Organization chưa đăng ký là tổ chức phi lợi nhuận độc lập ở bất kỳ quốc gia nào; đây là chương trình do Chi nhánh TP.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>
@@ -8309,8 +9359,8 @@
     <id>https://leadfreegeneration.org/vi/updates/how-can-companies-partner-with-lead-free-generation-organization/</id>
     <published>2026-12-20T00:00:00+00:00</published>
     <updated>2026-12-20T00:00:00+00:00</updated>
-    <summary>Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</summary>
-    <content type="text">Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</content>
+    <summary>Doanh nghiệp có thể hợp tác qua hợp tác thực tế, bằng văn bản, dựa trên sản phẩm bàn giao — sản phẩm và nơi làm việc an toàn hơn, học tập cho nhân viên, kiểm tra chuỗi cung ứng, tài liệu cộng đồng và hỗ trợ kỹ thuật — theo điều khoản trung thực: tổ chức chưa đăng ký độc lập, chưa thể nhận quyên góp hay tài trợ trực tiếp, và hiện chưa có đối tác thí điểm nào đã ký.</summary>
+    <content type="text">Doanh nghiệp có thể hợp tác qua hợp tác thực tế, bằng văn bản, dựa trên sản phẩm bàn giao — sản phẩm và nơi làm việc an toàn hơn, học tập cho nhân viên, kiểm tra chuỗi cung ứng, tài liệu cộng đồng và hỗ trợ kỹ thuật — theo điều khoản trung thực: tổ chức chưa đăng ký độc lập, chưa thể nhận quyên góp hay tài trợ trực tiếp, và hiện chưa có đối tác thí điểm nào đã ký.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>
@@ -8323,8 +9373,8 @@
     <id>https://leadfreegeneration.org/vi/updates/how-can-schools-partner-with-lead-free-generation-organization/</id>
     <published>2026-12-20T00:00:00+00:00</published>
     <updated>2026-12-20T00:00:00+00:00</updated>
-    <summary>Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</summary>
-    <content type="text">Lead-Free Generation — Keeping Lead Out of Children's Blood, chương trình bảo vệ trẻ em khỏi độc chì qua thông tin và giáo dục, do Giáo sư Dương Văn Sinh sáng lập.</content>
+    <summary>Trường học có thể tìm hiểu hợp tác bằng cách viết thư tới contact@leadfreegeneration.org.</summary>
+    <content type="text">Trường học có thể tìm hiểu hợp tác bằng cách viết thư tới contact@leadfreegeneration.org.</content>
     <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
     <category term="Ngộ độc chì ở trẻ em" />
   </entry>

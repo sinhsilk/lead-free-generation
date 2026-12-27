@@ -1,17 +1,815 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ar">
   <title>Lead-Free Generation Organization — التحديثات</title>
-  <subtitle>تسعمائة وستة وعشرون مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
+  <subtitle>ألف وواحد مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</subtitle>
   <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/" />
   <link href="https://leadfreegeneration.org/ar/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ar/atom.xml</id>
-  <updated>2026-12-26T00:00:00+00:00</updated>
+  <updated>2026-12-27T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="تسمم الأطفال بالرصاص" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>ما هي مخاطر الرصاص التي يواجهها فنانو الزجاج المعشق من قضبان الرصاص واللحام؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-do-stained-glass-artists-face-from-lead-came-and-solder/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يتم التعامل مع قضبان الرصاص ولحام الرصاص على مسافة ذراع لساعات، لذا فإن التلامس اليدوي وغبار الورشة يهمان أكثر من الأبخرة بالنسبة لمعظم فناني الزجاج المعشق.</summary>
+    <content type="text">يتم التعامل مع قضبان الرصاص ولحام الرصاص على مسافة ذراع لساعات، لذا فإن التلامس اليدوي وغبار الورشة يهمان أكثر من الأبخرة بالنسبة لمعظم فناني الزجاج المعشق.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي مخاطر الرصاص التي يواجهها صانعو الفخار في الورش الصغيرة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-do-pottery-glazers-face-in-small-workshops/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تنتقل مركبات الرصاص في الطلاء الزجاجي إلى الهواء كمسحوق جاف وتستقر كغبار على المقاعد والأرضيات والأيدي في ورش الفخار الصغيرة.</summary>
+    <content type="text">تنتقل مركبات الرصاص في الطلاء الزجاجي إلى الهواء كمسحوق جاف وتستقر كغبار على المقاعد والأرضيات والأيدي في ورش الفخار الصغيرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يؤدي حرق الكابلات في النفايات الإلكترونية إلى انبعاث الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-cable-burning-in-electronic-waste-release-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-cable-burning-in-electronic-waste-release-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يؤدي حرق عزل الكابلات لاستعادة النحاس إلى تحويل مثبتات الرصاص وبقايا اللحام إلى دخان ورماد وتربة ملوثة حول مكان الحريق.</summary>
+    <content type="text">يؤدي حرق عزل الكابلات لاستعادة النحاس إلى تحويل مثبتات الرصاص وبقايا اللحام إلى دخان ورماد وتربة ملوثة حول مكان الحريق.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي مخاطر الرصاص التي يواجهها عمال الخردة عند قطع الفولاذ المطلي بالمشعل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-do-scrap-metal-workers-face-when-torch-cutting-painted-steel/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>في ساحات الخردة، عادة ما يكون تاريخ طلاء الفولاذ الوارد غير معروف، لذا يجب التعامل مع قطع المعدن المطلي بالمشعل كعمل رصاص محتمل حتى يتم تقييمه.</summary>
+    <content type="text">في ساحات الخردة، عادة ما يكون تاريخ طلاء الفولاذ الوارد غير معروف، لذا يجب التعامل مع قطع المعدن المطلي بالمشعل كعمل رصاص محتمل حتى يتم تقييمه.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي مخاطر الرصاص الناتجة عن تنظيف مصيدة الرصاص في ميدان الرماية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-come-from-cleaning-a-shooting-range-backstop/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يؤدي تنظيف المصيدة إلى إثارة أكثر الرصاص تركيزاً في المبنى، لذا فهو غالباً ما يكون الوظيفة الأكثر تعرضاً للخطر في الميدان.</summary>
+    <content type="text">يؤدي تنظيف المصيدة إلى إثارة أكثر الرصاص تركيزاً في المبنى، لذا فهو غالباً ما يكون الوظيفة الأكثر تعرضاً للخطر في الميدان.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يجب أن تتحكم ميادين الرماية الداخلية في غبار الرصاص والتهوية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-should-indoor-firing-ranges-control-lead-dust-and-ventilation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تعمل تهوية الميدان الجيدة على تحريك الهواء في اتجاه واحد، بعيداً عن وجوه الرماة، ويتم قياسها بانتظام بدلاً من الاكتفاء بالاعتماد على الأوراق.</summary>
+    <content type="text">تعمل تهوية الميدان الجيدة على تحريك الهواء في اتجاه واحد، بعيداً عن وجوه الرماة، ويتم قياسها بانتظام بدلاً من الاكتفاء بالاعتماد على الأوراق.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي مخاطر الرصاص التي يواجهها مدربو ميادين الرماية الداخلية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-do-indoor-shooting-range-instructors-face/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يقف المدربون في أقرب نقطة من إطلاق النار الخاص بالآخرين لأطول ساعات، لذا فإن تعرضهم للرصاص عادة ما يكون أعلى من الرماة العرضيين.</summary>
+    <content type="text">يقف المدربون في أقرب نقطة من إطلاق النار الخاص بالآخرين لأطول ساعات، لذا فإن تعرضهم للرصاص عادة ما يكون أعلى من الرماة العرضيين.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف توقف تنبيهات الاستيراد الأغذية ومستحضرات التجميل الملوثة بالرصاص عند الحدود؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-import-alerts-stop-lead-contaminated-food-and-cosmetics-at-borders/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تسمح تنبيهات الاستيراد لمسؤولي الحدود باحتجاز منتجات الشركات المدرجة دون فحص كل شحنة، مما ينقل عبء الإثبات إلى المستورد حتى يتم إثبات الامتثال.</summary>
+    <content type="text">تسمح تنبيهات الاستيراد لمسؤولي الحدود باحتجاز منتجات الشركات المدرجة دون فحص كل شحنة، مما ينقل عبء الإثبات إلى المستورد حتى يتم إثبات الامتثال.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن للمستهلكين التحقق مما إذا كانت التوابل قد خضعت لاختبار الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>لا يمكنك اختبار التوابل في المطبخ؛ يمكنك طلب أدلة مخبرية على مستوى الدفعة، والتحقق من عمليات الاستدعاء وتنبيهات الاستيراد، وتفضيل العلامات التجارية التي تنشر نتائج الاختبارات.</summary>
+    <content type="text">لا يمكنك اختبار التوابل في المطبخ؛ يمكنك طلب أدلة مخبرية على مستوى الدفعة، والتحقق من عمليات الاستدعاء وتنبيهات الاستيراد، وتفضيل العلامات التجارية التي تنشر نتائج الاختبارات.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يوجد الرصاص في كريمات تفتيح البشرة المستوردة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-be-present-in-imported-skin-lightening-creams/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-be-present-in-imported-skin-lightening-creams/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم. الزئبق هو المكون سيئ السمعة في كريمات تفتيح البشرة، لكن المنظمين يجدون أيضاً الرصاص في بعض المنتجات المستوردة، إلى جانب ملصقات مفقودة ومكونات دوائية غير معتمدة.</summary>
+    <content type="text">نعم. الزئبق هو المكون سيئ السمعة في كريمات تفتيح البشرة، لكن المنظمين يجدون أيضاً الرصاص في بعض المنتجات المستوردة، إلى جانب ملصقات مفقودة ومكونات دوائية غير معتمدة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو &quot;litargirio&quot; وكيف يُستخدم في العلاجات الشعبية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>&quot;litargirio&quot; هو مسحوق أصفر برتقالي، وهو في الأساس أول أكسيد الرصاص، يُستخدم في الممارسات الشعبية الدومينيكية وغيرها من ممارسات الكاريبي كمزيل للعرق ومضاد للفطريات وعلاج للجروح.</summary>
+    <content type="text">&quot;litargirio&quot; هو مسحوق أصفر برتقالي، وهو في الأساس أول أكسيد الرصاص، يُستخدم في الممارسات الشعبية الدومينيكية وغيرها من ممارسات الكاريبي كمزيل للعرق ومضاد للفطريات وعلاج للجروح.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هما &quot;pay-loo-ah&quot; و &quot;ba-baw-san&quot; ولماذا تسببا في التسمم بالرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يعد &quot;pay-loo-ah&quot; و &quot;ba-baw-san&quot; من العلاجات التقليدية التي تُعطى للأطفال الصغار لعلاج الحمى والطفح الجلدي والمغص؛ وتحتوي بعض المستحضرات على الرصاص، والمرضى هم من الرضع.</summary>
+    <content type="text">يعد &quot;pay-loo-ah&quot; و &quot;ba-baw-san&quot; من العلاجات التقليدية التي تُعطى للأطفال الصغار لعلاج الحمى والطفح الجلدي والمغص؛ وتحتوي بعض المستحضرات على الرصاص، والمرضى هم من الرضع.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو السندور ومتى يمكن أن يحتوي على الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-sindoor-and-when-can-it-contain-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-sindoor-and-when-can-it-contain-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>السندور هو المسحوق الأحمر الذي يوضع في فرق الشعر، تقليدياً من قبل النساء الهندوسيات وبعض النساء السيخيات؛ بعض المنتجات تحقق اللون بمركبات الرصاص بتركيزات عالية جداً.</summary>
+    <content type="text">السندور هو المسحوق الأحمر الذي يوضع في فرق الشعر، تقليدياً من قبل النساء الهندوسيات وبعض النساء السيخيات؛ بعض المنتجات تحقق اللون بمركبات الرصاص بتركيزات عالية جداً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو السرمة وكيف يمكن أن يعرض الأطفال للرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-surma-and-how-can-it-expose-children-to-lead/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-surma-and-how-can-it-expose-children-to-lead/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>السرمة هو مستحضر تجميل تقليدي للعين، يسمى أيضاً الكحل أو الكاجال، والذي يصنع في بعض تركيباته من كبريتيد الرصاص؛ وعند وضعه للأطفال، يصل إلى أفواههم عبر اليدين والدموع والفرك.</summary>
+    <content type="text">السرمة هو مستحضر تجميل تقليدي للعين، يسمى أيضاً الكحل أو الكاجال، والذي يصنع في بعض تركيباته من كبريتيد الرصاص؛ وعند وضعه للأطفال، يصل إلى أفواههم عبر اليدين والدموع والفرك.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي فحوصات الرصاص التي يجب على الآباء إجراؤها عند شراء سرير أطفال أو كرسي مرتفع مستعمل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>حدد الشركة المصنعة والطراز، وابحث عن عمليات الاستدعاء، وافحص الطلاء والأجزاء المعدنية، وابتعد عن الأثاث المطلي غير القابل للتحديد أو القديم أو التالف الذي قد يمضغه الطفل.</summary>
+    <content type="text">حدد الشركة المصنعة والطراز، وابحث عن عمليات الاستدعاء، وافحص الطلاء والأجزاء المعدنية، وابتعد عن الأثاث المطلي غير القابل للتحديد أو القديم أو التالف الذي قد يمضغه الطفل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن ينتقل الرصاص من حاويات الطعام البلاستيكية إلى الطعام الساخن؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الرصاص ليس مكوناً طبيعياً للبلاستيك المخصص للطعام، ولكن البلاستيك المعاد تدويره أو المصبوغ وPVC المثبت بالرصاص يمكن أن يطلق الرصاص، وتزيد الحرارة والحموضة والتآكل من الهجرة.</summary>
+    <content type="text">الرصاص ليس مكوناً طبيعياً للبلاستيك المخصص للطعام، ولكن البلاستيك المعاد تدويره أو المصبوغ وPVC المثبت بالرصاص يمكن أن يطلق الرصاص، وتزيد الحرارة والحموضة والتآكل من الهجرة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يدخل الرصاص إلى الطعام من الورق والكرتون المعاد تدويره؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم، من حيث المبدأ: يمكن للألياف المعاد تدويرها أن تحمل الرصاص من الأحبار والمواد اللاصقة والاستخدامات السابقة، ومن الممكن حدوث هجرة إلى الطعام، على الرغم من أن الانتقال المقاس في العبوات المتوافقة عادة ما يكون منخفضاً جداً.</summary>
+    <content type="text">نعم، من حيث المبدأ: يمكن للألياف المعاد تدويرها أن تحمل الرصاص من الأحبار والمواد اللاصقة والاستخدامات السابقة، ومن الممكن حدوث هجرة إلى الطعام، على الرغم من أن الانتقال المقاس في العبوات المتوافقة عادة ما يكون منخفضاً جداً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في البيرة والمشروبات الروحية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-beer-and-spirits/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-beer-and-spirits/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يمكن أن تحتوي البيرة والمشروبات الروحية على آثار من الرصاص من الماء والحبوب والمعدات، وفي حالة التقطير غير المشروع، من أجهزة التقطير الملحومة بالرصاص؛ وعادة ما تكون المنتجات الخاضعة للرقابة منخفضة المحتوى، بينما تُعد المشروبات الروحية غير الرسمية هي الخطر الجسيم.</summary>
+    <content type="text">يمكن أن تحتوي البيرة والمشروبات الروحية على آثار من الرصاص من الماء والحبوب والمعدات، وفي حالة التقطير غير المشروع، من أجهزة التقطير الملحومة بالرصاص؛ وعادة ما تكون المنتجات الخاضعة للرقابة منخفضة المحتوى، بينما تُعد المشروبات الروحية غير الرسمية هي الخطر الجسيم.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في مسحوق الكاكاو وشوكولاتة الشرب؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم - تعد منتجات الكاكاو من بين مصادر الرصاص الغذائية الأكثر ثباتاً، حيث يدخل الرصاص بشكل رئيسي أثناء التخمير، والتجفيف، والنقل، والتصنيع بدلاً من الحبة نفسها.</summary>
+    <content type="text">نعم - تعد منتجات الكاكاو من بين مصادر الرصاص الغذائية الأكثر ثباتاً، حيث يدخل الرصاص بشكل رئيسي أثناء التخمير، والتجفيف، والنقل، والتصنيع بدلاً من الحبة نفسها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في زيت الزيتون وزيوت الطهي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-olive-oil-and-cooking-oils/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-olive-oil-and-cooking-oils/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يمكن أن تحمل الزيوت آثاراً من الرصاص من الفاكهة، والبذور، وغبار التربة، ومعدات المعالجة؛ يضع الاتحاد الأوروبي حداً أقصى للرصاص في الدهون والزيوت، وتساهم الكميات العادية المستخدمة في الطهي بالقليل في إجمالي المدخول.</summary>
+    <content type="text">يمكن أن تحمل الزيوت آثاراً من الرصاص من الفاكهة، والبذور، وغبار التربة، ومعدات المعالجة؛ يضع الاتحاد الأوروبي حداً أقصى للرصاص في الدهون والزيوت، وتساهم الكميات العادية المستخدمة في الطهي بالقليل في إجمالي المدخول.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في الحليب والجبن والزبادي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-milk-cheese-and-yoghurt/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-milk-cheese-and-yoghurt/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>عادة ما يحتوي الحليب السادة على مستويات منخفضة جداً من الرصاص، وغالباً ما تكون أقل من حد الكشف؛ بينما تعمل الجبن والزبادي على تركيز المواد الصلبة في الحليب وإضافة مكونات معالجة ومنكهات قد ترفع المستويات بشكل طفيف.</summary>
+    <content type="text">عادة ما يحتوي الحليب السادة على مستويات منخفضة جداً من الرصاص، وغالباً ما تكون أقل من حد الكشف؛ بينما تعمل الجبن والزبادي على تركيز المواد الصلبة في الحليب وإضافة مكونات معالجة ومنكهات قد ترفع المستويات بشكل طفيف.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في حبوب الإفطار ومنتجات الشوفان؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-breakfast-cereals-and-oat-products/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-breakfast-cereals-and-oat-products/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تعد الحبوب مصدراً روتينياً منخفض المستوى للرصاص الغذائي لأن الحبوب تؤكل يومياً وبكميات كبيرة؛ ومنتجات الشوفان ليست مستثناة، وتضيف عمليات التدعيم والمنكهات مساهماتها الخاصة من الآثار.</summary>
+    <content type="text">تعد الحبوب مصدراً روتينياً منخفض المستوى للرصاص الغذائي لأن الحبوب تؤكل يومياً وبكميات كبيرة؛ ومنتجات الشوفان ليست مستثناة، وتضيف عمليات التدعيم والمنكهات مساهماتها الخاصة من الآثار.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في المكسرات والبذور وزبدة الفول السوداني؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الرصاص قابل للكشف بمستويات منخفضة في بعض المكسرات والبذور وزبدة الفول السوداني، مما يعكس التربة وعمليات التصنيع؛ غالباً ما يكون الكادميوم هو مصدر القلق الأكبر في هذه الفئة، لكن الرصاص لا يزال يحتسب ضمن النظام الغذائي الكلي.</summary>
+    <content type="text">الرصاص قابل للكشف بمستويات منخفضة في بعض المكسرات والبذور وزبدة الفول السوداني، مما يعكس التربة وعمليات التصنيع؛ غالباً ما يكون الكادميوم هو مصدر القلق الأكبر في هذه الفئة، لكن الرصاص لا يزال يحتسب ضمن النظام الغذائي الكلي.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يوجد الرصاص في الفواكه المجففة ووجبات الفواكه الخفيفة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يتم الكشف عادةً عن كميات صغيرة من الرصاص في الفواكه المجففة لأن التجفيف يركز كل ما ساهمت به الفاكهة الطازجة وبيئتها؛ وتختلف المستويات بشكل كبير حسب نوع الفاكهة والأصل وعمليات التصنيع.</summary>
+    <content type="text">يتم الكشف عادةً عن كميات صغيرة من الرصاص في الفواكه المجففة لأن التجفيف يركز كل ما ساهمت به الفاكهة الطازجة وبيئتها؛ وتختلف المستويات بشكل كبير حسب نوع الفاكهة والأصل وعمليات التصنيع.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يتسرب الرصاص من غلاية أو ماكينة قهوة أو ماكينة إسبريسو؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم، حيث يلمس النحاس أو اللحام الذي يحتوي على الرصاص الماء الساخن، خاصة بعد الوقوف أو إزالة الترسبات؛ عادة ما تطلق الأجهزة الحديثة المصنوعة جيداً القليل، لكن التصميم والعادات هما اللذان يقرران.</summary>
+    <content type="text">نعم، حيث يلمس النحاس أو اللحام الذي يحتوي على الرصاص الماء الساخن، خاصة بعد الوقوف أو إزالة الترسبات؛ عادة ما تطلق الأجهزة الحديثة المصنوعة جيداً القليل، لكن التصميم والعادات هما اللذان يقرران.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يجب على المدارس غسل السباكة بعد عطلات نهاية الأسبوع والعطلات الرسمية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تقوم ممارسة الغسل 3Ts الخاصة بـ EPA بتنظيف المياه الراكدة مخرجاً بمخرج — أبعد الصنابير أولاً، والنوافير وصنابير المطبخ بشكل فردي — وتسجيل ذلك في سجل.</summary>
+    <content type="text">تقوم ممارسة الغسل 3Ts الخاصة بـ EPA بتنظيف المياه الراكدة مخرجاً بمخرج — أبعد الصنابير أولاً، والنوافير وصنابير المطبخ بشكل فردي — وتسجيل ذلك في سجل.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي أعمال الصيانة التي يحتاجها مرشح إزالة الرصاص في مركز رعاية الأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>لا يحمي المرشح المعتمد الأطفال إلا عندما تكون خرطوشته سارية المفعول، ومثبتة بشكل صحيح، ومستخدمة فعلياً؛ في مركز رعاية الأطفال، يعني ذلك وجود مالك مسمى، وسجل، وقطع غيار على الرف.</summary>
+    <content type="text">لا يحمي المرشح المعتمد الأطفال إلا عندما تكون خرطوشته سارية المفعول، ومثبتة بشكل صحيح، ومستخدمة فعلياً؛ في مركز رعاية الأطفال، يعني ذلك وجود مالك مسمى، وسجل، وقطع غيار على الرف.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يحدد أخذ عينات المياه المتسلسل الرصاص في سباكة المنزل؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>ملء صف من الزجاجات الواحدة تلو الأخرى يحول الحجم إلى مسافة: كل زجاجة تحمل مياه ظلت في قسم من الأنابيب أبعد تدريجياً.</summary>
+    <content type="text">ملء صف من الزجاجات الواحدة تلو الأخرى يحول الحجم إلى مسافة: كل زجاجة تحمل مياه ظلت في قسم من الأنابيب أبعد تدريجياً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو أخذ عينات المياه بالسحب الأول ولماذا يهم وقت الركود؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>عينة السحب الأول هي المياه الأولى التي تخرج من الصنبور بعد أن ظلت غير مستخدمة؛ يتحكم وقت الوقوف في مقدار الرصاص الذي أتيحت للمياه فرصة التقاطه.</summary>
+    <content type="text">عينة السحب الأول هي المياه الأولى التي تخرج من الصنبور بعد أن ظلت غير مستخدمة؛ يتحكم وقت الوقوف في مقدار الرصاص الذي أتيحت للمياه فرصة التقاطه.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن للأسرة قراءة تقرير الرصاص في المياه بالميكروغرام لكل لتر؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الميكروغرام لكل لتر والأجزاء في المليار هما نفس المقياس للمياه؛ ظروف أخذ العينات وراء الرقم تهم بقدر ما يهم ما إذا كان الرقم أعلى أو أقل من المعيار.</summary>
+    <content type="text">الميكروغرام لكل لتر والأجزاء في المليار هما نفس المقياس للمياه؛ ظروف أخذ العينات وراء الرقم تهم بقدر ما يهم ما إذا كان الرقم أعلى أو أقل من المعيار.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تقيس المختبرات الرصاص في مناديل مسح الغبار والتربة ورقائق الطلاء؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تقوم المختبرات بهضم العينة في الحمض، ثم عد ذرات الرصاص بأدوات مثل ICP-MS؛ الاعتماد، والعينات الفارغة، والوحدات المبلغ عنها تهم بقدر الرقم الرئيسي.</summary>
+    <content type="text">تقوم المختبرات بهضم العينة في الحمض، ثم عد ذرات الرصاص بأدوات مثل ICP-MS؛ الاعتماد، والعينات الفارغة، والوحدات المبلغ عنها تهم بقدر الرقم الرئيسي.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو الرصاص المتاح حيوياً في التربة وكيف يتم قياسه؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الرصاص المتاح حيوياً هو حصة رصاص التربة التي تذوب في سائل مختبري مصمم لتقليد المعدة؛ وهو يساعد مقيمي المخاطر على تقدير الامتصاص، لكنه ليس هو نفسه إجمالي الرصاص.</summary>
+    <content type="text">الرصاص المتاح حيوياً هو حصة رصاص التربة التي تذوب في سائل مختبري مصمم لتقليد المعدة؛ وهو يساعد مقيمي المخاطر على تقدير الامتصاص، لكنه ليس هو نفسه إجمالي الرصاص.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لمعالجة الفوسفات تقليل التوافر الحيوي للرصاص في التربة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>إضافة الفوسفات يمكن أن تحول الرصاص في التربة إلى أشكال معدنية أقل ذوباناً بكثير. الأدلة حقيقية ولكنها مشروطة: فالجرعة، وعملية الخلط، وكيمياء التربة، والمتابعة هي التي تحدد ما إذا كانت هذه الطريقة ستنجح في موقع معين.</summary>
+    <content type="text">إضافة الفوسفات يمكن أن تحول الرصاص في التربة إلى أشكال معدنية أقل ذوباناً بكثير. الأدلة حقيقية ولكنها مشروطة: فالجرعة، وعملية الخلط، وكيمياء التربة، والمتابعة هي التي تحدد ما إذا كانت هذه الطريقة ستنجح في موقع معين.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تؤثر درجة حموضة التربة (pH) على توافر الرصاص للنباتات والأطفال؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تسمح التربة الحمضية للرصاص بالتحرك بحرية أكبر في النباتات ومياه التربة؛ بينما تمسكه التربة المتعادلة بقوة أكبر. تغير درجة الحموضة التوافر، ولكنها لا تغير أبداً إجمالي كمية الرصاص الموجودة.</summary>
+    <content type="text">تسمح التربة الحمضية للرصاص بالتحرك بحرية أكبر في النباتات ومياه التربة؛ بينما تمسكه التربة المتعادلة بقوة أكبر. تغير درجة الحموضة التوافر، ولكنها لا تغير أبداً إجمالي كمية الرصاص الموجودة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي النباتات التي يمكنها تثبيت التربة المحتوية على الرصاص دون دخول السلسلة الغذائية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يمكن للغطاء الأرضي الكثيف غير الصالح للأكل تثبيت التربة المحتوية على الرصاص في مكانها، وتقليل الغبار والتعرية، وإبعاد الأطفال عن الأرض المكشوفة - بشرط ألا يأكل أحد النباتات وأن تتم صيانة الغطاء.</summary>
+    <content type="text">يمكن للغطاء الأرضي الكثيف غير الصالح للأكل تثبيت التربة المحتوية على الرصاص في مكانها، وتقليل الغبار والتعرية، وإبعاد الأطفال عن الأرض المكشوفة - بشرط ألا يأكل أحد النباتات وأن تتم صيانة الغطاء.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لنسيج المناظر الطبيعية منع الأطفال من ملامسة التربة المحتوية على الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-landscape-fabric-stop-children-contacting-lead-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-landscape-fabric-stop-children-contacting-lead-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نسيج المناظر الطبيعية وحده هو حل محدود. فعند تغطيته وصيانته ودمجه مع النشارة أو العشب أو الرصف، يمكن أن يشكل جزءاً من حاجز؛ أما إذا تُرك مكشوفاً، فإنه يتمزق ويرتفع ويسمح بمرور التربة من خلاله.</summary>
+    <content type="text">نسيج المناظر الطبيعية وحده هو حل محدود. فعند تغطيته وصيانته ودمجه مع النشارة أو العشب أو الرصف، يمكن أن يشكل جزءاً من حاجز؛ أما إذا تُرك مكشوفاً، فإنه يتمزق ويرتفع ويسمح بمرور التربة من خلاله.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يجب بناء الأحواض المرتفعة فوق تربة ملوثة بالرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يعمل الحوض المرتفع عن طريق الفصل: تربة نظيفة في الأعلى، وتربة ملوثة في الأسفل، وحاجز وعادات تمنع الاثنين من الاختلاط بينما يعمل الأطفال والبستانيون.</summary>
+    <content type="text">يعمل الحوض المرتفع عن طريق الفصل: تربة نظيفة في الأعلى، وتربة ملوثة في الأسفل، وحاجز وعادات تمنع الاثنين من الاختلاط بينما يعمل الأطفال والبستانيون.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو أخذ عينات التربة المركبة ومتى يمكن أن يخفي بقعة ساخنة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تخلط العينة المركبة التربة من عدة نقاط في نتيجة مختبرية واحدة. عند استخدامها داخل منطقة موحدة واحدة، فإنها توفر المال بصدق؛ وعند استخدامها عبر مناطق غير متشابهة، يمكنها دمج بقعة ساخنة في متوسط يجعلها غير مرئية.</summary>
+    <content type="text">تخلط العينة المركبة التربة من عدة نقاط في نتيجة مختبرية واحدة. عند استخدامها داخل منطقة موحدة واحدة، فإنها توفر المال بصدق؛ وعند استخدامها عبر مناطق غير متشابهة، يمكنها دمج بقعة ساخنة في متوسط يجعلها غير مرئية.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يتم جمع عينات التربة لإجراء فحص الرصاص في المناطق السكنية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يتم التخطيط الجيد لأخذ عينات التربة قبل البدء باستخدام المجرفة: حيث يلعب الأطفال، وحيث تتساقط رقائق الطلاء، وحيث يُزرع الطعام — تُؤخذ العينات بشكل منفصل، وبالعمق الصحيح، مع سجل يمكن لأي شخص اتباعه.</summary>
+    <content type="text">يتم التخطيط الجيد لأخذ عينات التربة قبل البدء باستخدام المجرفة: حيث يلعب الأطفال، وحيث تتساقط رقائق الطلاء، وحيث يُزرع الطعام — تُؤخذ العينات بشكل منفصل، وبالعمق الصحيح، مع سجل يمكن لأي شخص اتباعه.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما الذي يبحث عنه مفتش الرصاص والذي لا يمكن لمجموعة الاختبار المنزلية إظهاره؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>تجيب المجموعة المنزلية بمسحة واحدة على سطح واحد. بينما يقرأ المفتش المبنى بأكمله: كل طبقة، وكل سطح احتكاك، والغبار، والتربة، والنمط الذي يربط بينها.</summary>
+    <content type="text">تجيب المجموعة المنزلية بمسحة واحدة على سطح واحد. بينما يقرأ المفتش المبنى بأكمله: كل طبقة، وكل سطح احتكاك، والغبار، والتربة، والنمط الذي يربط بينها.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو تقييم مخاطر الرصاص وكيف يختلف عن التفتيش؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يكتشف التفتيش مكان وجود طلاء الرصاص. بينما يكتشف تقييم المخاطر المكان الذي من المرجح أن يصل فيه الرصاص إلى الطفل - الطلاء المتدهور، والغبار، والتربة - وما يجب فعله حيال ذلك أولاً.</summary>
+    <content type="text">يكتشف التفتيش مكان وجود طلاء الرصاص. بينما يكتشف تقييم المخاطر المكان الذي من المرجح أن يصل فيه الرصاص إلى الطفل - الطلاء المتدهور، والغبار، والتربة - وما يجب فعله حيال ذلك أولاً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لغبار الرصاص الناتج عن أعمال التجديد في منزل مجاور أن يدخل منزلك؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم، من خلال النوافذ المفتوحة، وعلى الأحذية والملابس، وكغبار يستقر على الممرات والحدائق ومعدات اللعب. فما يقوم به مقاول الجيران بشكل سيئ يمكن أن يتحول إلى غبار على أرضيتك.</summary>
+    <content type="text">نعم، من خلال النوافذ المفتوحة، وعلى الأحذية والملابس، وكغبار يستقر على الممرات والحدائق ومعدات اللعب. فما يقوم به مقاول الجيران بشكل سيئ يمكن أن يتحول إلى غبار على أرضيتك.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يتم استخدام أجهزة تنقية الهواء المزودة بمرشحات HEPA في أعمال الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يسحب جهاز تنقية الهواء هواء الغرفة عبر مرشح HEPA ويعيده أنظف. في أعمال الرصاص، فإنه يدعم الاحتواء والتنظيف - ولا يحل محل أي منهما أبداً.</summary>
+    <content type="text">يسحب جهاز تنقية الهواء هواء الغرفة عبر مرشح HEPA ويعيده أنظف. في أعمال الرصاص، فإنه يدعم الاحتواء والتنظيف - ولا يحل محل أي منهما أبداً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ماذا يفعل الضغط السلبي أثناء معالجة الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-does-negative-pressure-do-during-lead-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-does-negative-pressure-do-during-lead-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يجعل الضغط السلبي الهواء يتدفق إلى منطقة العمل بدلاً من الخروج منها، بحيث يتم سحب غبار الرصاص نحو العادم المفلتر بدلاً من دفعه إلى بقية المبنى.</summary>
+    <content type="text">يجعل الضغط السلبي الهواء يتدفق إلى منطقة العمل بدلاً من الخروج منها، بحيث يتم سحب غبار الرصاص نحو العادم المفلتر بدلاً من دفعه إلى بقية المبنى.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يقوم المقاولون بإعداد الاحتواء لأعمال طلاء الرصاص الخارجية؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الاحتواء الخارجي هو غطاء أرضي، وحدود، وانضباط: التقاط كل ما يسقط، وإبعاد الناس، ومنع الرياح من توزيع الغبار.</summary>
+    <content type="text">الاحتواء الخارجي هو غطاء أرضي، وحدود، وانضباط: التقاط كل ما يسقط، وإبعاد الناس، ومنع الرياح من توزيع الغبار.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي ممارسة العمل الآمنة من الرصاص لاستبدال النوافذ القديمة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يؤدي استبدال النوافذ إلى إزعاج المكونات الأكثر عرضة لحمل طلاء الرصاص وغبار الرصاص. تحتوي الممارسة الآمنة من الرصاص ذلك الغبار، وتزيل المكونات بلطف، وتثبت أن الغرفة نظيفة بعد ذلك.</summary>
+    <content type="text">يؤدي استبدال النوافذ إلى إزعاج المكونات الأكثر عرضة لحمل طلاء الرصاص وغبار الرصاص. تحتوي الممارسة الآمنة من الرصاص ذلك الغبار، وتزيل المكونات بلطف، وتثبت أن الغرفة نظيفة بعد ذلك.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن لموقد الحطب أو المدفأة نشر غبار الرصاص من رماد الخشب المطلي؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>حرق الخشب المطلي لا يدمر الرصاص. ينتهي الأمر بالرصاص في الدخان، وفي الرماد، وفي الغبار الذي يتحول إليه الرماد عند تجريفه أو انسكابه أو نشره في حديقة.</summary>
+    <content type="text">حرق الخشب المطلي لا يدمر الرصاص. ينتهي الأمر بالرصاص في الدخان، وفي الرماد، وفي الغبار الذي يتحول إليه الرماد عند تجريفه أو انسكابه أو نشره في حديقة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>هل يمكن أن يتراكم الرصاص في مجاري النوافذ حتى عندما يبدو الطلاء سليماً؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>نعم. المجرى - وهو القناة التي يستقر فيها إطار النافذة - يجمع الغبار الناتج عن الاحتكاك، وعوامل الطقس، وهواء الخارج، ويمكن أن يحتوي على أعلى مستويات غبار الرصاص في الغرفة بينما يبدو طلاء الجدران مثالياً.</summary>
+    <content type="text">نعم. المجرى - وهو القناة التي يستقر فيها إطار النافذة - يجمع الغبار الناتج عن الاحتكاك، وعوامل الطقس، وهواء الخارج، ويمكن أن يحتوي على أعلى مستويات غبار الرصاص في الغرفة بينما يبدو طلاء الجدران مثالياً.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما الذي يجب على مشتري المنزل السؤال عنه بخصوص الرصاص في التربة، وليس الطلاء فقط؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يسأل المشترون عن الطلاء وينسون الفناء. يحدد رصاص التربة أين يمكن للأطفال اللعب، وأين يمكن زراعة الخضروات، وما قد تكلفه عملية تنظيف مستقبلية، لذا فهو يستحق أسئلته الخاصة.</summary>
+    <content type="text">يسأل المشترون عن الطلاء وينسون الفناء. يحدد رصاص التربة أين يمكن للأطفال اللعب، وأين يمكن زراعة الخضروات، وما قد تكلفه عملية تنظيف مستقبلية، لذا فهو يستحق أسئلته الخاصة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن للمستأجرين توثيق تقشر الطلاء لمالك العقار أو المفتش؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>الصورة المؤرخة، والموقع المحدد، والطلب المكتوب تحول الشكوى إلى سجل. المستأجرون الذين يوثقون تقشر الطلاء بعناية يجعلون من السهل جداً على مالك العقار أو المفتش اتخاذ إجراء.</summary>
+    <content type="text">الصورة المؤرخة، والموقع المحدد، والطلب المكتوب تحول الشكوى إلى سجل. المستأجرون الذين يوثقون تقشر الطلاء بعناية يجعلون من السهل جداً على مالك العقار أو المفتش اتخاذ إجراء.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي السجلات التي يجب على مالك المنزل الاحتفاظ بها بعد معالجة الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-records-should-a-homeowner-keep-after-lead-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-records-should-a-homeowner-keep-after-lead-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>بعد المعالجة، تعد الأوراق جزءاً من الحماية. فهي تثبت ما تم إنجازه، وأين، ومن قبل من، وما إذا كان المنزل قد اجتاز فحص الخلو من الرصاص - وذلك من أجل الأسرة، والعمال في المستقبل، والمالك التالي.</summary>
+    <content type="text">بعد المعالجة، تعد الأوراق جزءاً من الحماية. فهي تثبت ما تم إنجازه، وأين، ومن قبل من، وما إذا كان المنزل قد اجتاز فحص الخلو من الرصاص - وذلك من أجل الأسرة، والعمال في المستقبل، والمالك التالي.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هو تثبيت الطلاء وكيف يختلف عن المعالجة؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يقوم التثبيت بإصلاح وإعادة طلاء السطح المتدهور حتى يتوقف عن تكوين الغبار. تقضي المعالجة على خطر الرصاص بشكل دائم. كلاهما له مكانه؛ وخلطهما يؤدي إلى توقعات خاطئة وأوراق خاطئة.</summary>
+    <content type="text">يقوم التثبيت بإصلاح وإعادة طلاء السطح المتدهور حتى يتوقف عن تكوين الغبار. تقضي المعالجة على خطر الرصاص بشكل دائم. كلاهما له مكانه؛ وخلطهما يؤدي إلى توقعات خاطئة وأوراق خاطئة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يجب أن تجهز الأسرة الغرفة قبل تثبيت طلاء الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>التجهيز الجيد يحدد ما إذا كان تثبيت الطلاء سيحتوي غبار الرصاص أم سينشره في جميع أنحاء المنزل. يتم إنجاز جزء الأسرة في الغالب قبل وصول العامل: أفرغ، غطِّ، أغلق، وأبعد الأطفال.</summary>
+    <content type="text">التجهيز الجيد يحدد ما إذا كان تثبيت الطلاء سيحتوي غبار الرصاص أم سينشره في جميع أنحاء المنزل. يتم إنجاز جزء الأسرة في الغالب قبل وصول العامل: أفرغ، غطِّ، أغلق، وأبعد الأطفال.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف تتسبب أسطح الاحتكاك في الأبواب والأدراج في توليد غبار الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>باب عالق، أو درج يحتك، أو نافذة ترتج في إطارها: كل حركة يمكن أن تكشط طلاء الرصاص القديم إلى غبار ناعم يستقر حيث يزحف الأطفال ويلعبون.</summary>
+    <content type="text">باب عالق، أو درج يحتك، أو نافذة ترتج في إطارها: كل حركة يمكن أن تكشط طلاء الرصاص القديم إلى غبار ناعم يستقر حيث يزحف الأطفال ويلعبون.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي مخاطر الرصاص التي يمكن أن تختبئ في منزل بُني بعد حظر طلاء الرصاص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يزيل المنزل الأحدث مصدراً واحداً مشهوراً - طلاء الرصاص القديم - ولكن ليس كل مصدر. لا تزال التربة، وتركيبات المياه، والمنتجات المستوردة، والهوايات، والغبار المنقول من أماكن أخرى قادرة على جلب الرصاص عبر الباب.</summary>
+    <content type="text">يزيل المنزل الأحدث مصدراً واحداً مشهوراً - طلاء الرصاص القديم - ولكن ليس كل مصدر. لا تزال التربة، وتركيبات المياه، والمنتجات المستوردة، والهوايات، والغبار المنقول من أماكن أخرى قادرة على جلب الرصاص عبر الباب.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>كيف يمكن لممرضي المدارس متابعة نتيجة الرصاص المرتفعة في الدم؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>يجلس ممرض المدرسة الذي يعلم بنتيجة الرصاص المرتفعة في دم الطفل بين الأسرة والطبيب وإدارة الصحة. وظيفة الممرض هي الربط والمتابعة: التأكيد، والإحالة، والتوثيق، والاستمرار في التحقق من حدوث كل خطوة.</summary>
+    <content type="text">يجلس ممرض المدرسة الذي يعلم بنتيجة الرصاص المرتفعة في دم الطفل بين الأسرة والطبيب وإدارة الصحة. وظيفة الممرض هي الربط والمتابعة: التأكيد، والإحالة، والتوثيق، والاستمرار في التحقق من حدوث كل خطوة.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
+  <entry>
+    <title>ما هي فحوصات الرصاص التي يجب على مراكز رعاية الأطفال إكمالها قبل الترخيص؟</title>
+    <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ar/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/</id>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>قبل وصول الطفل الأول، يمكن لمركز رعاية الأطفال فحص الطلاء والغبار والماء والتربة لديه، وتدوين ما وجده. تختلف قواعد الترخيص حسب المكان، لكن أسئلة الرصاص التي يطرحها المشغل الحريص هي نفسها تقريباً في كل مكان.</summary>
+    <content type="text">قبل وصول الطفل الأول، يمكن لمركز رعاية الأطفال فحص الطلاء والغبار والماء والتربة لديه، وتدوين ما وجده. تختلف قواعد الترخيص حسب المكان، لكن أسئلة الرصاص التي يطرحها المشغل الحريص هي نفسها تقريباً في كل مكان.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ar/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="تسمم الأطفال بالرصاص" />
+  </entry>
   <entry>
     <title>ما هي الأسئلة التي يجب على الآباء طرحها عندما لا يجد التحقيق البيئي مصدرًا للرصاص؟</title>
     <link rel="alternate" type="text/html" hreflang="ar" href="https://leadfreegeneration.org/ar/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/" />

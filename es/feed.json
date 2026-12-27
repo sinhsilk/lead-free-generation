@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Novedades",
   "home_page_url": "https://leadfreegeneration.org/es/updates/",
   "feed_url": "https://leadfreegeneration.org/es/feed.json",
-  "description": "Novecientos veintiséis artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
+  "description": "Mil un artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
   "language": "es",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,1035 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-consumers-check-whether-a-spice-was-tested-for-lead/",
+      "title": "¿Cómo pueden los consumidores comprobar si una especia ha sido analizada para detectar plomo?",
+      "summary": "No se puede analizar una especia en la cocina; se puede solicitar evidencia de laboratorio a nivel de lote, consultar retiradas del mercado y alertas de importación, y favorecer a las marcas que publican sus análisis.",
+      "content_text": "No se puede analizar una especia en la cocina; se puede solicitar evidencia de laboratorio a nivel de lote, consultar retiradas del mercado y alertas de importación, y favorecer a las marcas que publican sus análisis.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-be-present-in-imported-skin-lightening-creams/",
+      "title": "¿Puede haber plomo en cremas aclaradoras de piel importadas?",
+      "summary": "Sí. El mercurio es el ingrediente notorio en las cremas aclaradoras de piel, pero los reguladores también encuentran plomo en algunos productos importados, junto con etiquetas faltantes e ingredientes farmacológicos no aprobados.",
+      "content_text": "Sí. El mercurio es el ingrediente notorio en las cremas aclaradoras de piel, pero los reguladores también encuentran plomo en algunos productos importados, junto con etiquetas faltantes e ingredientes farmacológicos no aprobados.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-litargirio-and-how-is-it-used-in-folk-remedies/",
+      "title": "¿Qué es el litargirio y cómo se utiliza en remedios caseros?",
+      "summary": "El litargirio es un polvo de color amarillo anaranjado, esencialmente monóxido de plomo, utilizado en la práctica popular dominicana y de otros países del Caribe como desodorante, antifúngico y tratamiento para heridas.",
+      "content_text": "El litargirio es un polvo de color amarillo anaranjado, esencialmente monóxido de plomo, utilizado en la práctica popular dominicana y de otros países del Caribe como desodorante, antifúngico y tratamiento para heridas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-pay-loo-ah-and-ba-baw-san-and-why-have-they-caused-lead-poisoning/",
+      "title": "¿Qué son el pay-loo-ah y el ba-baw-san y por qué han causado envenenamiento por plomo?",
+      "summary": "El pay-loo-ah y el ba-baw-san son remedios tradicionales que se administran a niños pequeños para la fiebre, erupciones cutáneas y cólicos; algunas preparaciones contienen plomo y los pacientes son bebés.",
+      "content_text": "El pay-loo-ah y el ba-baw-san son remedios tradicionales que se administran a niños pequeños para la fiebre, erupciones cutáneas y cólicos; algunas preparaciones contienen plomo y los pacientes son bebés.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-sindoor-and-when-can-it-contain-lead/",
+      "title": "¿Qué es el sindoor y cuándo puede contener plomo?",
+      "summary": "El sindoor es el polvo rojo que se usa en la raya del cabello, tradicionalmente por mujeres hindúes casadas y algunas mujeres sij; algunos productos logran el color con compuestos de plomo en concentraciones muy altas.",
+      "content_text": "El sindoor es el polvo rojo que se usa en la raya del cabello, tradicionalmente por mujeres hindúes casadas y algunas mujeres sij; algunos productos logran el color con compuestos de plomo en concentraciones muy altas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-surma-and-how-can-it-expose-children-to-lead/",
+      "title": "¿Qué es el surma y cómo puede exponer a los niños al plomo?",
+      "summary": "El surma es un cosmético tradicional para los ojos, también llamado kohl o kajal, que en algunas formulaciones está hecho de sulfuro de plomo; al aplicarse en los niños, llega a la boca a través de las manos, las lágrimas y al frotarse.",
+      "content_text": "El surma es un cosmético tradicional para los ojos, también llamado kohl o kajal, que en algunas formulaciones está hecho de sulfuro de plomo; al aplicarse en los niños, llega a la boca a través de las manos, las lágrimas y al frotarse.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-checks-should-parents-make-for-a-second-hand-crib-or-high-chair/",
+      "title": "¿Qué comprobaciones de plomo deben hacer los padres para una cuna o trona de segunda mano?",
+      "summary": "Identifique el fabricante y el modelo, busque retiradas del mercado, inspeccione la pintura y los herrajes, y aléjese de muebles pintados no identificables, viejos o dañados que un bebé pueda morder.",
+      "content_text": "Identifique el fabricante y el modelo, busque retiradas del mercado, inspeccione la pintura y los herrajes, y aléjese de muebles pintados no identificables, viejos o dañados que un bebé pueda morder.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-migrate-from-plastic-food-containers-into-hot-food/",
+      "title": "¿Puede el plomo migrar de los recipientes de plástico para alimentos a la comida caliente?",
+      "summary": "El plomo no es un ingrediente normal del plástico de grado alimenticio, pero los plásticos reciclados o pigmentados y el PVC estabilizado con plomo pueden liberar plomo, y el calor, la acidez y el desgaste aumentan la migración.",
+      "content_text": "El plomo no es un ingrediente normal del plástico de grado alimenticio, pero los plásticos reciclados o pigmentados y el PVC estabilizado con plomo pueden liberar plomo, y el calor, la acidez y el desgaste aumentan la migración.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-enter-food-from-recycled-paper-and-cardboard-packaging/",
+      "title": "¿Puede el plomo entrar en los alimentos a partir de envases de papel y cartón reciclados?",
+      "summary": "Sí, en principio: las fibras recicladas pueden transportar plomo de tintas, adhesivos y usos previos, y la migración a los alimentos es posible, aunque la transferencia medida en envases conformes suele ser muy baja.",
+      "content_text": "Sí, en principio: las fibras recicladas pueden transportar plomo de tintas, adhesivos y usos previos, y la migración a los alimentos es posible, aunque la transferencia medida en envases conformes suele ser muy baja.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-beer-and-spirits/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-beer-and-spirits/",
+      "title": "¿Hay plomo en la cerveza y las bebidas espirituosas?",
+      "summary": "La cerveza y las bebidas espirituosas pueden contener trazas de plomo provenientes del agua, el grano, el equipo y, en la destilación ilícita, de alambiques soldados con plomo; los productos regulados suelen tener niveles bajos, mientras que las bebidas espirituosas informales representan un peligro grave.",
+      "content_text": "La cerveza y las bebidas espirituosas pueden contener trazas de plomo provenientes del agua, el grano, el equipo y, en la destilación ilícita, de alambiques soldados con plomo; los productos regulados suelen tener niveles bajos, mientras que las bebidas espirituosas informales representan un peligro grave.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-cocoa-powder-and-drinking-chocolate/",
+      "title": "¿Hay plomo en el cacao en polvo y el chocolate para beber?",
+      "summary": "Sí: los productos de cacao se encuentran entre las fuentes dietéticas de plomo más consistentes, con el plomo entrando principalmente durante la fermentación, el secado, el transporte y la fabricación, en lugar de provenir del grano en sí.",
+      "content_text": "Sí: los productos de cacao se encuentran entre las fuentes dietéticas de plomo más consistentes, con el plomo entrando principalmente durante la fermentación, el secado, el transporte y la fabricación, en lugar de provenir del grano en sí.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-olive-oil-and-cooking-oils/",
+      "title": "¿Hay plomo en el aceite de oliva y los aceites de cocina?",
+      "summary": "Los aceites pueden transportar trazas de plomo de frutas, semillas, polvo del suelo y equipos de procesamiento; la UE limita el plomo en grasas y aceites, y las cantidades culinarias ordinarias contribuyen poco a la ingesta total.",
+      "content_text": "Los aceites pueden transportar trazas de plomo de frutas, semillas, polvo del suelo y equipos de procesamiento; la UE limita el plomo en grasas y aceites, y las cantidades culinarias ordinarias contribuyen poco a la ingesta total.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-milk-cheese-and-yoghurt/",
+      "title": "¿Hay plomo en la leche, el queso y el yogur?",
+      "summary": "La leche natural suele tener niveles de plomo muy bajos, a menudo por debajo del límite de detección; el queso y el yogur concentran los sólidos de la leche y añaden ingredientes de procesamiento y saborizantes que pueden elevar los niveles ligeramente.",
+      "content_text": "La leche natural suele tener niveles de plomo muy bajos, a menudo por debajo del límite de detección; el queso y el yogur concentran los sólidos de la leche y añaden ingredientes de procesamiento y saborizantes que pueden elevar los niveles ligeramente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-breakfast-cereals-and-oat-products/",
+      "title": "¿Hay plomo en los cereales de desayuno y productos de avena?",
+      "summary": "Los cereales son una fuente rutinaria de bajo nivel de plomo dietético porque los granos se consumen diariamente en cantidad; los productos de avena no están exentos, y la fortificación y los saborizantes añaden sus propias contribuciones de trazas.",
+      "content_text": "Los cereales son una fuente rutinaria de bajo nivel de plomo dietético porque los granos se consumen diariamente en cantidad; los productos de avena no están exentos, y la fortificación y los saborizantes añaden sus propias contribuciones de trazas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-nuts-seeds-and-peanut-butter/",
+      "title": "¿Hay plomo en los frutos secos, semillas y mantequilla de maní?",
+      "summary": "El plomo es detectable en niveles bajos en algunos frutos secos, semillas y mantequilla de maní, reflejando el suelo y el procesamiento; el cadmio suele ser la mayor preocupación en esta categoría, pero el plomo aún cuenta para la dieta total.",
+      "content_text": "El plomo es detectable en niveles bajos en algunos frutos secos, semillas y mantequilla de maní, reflejando el suelo y el procesamiento; el cadmio suele ser la mayor preocupación en esta categoría, pero el plomo aún cuenta para la dieta total.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "url": "https://leadfreegeneration.org/es/updates/is-there-lead-in-dried-fruit-and-fruit-snacks/",
+      "title": "¿Hay plomo en la fruta seca y los snacks de fruta?",
+      "summary": "Se detectan comúnmente pequeñas cantidades de plomo en la fruta seca porque el proceso de secado concentra todo lo que la fruta fresca y su entorno aportaron; los niveles varían ampliamente según la fruta, el origen y el procesamiento.",
+      "content_text": "Se detectan comúnmente pequeñas cantidades de plomo en la fruta seca porque el proceso de secado concentra todo lo que la fruta fresca y su entorno aportaron; los niveles varían ampliamente según la fruta, el origen y el procesamiento.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-leach-from-a-kettle-coffee-maker-or-espresso-machine/",
+      "title": "¿Puede el plomo filtrarse de un hervidor, cafetera o máquina de espresso?",
+      "summary": "Sí, donde el latón o la soldadura que contienen plomo tocan agua caliente, especialmente después de estar en reposo o descalcificarse; los electrodomésticos modernos bien hechos generalmente liberan poco, pero el diseño y los hábitos deciden.",
+      "content_text": "Sí, donde el latón o la soldadura que contienen plomo tocan agua caliente, especialmente después de estar en reposo o descalcificarse; los electrodomésticos modernos bien hechos generalmente liberan poco, pero el diseño y los hábitos deciden.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "url": "https://leadfreegeneration.org/es/updates/how-should-schools-flush-plumbing-after-weekends-and-holidays/",
+      "title": "¿Cómo deben las escuelas purgar la plomería después de los fines de semana y días festivos?",
+      "summary": "La práctica de purga 3Ts de la EPA limpia el agua estancada salida por salida —primero los grifos más alejados, las fuentes y los grifos de cocina individualmente— y lo registra en un diario.",
+      "content_text": "La práctica de purga 3Ts de la EPA limpia el agua estancada salida por salida —primero los grifos más alejados, las fuentes y los grifos de cocina individualmente— y lo registra en un diario.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "url": "https://leadfreegeneration.org/es/updates/what-maintenance-does-a-lead-removing-filter-need-in-a-childcare-centre/",
+      "title": "¿Qué mantenimiento necesita un filtro para eliminar el plomo en un centro de cuidado infantil?",
+      "summary": "Un filtro certificado solo protege a los niños mientras su cartucho esté vigente, correctamente instalado y realmente en uso; en un centro de cuidado infantil, eso significa un propietario designado, un registro y repuestos en existencia.",
+      "content_text": "Un filtro certificado solo protege a los niños mientras su cartucho esté vigente, correctamente instalado y realmente en uso; en un centro de cuidado infantil, eso significa un propietario designado, un registro y repuestos en existencia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-sequential-water-sampling-locate-lead-in-household-plumbing/",
+      "title": "¿Cómo localiza el plomo en la plomería doméstica el muestreo secuencial de agua?",
+      "summary": "Llenar una fila de botellas una tras otra convierte el volumen en distancia: cada botella contiene agua que reposó en una sección de tubería sucesivamente más distante.",
+      "content_text": "Llenar una fila de botellas una tras otra convierte el volumen en distancia: cada botella contiene agua que reposó en una sección de tubería sucesivamente más distante.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-first-draw-water-sampling-and-why-does-stagnation-time-matter/",
+      "title": "¿Qué es el muestreo de agua de primer chorro y por qué importa el tiempo de estancamiento?",
+      "summary": "Una muestra de primer chorro es la primera agua que sale del grifo después de haber estado sin uso; el tiempo de reposo controla cuánto plomo ha tenido oportunidad de recoger el agua.",
+      "content_text": "Una muestra de primer chorro es la primera agua que sale del grifo después de haber estado sin uso; el tiempo de reposo controla cuánto plomo ha tenido oportunidad de recoger el agua.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-a-family-read-a-water-lead-report-in-micrograms-per-litre/",
+      "title": "¿Cómo puede una familia leer un informe de plomo en el agua en microgramos por litro?",
+      "summary": "Los microgramos por litro y las partes por billón son la misma escala para el agua; las condiciones de muestreo detrás del número importan tanto como si se sitúa por encima o por debajo de un punto de referencia.",
+      "content_text": "Los microgramos por litro y las partes por billón son la misma escala para el agua; las condiciones de muestreo detrás del número importan tanto como si se sitúa por encima o por debajo de un punto de referencia.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-laboratories-measure-lead-in-dust-wipes-soil-and-paint-chips/",
+      "title": "¿Cómo miden los laboratorios el plomo en toallitas para polvo, suelo y escamas de pintura?",
+      "summary": "Los laboratorios digieren la muestra en ácido, luego cuentan los átomos de plomo con instrumentos como ICP-MS; la acreditación, los blancos y las unidades informadas importan tanto como el número principal.",
+      "content_text": "Los laboratorios digieren la muestra en ácido, luego cuentan los átomos de plomo con instrumentos como ICP-MS; la acreditación, los blancos y las unidades informadas importan tanto como el número principal.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-bioaccessible-lead-in-soil-and-how-is-it-measured/",
+      "title": "¿Qué es el plomo bioaccesible en el suelo y cómo se mide?",
+      "summary": "El plomo bioaccesible es la parte del plomo del suelo que se disuelve en un fluido de laboratorio diseñado para imitar el estómago; ayuda a los evaluadores de riesgos a estimar la absorción, pero no es lo mismo que el plomo total.",
+      "content_text": "El plomo bioaccesible es la parte del plomo del suelo que se disuelve en un fluido de laboratorio diseñado para imitar el estómago; ayuda a los evaluadores de riesgos a estimar la absorción, pero no es lo mismo que el plomo total.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "url": "https://leadfreegeneration.org/es/updates/can-phosphate-treatment-reduce-lead-bioavailability-in-soil/",
+      "title": "¿Puede el tratamiento con fosfato reducir la biodisponibilidad del plomo en el suelo?",
+      "summary": "Añadir fosfato puede convertir el plomo del suelo en formas minerales mucho menos solubles. La evidencia es real pero condicional: la dosis, la mezcla, la química del suelo y el seguimiento determinan si funciona en un sitio determinado.",
+      "content_text": "Añadir fosfato puede convertir el plomo del suelo en formas minerales mucho menos solubles. La evidencia es real pero condicional: la dosis, la mezcla, la química del suelo y el seguimiento determinan si funciona en un sitio determinado.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "url": "https://leadfreegeneration.org/es/updates/how-does-soil-ph-affect-lead-availability-to-plants-and-children/",
+      "title": "¿Cómo afecta el pH del suelo a la disponibilidad de plomo para las plantas y los niños?",
+      "summary": "El suelo ácido permite que el plomo se mueva más libremente hacia las plantas y el agua del suelo; el suelo neutro lo mantiene más apretado. Los cambios de pH afectan la disponibilidad, nunca la cantidad total de plomo presente.",
+      "content_text": "El suelo ácido permite que el plomo se mueva más libremente hacia las plantas y el agua del suelo; el suelo neutro lo mantiene más apretado. Los cambios de pH afectan la disponibilidad, nunca la cantidad total de plomo presente.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "url": "https://leadfreegeneration.org/es/updates/what-plants-can-stabilise-lead-soil-without-entering-the-food-chain/",
+      "title": "¿Qué plantas pueden estabilizar el suelo con plomo sin entrar en la cadena alimentaria?",
+      "summary": "Una cobertura densa y no comestible del suelo puede mantener el suelo con plomo en su lugar, reducir el polvo y la erosión, y mantener a los niños fuera del suelo desnudo, siempre que nadie coma las plantas y se mantenga la cobertura.",
+      "content_text": "Una cobertura densa y no comestible del suelo puede mantener el suelo con plomo en su lugar, reducir el polvo y la erosión, y mantener a los niños fuera del suelo desnudo, siempre que nadie coma las plantas y se mantenga la cobertura.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "url": "https://leadfreegeneration.org/es/updates/can-landscape-fabric-stop-children-contacting-lead-soil/",
+      "title": "¿Puede la tela de jardinería evitar que los niños entren en contacto con el suelo con plomo?",
+      "summary": "La tela de jardinería por sí sola es una solución débil. Cubierta, mantenida y combinada con mantillo, césped o pavimentación, puede ser parte de una barrera; si se deja expuesta, se rasga, se levanta y deja pasar el suelo.",
+      "content_text": "La tela de jardinería por sí sola es una solución débil. Cubierta, mantenida y combinada con mantillo, césped o pavimentación, puede ser parte de una barrera; si se deja expuesta, se rasga, se levanta y deja pasar el suelo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "url": "https://leadfreegeneration.org/es/updates/how-should-raised-beds-be-built-over-lead-contaminated-soil/",
+      "title": "¿Cómo deben construirse los lechos elevados sobre suelo contaminado con plomo?",
+      "summary": "Un lecho elevado funciona mediante la separación: suelo limpio arriba, suelo contaminado abajo, y una barrera y hábitos que evitan que los dos se mezclen mientras los niños y los jardineros trabajan.",
+      "content_text": "Un lecho elevado funciona mediante la separación: suelo limpio arriba, suelo contaminado abajo, y una barrera y hábitos que evitan que los dos se mezclen mientras los niños y los jardineros trabajan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-composite-soil-sampling-and-when-can-it-hide-a-hot-spot/",
+      "title": "¿Qué es el muestreo de suelo compuesto y cuándo puede ocultar un punto caliente?",
+      "summary": "Una muestra compuesta mezcla suelo de varios puntos en un solo resultado de laboratorio. Usado dentro de un área uniforme, ahorra dinero honestamente; usado en áreas diferentes, puede promediar un punto caliente hasta hacerlo invisible.",
+      "content_text": "Una muestra compuesta mezcla suelo de varios puntos en un solo resultado de laboratorio. Usado dentro de un área uniforme, ahorra dinero honestamente; usado en áreas diferentes, puede promediar un punto caliente hasta hacerlo invisible.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-soil-samples-collected-for-a-residential-lead-investigation/",
+      "title": "¿Cómo se recolectan las muestras de suelo para una investigación de plomo residencial?",
+      "summary": "Un buen muestreo de suelo se planifica antes de sacar la paleta: dónde juegan los niños, dónde gotea la pintura, dónde crecen los alimentos; se muestrean por separado, a la profundidad correcta, con un registro que cualquiera pueda seguir.",
+      "content_text": "Un buen muestreo de suelo se planifica antes de sacar la paleta: dónde juegan los niños, dónde gotea la pintura, dónde crecen los alimentos; se muestrean por separado, a la profundidad correcta, con un registro que cualquiera pueda seguir.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-a-lead-inspector-look-for-that-a-home-test-kit-cannot-show/",
+      "title": "¿Qué busca un inspector de plomo que un kit de prueba casero no puede mostrar?",
+      "summary": "Un kit casero responde a un hisopo en una superficie. Un inspector lee todo el edificio: cada capa, cada superficie de fricción, polvo, suelo y el patrón que los conecta.",
+      "content_text": "Un kit casero responde a un hisopo en una superficie. Un inspector lee todo el edificio: cada capa, cada superficie de fricción, polvo, suelo y el patrón que los conecta.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-lead-risk-assessment-and-how-does-it-differ-from-an-inspection/",
+      "title": "¿Qué es una evaluación de riesgos por plomo y en qué se diferencia de una inspección?",
+      "summary": "Una inspección encuentra dónde está la pintura con plomo. Una evaluación de riesgos encuentra dónde es probable que el plomo llegue a un niño (pintura deteriorada, polvo y suelo) y qué hacer al respecto primero.",
+      "content_text": "Una inspección encuentra dónde está la pintura con plomo. Una evaluación de riesgos encuentra dónde es probable que el plomo llegue a un niño (pintura deteriorada, polvo y suelo) y qué hacer al respecto primero.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-dust-from-a-neighbouring-renovation-enter-your-home/",
+      "title": "¿Puede el polvo de plomo de una renovación vecina entrar en su hogar?",
+      "summary": "Sí: a través de ventanas abiertas, en zapatos y ropa, y como polvo que se deposita en caminos, jardines y equipos de juego. Lo que el contratista de un vecino hace mal puede convertirse en el polvo de su suelo.",
+      "content_text": "Sí: a través de ventanas abiertas, en zapatos y ropa, y como polvo que se deposita en caminos, jardines y equipos de juego. Lo que el contratista de un vecino hace mal puede convertirse en el polvo de su suelo.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-hepa-filtered-air-scrubbers-used-in-lead-work/",
+      "title": "¿Cómo se utilizan los depuradores de aire con filtro HEPA en el trabajo con plomo?",
+      "summary": "Un depurador de aire extrae el aire de la habitación a través de un filtro HEPA y lo devuelve más limpio. En el trabajo con plomo, apoya el confinamiento y la limpieza —nunca reemplaza a ninguno de los dos.",
+      "content_text": "Un depurador de aire extrae el aire de la habitación a través de un filtro HEPA y lo devuelve más limpio. En el trabajo con plomo, apoya el confinamiento y la limpieza —nunca reemplaza a ninguno de los dos.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "url": "https://leadfreegeneration.org/es/updates/what-does-negative-pressure-do-during-lead-abatement/",
+      "title": "¿Qué hace la presión negativa durante la reducción de plomo?",
+      "summary": "La presión negativa hace que el aire fluya hacia el área de trabajo en lugar de salir de ella, por lo que el polvo de plomo es atraído hacia el escape filtrado en lugar de ser empujado hacia el resto del edificio.",
+      "content_text": "La presión negativa hace que el aire fluya hacia el área de trabajo en lugar de salir de ella, por lo que el polvo de plomo es atraído hacia el escape filtrado en lugar de ser empujado hacia el resto del edificio.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-contractors-set-up-containment-for-exterior-lead-paint-work/",
+      "title": "¿Cómo establecen los contratistas el confinamiento para trabajos exteriores con pintura con plomo?",
+      "summary": "El confinamiento exterior es una lámina en el suelo, un límite y una disciplina: atrapar todo lo que cae, mantener a las personas fuera y evitar que el viento realice la distribución.",
+      "content_text": "El confinamiento exterior es una lámina en el suelo, un límite y una disciplina: atrapar todo lo que cae, mantener a las personas fuera y evitar que el viento realice la distribución.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-lead-safe-work-practice-for-replacing-old-windows/",
+      "title": "¿Qué es una práctica de trabajo segura contra el plomo para reemplazar ventanas viejas?",
+      "summary": "El reemplazo de ventanas perturba exactamente los componentes con mayor probabilidad de contener pintura con plomo y polvo de plomo. La práctica segura contra el plomo contiene ese polvo, retira los componentes con cuidado y demuestra que la habitación está limpia después.",
+      "content_text": "El reemplazo de ventanas perturba exactamente los componentes con mayor probabilidad de contener pintura con plomo y polvo de plomo. La práctica segura contra el plomo contiene ese polvo, retira los componentes con cuidado y demuestra que la habitación está limpia después.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "url": "https://leadfreegeneration.org/es/updates/can-a-wood-stove-or-fireplace-spread-lead-dust-from-painted-wood-ash/",
+      "title": "¿Puede una estufa de leña o una chimenea esparcir polvo de plomo de ceniza de madera pintada?",
+      "summary": "Quemar madera pintada no destruye el plomo. El plomo termina en el humo, en la ceniza y en el polvo en el que se convierte la ceniza cuando se pala, se derrama o se esparce en un jardín.",
+      "content_text": "Quemar madera pintada no destruye el plomo. El plomo termina en el humo, en la ceniza y en el polvo en el que se convierte la ceniza cuando se pala, se derrama o se esparce en un jardín.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "url": "https://leadfreegeneration.org/es/updates/can-lead-accumulate-in-window-troughs-even-when-paint-looks-intact/",
+      "title": "¿Puede el plomo acumularse en los rieles de las ventanas incluso cuando la pintura parece intacta?",
+      "summary": "Sí. El riel —el canal donde se asienta una ventana de guillotina— acumula polvo debido a la fricción, la intemperie y el aire exterior, y puede contener los niveles más altos de polvo de plomo en la habitación mientras la pintura de la pared parece perfecta.",
+      "content_text": "Sí. El riel —el canal donde se asienta una ventana de guillotina— acumula polvo debido a la fricción, la intemperie y el aire exterior, y puede contener los niveles más altos de polvo de plomo en la habitación mientras la pintura de la pared parece perfecta.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "url": "https://leadfreegeneration.org/es/updates/what-should-a-homebuyer-ask-about-lead-in-soil-not-only-paint/",
+      "title": "¿Qué debe preguntar un comprador de vivienda sobre el plomo en el suelo, no solo en la pintura?",
+      "summary": "Los compradores preguntan sobre la pintura y se olvidan del jardín. El plomo en el suelo decide dónde pueden jugar los niños, dónde pueden crecer las verduras y cuánto podría costar una futura limpieza, por lo que merece sus propias preguntas.",
+      "content_text": "Los compradores preguntan sobre la pintura y se olvidan del jardín. El plomo en el suelo decide dónde pueden jugar los niños, dónde pueden crecer las verduras y cuánto podría costar una futura limpieza, por lo que merece sus propias preguntas.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-tenants-document-peeling-paint-for-a-landlord-or-inspector/",
+      "title": "¿Cómo pueden los inquilinos documentar la pintura descascarada para un propietario o inspector?",
+      "summary": "Una fotografía fechada, una ubicación medida y una solicitud por escrito convierten una queja en un registro. Los inquilinos que documentan cuidadosamente la pintura descascarada hacen que sea mucho más fácil para un propietario o inspector actuar.",
+      "content_text": "Una fotografía fechada, una ubicación medida y una solicitud por escrito convierten una queja en un registro. Los inquilinos que documentan cuidadosamente la pintura descascarada hacen que sea mucho más fácil para un propietario o inspector actuar.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "url": "https://leadfreegeneration.org/es/updates/what-records-should-a-homeowner-keep-after-lead-abatement/",
+      "title": "¿Qué registros debe guardar el propietario de una vivienda después de una eliminación de plomo?",
+      "summary": "Después de la eliminación, el papeleo es parte de la protección. Demuestra qué se hizo, dónde, por quién y si la vivienda superó la limpieza; para la familia, para futuros trabajadores y para el próximo propietario.",
+      "content_text": "Después de la eliminación, el papeleo es parte de la protección. Demuestra qué se hizo, dónde, por quién y si la vivienda superó la limpieza; para la familia, para futuros trabajadores y para el próximo propietario.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-paint-stabilisation-and-how-does-it-differ-from-abatement/",
+      "title": "¿Qué es la estabilización de pintura y en qué se diferencia de la eliminación?",
+      "summary": "La estabilización repara y vuelve a pintar una superficie deteriorada para que deje de producir polvo. La eliminación elimina permanentemente el riesgo de plomo. Ambos tienen su lugar; confundirlos conduce a expectativas equivocadas y papeleo incorrecto.",
+      "content_text": "La estabilización repara y vuelve a pintar una superficie deteriorada para que deje de producir polvo. La eliminación elimina permanentemente el riesgo de plomo. Ambos tienen su lugar; confundirlos conduce a expectativas equivocadas y papeleo incorrecto.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "url": "https://leadfreegeneration.org/es/updates/how-should-a-family-prepare-a-room-before-lead-paint-stabilisation/",
+      "title": "¿Cómo debe una familia preparar una habitación antes de la estabilización de la pintura con plomo?",
+      "summary": "Una buena preparación determina si la estabilización de la pintura contiene el polvo de plomo o lo esparce por toda la casa. La parte de la familia se hace principalmente antes de que llegue el trabajador: vaciar, cubrir, sellar y mantener a los niños fuera.",
+      "content_text": "Una buena preparación determina si la estabilización de la pintura contiene el polvo de plomo o lo esparce por toda la casa. La parte de la familia se hace principalmente antes de que llegue el trabajador: vaciar, cubrir, sellar y mantener a los niños fuera.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-friction-surfaces-on-doors-and-drawers-generate-lead-dust/",
+      "title": "¿Cómo generan polvo de plomo las superficies de fricción en puertas y cajones?",
+      "summary": "Una puerta que se atasca, un cajón que roza, una ventana que vibra en su marco: cada movimiento puede desprender pintura vieja con plomo en forma de polvo fino que se deposita donde los niños gatean y juegan.",
+      "content_text": "Una puerta que se atasca, un cajón que roza, una ventana que vibra en su marco: cada movimiento puede desprender pintura vieja con plomo en forma de polvo fino que se deposita donde los niños gatean y juegan.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-risks-can-hide-in-a-home-built-after-lead-paint-was-banned/",
+      "title": "¿Qué riesgos de plomo pueden esconderse en una casa construida después de que se prohibiera la pintura con plomo?",
+      "summary": "Una casa más nueva elimina una fuente famosa (pintura con plomo vieja), pero no todas las fuentes. El suelo, los accesorios de agua, los productos importados, los pasatiempos y el polvo traído de otros lugares aún pueden traer plomo a través de la puerta.",
+      "content_text": "Una casa más nueva elimina una fuente famosa (pintura con plomo vieja), pero no todas las fuentes. El suelo, los accesorios de agua, los productos importados, los pasatiempos y el polvo traído de otros lugares aún pueden traer plomo a través de la puerta.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-school-nurses-follow-up-an-elevated-blood-lead-result/",
+      "title": "¿Cómo pueden las enfermeras escolares hacer un seguimiento de un resultado elevado de plomo en sangre?",
+      "summary": "Una enfermera escolar que se entera del resultado elevado de plomo en sangre de un niño se sitúa entre la familia, el médico y el departamento de salud. El trabajo de la enfermera es la conexión y el seguimiento: confirmar, derivar, documentar y seguir verificando que cada paso haya ocurrido.",
+      "content_text": "Una enfermera escolar que se entera del resultado elevado de plomo en sangre de un niño se sitúa entre la familia, el médico y el departamento de salud. El trabajo de la enfermera es la conexión y el seguimiento: confirmar, derivar, documentar y seguir verificando que cada paso haya ocurrido.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "url": "https://leadfreegeneration.org/es/updates/what-lead-checks-should-childcare-centres-complete-before-licensing/",
+      "title": "¿Qué controles de plomo deben completar los centros de cuidado infantil antes de obtener la licencia?",
+      "summary": "Antes de que llegue el primer niño, un centro de cuidado infantil puede verificar su pintura, polvo, agua y suelo, y anotar lo que encontró. Las reglas de concesión de licencias difieren según el lugar, pero las preguntas sobre el plomo que hace un operador cuidadoso son casi las mismas en todas partes.",
+      "content_text": "Antes de que llegue el primer niño, un centro de cuidado infantil puede verificar su pintura, polvo, agua y suelo, y anotar lo que encontró. Las reglas de concesión de licencias difieren según el lugar, pero las preguntas sobre el plomo que hace un operador cuidadoso son casi las mismas en todas partes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "date_modified": "2026-12-27T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/es/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
       "url": "https://leadfreegeneration.org/es/updates/what-questions-should-parents-ask-when-an-environmental-investigation-finds-no-lead-source/",
