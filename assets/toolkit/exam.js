@@ -109,7 +109,6 @@
         return j;
       });
     }).then(function (j) {
-    }).then(function (j) {
       session = {
         mode: "official", token: j.token, qs: j.questions, idx: 0,
         answers: {}, qlang: qlangEl.value, deadline: j.deadline
@@ -117,7 +116,8 @@
       renderQ();
       clearInterval(timer);
       timer = setInterval(tick, 1000); tick();
-    }).catch(function () {
+    }).catch(function (err) {
+      if (err && err.message === "login_required") return;
       root.innerHTML = "<p role='alert'>" + esc(T.server_error) + "</p>";
     });
   }
