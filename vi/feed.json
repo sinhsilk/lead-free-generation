@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Cập nhật",
   "home_page_url": "https://leadfreegeneration.org/vi/updates/",
   "feed_url": "https://leadfreegeneration.org/vi/feed.json",
-  "description": "Một nghìn lẻ một bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.",
+  "description": "Một nghìn một trăm hai mươi bảy bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.",
   "language": "vi",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "Cảm ơn bốn coder tình nguyện đã làm mạnh thêm các bản rà soát bằng chứng của chúng tôi",
+      "summary": "Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.",
+      "content_text": "Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/vi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Ngộ độc chì ở trẻ em"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

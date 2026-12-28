@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — Обновления</title>
   <link>https://leadfreegeneration.org/ru/updates/</link>
   <atom:link href="https://leadfreegeneration.org/ru/feed.xml" rel="self" type="application/rss+xml" />
-  <description>Тысяча одна разъяснительная статья простым языком об отравлении свинцом у детей — что это такое. Мы не публикуем непроверенные новости.</description>
+  <description>Тысяча сто двадцать семь разъяснительных статей простым языком об отравлении свинцом у детей — что это такое. Мы не публикуем непроверенные новости.</description>
   <language>ru</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Спасибо четырём добровольным кодировщикам, усилившим наши обзоры доказательств</title>
+    <link>https://leadfreegeneration.org/ru/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>Четыре добровольных кодировщика независимо повторно закодировали 110 источников в четырёх обзорах доказательств. Эта статья называет их и благодарит.</description>
+    <content:encoded>Четыре добровольных кодировщика независимо повторно закодировали 110 источников в четырёх обзорах доказательств. Эта статья называет их и благодарит.</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>Отравление свинцом в детстве</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/ru/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>Может ли свинец присутствовать в традиционных маслах для волос и средствах для кожи головы?</title>
     <link>https://leadfreegeneration.org/ru/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

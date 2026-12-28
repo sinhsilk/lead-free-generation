@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — Updates</title>
   <link>https://leadfreegeneration.org/updates/</link>
   <atom:link href="https://leadfreegeneration.org/feed.xml" rel="self" type="application/rss+xml" />
-  <description>One thousand one plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.</description>
+  <description>One thousand one hundred twenty-seven plain-language explainers on childhood lead poisoning — what it is, where it comes from, and what can be done about it.</description>
   <language>en</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Thank You to Four Volunteer Coders Who Strengthened Our Evidence Reviews</title>
+    <link>https://leadfreegeneration.org/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>Four volunteer coders independently second-coded 110 sources across four evidence reviews. This article names them and thanks them.</description>
+    <content:encoded>Four volunteer coders independently second-coded 110 sources across four evidence reviews. This article names them and thanks them.</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>Childhood lead poisoning</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>Can lead be present in traditional hair oils and scalp treatments?</title>
     <link>https://leadfreegeneration.org/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

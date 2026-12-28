@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="id">
   <title>Lead-Free Generation Organization — Pembaruan</title>
-  <subtitle>Seribu satu artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.</subtitle>
+  <subtitle>Seribu seratus dua puluh tujuh artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.</subtitle>
   <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/" />
   <link href="https://leadfreegeneration.org/id/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/id/atom.xml</id>
-  <updated>2026-12-27T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Keracunan timbal pada anak" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Terima Kasih kepada Empat Pengkode Sukarela yang Memperkuat Tinjauan Bukti Kami</title>
+    <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/id/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</id>
+    <published>2026-12-28T00:00:00+00:00</published>
+    <updated>2026-12-28T00:00:00+00:00</updated>
+    <summary>Empat pengkode sukarela mengkodekan ulang secara independen 110 sumber dalam empat tinjauan. Artikel ini menyebut nama mereka dan berterima kasih.</summary>
+    <content type="text">Empat pengkode sukarela mengkodekan ulang secara independen 110 sumber dalam empat tinjauan. Artikel ini menyebut nama mereka dan berterima kasih.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/id/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Keracunan timbal pada anak" />
+  </entry>
   <entry>
     <title>Bisakah timbal ada dalam minyak rambut dan perawatan kulit kepala tradisional?</title>
     <link rel="alternate" type="text/html" hreflang="id" href="https://leadfreegeneration.org/id/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/" />

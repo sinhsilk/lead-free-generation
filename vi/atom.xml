@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="vi">
   <title>Lead-Free Generation Organization — Cập nhật</title>
-  <subtitle>Một nghìn lẻ một bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
+  <subtitle>Một nghìn một trăm hai mươi bảy bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</subtitle>
   <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/" />
   <link href="https://leadfreegeneration.org/vi/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/vi/atom.xml</id>
-  <updated>2026-12-27T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="Ngộ độc chì ở trẻ em" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>Cảm ơn bốn coder tình nguyện đã làm mạnh thêm các bản rà soát bằng chứng của chúng tôi</title>
+    <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</id>
+    <published>2026-12-28T00:00:00+00:00</published>
+    <updated>2026-12-28T00:00:00+00:00</updated>
+    <summary>Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.</summary>
+    <content type="text">Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/vi/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Ngộ độc chì ở trẻ em" />
+  </entry>
   <entry>
     <title>Liệu chì có thể có trong các loại dầu tóc và sản phẩm chăm sóc da đầu truyền thống không?</title>
     <link rel="alternate" type="text/html" hreflang="vi" href="https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/" />

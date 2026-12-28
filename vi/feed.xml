@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — Cập nhật</title>
   <link>https://leadfreegeneration.org/vi/updates/</link>
   <atom:link href="https://leadfreegeneration.org/vi/feed.xml" rel="self" type="application/rss+xml" />
-  <description>Một nghìn lẻ một bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</description>
+  <description>Một nghìn một trăm hai mươi bảy bài giải thích bằng lời dễ hiểu về nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và gia đình có thể làm gì để phòng tránh.</description>
   <language>vi</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Cảm ơn bốn coder tình nguyện đã làm mạnh thêm các bản rà soát bằng chứng của chúng tôi</title>
+    <link>https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.</description>
+    <content:encoded>Bốn coder tình nguyện đã mã hóa độc lập lần hai 110 nguồn trong bốn bản rà soát bằng chứng. Bài viết này nêu tên và cảm ơn họ.</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>Ngộ độc chì ở trẻ em</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/vi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>Liệu chì có thể có trong các loại dầu tóc và sản phẩm chăm sóc da đầu truyền thống không?</title>
     <link>https://leadfreegeneration.org/vi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

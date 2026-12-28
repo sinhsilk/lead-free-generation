@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — আপডেট",
   "home_page_url": "https://leadfreegeneration.org/bn/updates/",
   "feed_url": "https://leadfreegeneration.org/bn/feed.json",
-  "description": "শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা এক হাজার একটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।",
+  "description": "শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা এক হাজার একশো সাতাশটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।",
   "language": "bn",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/bn/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "চারজন স্বেচ্ছাসেবী কোডারকে ধন্যবাদ যারা আমাদের প্রমাণ পর্যালোচনাগুলোকে শক্তিশালী করেছেন",
+      "summary": "চারজন স্বেচ্ছাসেবী কোডার চারটি প্রমাণ পর্যালোচনায় 110টি উৎসের স্বাধীন দ্বিতীয় কোডিং করেছেন। এই নিবন্ধটি তাদের নাম উল্লেখ করে ধন্যবাদ জানায়।",
+      "content_text": "চারজন স্বেচ্ছাসেবী কোডার চারটি প্রমাণ পর্যালোচনায় 110টি উৎসের স্বাধীন দ্বিতীয় কোডিং করেছেন। এই নিবন্ধটি তাদের নাম উল্লেখ করে ধন্যবাদ জানায়।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/bn/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "শৈশবে সিসা বিষক্রিয়া"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/bn/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/bn/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

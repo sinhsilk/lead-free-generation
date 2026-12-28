@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — التحديثات",
   "home_page_url": "https://leadfreegeneration.org/ar/updates/",
   "feed_url": "https://leadfreegeneration.org/ar/feed.json",
-  "description": "ألف وواحد مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.",
+  "description": "ألف ومائة وسبعة وعشرون مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.",
   "language": "ar",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/ar/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "شكرًا لأربعة مرمّزين متطوعين عزّزوا مراجعاتنا للأدلة",
+      "summary": "أعاد أربعة مرمّزين متطوعين ترميز 110 مصادر بشكل مستقل في أربع مراجعات للأدلة. يسمّي هذا المقال هؤلاء الأشخاص ويشكرهم.",
+      "content_text": "أعاد أربعة مرمّزين متطوعين ترميز 110 مصادر بشكل مستقل في أربع مراجعات للأدلة. يسمّي هذا المقال هؤلاء الأشخاص ويشكرهم.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/ar/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "تسمم الأطفال بالرصاص"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/ar/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/ar/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

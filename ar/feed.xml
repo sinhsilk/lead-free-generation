@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — التحديثات</title>
   <link>https://leadfreegeneration.org/ar/updates/</link>
   <atom:link href="https://leadfreegeneration.org/ar/feed.xml" rel="self" type="application/rss+xml" />
-  <description>ألف وواحد مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</description>
+  <description>ألف ومائة وسبعة وعشرون مقالًا تفسيريًا بلغة بسيطة عن التسمم بالرصاص لدى الأطفال — ما هو، ومن أين يأتي، وما الذي يمكن للعائلات فعله للوقاية منه.</description>
   <language>ar</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>شكرًا لأربعة مرمّزين متطوعين عزّزوا مراجعاتنا للأدلة</title>
+    <link>https://leadfreegeneration.org/ar/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>أعاد أربعة مرمّزين متطوعين ترميز 110 مصادر بشكل مستقل في أربع مراجعات للأدلة. يسمّي هذا المقال هؤلاء الأشخاص ويشكرهم.</description>
+    <content:encoded>أعاد أربعة مرمّزين متطوعين ترميز 110 مصادر بشكل مستقل في أربع مراجعات للأدلة. يسمّي هذا المقال هؤلاء الأشخاص ويشكرهم.</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>تسمم الأطفال بالرصاص</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/ar/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>هل يمكن أن يوجد الرصاص في زيوت الشعر التقليدية وعلاجات فروة الرأس؟</title>
     <link>https://leadfreegeneration.org/ar/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

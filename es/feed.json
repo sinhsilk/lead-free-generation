@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Novedades",
   "home_page_url": "https://leadfreegeneration.org/es/updates/",
   "feed_url": "https://leadfreegeneration.org/es/feed.json",
-  "description": "Mil un artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
+  "description": "Mil ciento veintisiete artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.",
   "language": "es",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/es/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/es/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "Gracias a cuatro codificadores voluntarios que fortalecieron nuestras revisiones de evidencia",
+      "summary": "Cuatro codificadores voluntarios recodificaron de forma independiente 110 fuentes en cuatro revisiones. Este artículo los nombra y les da las gracias.",
+      "content_text": "Cuatro codificadores voluntarios recodificaron de forma independiente 110 fuentes en cuatro revisiones. Este artículo los nombra y les da las gracias.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/es/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamiento infantil por plomo"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/es/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/es/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

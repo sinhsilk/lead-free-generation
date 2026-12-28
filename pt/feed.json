@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Atualizações",
   "home_page_url": "https://leadfreegeneration.org/pt/updates/",
   "feed_url": "https://leadfreegeneration.org/pt/feed.json",
-  "description": "Mil e um artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.",
+  "description": "Mil cento e vinte e sete artigos em linguagem simples sobre intoxicação por chumbo na infância — o que é, de onde vem e o que pode ser feito.",
   "language": "pt-BR",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/pt/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "Obrigado a quatro codificadores voluntários que fortaleceram as nossas revisões de evidências",
+      "summary": "Quatro codificadores voluntários codificaram pela segunda vez, de forma independente, 110 fontes em quatro revisões. Este artigo nomeia-os e agradece-lhes.",
+      "content_text": "Quatro codificadores voluntários codificaram pela segunda vez, de forma independente, 110 fontes em quatro revisões. Este artigo nomeia-os e agradece-lhes.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/pt/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Envenenamento infantil por chumbo"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/pt/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/pt/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

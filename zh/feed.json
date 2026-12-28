@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — 最新动态",
   "home_page_url": "https://leadfreegeneration.org/zh/updates/",
   "feed_url": "https://leadfreegeneration.org/zh/feed.json",
-  "description": "一千零一篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
+  "description": "一千一百二十七篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。",
   "language": "zh-CN",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/zh/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "感谢四位加强了我们证据综述的志愿编码员",
+      "summary": "四位志愿编码员独立地对四份证据综述中的110个来源进行了第二次编码。本文点名感谢他们。",
+      "content_text": "四位志愿编码员独立地对四份证据综述中的110个来源进行了第二次编码。本文点名感谢他们。",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/zh/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "儿童铅中毒"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/zh/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/zh/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

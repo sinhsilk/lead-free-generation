@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — अपडेट",
   "home_page_url": "https://leadfreegeneration.org/hi/updates/",
   "feed_url": "https://leadfreegeneration.org/hi/feed.json",
-  "description": "बचपन में सीसा विषाक्तता पर एक हज़ार एक सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
+  "description": "बचपन में सीसा विषाक्तता पर एक हज़ार एक सौ सत्ताईस सरल भाषा के व्याख्यात्मक लेख — यह क्या है, यह कहाँ से आता है, और इसके बारे में क्या किया जा सकता है।",
   "language": "hi",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/hi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/hi/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "चार स्वयंसेवी कोडरों का धन्यवाद जिन्होंने हमारी साक्ष्य समीक्षाओं को मजबूत किया",
+      "summary": "चार स्वयंसेवी कोडरों ने चार साक्ष्य समीक्षाओं में 110 स्रोतों की स्वतंत्र दूसरी कोडिंग की। यह लेख उनका नाम लेता है और उन्हें धन्यवाद देता है।",
+      "content_text": "चार स्वयंसेवी कोडरों ने चार साक्ष्य समीक्षाओं में 110 स्रोतों की स्वतंत्र दूसरी कोडिंग की। यह लेख उनका नाम लेता है और उन्हें धन्यवाद देता है।",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/hi/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "बचपन में सीसा विषाक्तता"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/hi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/hi/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="ur">
   <title>Lead-Free Generation Organization — اپ ڈیٹس</title>
-  <subtitle>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں ایک ہزار ایک وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</subtitle>
+  <subtitle>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں ایک ہزار ایک سو ستائیس وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</subtitle>
   <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/" />
   <link href="https://leadfreegeneration.org/ur/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ur/atom.xml</id>
-  <updated>2026-12-27T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
   <category term="بچوں میں سیسے کا زہر" />
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
+  <entry>
+    <title>چار رضاکار کوڈرز کا شکریہ جنہوں نے ہمارے شواہد کے جائزوں کو مضبوط بنایا</title>
+    <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/ur/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</id>
+    <published>2026-12-28T00:00:00+00:00</published>
+    <updated>2026-12-28T00:00:00+00:00</updated>
+    <summary>چار رضاکار کوڈرز نے چار شواہد کے جائزوں میں 110 ذرائع کی آزادانہ دوسری کوڈنگ کی۔ یہ مضمون ان کے نام لیتا ہے اور ان کا شکریہ ادا کرتا ہے۔</summary>
+    <content type="text">چار رضاکار کوڈرز نے چار شواہد کے جائزوں میں 110 ذرائع کی آزادانہ دوسری کوڈنگ کی۔ یہ مضمون ان کے نام لیتا ہے اور ان کا شکریہ ادا کرتا ہے۔</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/ur/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="بچوں میں سیسے کا زہر" />
+  </entry>
   <entry>
     <title>کیا سیسہ روایتی بالوں کے تیل اور کھوپڑی کے علاج میں موجود ہو سکتا ہے؟</title>
     <link rel="alternate" type="text/html" hreflang="ur" href="https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/" />

@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — اپ ڈیٹس</title>
   <link>https://leadfreegeneration.org/ur/updates/</link>
   <atom:link href="https://leadfreegeneration.org/ur/feed.xml" rel="self" type="application/rss+xml" />
-  <description>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں ایک ہزار ایک وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</description>
+  <description>بچوں میں سیسے کی زہر آلودگی پر سادہ زبان میں ایک ہزار ایک سو ستائیس وضاحتی مضامین — یہ کیا ہے، یہ کہاں سے آتی ہے، اور اس بارے میں کیا کیا جا سکتا ہے۔</description>
   <language>ur</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>چار رضاکار کوڈرز کا شکریہ جنہوں نے ہمارے شواہد کے جائزوں کو مضبوط بنایا</title>
+    <link>https://leadfreegeneration.org/ur/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>چار رضاکار کوڈرز نے چار شواہد کے جائزوں میں 110 ذرائع کی آزادانہ دوسری کوڈنگ کی۔ یہ مضمون ان کے نام لیتا ہے اور ان کا شکریہ ادا کرتا ہے۔</description>
+    <content:encoded>چار رضاکار کوڈرز نے چار شواہد کے جائزوں میں 110 ذرائع کی آزادانہ دوسری کوڈنگ کی۔ یہ مضمون ان کے نام لیتا ہے اور ان کا شکریہ ادا کرتا ہے۔</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>بچوں میں سیسے کا زہر</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/ur/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>کیا سیسہ روایتی بالوں کے تیل اور کھوپڑی کے علاج میں موجود ہو سکتا ہے؟</title>
     <link>https://leadfreegeneration.org/ur/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

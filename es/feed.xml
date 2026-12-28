@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — Novedades</title>
   <link>https://leadfreegeneration.org/es/updates/</link>
   <atom:link href="https://leadfreegeneration.org/es/feed.xml" rel="self" type="application/rss+xml" />
-  <description>Mil un artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</description>
+  <description>Mil ciento veintisiete artículos en lenguaje sencillo sobre intoxicación por plomo infantil: qué es, de dónde viene y qué se puede hacer.</description>
   <language>es</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Gracias a cuatro codificadores voluntarios que fortalecieron nuestras revisiones de evidencia</title>
+    <link>https://leadfreegeneration.org/es/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>Cuatro codificadores voluntarios recodificaron de forma independiente 110 fuentes en cuatro revisiones. Este artículo los nombra y les da las gracias.</description>
+    <content:encoded>Cuatro codificadores voluntarios recodificaron de forma independiente 110 fuentes en cuatro revisiones. Este artículo los nombra y les da las gracias.</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>Envenenamiento infantil por plomo</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/es/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>¿Puede haber plomo presente en los aceites capilares tradicionales y en los tratamientos para el cuero cabelludo?</title>
     <link>https://leadfreegeneration.org/es/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

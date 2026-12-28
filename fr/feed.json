@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Actualités",
   "home_page_url": "https://leadfreegeneration.org/fr/updates/",
   "feed_url": "https://leadfreegeneration.org/fr/feed.json",
-  "description": "Mille un articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
+  "description": "Mille cent vingt-sept articles en langage simple sur le plomb chez l'enfant : ce que c'est, d'où il vient, et ce que les familles peuvent faire.",
   "language": "fr",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/fr/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "Merci à quatre codeurs bénévoles qui ont renforcé nos revues de preuves",
+      "summary": "Quatre codeurs bénévoles ont codé une deuxième fois, de manière indépendante, 110 sources dans quatre revues. Cet article les nomme et les remercie.",
+      "content_text": "Quatre codeurs bénévoles ont codé une deuxième fois, de manière indépendante, 110 sources dans quatre revues. Cet article les nomme et les remercie.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/fr/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Intoxication infantile au plomb"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/fr/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/fr/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",

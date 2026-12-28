@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — আপডেট</title>
   <link>https://leadfreegeneration.org/bn/updates/</link>
   <atom:link href="https://leadfreegeneration.org/bn/feed.xml" rel="self" type="application/rss+xml" />
-  <description>শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা এক হাজার একটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।</description>
+  <description>শৈশবে সীসা বিষক্রিয়া সম্পর্কে সহজ ভাষায় লেখা এক হাজার একশো সাতাশটি ব্যাখ্যামূলক নিবন্ধ — এটি কী, কোথা থেকে আসে, এবং এ বিষয়ে কী করা যেতে পারে।</description>
   <language>bn</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>চারজন স্বেচ্ছাসেবী কোডারকে ধন্যবাদ যারা আমাদের প্রমাণ পর্যালোচনাগুলোকে শক্তিশালী করেছেন</title>
+    <link>https://leadfreegeneration.org/bn/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>চারজন স্বেচ্ছাসেবী কোডার চারটি প্রমাণ পর্যালোচনায় 110টি উৎসের স্বাধীন দ্বিতীয় কোডিং করেছেন। এই নিবন্ধটি তাদের নাম উল্লেখ করে ধন্যবাদ জানায়।</description>
+    <content:encoded>চারজন স্বেচ্ছাসেবী কোডার চারটি প্রমাণ পর্যালোচনায় 110টি উৎসের স্বাধীন দ্বিতীয় কোডিং করেছেন। এই নিবন্ধটি তাদের নাম উল্লেখ করে ধন্যবাদ জানায়।</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>শৈশবে সিসা বিষক্রিয়া</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/bn/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>ঐতিহ্যবাহী চুলের তেল এবং মাথার ত্বকের চিকিৎসায় কি সীসা থাকতে পারে?</title>
     <link>https://leadfreegeneration.org/bn/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

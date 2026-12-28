@@ -4,7 +4,7 @@
   <title>Lead-Free Generation Organization — 最新动态</title>
   <link>https://leadfreegeneration.org/zh/updates/</link>
   <atom:link href="https://leadfreegeneration.org/zh/feed.xml" rel="self" type="application/rss+xml" />
-  <description>一千零一篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。</description>
+  <description>一千一百二十七篇关于儿童铅中毒的通俗讲解——它是什么、从何而来、以及可以采取哪些措施。</description>
   <language>zh-CN</language>
   <managingEditor>contact@leadfreegeneration.org (Lead-Free Generation Organization)</managingEditor>
   <webMaster>contact@leadfreegeneration.org (Lead-Free Generation Organization)</webMaster>
@@ -20,8 +20,23 @@
     <width>144</width>
     <height>144</height>
   </image>
-  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-  <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>感谢四位加强了我们证据综述的志愿编码员</title>
+    <link>https://leadfreegeneration.org/zh/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</link>
+    <description>四位志愿编码员独立地对四份证据综述中的110个来源进行了第二次编码。本文点名感谢他们。</description>
+    <content:encoded>四位志愿编码员独立地对四份证据综述中的110个来源进行了第二次编码。本文点名感谢他们。</content:encoded>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <atom:updated>2026-12-28T00:00:00+00:00</atom:updated>
+    <dc:creator>Lead-Free Generation Organization</dc:creator>
+    <author>contact@leadfreegeneration.org (Lead-Free Generation Organization)</author>
+    <category>儿童铅中毒</category>
+    <guid isPermaLink="true">https://leadfreegeneration.org/zh/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/</guid>
+    <enclosure url="https://leadfreegeneration.org/assets/og-share.png" length="80529" type="image/png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+  </item>
   <item>
     <title>传统发油和头皮护理中是否含有铅？</title>
     <link>https://leadfreegeneration.org/zh/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/</link>

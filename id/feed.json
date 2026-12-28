@@ -3,7 +3,7 @@
   "title": "Lead-Free Generation Organization — Pembaruan",
   "home_page_url": "https://leadfreegeneration.org/id/updates/",
   "feed_url": "https://leadfreegeneration.org/id/feed.json",
-  "description": "Seribu satu artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
+  "description": "Seribu seratus dua puluh tujuh artikel berbahasa sederhana tentang keracunan timbal anak — apa itu, dari mana asalnya, dan apa yang dapat dilakukan.",
   "language": "id",
   "icon": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217",
   "favicon": "https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217",
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "https://leadfreegeneration.org/id/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "url": "https://leadfreegeneration.org/id/updates/thank-you-to-four-volunteer-coders-who-strengthened-our-evidence-reviews/",
+      "title": "Terima Kasih kepada Empat Pengkode Sukarela yang Memperkuat Tinjauan Bukti Kami",
+      "summary": "Empat pengkode sukarela mengkodekan ulang secara independen 110 sumber dalam empat tinjauan. Artikel ini menyebut nama mereka dan berterima kasih.",
+      "content_text": "Empat pengkode sukarela mengkodekan ulang secara independen 110 sumber dalam empat tinjauan. Artikel ini menyebut nama mereka dan berterima kasih.",
+      "image": "https://leadfreegeneration.org/assets/og-share.png",
+      "banner_image": "https://leadfreegeneration.org/assets/og-share.png",
+      "date_published": "2026-12-28T00:00:00+00:00",
+      "date_modified": "2026-12-28T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization",
+          "url": "https://leadfreegeneration.org/id/",
+          "avatar": "https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217"
+        }
+      ],
+      "tags": [
+        "Keracunan timbal pada anak"
+      ]
+    },
     {
       "id": "https://leadfreegeneration.org/id/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
       "url": "https://leadfreegeneration.org/id/updates/can-lead-be-present-in-traditional-hair-oils-and-scalp-treatments/",
