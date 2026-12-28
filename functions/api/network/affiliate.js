@@ -131,8 +131,29 @@ export async function onRequestPost(context) {
   const { request, env } = context;
   const kv = registry(env);
   if (!kv) return fail(request, "registry_unavailable", 503);
+
+// form-post-code-291-20261228: status lookup by code travels in the POST
+// body, never the URL. A lookup body carries only code/cert (+lookup flag);
+// submission bodies always carry name/org fields, so they never match.
+function isLookupBody(body) {
+  if (!body || typeof body !== "object") return false;
+  if (body.lookup === true || body.lookup === "1") return true;
+  const keys = Object.keys(body).filter(function (k) {
+    return ["code", "cert", "attest", "website", "website_hp"].indexOf(k) === -1;
+  });
+  return keys.length === 0 && !!(body.code || body.cert);
+}
+
   const body = await readBody(request);
   if (!body || typeof body !== "object") return fail(request, "bad_body");
+  if (isLookupBody(body)) {
+    const lcode = clean(body.code, 20).replace(/\s+/g, "").toUpperCase();
+    const lr = await loadAffiliate(kv, lcode);
+    if (!lr) return json({ found: false, code: lcode });
+    return json({ found: true, code: lcode, status: effectiveStatus(lr),
+      tier: lr.tier, org: lr.org, country: lr.country, date: lr.date,
+      expiry: lr.expiry || null });
+  }
   // Honeypot: pretend success so bots learn nothing (api/contact.js).
   if (clean(body.website_hp, 200)) {
     return wantsJson(request)

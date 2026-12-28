@@ -134,7 +134,7 @@
 <nav aria-label="Academy"><ul class="academy-subnav"><li><a href="/zh/academy/">学院首页</a></li><li><a href="/zh/academy/catalog/">课程目录</a></li><li><a href="/zh/academy/dashboard/">我的学习面板</a></li><li><a href="/zh/learn/exam/">考试</a></li><li><a href="/zh/verify/">验证证书</a></li><li class="lfg-more"><details><summary>更多</summary><ul><li><a href="/zh/academy/library/">图书馆</a></li><li><a href="/zh/academy/cohorts/">学习组与社区</a></li><li><a href="/zh/academy/practitioner/">Practitioner 级别</a></li><li><a href="/zh/academy/badge/" aria-current="page">徽章</a></li><li><a href="/zh/academy/instructors/">讲师</a></li><li><a href="/zh/academy/partners/">合作伙伴：学校、省份与企业</a></li><li><a href="/zh/academy/help/">帮助与常见问题</a></li><li><a href="/zh/academy/regulations/">规章</a></li></ul></details></li></ul></nav><nav class="lfg-bottomnav" aria-label="学习 · 考试 · 证书 · 账户"><a href="/zh/academy/catalog/">学习</a><a href="/zh/learn/exam/">考试</a><a href="/zh/verify/">证书</a><a href="/zh/academy/dashboard/#lfg-account">账户</a></nav><script src="/assets/toolkit/academy-simple.js?v=20261221a" defer></script>
 <p class="lead">与真实登记证书绑定的数字徽章。输入证书编号：徽章仅对有效证书显示；虚假、过期或被撤销的编号没有徽章。</p>
 <div id="lfg-badge" data-t-cert="证书" data-t-valid-until="有效期至" data-t-verify="在登记册中验证" data-t-share="分享到 LinkedIn" data-t-copy="复制分享文本" data-t-copied="已复制" data-t-no-badge="此编号不颁发徽章。" data-t-network="网络错误。请重试。">
-<form id="lfg-badge-form" method="get" action="/api/academy/badge">
+<form id="lfg-badge-form" method="post" action="/api/academy/badge">
 <p><label>证书编号<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" type="text" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">显示徽章</button></p>
 </form>
@@ -144,7 +144,7 @@
 
 <p>Lead-Free Generation Academy 是 Lead-Free Generation Organization 的培训项目。该组织尚未独立注册。 Academy 不是大学，其证书也不是大学学位或职业执照。所有内容均免费。认证仅面向成年人（18+）；不收集儿童数据。请参阅<a href="/zh/academy/regulations/">Academy 规章</a>和我们的<a href="/zh/safeguarding/">儿童保护政策</a>。</p>
 <p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
-<script src="/assets/toolkit/academy-badge.js?v=20261220a" defer></script>
+<script src="/assets/toolkit/academy-badge.js?v=20261228post1" defer></script>
 </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

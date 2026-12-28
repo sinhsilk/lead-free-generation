@@ -44,7 +44,7 @@
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       var code = (form.querySelector("[name=code]").value || "").trim();
-      fetch("/api/academy/" + kind + "?code=" + encodeURIComponent(code))
+      fetch("/api/academy/" + kind, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lookup: true, code: code }) })
         .then(function (r) { return r.json(); })
         .then(function (j) {
           if (j.found) {

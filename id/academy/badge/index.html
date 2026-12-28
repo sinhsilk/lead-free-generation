@@ -134,7 +134,7 @@
 <nav aria-label="Academy"><ul class="academy-subnav"><li><a href="/id/academy/">Beranda Academy</a></li><li><a href="/id/academy/catalog/">Katalog</a></li><li><a href="/id/academy/dashboard/">Dasbor saya</a></li><li><a href="/id/learn/exam/">Ujian</a></li><li><a href="/id/verify/">Verifikasi sertifikat</a></li><li class="lfg-more"><details><summary>Lainnya</summary><ul><li><a href="/id/academy/library/">Perpustakaan</a></li><li><a href="/id/academy/cohorts/">Kohort &amp; komunitas</a></li><li><a href="/id/academy/practitioner/">Tingkat Practitioner</a></li><li><a href="/id/academy/badge/" aria-current="page">Lencana</a></li><li><a href="/id/academy/instructors/">Pengajar</a></li><li><a href="/id/academy/partners/">Mitra: sekolah, provinsi, dan perusahaan</a></li><li><a href="/id/academy/help/">Bantuan &amp; FAQ</a></li><li><a href="/id/academy/regulations/">Peraturan</a></li></ul></details></li></ul></nav><nav class="lfg-bottomnav" aria-label="Belajar · Ujian · Sertifikat · Akun"><a href="/id/academy/catalog/">Belajar</a><a href="/id/learn/exam/">Ujian</a><a href="/id/verify/">Sertifikat</a><a href="/id/academy/dashboard/#lfg-account">Akun</a></nav><script src="/assets/toolkit/academy-simple.js?v=20261221a" defer></script>
 <p class="lead">Lencana digital yang terikat pada sertifikat registri yang nyata. Masukkan nomor sertifikat: lencana hanya muncul untuk sertifikat yang sah; kode palsu, kedaluwarsa, atau dicabut tidak mendapat lencana.</p>
 <div id="lfg-badge" data-t-cert="Sertifikat" data-t-valid-until="berlaku hingga" data-t-verify="Verifikasi di registri" data-t-share="Bagikan ke LinkedIn" data-t-copy="Salin teks berbagi" data-t-copied="Tersalin" data-t-no-badge="Tidak ada lencana yang diterbitkan untuk kode ini." data-t-network="Kesalahan jaringan. Silakan coba lagi.">
-<form id="lfg-badge-form" method="get" action="/api/academy/badge">
+<form id="lfg-badge-form" method="post" action="/api/academy/badge">
 <p><label>No. Sertifikat<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" type="text" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Tampilkan lencana</button></p>
 </form>
@@ -144,7 +144,7 @@
 
 <p>Lead-Free Generation Academy adalah program pelatihan Lead-Free Generation Organization. Organisasi ini belum terdaftar secara mandiri. Academy bukan universitas, dan sertifikatnya bukan gelar universitas atau izin profesional. Semuanya gratis. Sertifikasi hanya untuk orang dewasa (18+); tidak ada data anak yang dikumpulkan. Lihat <a href="/id/academy/regulations/">Peraturan Academy</a> dan <a href="/id/safeguarding/">kebijakan perlindungan anak</a> kami.</p>
 <p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
-<script src="/assets/toolkit/academy-badge.js?v=20261220a" defer></script>
+<script src="/assets/toolkit/academy-badge.js?v=20261228post1" defer></script>
 </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

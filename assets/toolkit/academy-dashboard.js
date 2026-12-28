@@ -86,7 +86,7 @@
     var input = form.querySelector("[name=code]");
     var code = (input.value || "").trim().toUpperCase();
     var out = document.getElementById("lfg-dash-cert-result");
-    fetch("/api/verify?code=" + encodeURIComponent(code))
+    fetch("/api/verify", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lookup: true, code: code }) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (j.valid) {

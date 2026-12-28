@@ -40,12 +40,27 @@ function publicStatus(r) {
     note: NOTE[r.status] || undefined };
 }
 
+
+// form-post-code-291-20261228: status lookup by code travels in the POST
+// body, never the URL. A lookup body carries only code/cert (+lookup flag);
+// submission bodies always carry name/org fields, so they never match.
+function isLookupBody(body) {
+  if (!body || typeof body !== "object") return false;
+  if (body.lookup === true || body.lookup === "1") return true;
+  const keys = Object.keys(body).filter(function (k) {
+    return ["code", "cert", "attest", "website", "website_hp"].indexOf(k) === -1;
+  });
+  return keys.length === 0 && !!(body.code || body.cert);
+}
+
 export async function onRequestPost(context) {
   const { request, env } = context;
   const kv = registry(env);
   if (!kv) return json({ error: "registry_unavailable" }, 503);
   const body = await readBody(request);
   if (!body) return json({ error: "bad_json" }, 400);
+  if (isLookupBody(body))
+    return lookupStatus(kv, body.code, body.cert || body.code);
   if (body.website) return json({ ok: true }); // honeypot
   const name = clean(body.name, 80);
   const email = clean(body.email, 120).toLowerCase();
@@ -108,14 +123,9 @@ export async function onRequestPost(context) {
   return json(Object.assign({ ok: true }, publicStatus(app)));
 }
 
-export async function onRequestGet(context) {
-  const { request, env } = context;
-  const kv = registry(env);
-  if (!kv) return json({ error: "registry_unavailable" }, 503);
-  const q = new URL(request.url).searchParams;
-  let code = clean(q.get("code"), 20).toUpperCase();
-  const cert = clean(q.get("cert") || q.get("code"), 60)
-    .replace(/\s+/g, "").toUpperCase();
+async function lookupStatus(kv, codeIn, certIn) {
+  let code = clean(codeIn, 20).toUpperCase();
+  const cert = clean(certIn, 60).replace(/\s+/g, "").toUpperCase();
   if (!/^APP-[A-Z2-9]{8}$/.test(code)) {
     if (!parseCode(cert)) return json({ found: false, code: code || cert });
     code = await kv.get("appbycert:" + cert);
@@ -136,6 +146,14 @@ export async function onRequestGet(context) {
   const r = JSON.parse(raw);
   if (r.kind !== "portfolio") return json({ found: false, code });
   return json(publicStatus(r));
+}
+
+export async function onRequestGet(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  const q = new URL(request.url).searchParams;
+  return lookupStatus(kv, q.get("code"), q.get("cert") || q.get("code"));
 }
 
 // api-head-mirror-2026-12-22: Pages does not route HEAD to

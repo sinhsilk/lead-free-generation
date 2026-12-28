@@ -9,14 +9,11 @@
 // valid/name/programme/level/dates/status only. The score stays
 // in the registry record and the holder's own notification.
 import { json, registry } from "../_lib/exam-common.js";
+import { readBody } from "../_lib/academy-common.js";
 import { CERT_RE, parseCode, certTitleFor, accentFor } from "../_lib/programmes.js";
 
-export async function onRequestGet(context) {
-  const { request, env } = context;
-  const kv = registry(env);
-  if (!kv) return json({ error: "registry_unavailable" }, 503);
-  const code = String(new URL(request.url).searchParams.get("code") || "")
-    .replace(/\s+/g, "").toUpperCase();
+async function verifyStatus(kv, codeIn) {
+  const code = String(codeIn || "").replace(/\s+/g, "").toUpperCase();
   if (!CERT_RE.test(code)) return json({ valid: false, code });
   const raw = await kv.get("cert:" + code);
   if (!raw) return json({ valid: false, code });
@@ -50,6 +47,23 @@ export async function onRequestGet(context) {
   if (r.expiry && new Date().toISOString().slice(0, 10) > r.expiry)
     return json(Object.assign({ valid: false, expired: true }, base));
   return json(Object.assign({ valid: true }, base));
+}
+
+export async function onRequestGet(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  return verifyStatus(kv, new URL(request.url).searchParams.get("code"));
+}
+
+// form-post-code-291-20261228: code in POST body, never the URL.
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  const body = await readBody(request);
+  if (!body) return json({ error: "bad_json" }, 400);
+  return verifyStatus(kv, body.code);
 }
 
 // api-head-mirror-2026-12-22: Pages does not route HEAD to

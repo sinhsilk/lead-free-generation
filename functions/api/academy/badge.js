@@ -2,15 +2,11 @@
 // real registry certificate of any programme (faculty level, pathway or
 // open-course track). A badge exists only for a valid, unexpired,
 // unrevoked certificate; anything else returns its status and no badge.
-import { json, registry, clean } from "../../_lib/academy-common.js";
+import { json, registry, clean, readBody } from "../../_lib/academy-common.js";
 import { CERT_RE, parseCode, certTitleFor, accentFor } from "../../_lib/programmes.js";
 
-export async function onRequestGet(context) {
-  const { request, env } = context;
-  const kv = registry(env);
-  if (!kv) return json({ error: "registry_unavailable" }, 503);
-  const code = clean(new URL(request.url).searchParams.get("code"), 40)
-    .replace(/\s+/g, "").toUpperCase();
+async function badgeStatus(kv, codeIn) {
+  const code = clean(codeIn, 40).replace(/\s+/g, "").toUpperCase();
   if (!CERT_RE.test(code)) return json({ badge: false, code, status: "not_found" });
   const raw = await kv.get("cert:" + code);
   if (!raw) return json({ badge: false, code, status: "not_found" });
@@ -37,6 +33,23 @@ export async function onRequestGet(context) {
       " from Lead-Free Generation Academy (free, verifiable): " + badgeUrl,
     linkedin_share: "https://www.linkedin.com/sharing/share-offsite/?url=" +
       encodeURIComponent(badgeUrl) });
+}
+
+export async function onRequestGet(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  return badgeStatus(kv, new URL(request.url).searchParams.get("code"));
+}
+
+// form-post-code-291-20261228: code in POST body, never the URL.
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  const body = await readBody(request);
+  if (!body) return json({ error: "bad_json" }, 400);
+  return badgeStatus(kv, body.code);
 }
 
 // api-head-mirror-2026-12-22: Pages does not route HEAD to

@@ -35,7 +35,7 @@
     var code = String(input.value || "").replace(/\s+/g, "").toUpperCase();
     if (!code) return;
     out.innerHTML = "<p role='status'>…</p>";
-    fetch("/api/verify?code=" + encodeURIComponent(code))
+    fetch("/api/verify", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lookup: true, code: code }) })
       .then(function (r) {
         if (!r.ok) throw new Error("verify");
         return r.json();

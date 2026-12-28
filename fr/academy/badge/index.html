@@ -134,7 +134,7 @@
 <nav aria-label="Academy"><ul class="academy-subnav"><li><a href="/fr/academy/">Accueil Academy</a></li><li><a href="/fr/academy/catalog/">Catalogue</a></li><li><a href="/fr/academy/dashboard/">Mon tableau de bord</a></li><li><a href="/fr/learn/exam/">Examen</a></li><li><a href="/fr/verify/">Vérifier un certificat</a></li><li class="lfg-more"><details><summary>Plus</summary><ul><li><a href="/fr/academy/library/">Bibliothèque</a></li><li><a href="/fr/academy/cohorts/">Cohortes et communauté</a></li><li><a href="/fr/academy/practitioner/">Niveau Practitioner</a></li><li><a href="/fr/academy/badge/" aria-current="page">Badge</a></li><li><a href="/fr/academy/instructors/">Formateurs</a></li><li><a href="/fr/academy/partners/">Partenaires</a></li><li><a href="/fr/academy/help/">Aide et FAQ</a></li><li><a href="/fr/academy/regulations/">Règlement</a></li></ul></details></li></ul></nav><nav class="lfg-bottomnav" aria-label="Apprendre · Examen · Certificat · Compte"><a href="/fr/academy/catalog/">Apprendre</a><a href="/fr/learn/exam/">Examen</a><a href="/fr/verify/">Certificat</a><a href="/fr/academy/dashboard/#lfg-account">Compte</a></nav><script src="/assets/toolkit/academy-simple.js?v=20261221a" defer></script>
 <p class="lead">Un badge numérique lié à un vrai certificat du registre. Saisissez un numéro de certificat : le badge n'apparaît que pour un certificat valide ; les codes faux, expirés ou révoqués n'obtiennent aucun badge.</p>
 <div id="lfg-badge" data-t-cert="Certificat" data-t-valid-until="valable jusqu&#x27;au" data-t-verify="Vérifier dans le registre" data-t-share="Partager sur LinkedIn" data-t-copy="Copier le texte de partage" data-t-copied="Copié" data-t-no-badge="Aucun badge n&#x27;est délivré pour ce code." data-t-network="Erreur réseau. Veuillez réessayer.">
-<form id="lfg-badge-form" method="get" action="/api/academy/badge">
+<form id="lfg-badge-form" method="post" action="/api/academy/badge">
 <p><label>N° de certificat<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" type="text" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Afficher le badge</button></p>
 </form>
@@ -144,7 +144,7 @@
 
 <p>La Lead-Free Generation Academy est le programme de formation de Lead-Free Generation Organization. L'organisation n'est pas encore enregistrée de manière indépendante. L'Academy n'est pas une université, et ses certificats ne sont ni des diplômes universitaires ni des licences professionnelles. Tout est gratuit. La certification est réservée aux adultes (18+) ; aucune donnée d'enfant n'est collectée. Consultez le <a href="/fr/academy/regulations/">Règlement de l'Academy</a> et notre <a href="/fr/safeguarding/">politique de protection de l'enfant</a>.</p>
 <p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
-<script src="/assets/toolkit/academy-badge.js?v=20261220a" defer></script>
+<script src="/assets/toolkit/academy-badge.js?v=20261228post1" defer></script>
 </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

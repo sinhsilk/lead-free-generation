@@ -36,8 +36,22 @@ export async function onRequestPost(context) {
   const { request, env } = context;
   const kv = registry(env);
   if (!kv) return json({ error: "registry_unavailable" }, 503);
+
+// form-post-code-291-20261228: status lookup by code travels in the POST
+// body, never the URL. A lookup body carries only code/cert (+lookup flag);
+// submission bodies always carry name/org fields, so they never match.
+function isLookupBody(body) {
+  if (!body || typeof body !== "object") return false;
+  if (body.lookup === true || body.lookup === "1") return true;
+  const keys = Object.keys(body).filter(function (k) {
+    return ["code", "cert", "attest", "website", "website_hp"].indexOf(k) === -1;
+  });
+  return keys.length === 0 && !!(body.code || body.cert);
+}
+
   const body = await readBody(request);
   if (!body) return json({ error: "bad_json" }, 400);
+  if (isLookupBody(body)) return lookupStatus(kv, body.code);
   if (body.website) return json({ ok: true }); // honeypot
   const name = clean(body.name, 80);
   const email = clean(body.email, 120).toLowerCase();
@@ -80,11 +94,8 @@ export async function onRequestPost(context) {
       ". No higher certificate is issued until the named Assessment Board is published and approved. Keep your code to check status." });
 }
 
-export async function onRequestGet(context) {
-  const { request, env } = context;
-  const kv = registry(env);
-  if (!kv) return json({ error: "registry_unavailable" }, 503);
-  const code = clean(new URL(request.url).searchParams.get("code"), 20).toUpperCase();
+async function lookupStatus(kv, codeIn) {
+  const code = clean(codeIn, 20).toUpperCase();
   if (!/^APP-[A-Z2-9]{8}$/.test(code)) return json({ found: false, code });
   const raw = await kv.get("app:" + code);
   if (!raw) return json({ found: false, code });
@@ -96,6 +107,13 @@ export async function onRequestGet(context) {
     note: r.status === "queued_board_forming"
       ? "Queued. The Assessment Board is being formed; formal assessment opens only after its named members are published and approved."
       : undefined });
+}
+
+export async function onRequestGet(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  return lookupStatus(kv, new URL(request.url).searchParams.get("code"));
 }
 
 // api-head-mirror-2026-12-22: Pages does not route HEAD to

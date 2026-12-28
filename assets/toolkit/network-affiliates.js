@@ -56,7 +56,7 @@
     });
   }
   function lookup(code, out) {
-    fetch("/api/network/affiliate?code=" + encodeURIComponent(code))
+    fetch("/api/network/affiliate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lookup: true, code: code }) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (j.found) {

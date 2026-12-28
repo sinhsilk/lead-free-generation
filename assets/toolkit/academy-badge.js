@@ -9,7 +9,7 @@
   var form = document.getElementById("lfg-badge-form");
   function render(code) {
     if (!code) return;
-    fetch("/api/academy/badge?code=" + encodeURIComponent(code))
+    fetch("/api/academy/badge", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lookup: true, code: code }) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
         out.innerHTML = "";
