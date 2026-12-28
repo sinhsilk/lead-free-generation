@@ -40,7 +40,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16.5px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  img{max-width:100%;display:block}
+  img{max-width:100%;height:auto;display:block}
   a{color:var(--green2)}
   h1,h2,h3{line-height:1.18;margin:0}
   h1,h2{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}

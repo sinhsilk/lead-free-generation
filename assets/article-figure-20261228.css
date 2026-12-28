@@ -1,0 +1,5 @@
+/* Article hero figure (28 Dec 2026): inline styles are blocked by CSP
+   style-src-attr 'none', and the base img rule has no height:auto, so the
+   height attribute stretched the image vertically on mobile. */
+.article-figure{margin:0 0 28px}
+.article-figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:16px}
