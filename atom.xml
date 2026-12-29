@@ -5,7 +5,7 @@
   <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/" />
   <link href="https://leadfreegeneration.org/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/atom.xml</id>
-  <updated>2026-12-28T00:00:00+00:00</updated>
+  <updated>2026-12-29T00:00:00+00:00</updated>
   <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
   <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
   <generator uri="https://leadfreegeneration.org/">Lead-Free Generation Organization static site generator</generator>
@@ -13,6 +13,20 @@
   <icon>https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</icon>
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
   <entry>
+    <title>Lead-Free Generation: Keeping Lead Out of Children&#x27;s Blood — so no child grows up with lead in their blood</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/lead-free-generation-book-keeping-lead-out-of-childrens-blood/" />
+    <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
+    <media:content url="https://leadfreegeneration.org/assets/og-share.png" medium="image" type="image/png" width="1200" height="630" fileSize="80529" />
+    <media:thumbnail url="https://leadfreegeneration.org/assets/og-share.png" width="1200" height="630" />
+    <id>https://leadfreegeneration.org/updates/lead-free-generation-book-keeping-lead-out-of-childrens-blood/</id>
+    <published>2026-12-29T00:00:00+00:00</published>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <summary>A book about the quiet lead around children, from Dong Mai village to hundreds of millions of children, and the road to a lead-free generation.</summary>
+    <content type="text">A book about the quiet lead around children, from Dong Mai village to hundreds of millions of children, and the road to a lead-free generation.</content>
+    <author><name>Lead-Free Generation Organization</name><uri>https://leadfreegeneration.org/</uri><email>contact@leadfreegeneration.org</email></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+<entry>
     <title>What should annual lead surveillance reports show to the public?</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://leadfreegeneration.org/updates/what-should-annual-lead-surveillance-reports-show-to-the-public/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-share.png" />
