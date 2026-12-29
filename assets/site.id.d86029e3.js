@@ -1235,3 +1235,5 @@
     });
   }
 })();
+
+/* PSEA footer link (2026-12-29) */(function(){try{var f=document.getElementById('site-footer');if(!f||f.querySelector('a[href$="/psea/"]'))return;var vi=location.pathname.indexOf('/vi/')===0;var a=document.createElement('a');a.href=vi?'/vi/psea/':'/psea/';a.textContent='PSEA';var li=document.createElement('li');li.appendChild(a);var lists=f.querySelectorAll('ul');for(var i=0;i<lists.length;i++){if(lists[i].querySelector('a[href$="/safeguarding/"]')){lists[i].appendChild(li);return;}}}catch(e){}})();
