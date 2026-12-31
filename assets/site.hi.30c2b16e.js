@@ -11,7 +11,7 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Mở menu");
+    menuBtn.setAttribute("aria-label", "मेनू खोलें");
     /* Reset open submenus too: reopening the menu used to
        resurrect whichever submenu was expanded last time. */
     mobileMenu.querySelectorAll(".mm-sub-btn").forEach(function (b) {
@@ -25,7 +25,7 @@
       if (mobileMenu.classList.contains("open")) { closeMenu(); return; }
       mobileMenu.classList.add("open");
       menuBtn.setAttribute("aria-expanded", "true");
-      menuBtn.setAttribute("aria-label", "Đóng menu");
+      menuBtn.setAttribute("aria-label", "मेनू बंद करें");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -92,6 +92,10 @@
     });
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "Escape" && d.open) { d.open = false; sum.focus(); }
+    });
+    /* bfcache restore froze the dropdown open over the header. */
+    window.addEventListener("pageshow", function (ev) {
+      if (ev.persisted) d.open = false;
     });
   });
   /* mobile submenu toggle */
@@ -268,7 +272,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) { thanks.hidden = false; thanks.focus(); }
-      showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+      showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
     }
     /* A newsletter failure is tagged via=newsletter and belongs
        to the footer form below, even on this page: without the
@@ -306,13 +310,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Đang gửi…"; }
-      if (status) { status.textContent = "Đang gửi tin nhắn của bạn…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "भेजा जा रहा है…"; }
+      if (status) { status.textContent = "आपका संदेश भेजा जा रहा है…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Vẫn đang gửi — dịch vụ biểu mẫu phản hồi chậm. Vui lòng chờ thêm một chút.";
+        if (status && submitting) status.textContent = "अभी भी भेजा जा रहा है — फ़ॉर्म सेवा धीरे जवाब दे रही है। कृपया थोड़ा और प्रतीक्षा करें।";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -339,7 +343,7 @@
           if (catSel && keepCat) catSel.value = keepCat;
           if (langSel && keepLang) langSel.value = keepLang;
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+          showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
           /* Move focus to the confirmation (tabindex=-1, role=status),
              mirroring the error path: scroll alone left keyboard and
              screen-reader users on the re-enabled Send button with no
@@ -361,8 +365,8 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "Cảm ơn — yêu cầu đăng ký của bạn đã được gửi.";
-  var NEWSLETTER_ERROR = "Gửi không thành công. Vui lòng thử lại, hoặc viết trực tiếp cho chúng tôi tại contact@leadfreegeneration.org.";
+  var NEWSLETTER_THANKS = "धन्यवाद — आपकी सदस्यता का अनुरोध भेज दिया गया है।";
+  var NEWSLETTER_ERROR = "भेजना विफल रहा। कृपया पुनः प्रयास करें, या सीधे contact@leadfreegeneration.org पर लिखें।";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     /* One note element carries both outcomes; the text is set
@@ -421,7 +425,7 @@
       if (nlNote) nlNote.hidden = true;
       var nlBtn = nlForm.querySelector('button[type="submit"]');
       var nlLabel = nlBtn ? nlBtn.textContent : "";
-      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "Đang gửi…"; }
+      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "भेजा जा रहा है…"; }
       fetch(nlForm.action, { method: "POST", body: new FormData(nlForm), headers: { "Accept": "application/json" } })
         .then(function (res) { if (!res.ok) throw new Error("Form HTTP " + res.status); return res; })
         .then(function () {
@@ -449,12 +453,12 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "Không tìm thấy kết quả. Thử một từ khác, hoặc xem sơ đồ trang.",
-    loadError: "Không tải được tìm kiếm. Vui lòng thử lại, hoặc xem sơ đồ trang.",
-    resultsFor: "kết quả cho",
-    resultFor: "kết quả cho",
-    resultsFew: "kết quả cho",
-    showMore: "Xem thêm kết quả",
+    noResults: "कोई परिणाम नहीं मिला। कोई और शब्द आज़माएँ, या साइटमैप देखें।",
+    loadError: "खोज लोड नहीं हो सकी। कृपया फिर से प्रयास करें, या साइटमैप देखें।",
+    resultsFor: "के लिए परिणाम",
+    resultFor: "के लिए परिणाम",
+    resultsFew: "के लिए परिणाम",
+    showMore: "और परिणाम दिखाएँ",
     pluralRule: "binary"
   };
   /* Plural rule for the results count. "binary" (default): 1 singular,
@@ -860,7 +864,7 @@
           var rt = document.createElement("span");
           rt.className = "reading-time";
           rt.textContent = " (" +
-            "{n} phút đọc".replace("{n}", e.mins) + ")";
+            "पढ़ने में {n} मिनट".replace("{n}", e.mins) + ")";
           a.appendChild(rt);
         }
         var p = document.createElement("p");
@@ -1081,16 +1085,51 @@
     applyFilters();
   }
 
-  /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */
+  /* ---------- reveal on scroll (visible by default; JS only animates) ----------
+     academy-mobile-a-2026-12-31: content used to be hidden by the
+     inline head script's .js class alone, so a slow/blocked
+     site.js, a reveal taller than 20x the viewport (never 5%
+     visible), or Academy content rendered after this script ran
+     stayed invisible. Now site.js itself arms the hidden state
+     (html.reveal-armed) only once it is ready to observe, reveals
+     anything already in view before arming, uses threshold 0,
+     watches for late .reveal nodes, and keeps timed failsafes. */
   function revealAll() {
     document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
   }
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  var revealRoot = document.documentElement;
+  if (typeof IntersectionObserver !== "undefined" && revealRoot && revealRoot.classList &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.05, rootMargin: "0px 0px 500px 0px" });
-    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    }, { threshold: 0, rootMargin: "0px 0px 500px 0px" });
+    var armReveal = function (el) {
+      if (el.classList.contains("in")) return;
+      var r = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+      if (r && r.top < (window.innerHeight || 0) + 500 && r.bottom > 0) {
+        el.classList.add("in");
+      } else {
+        io.observe(el);
+      }
+    };
+    document.querySelectorAll(".reveal").forEach(armReveal);
+    revealRoot.classList.add("reveal-armed");
+    if (typeof MutationObserver !== "undefined" && document.body) {
+      new MutationObserver(function (records) {
+        records.forEach(function (rec) {
+          rec.addedNodes.forEach(function (node) {
+            if (!node || node.nodeType !== 1) return;
+            if (node.classList && node.classList.contains("reveal")) armReveal(node);
+            if (node.querySelectorAll)
+              node.querySelectorAll(".reveal").forEach(armReveal);
+          });
+        });
+      }).observe(document.body, { childList: true, subtree: true });
+    }
     window.addEventListener("load", function () { setTimeout(revealAll, 1000); });
+    window.addEventListener("pageshow", function (ev) {
+      if (ev.persisted) revealAll();
+    });
     setTimeout(revealAll, 3500);
   } else {
     revealAll();
@@ -1227,7 +1266,7 @@
      cache-first for hashed assets; API/dashboard/press and
      form posts are never intercepted. updateViaCache "none"
      so a new /sw.js is always picked up from the network. */
-  if ("serviceWorker" in navigator) {
+  if (typeof navigator !== "undefined" && "serviceWorker" in navigator) {
     window.addEventListener("load", function () {
       navigator.serviceWorker
         .register("/sw.js", { scope: "/", updateViaCache: "none" })
@@ -1235,5 +1274,3 @@
     });
   }
 })();
-
-/* PSEA footer link (2026-12-29) */(function(){try{var f=document.getElementById('site-footer');if(!f||f.querySelector('a[href$="/psea/"]'))return;var vi=location.pathname.indexOf('/vi/')===0;var a=document.createElement('a');a.href=vi?'/vi/psea/':'/psea/';a.textContent='PSEA';var li=document.createElement('li');li.appendChild(a);var lists=f.querySelectorAll('ul');for(var i=0;i<lists.length;i++){if(lists[i].querySelector('a[href$="/safeguarding/"]')){lists[i].appendChild(li);return;}}}catch(e){}})();

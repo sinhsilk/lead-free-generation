@@ -34,9 +34,9 @@
 .lfg-cert-sign span{color:#3c4450;font-size:.92rem;line-height:1.45}
 .lfg-cert-qr{text-align:center}
 .lfg-cert-qr svg{width:62px;height:62px;display:block;margin:0 auto}
-.lfg-cert-qr small{color:#6a7280;font-size:.68rem;line-height:1.4;font-family:sans-serif}
+.lfg-cert-qr small{color:#565d66;font-size:.68rem;line-height:1.4;font-family:sans-serif}
 .lfg-cert-seal{width:168px;filter:drop-shadow(0 4px 6px rgba(93,69,15,.35))}
-.lfg-cert-small{font-size:.7rem;color:#7a8089;line-height:1.55;margin:1.6rem auto 0;max-width:620px}
+.lfg-cert-small{font-size:.7rem;color:#565d66;line-height:1.55;margin:1.6rem auto 0;max-width:620px}
 @media (max-width:640px){.lfg-cert-sheet{padding:2rem 1.2rem 1.6rem}.lfg-cert-wordmark{font-size:1.55rem}.lfg-cert-crest svg{width:62px}.lfg-cert-title{font-size:1.25rem}.lfg-cert-name{font-size:1.5rem}.lfg-cert-foot{flex-wrap:wrap;justify-content:center;text-align:center}.lfg-cert-sign{width:220px}.lfg-cert-sign img{margin:0 auto .2rem}}
 @media print{
   body *{visibility:hidden}
@@ -69,4 +69,162 @@
   body.lfg-printing-cert *{visibility:hidden}
   body.lfg-printing-cert .lfg-cert-print-area,body.lfg-printing-cert .lfg-cert-print-area *{visibility:visible}
   body.lfg-printing-cert .lfg-cert-print-area{position:absolute;inset:0}
+}
+
+/* exam-ux-2026-12-31: question map, answered count, unanswered
+   warning, restore banner, focus target. Small certificate text
+   above darkened to #565d66 (6.07:1 on the darkest gradient stop
+   #faf4e4; was 3.62:1 / 4.42:1). */
+.lfg-exam-status{color:#33463b;font-weight:650;margin:.4rem 0}
+.lfg-qmap{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0;padding:0;list-style:none}
+.lfg-qmap button{min-width:44px;min-height:44px;padding:.35rem .5rem;border-radius:.6rem;border:1.5px solid #7d9484;background:#fff;color:#14231b;font:inherit;font-weight:700;cursor:pointer}
+.lfg-qmap button.is-answered{background:#dcefe2;border-color:#146c50}
+.lfg-qmap button.is-current{outline:3px solid #0b4634;outline-offset:1px;background:#0b4634;color:#fff}
+.lfg-qmap button:focus-visible,.lfg-exam-nav button:focus-visible,.lfg-exam-warn button:focus-visible,.lfg-exam-restore button:focus-visible{outline:3px solid #b8860b;outline-offset:2px}
+.lfg-exam-q legend:focus{outline:none}
+.lfg-exam-q legend:focus-visible{outline:3px solid #b8860b;outline-offset:3px}
+.lfg-exam-warn{border:2px solid #9a3412;border-radius:.8rem;padding:1rem 1.2rem;background:#fff7ed;color:#431407;margin:1rem 0}
+.lfg-exam-warn h3{margin:.1rem 0 .5rem;color:#431407}
+.lfg-exam-warn button,.lfg-exam-restore button{padding:.6rem 1.1rem;border-radius:999px;border:1px solid #0b4634;background:#0b4634;color:#fff;cursor:pointer;font:inherit;margin:.2rem .3rem .2rem 0}
+.lfg-exam-warn button.is-secondary,.lfg-exam-restore button.is-secondary{background:#fff;color:#0b4634}
+.lfg-exam-restore{border:2px solid #146c50;border-radius:.8rem;padding:1rem 1.2rem;background:#f2f6f1;color:#14231b;margin:1rem 0}
+.lfg-exam-restore h3{margin:.1rem 0 .5rem}
+.lfg-exam-form-error{color:#9a3412;font-weight:700}
+.lfg-exam-saved{color:#44554c;font-size:.92rem}
+@media (prefers-color-scheme:dark){
+ .lfg-exam-status{color:#cfe3d4}
+ .lfg-qmap button{background:#102018;color:#e8f2ea;border-color:#4c6b57}
+ .lfg-qmap button.is-answered{background:#173d29}
+ .lfg-qmap button.is-current{background:#9fd8ae;color:#0b1510;outline-color:#9fd8ae}
+ .lfg-exam-restore{background:#102018;color:#e8f2ea}
+ .lfg-exam-warn{background:#2a1503;color:#ffe8d6}
+ .lfg-exam-warn h3{color:#ffe8d6}
+ .lfg-exam-saved{color:#b9cdc0}
+}
+
+/* dark-contrast-2026-12-31: checked answer option kept its light
+   #eef6f0 panel while the text inherited the dark-mode ink
+   (#edf4ef on #eef6f0 = 1.02:1, invisible); .lfg-exam-meta #44554c
+   was 2.35:1 and .lfg-exam-form-error #9a3412 was 2.55:1 on the
+   dark background. Result/review panels and secondary buttons get
+   dark surfaces instead of light ones. The certificate sheet stays
+   light paper in both schemes by design (printed document). */
+@media (prefers-color-scheme:dark){
+ .lfg-exam-opt:has(input:checked){background:#173d29;border-color:#9fd8ae;color:#e8f2ea}
+ .lfg-exam-meta{color:#b9cdc0}
+ .lfg-exam-form-error{color:#ffb59d}
+ .lfg-exam-result{background:#102018;color:#e8f2ea;border-color:#5f8a6e}
+ .lfg-exam-result h3,.lfg-exam-result p{color:#e8f2ea}
+ .lfg-exam-rev{background:#102018;color:#e8f2ea;border-top-color:#2a3d33}
+ .lfg-exam-nav button#lfg-prev,.lfg-exam-warn button.is-secondary,.lfg-exam-restore button.is-secondary{background:transparent;color:#9fd8ae;border-color:#9fd8ae}
+}
+
+/* mobile-touch-2026-12-31 (group C): the exam start buttons carry
+   no class in the page markup (#lfg-start-mock/#lfg-start-official)
+   and assessment/form submit buttons are bare <button type=submit>,
+   so they rendered unstyled and under 44px on phones; honour/18+/
+   attest checkboxes and answer radios were ~13-20px targets.
+   Every interactive element below gets a >=44px touch area (the
+   visible box stays 24px, the label row is the target), in both
+   colour schemes. Quiz/module-check panels get scroll margins so
+   scrollIntoView/focus never parks them under the sticky header
+   or the fixed bottom nav. */
+#lfg-exam-form button,#lfg-start-mock,#lfg-start-official,
+form[data-assessment] button,form[data-academy-form] button,
+form[data-academy-status] button,.lfg-exam-nav button,
+.lfg-exam-warn button,.lfg-exam-restore button,
+.lfg-cert-controls button,.lfg-qmap button,
+.lfg-modcheck .lfg-modcheck-submit,.lfg-modcheck .lfg-modcheck-cancel{
+ box-sizing:border-box;min-width:44px;min-height:44px;
+ padding:.65rem 1.2rem;border-radius:999px;border:1.5px solid #0b4634;
+ background:#0b4634;color:#fff;font:inherit;font-weight:700;
+ cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#lfg-start-mock,.lfg-exam-nav button#lfg-prev,
+.lfg-exam-warn button.is-secondary,.lfg-exam-restore button.is-secondary,
+.lfg-modcheck .lfg-modcheck-cancel{background:#fff;color:#0b4634}
+.lfg-qmap button{padding:.35rem .5rem;border-color:#7d9484;background:#fff;color:#14231b}
+.lfg-qmap button.is-answered{background:#dcefe2;border-color:#146c50}
+.lfg-qmap button.is-current{background:#0b4634;color:#fff}
+#lfg-exam-form button:disabled,form[data-assessment] button:disabled,
+form[data-academy-form] button:disabled,form[data-academy-status] button:disabled,
+.lfg-modcheck button:disabled{opacity:.55;cursor:not-allowed}
+#lfg-exam-form button:focus-visible,#lfg-start-mock:focus-visible,
+#lfg-start-official:focus-visible,form[data-assessment] button:focus-visible,
+form[data-academy-form] button:focus-visible,form[data-academy-status] button:focus-visible,
+.lfg-cert-controls button:focus-visible,.lfg-modcheck button:focus-visible,
+.lfg-exam-opt input:focus-visible,.lfg-modcheck-opt input:focus-visible,
+.lfg-lesson-check input:focus-visible,
+#lfg-exam-form input:focus-visible,#lfg-exam-form select:focus-visible,
+form[data-assessment] input:focus-visible,form[data-assessment] select:focus-visible,
+form[data-academy-form] input:focus-visible,form[data-academy-form] select:focus-visible,
+form[data-academy-form] textarea:focus-visible,
+form[data-academy-status] input:focus-visible{
+ outline:3px solid #b8860b;outline-offset:2px}
+/* answer options + declaration checkboxes: whole row is the target */
+.lfg-exam-opt,.lfg-modcheck .lfg-modcheck-opt{
+ display:flex;align-items:center;gap:.65rem;box-sizing:border-box;
+ min-height:44px;padding:.55rem .8rem;cursor:pointer}
+.lfg-exam-opt input[type=radio],.lfg-exam-opt input[type=checkbox],
+.lfg-modcheck .lfg-modcheck-opt input[type=radio],
+.lfg-modcheck .lfg-modcheck-opt input[type=checkbox],
+#lfg-exam-form input[type=checkbox],form[data-assessment] input[type=checkbox],
+form[data-academy-form] input[type=checkbox],.lfg-lesson-check input[type=checkbox]{
+ width:24px;height:24px;flex:0 0 auto;margin:0;accent-color:#146c50;cursor:pointer}
+#lfg-exam-form label:has(>input[type=checkbox]),
+form[data-assessment] label:has(>input[type=checkbox]),
+form[data-academy-form] label:has(>input[type=checkbox]),
+.lfg-check-row{display:flex;align-items:flex-start;gap:.65rem;
+ box-sizing:border-box;min-height:44px;padding:.45rem 0;cursor:pointer}
+#lfg-exam-form label:has(>input[type=checkbox])>input[type=checkbox],
+form[data-assessment] label:has(>input[type=checkbox])>input[type=checkbox],
+form[data-academy-form] label:has(>input[type=checkbox])>input[type=checkbox],
+.lfg-check-row>input[type=checkbox]{margin-top:.1rem}
+/* lesson tick: label wraps only the box, so the label is 44x44 */
+.lfg-lesson-check{display:inline-flex;align-items:center;justify-content:center;
+ box-sizing:border-box;min-width:44px;min-height:44px;vertical-align:middle;
+ margin-inline-end:.25rem;cursor:pointer}
+/* text fields: 44px tall, 16px font stops iOS focus zoom */
+#lfg-exam-form input[type=text],#lfg-exam-form input:not([type]),
+#lfg-exam-form select,form[data-assessment] input[type=text],
+form[data-assessment] input:not([type]),form[data-assessment] select,
+form[data-academy-form] input[type=text],form[data-academy-form] input[type=email],
+form[data-academy-form] input[type=url],form[data-academy-form] input:not([type]),
+form[data-academy-form] select,form[data-academy-form] textarea,
+form[data-academy-status] input[type=text],form[data-academy-status] input:not([type]){
+ box-sizing:border-box;max-width:100%;min-height:44px;
+ padding:.55rem .75rem;font:inherit;font-size:1rem}
+/* anchoring: keep quiz top clear of sticky header + bottom nav */
+#lfg-exam,[data-assessment-root],.lfg-exam-q,.lfg-exam-warn,
+.lfg-exam-restore,.lfg-exam-result,.lfg-modcheck{
+ scroll-margin-top:5.5rem;
+ scroll-margin-bottom:calc(5.5rem + env(safe-area-inset-bottom,0px))}
+.lfg-exam-nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.lfg-modcheck .lfg-modcheck-row{display:flex;flex-wrap:wrap;gap:.6rem}
+@media (max-width:640px){
+ #lfg-start-mock,#lfg-start-official{width:100%}
+ .lfg-exam-nav button{flex:1 1 auto}
+}
+@media (prefers-color-scheme:dark){
+ #lfg-start-mock,.lfg-exam-nav button#lfg-prev,
+ .lfg-exam-warn button.is-secondary,.lfg-exam-restore button.is-secondary,
+ .lfg-modcheck .lfg-modcheck-cancel{background:transparent;color:#9fd8ae;border-color:#9fd8ae}
+ .lfg-qmap button{background:#102018;color:#e8f2ea;border-color:#4c6b57}
+ .lfg-qmap button.is-answered{background:#173d29}
+ .lfg-qmap button.is-current{background:#9fd8ae;color:#0b1510}
+ .lfg-exam-opt input[type=radio],.lfg-exam-opt input[type=checkbox],
+ .lfg-modcheck .lfg-modcheck-opt input,
+ #lfg-exam-form input[type=checkbox],form[data-assessment] input[type=checkbox],
+ form[data-academy-form] input[type=checkbox],.lfg-lesson-check input{accent-color:#9fd8ae}
+ #lfg-exam-form input[type=text],#lfg-exam-form input:not([type]),
+ #lfg-exam-form select,form[data-assessment] input[type=text],
+ form[data-assessment] input:not([type]),form[data-assessment] select,
+ form[data-academy-form] input[type=text],form[data-academy-form] input[type=email],
+ form[data-academy-form] input[type=url],form[data-academy-form] input:not([type]),
+ form[data-academy-form] select,form[data-academy-form] textarea,
+ form[data-academy-status] input[type=text],form[data-academy-status] input:not([type]){
+  background:#102018;color:#e8f2ea;border:1.5px solid #5f8a6e;border-radius:.6rem}
+}
+.lfg-modcheck .lfg-modcheck-opt:has(input:checked){background:#eef6f0;border-radius:.6rem}
+@media (prefers-color-scheme:dark){
+ .lfg-modcheck .lfg-modcheck-opt:has(input:checked){background:#173d29}
 }

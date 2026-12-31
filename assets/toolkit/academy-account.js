@@ -767,8 +767,13 @@
   var synced = false;
   function normEntry(v) {
     var done = [];
-    if (v && Array.isArray(v.done)) {
-      v.done.forEach(function (x) {
+    /* Module ticks count only when server-verified (module check
+       passed); the server mirrors verified into done. A local
+       self-declared done list is never merged in (31/12/2026). */
+    var src = v && Array.isArray(v.verified) ? v.verified
+      : (v && Array.isArray(v.done) ? v.done : []);
+    if (src) {
+      src.forEach(function (x) {
         x = Number(x);
         if (isFinite(x) && x >= 0 && done.indexOf(x) === -1) done.push(x);
       });
@@ -812,12 +817,12 @@
     });
     Object.keys(local).forEach(function (p) {
       var l = normEntry(local[p]);
-      if (!merged[p]) { merged[p] = l; return; }
+      if (!merged[p]) {
+        /* No server entry: no verified ticks, whatever local says. */
+        merged[p] = { done: [], practice: l.practice, official: l.official };
+        return;
+      }
       var m = merged[p];
-      l.done.forEach(function (x) {
-        if (m.done.indexOf(x) === -1) m.done.push(x);
-      });
-      m.done.sort(function (a, b) { return a - b; });
       m.practice = m.practice || l.practice;
       m.official = m.official || l.official;
     });

@@ -45,6 +45,15 @@
  .lfg-steps3 li{text-align:start}
  .lfg-hero-search button,.lfg-hero-actions .lfg-btn{flex:1 1 100%}
  #lfg-academy-cards{grid-template-columns:1fr}
+}
+/* "More" dropdown (Checker MAJOR3, 31/12/2026): the pill row is
+   nowrap + overflow-x:auto at <=720px (site-base), so an absolutely
+   positioned dropdown inside it is clipped vertically in the
+   641-720px band (landscape phone / small tablet). Static puts the
+   list in flow: the row grows to fit every item instead of cutting
+   it off. Breakpoint matches the scroll row exactly; >720px keeps
+   the absolute desktop dropdown above. */
+@media(max-width:720px){
  .academy-subnav .lfg-more ul{position:static;box-shadow:none;margin-top:.4rem}
 }
 @media(prefers-color-scheme:dark){
@@ -66,12 +75,13 @@
 .lfg-exam-card.is-main{border:2px solid #14532d;background:rgba(20,83,45,.07)}
 .lfg-exam-card h2{margin:.1rem 0 .5rem;font-size:1.15rem}
 .lfg-exam-card .lfg-btn{width:100%;box-sizing:border-box}
-.lfg-collapse table{display:block;overflow-x:auto}
+/* exam-ux-2026-12-31: tables scroll via build.py .table-scroll wrapper (real table semantics + keyboard region), incl. inside details */
+.lfg-collapse .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media(max-width:760px){
  .lfg-exam-cards{grid-template-columns:1fr}
  .lfg-bottomnav{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:60;background:var(--card,#fff);border-top:1.5px solid rgba(20,83,45,.45);padding:.35rem .4rem calc(.35rem + env(safe-area-inset-bottom))}
  .lfg-bottomnav a{flex:1;text-align:center;padding:.65rem .2rem;border-radius:999px;color:inherit;text-decoration:none;font-weight:700;font-size:.92rem;min-height:44px;box-sizing:border-box}
- .lfg-bottomnav a[aria-current="page"]{background:#14532d;color:#fff}
+ .lfg-bottomnav a.is-current{background:#14532d;color:#fff}
  body:has(.lfg-bottomnav){padding-bottom:4.6rem}
  .academy-subnav a,.academy-subnav .lfg-more summary{padding:8px 12px;font-size:.88rem}
  .lfg-hero{padding:.9rem}
@@ -79,11 +89,98 @@
 }
 @media(prefers-color-scheme:dark){
  .lfg-bottomnav{background:#102018}
- .lfg-bottomnav a[aria-current="page"]{background:#9fd8ae;color:#0b1510}
+ .lfg-bottomnav a.is-current{background:#9fd8ae;color:#0b1510}
 }
 
 /* bottomnav-contrast-20261221: mục đang chọn tương phản rõ, kể cả :visited */
 .lfg-bottomnav a{color:#14231b}
 .lfg-bottomnav a:visited{color:#14231b}
-.lfg-bottomnav a[aria-current="page"],.lfg-bottomnav a[aria-current="page"]:visited{background:#14532d;color:#fff}
-@media (prefers-color-scheme:dark){.lfg-bottomnav a,.lfg-bottomnav a:visited{color:#e8f2ea}.lfg-bottomnav a[aria-current="page"],.lfg-bottomnav a[aria-current="page"]:visited{background:#9fd8ae;color:#0b1510}}
+.lfg-bottomnav a.is-current,.lfg-bottomnav a.is-current:visited{background:#14532d;color:#fff}
+@media (prefers-color-scheme:dark){.lfg-bottomnav a,.lfg-bottomnav a:visited{color:#e8f2ea}.lfg-bottomnav a.is-current,.lfg-bottomnav a.is-current:visited{background:#9fd8ae;color:#0b1510}}
+
+/* dark-contrast-2026-12-31: steps3 number was #14532d on the dark
+   panel (2.12:1, unreadable); component borders #14532d/rgba(20,83,45)
+   sat at ~2.0:1 against the dark background, below the 3:1 non-text
+   floor, so cards/hero/filter boundaries nearly vanished. Light
+   green text/borders on dark; filled #14532d buttons keep white text
+   (9.11:1) unchanged. */
+@media(prefers-color-scheme:dark){
+ .lfg-steps3 b{color:#9fd8ae}
+ .lfg-hero,.lfg-account-intro,.lfg-exam-card.is-main{border-color:#5f8a6e}
+ .lfg-steps3 li,#lfg-academy-filter,#lfg-academy-cards>li,.lfg-collapse,.lfg-dash-faculty,.lfg-exam-card{border-color:rgba(159,216,174,.45)}
+ .lfg-hero-search input[type=search]{border-color:#5f8a6e}
+ #lfg-academy-filter input,#lfg-academy-filter select{background:var(--card,#14231b);color:var(--ink,#edf4ef)}
+}
+
+/* academy-mobile-group-b-2026-12-31: Find-a-programme grid was
+   lopsided (search / five stacked labels / reset were the three
+   grid items, align-items:end, <br> before each control) and Reset
+   was an unstyled default button. Each field is now its own grid
+   cell (fragments/academy.html), top-aligned, equal 1fr columns. */
+#lfg-academy-filter{align-items:start}
+#lfg-academy-filter>p{min-width:0;margin:0}
+#lfg-academy-filter input,#lfg-academy-filter select{display:block;box-sizing:border-box}
+#lfg-academy-filter .lfg-filter-reset{align-self:end}
+#lfg-academy-reset{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:.7rem 1.2rem;border:2px solid #14532d;border-radius:999px;background:transparent;color:#14532d;font:inherit;font-weight:700;cursor:pointer}
+#lfg-academy-filter .lfg-filter-more summary{min-height:44px;display:flex;align-items:center}
+#lfg-academy-filter .lfg-filter-more label{display:block;margin:.6rem 0 0;min-width:0}
+@media(min-width:900px){#lfg-academy-filter .lfg-filter-search{grid-column:span 2}}
+@media(max-width:640px){
+ #lfg-academy-filter{grid-template-columns:1fr;padding:.9rem}
+ #lfg-academy-reset{width:100%}
+}
+/* Selected subnav pill was pale: site-base fills only
+   [aria-current="page"], while build.py demotes duplicate markers
+   to .is-current (unstyled) and a current page inside "More" left
+   the summary pill plain. Fill all three, both colour schemes. */
+.academy-subnav a[aria-current="page"],.academy-subnav a.is-current,
+.academy-subnav .lfg-more:has(a[aria-current="page"]) summary,
+.academy-subnav .lfg-more:has(a.is-current) summary{
+ background:#14532d;border-color:#14532d;color:#fff;font-weight:800;
+ box-shadow:0 2px 8px rgba(20,83,45,.35)}
+.academy-subnav a:focus-visible,.academy-subnav .lfg-more summary:focus-visible,
+#lfg-academy-reset:focus-visible,.lfg-bottomnav a:focus-visible{
+ outline:3px solid #b8860b;outline-offset:2px}
+@media(prefers-color-scheme:dark){
+ .academy-subnav a[aria-current="page"],.academy-subnav a.is-current,
+ .academy-subnav .lfg-more:has(a[aria-current="page"]) summary,
+ .academy-subnav .lfg-more:has(a.is-current) summary{
+  background:#9fd8ae;border-color:#9fd8ae;color:#0b1510;
+  box-shadow:0 2px 8px rgba(159,216,174,.3)}
+ #lfg-academy-reset{border-color:#9fd8ae;color:#9fd8ae}
+}
+/* Pill row cut off with no scroll cue (site-base hides the
+   scrollbar at <=720px): academy-simple.js toggles these classes
+   only while more pills lie that way, fading the cut edge. */
+@media(max-width:720px){
+ .academy-subnav.lfg-scroll-end{
+  -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 2.4rem),transparent);
+  mask-image:linear-gradient(to right,#000 calc(100% - 2.4rem),transparent)}
+ .academy-subnav.lfg-scroll-start{
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 2.4rem);
+  mask-image:linear-gradient(to right,transparent,#000 2.4rem)}
+ .academy-subnav.lfg-scroll-start.lfg-scroll-end{
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 2.4rem,#000 calc(100% - 2.4rem),transparent);
+  mask-image:linear-gradient(to right,transparent,#000 2.4rem,#000 calc(100% - 2.4rem),transparent)}
+ [dir="rtl"] .academy-subnav.lfg-scroll-end{
+  -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 2.4rem),transparent);
+  mask-image:linear-gradient(to left,#000 calc(100% - 2.4rem),transparent)}
+ [dir="rtl"] .academy-subnav.lfg-scroll-start{
+  -webkit-mask-image:linear-gradient(to left,transparent,#000 2.4rem);
+  mask-image:linear-gradient(to left,transparent,#000 2.4rem)}
+ [dir="rtl"] .academy-subnav.lfg-scroll-start.lfg-scroll-end{
+  -webkit-mask-image:linear-gradient(to left,transparent,#000 2.4rem,#000 calc(100% - 2.4rem),transparent);
+  mask-image:linear-gradient(to left,transparent,#000 2.4rem,#000 calc(100% - 2.4rem),transparent)}
+}
+/* Bottom bar covered page content: reserve its real height
+   (bar + safe area + breathing room) at the page end and for
+   anchor/focus scrolling, instead of a flat 4.6rem. */
+@media(max-width:760px){
+ :root{--lfg-bottomnav-h:3.75rem}
+ html{scroll-padding-bottom:calc(var(--lfg-bottomnav-h) + env(safe-area-inset-bottom) + 1rem)}
+ body:has(.lfg-bottomnav){
+  padding-bottom:calc(var(--lfg-bottomnav-h) + env(safe-area-inset-bottom) + 1.5rem)}
+ .lfg-bottomnav{min-height:var(--lfg-bottomnav-h);box-sizing:border-box;align-items:stretch}
+ .lfg-bottomnav a{display:flex;align-items:center;justify-content:center;
+  white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+}

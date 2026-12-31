@@ -1346,3 +1346,124 @@ nav.links a.nav-articles.is-current{background:var(--leaf);text-decoration:none}
 .mm-submenu a.is-current,.submenu a.is-current{background:var(--green);color:#fff;font-weight:800;text-decoration:none;border-radius:8px}
 @media (prefers-color-scheme:dark){.mm-submenu a.is-current,.submenu a.is-current{color:#0b1510}}
 nav.links a.nav-articles.is-current,.mobile-menu a.nav-articles.is-current{color:var(--green2);font-weight:800;background:var(--leaf);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* dark-contrast-2026-12-31: .form-sent kept its light panel in dark
+   mode (contrast was fine, 8.03:1, but a glaring white-green block on
+   the dark page). Dark panel + light text, 11.4:1. Academy/exam
+   component fixes live in the toolkit CSS files. */
+@media (prefers-color-scheme:dark){
+  .form-sent{background:#123524;border-color:#5da87c;color:#d3efdd}
+}
+
+/* academy-mobile-a-2026-12-31: Academy/header mobile group A.
+   Root causes measured in the cascade (360-430px + desktop):
+   1. The generic details card rule (border, --card background,
+      padding:4px 20px) also hit details.u-lang-wrap, so the
+      Languages summary rendered pale text on a white card inside
+      the dark utility bar (~1.3:1 in light mode) and gained 40px
+      of padding; the generic summary::after chevron (green2 on
+      green-deep, 2.18:1 light) doubled the inline SVG chevron.
+   2. .util .u-mail was flex:none with an unbreakable address, so
+      mail + Languages needed ~430px: the bar overflowed 360/390px
+      phones, pushing Languages off the right edge and leaving the
+      dark bar as a stripe in the right margin.
+   3. The final html{scroll-padding-top:96px} overrode the 122px
+      desktop value, so anchors landed under the two-row header.
+   4. .js .reveal hid content from the inline head script alone:
+      if site.js was slow, blocked or never observed a tall/late
+      element, the fade-in stayed invisible. Reveal is now armed
+      only by site.js itself (html.reveal-armed), with a CSS
+      failsafe so no reveal can stay hidden.
+   5. The 170px header search field clipped its 1rem placeholder.
+   This block is last and wins over the rules above. */
+html,body{overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+input,select,textarea{max-width:100%}
+
+/* utility bar + Languages dropdown */
+.util{position:relative;z-index:60}
+.util details.u-lang-wrap{border:0;background:transparent;padding:0;margin:0;border-radius:0}
+.util .u-mail{display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:0}
+.util .u-mail svg,.util .u-lang svg{flex:none}
+.util .u-lang{display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:44px;
+  max-width:calc(100dvw - 84px);overflow:hidden;padding:8px 12px;color:#fff;white-space:nowrap;
+  background:rgba(255,255,255,.07);border:1px solid rgba(243,201,138,.85);border-radius:999px;cursor:pointer}
+.util .u-lang::after{content:none}
+.util .u-lang-code{color:#f3c98a;font-weight:800}
+.util .u-lang:focus-visible{outline:2px solid #f3c98a;outline-offset:2px}
+.util .u-lang svg:last-child{transition:transform .18s ease}
+.util details[open]>.u-lang svg:last-child{transform:rotate(180deg)}
+.util .u-lang-menu{min-width:min(190px,calc(100dvw - 32px));max-width:min(260px,calc(100dvw - 32px));
+  max-height:min(70dvh,520px);overflow-y:auto;overscroll-behavior:contain}
+.foot-sources summary::after{border-color:#f3c98a}
+@media (prefers-reduced-motion:reduce){.util .u-lang svg:last-child{transition:none}}
+@media(max-width:640px){
+  .util-in{padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px));gap:8px}
+  .util .u-mail{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .util .u-right{flex:none;margin-inline-start:0}
+  .util .u-lang{flex:none;padding-inline:10px}
+}
+@media(max-width:430px){
+  /* The full address plus the Languages pill cannot share a
+     360-430px bar: mail becomes a 44px icon target (the address
+     stays the link text and is printed in the footer/contact). */
+  .util-in{justify-content:space-between}
+  .util .u-mail{flex:0 0 44px;justify-content:center;gap:0;font-size:0}
+  .util .u-mail svg{width:20px;height:20px}
+}
+
+/* sticky header: never covers anchored content, never overflows */
+.nav-in{padding-inline:max(22px,env(safe-area-inset-left,0px)) max(22px,env(safe-area-inset-right,0px))}
+.brand-text{min-width:0}
+.menu-btn{flex:none}
+.mobile-menu{max-height:min(72dvh,calc(100dvh - 64px))}
+html{scroll-padding-top:92px}
+section,.page-hero,.page-body section{scroll-margin-top:92px}
+@media(min-width:1280px){
+  html{scroll-padding-top:132px}
+  section,.page-hero,.page-body section{scroll-margin-top:132px}
+}
+@media(max-width:640px){
+  html{scroll-padding-top:84px}
+  section,.page-hero,.page-body section,.page-body details{scroll-margin-top:84px}
+  .nav-in{padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px));column-gap:8px}
+  .brand{gap:8px;min-height:44px}
+  .brand img{width:32px;height:32px}
+  .brand .b-name{font-size:.95rem;line-height:1.08;white-space:normal;overflow-wrap:break-word}
+  .brand .b-tag{font-size:.62rem;line-height:1.3;white-space:normal}
+}
+/* Right-edge desktop submenu opens inward instead of off-screen. */
+nav.links .has-sub:last-of-type .submenu{inset-inline-start:auto;inset-inline-end:0}
+.submenu{max-width:min(360px,calc(100dvw - 32px))}
+
+/* Academy chip bar scrolls inside the content column (the old
+   -22px bleed could push past the right edge). */
+@media(max-width:720px){
+  .academy-subnav,.network-hub ul{margin-inline:0;padding-inline:2px;max-width:100%}
+}
+
+/* search / placeholder: field shrinks, placeholder fits */
+.header-search{min-width:0}
+.header-search input{flex:1 1 auto;min-width:0;text-overflow:ellipsis}
+.header-search button{flex:none;min-width:44px;min-height:44px}
+.header-actions .header-search input{width:210px;flex:none}
+::placeholder{font-size:.94em}
+@media(max-width:640px){
+  .mobile-menu .header-search{width:100%}
+  .mobile-menu .header-search input{padding-inline:12px}
+  .search-page-form input{flex:1 1 200px;min-width:0}
+  .foot-newsletter input[type=email]{flex:1 1 180px;min-width:0}
+}
+
+/* reveal: visible unless site.js has armed the animation */
+.js .reveal{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+html.reveal-armed .reveal:not(.in){opacity:0;transform:translateY(16px);
+  animation:academy-reveal-failsafe .3s ease 4s forwards}
+html.reveal-armed .reveal.in{opacity:1;transform:none}
+@keyframes academy-reveal-failsafe{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html.reveal-armed .reveal:not(.in){opacity:1;transform:none;transition:none;animation:none}
+}
+@media print{
+  html.reveal-armed .reveal:not(.in){opacity:1!important;transform:none!important;animation:none}
+}

@@ -50,7 +50,13 @@
         fs.textContent = form.getAttribute("data-more-filters") || "More filters";
         fd.appendChild(fs);
         form.appendChild(fd);
-        extras.forEach(function (l) { fd.appendChild(l); });
+        extras.forEach(function (l) {
+          var wrap = l.closest("p");
+          fd.appendChild(l);
+          /* Each field is its own grid cell now; drop the emptied
+             wrapper so it cannot leave a blank column. */
+          if (wrap && !wrap.textContent.trim()) wrap.remove();
+        });
       }
     }
     /* Dashboard: each faculty checklist -> disclosure. */
@@ -100,6 +106,29 @@
         if (msg) msg.textContent = msg.getAttribute("data-started") || msg.textContent;
       }
     }
+    /* Subnav pill row (mobile): fade the edge that still has pills
+       beyond it (CSS mask keyed on these classes; site-base hides
+       the scrollbar), and bring the selected pill into view so it
+       is not the one cut off. Scrolls the row only, never the page. */
+    document.querySelectorAll(".academy-subnav").forEach(function (nav) {
+      function cue() {
+        var max = nav.scrollWidth - nav.clientWidth;
+        var pos = Math.abs(nav.scrollLeft);
+        nav.classList.toggle("lfg-scroll-start", max > 4 && pos > 4);
+        nav.classList.toggle("lfg-scroll-end", max > 4 && pos < max - 4);
+      }
+      var current = nav.querySelector('a[aria-current="page"], a.is-current');
+      if (current && nav.scrollWidth > nav.clientWidth) {
+        var delta = current.getBoundingClientRect().left -
+          nav.getBoundingClientRect().left -
+          (nav.clientWidth - current.offsetWidth) / 2;
+        nav.scrollLeft += delta;
+      }
+      cue();
+      nav.addEventListener("scroll", cue, { passive: true });
+      window.addEventListener("resize", cue);
+      window.addEventListener("load", cue);
+    });
     /* Subnav "More": close on outside click / Escape, restore focus. */
     document.querySelectorAll(".academy-subnav .lfg-more").forEach(function (d) {
       var sum = d.querySelector("summary");
@@ -133,7 +162,9 @@
     document.querySelectorAll(".lfg-bottomnav a").forEach(function (a) {
       var href = a.getAttribute("href") || "";
       var target = href.split("#")[0];
-      if (target && path === target) a.setAttribute("aria-current", "page");
+      /* exam-ux-2026-12-31: visual only; the page keeps a single
+         aria-current (subnav chip / breadcrumb) from build.py. */
+      if (target && path === target) a.classList.add("is-current");
     });
     document.querySelectorAll(".lfg-exam-card a").forEach(function (a) {
       a.addEventListener("click", function () {

@@ -11,7 +11,7 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Abrir menu");
+    menuBtn.setAttribute("aria-label", "মেনু খুলুন");
     /* Reset open submenus too: reopening the menu used to
        resurrect whichever submenu was expanded last time. */
     mobileMenu.querySelectorAll(".mm-sub-btn").forEach(function (b) {
@@ -25,7 +25,7 @@
       if (mobileMenu.classList.contains("open")) { closeMenu(); return; }
       mobileMenu.classList.add("open");
       menuBtn.setAttribute("aria-expanded", "true");
-      menuBtn.setAttribute("aria-label", "Fechar menu");
+      menuBtn.setAttribute("aria-label", "মেনু বন্ধ করুন");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -92,6 +92,10 @@
     });
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "Escape" && d.open) { d.open = false; sum.focus(); }
+    });
+    /* bfcache restore froze the dropdown open over the header. */
+    window.addEventListener("pageshow", function (ev) {
+      if (ev.persisted) d.open = false;
     });
   });
   /* mobile submenu toggle */
@@ -268,7 +272,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) { thanks.hidden = false; thanks.focus(); }
-      showToast("Obrigado — sua mensagem foi enviada.");
+      showToast("ধন্যবাদ — আপনার বার্তা পাঠানো হয়েছে।");
     }
     /* A newsletter failure is tagged via=newsletter and belongs
        to the footer form below, even on this page: without the
@@ -306,13 +310,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Enviando…"; }
-      if (status) { status.textContent = "Enviando sua mensagem…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "পাঠানো হচ্ছে…"; }
+      if (status) { status.textContent = "আপনার বার্তা পাঠানো হচ্ছে…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Ainda enviando — o serviço do formulário está respondendo lentamente. Aguarde um pouco mais.";
+        if (status && submitting) status.textContent = "এখনও পাঠানো হচ্ছে — ফর্ম পরিষেবাটি ধীরে সাড়া দিচ্ছে। অনুগ্রহ করে আরেকটু অপেক্ষা করুন।";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -339,7 +343,7 @@
           if (catSel && keepCat) catSel.value = keepCat;
           if (langSel && keepLang) langSel.value = keepLang;
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Obrigado — sua mensagem foi enviada.");
+          showToast("ধন্যবাদ — আপনার বার্তা পাঠানো হয়েছে।");
           /* Move focus to the confirmation (tabindex=-1, role=status),
              mirroring the error path: scroll alone left keyboard and
              screen-reader users on the re-enabled Send button with no
@@ -361,8 +365,8 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "Obrigado — sua solicitação de assinatura foi enviada.";
-  var NEWSLETTER_ERROR = "O envio falhou. Tente novamente ou escreva para nós diretamente para contact@leadfreegeneration.org.";
+  var NEWSLETTER_THANKS = "ধন্যবাদ — আপনার সাবস্ক্রিপশনের অনুরোধ পাঠানো হয়েছে।";
+  var NEWSLETTER_ERROR = "পাঠানো ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন, অথবা সরাসরি contact@leadfreegeneration.org-এ আমাদের লিখুন।";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     /* One note element carries both outcomes; the text is set
@@ -421,7 +425,7 @@
       if (nlNote) nlNote.hidden = true;
       var nlBtn = nlForm.querySelector('button[type="submit"]');
       var nlLabel = nlBtn ? nlBtn.textContent : "";
-      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "Enviando…"; }
+      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "পাঠানো হচ্ছে…"; }
       fetch(nlForm.action, { method: "POST", body: new FormData(nlForm), headers: { "Accept": "application/json" } })
         .then(function (res) { if (!res.ok) throw new Error("Form HTTP " + res.status); return res; })
         .then(function () {
@@ -449,12 +453,12 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "Nenhum resultado encontrado. Tente outra palavra, ou navegue pelo mapa do site.",
-    loadError: "Não foi possível carregar a pesquisa. Tente novamente ou navegue pelo mapa do site.",
-    resultsFor: "resultados para",
-    resultFor: "resultado para",
-    resultsFew: "resultados para",
-    showMore: "Mostrar mais resultados",
+    noResults: "কোনো ফলাফল পাওয়া যায়নি। অন্য শব্দ চেষ্টা করুন, অথবা সাইটম্যাপ ঘুরে দেখুন।",
+    loadError: "অনুসন্ধান লোড করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন, অথবা সাইটম্যাপ ঘুরে দেখুন।",
+    resultsFor: "এর ফলাফল",
+    resultFor: "এর ফলাফল",
+    resultsFew: "এর ফলাফল",
+    showMore: "আরও ফলাফল দেখান",
     pluralRule: "binary"
   };
   /* Plural rule for the results count. "binary" (default): 1 singular,
@@ -860,7 +864,7 @@
           var rt = document.createElement("span");
           rt.className = "reading-time";
           rt.textContent = " (" +
-            "{n} min de leitura".replace("{n}", e.mins) + ")";
+            "পড়তে {n} মিনিট".replace("{n}", e.mins) + ")";
           a.appendChild(rt);
         }
         var p = document.createElement("p");
@@ -1081,16 +1085,51 @@
     applyFilters();
   }
 
-  /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */
+  /* ---------- reveal on scroll (visible by default; JS only animates) ----------
+     academy-mobile-a-2026-12-31: content used to be hidden by the
+     inline head script's .js class alone, so a slow/blocked
+     site.js, a reveal taller than 20x the viewport (never 5%
+     visible), or Academy content rendered after this script ran
+     stayed invisible. Now site.js itself arms the hidden state
+     (html.reveal-armed) only once it is ready to observe, reveals
+     anything already in view before arming, uses threshold 0,
+     watches for late .reveal nodes, and keeps timed failsafes. */
   function revealAll() {
     document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
   }
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  var revealRoot = document.documentElement;
+  if (typeof IntersectionObserver !== "undefined" && revealRoot && revealRoot.classList &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.05, rootMargin: "0px 0px 500px 0px" });
-    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    }, { threshold: 0, rootMargin: "0px 0px 500px 0px" });
+    var armReveal = function (el) {
+      if (el.classList.contains("in")) return;
+      var r = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+      if (r && r.top < (window.innerHeight || 0) + 500 && r.bottom > 0) {
+        el.classList.add("in");
+      } else {
+        io.observe(el);
+      }
+    };
+    document.querySelectorAll(".reveal").forEach(armReveal);
+    revealRoot.classList.add("reveal-armed");
+    if (typeof MutationObserver !== "undefined" && document.body) {
+      new MutationObserver(function (records) {
+        records.forEach(function (rec) {
+          rec.addedNodes.forEach(function (node) {
+            if (!node || node.nodeType !== 1) return;
+            if (node.classList && node.classList.contains("reveal")) armReveal(node);
+            if (node.querySelectorAll)
+              node.querySelectorAll(".reveal").forEach(armReveal);
+          });
+        });
+      }).observe(document.body, { childList: true, subtree: true });
+    }
     window.addEventListener("load", function () { setTimeout(revealAll, 1000); });
+    window.addEventListener("pageshow", function (ev) {
+      if (ev.persisted) revealAll();
+    });
     setTimeout(revealAll, 3500);
   } else {
     revealAll();
@@ -1227,7 +1266,7 @@
      cache-first for hashed assets; API/dashboard/press and
      form posts are never intercepted. updateViaCache "none"
      so a new /sw.js is always picked up from the network. */
-  if ("serviceWorker" in navigator) {
+  if (typeof navigator !== "undefined" && "serviceWorker" in navigator) {
     window.addEventListener("load", function () {
       navigator.serviceWorker
         .register("/sw.js", { scope: "/", updateViaCache: "none" })
@@ -1235,5 +1274,3 @@
     });
   }
 })();
-
-/* PSEA footer link (2026-12-29) */(function(){try{var f=document.getElementById('site-footer');if(!f||f.querySelector('a[href$="/psea/"]'))return;var vi=location.pathname.indexOf('/vi/')===0;var a=document.createElement('a');a.href=vi?'/vi/psea/':'/psea/';a.textContent='PSEA';var li=document.createElement('li');li.appendChild(a);var lists=f.querySelectorAll('ul');for(var i=0;i<lists.length;i++){if(lists[i].querySelector('a[href$="/safeguarding/"]')){lists[i].appendChild(li);return;}}}catch(e){}})();

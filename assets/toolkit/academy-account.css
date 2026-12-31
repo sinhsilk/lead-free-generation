@@ -198,3 +198,14 @@
      body.lfg-printing-cert .lfg-cert-print-area by visibility */
   .lfg-account-actions,.lfg-account-tabs,.lfg-account-google,.lfg-account-or{display:none}
 }
+
+/* dark-contrast-2026-12-31: focus outlines rgba(20,83,45,.35/.5)
+   were nearly invisible on dark surfaces; certificate card border
+   rgba(20,83,45,.4) likewise. Error message panel gets a dark tint
+   behind the light danger text. */
+@media(prefers-color-scheme:dark){
+  .lfg-account-field input:focus,.lfg-account-field select:focus{outline-color:rgba(159,216,174,.55)}
+  .lfg-account-btn:focus-visible,.lfg-account-tab:focus-visible,.lfg-account-textlink:focus-visible{outline-color:rgba(159,216,174,.65)}
+  .lfg-account-cert{border-color:rgba(159,216,174,.45)}
+  .lfg-account-msg.is-error{background:rgba(242,184,181,.10)}
+}
