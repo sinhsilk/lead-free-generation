@@ -6,8 +6,11 @@
 // Actions: register, login, logout, me, google_config, google_login,
 // update_profile,
 // change_password, delete_account, forgot, reset, progress_save,
-// claim_cert. Passwords and tokens are never logged.
+// module_check_start, module_check_answer, claim_cert. Passwords and
+// tokens are never logged.
 import { json, registry, sha256Hex } from "../_lib/exam-common.js";
+import { isLearningPath, verifiedIndexes } from "../_lib/programmes.js";
+import { moduleCheckStart, moduleCheckAnswer } from "../_lib/module-check.js";
 import { rateOk } from "../_lib/academy-common.js";
 import { googleClientId, verifyGoogleIdToken } from "../_lib/google-auth.js";
 import {
@@ -166,7 +169,7 @@ async function me(kv, request, env) {
   }));
   return json({
     ok: true, logged_in: true, account: publicAccount(acct),
-    progress: await accountProgress(kv, auth.key, acct),
+    progress: sanitizeProgress(await accountProgress(kv, auth.key, acct)),
     attempts: await accountAttempts(kv, auth.key, acct),
     certificates: records.filter(Boolean),
   });
@@ -300,12 +303,50 @@ function validProgressEntry(v) {
   if (!v || typeof v !== "object" || Array.isArray(v)) return false;
   if (!Array.isArray(v.done) || v.done.length > 50) return false;
   for (const n of v.done)
-    if (!Number.isInteger(n) || n < 0 || n > 99) return false;
+    if (!Number.isInteger(n)) return false;
+  // A client-sent verified list is shape-checked, then ignored like
+  // done: only the server module check writes verified ticks.
+  if (v.verified != null &&
+      (!Array.isArray(v.verified) || v.verified.length > 50 ||
+       v.verified.some((n) => !Number.isInteger(n))))
+    return false;
   for (const f of PROGRESS_FLAGS)
     if (v[f] != null && typeof v[f] !== "boolean") return false;
   return true;
 }
+// Display/gate view of stored progress: done mirrors the
+// server-verified ticks only. A legacy or forged entry carrying done
+// without verified shows (and counts) as nothing completed.
+function sanitizeEntry(v) {
+  const verified = verifiedIndexes(v);
+  const entry = { done: verified.slice(), verified };
+  for (const f of PROGRESS_FLAGS) entry[f] = !!(v && v[f] === true);
+  return entry;
+}
+function sanitizeProgress(progress) {
+  const out = {};
+  for (const [k, v] of Object.entries(progress || {})) {
+    if (!isLearningPath(k) || !v || typeof v !== "object") continue;
+    out[k] = sanitizeEntry(v);
+  }
+  return out;
+}
 
+// progress_save no longer records module ticks at all (31/12/2026).
+// It used to accept a self-declared done[0..5] for any valid
+// programme path, which opened the learning-completion gate with no
+// evidence of learning. Client-sent done/verified lists are now
+// ignored (counted as unverified_dropped, never stored); the only
+// writer of a verified tick is the server-graded end-of-module
+// check (module_check_start/answer, _lib/module-check.js). What
+// progress_save still syncs is the journey stage flags
+// (practice/official/portfolio -- display state, not a gate) for
+// real programme pages only; entries for any other path are dropped
+// rather than stored, because the dashboard syncs every locally
+// stored journey entry in one request and one stale entry must not
+// block the valid ones. Stored non-programme entries are purged on
+// save, and stored legacy done lists are rewritten to their
+// verified subset so a pre-check tick cannot linger.
 async function progressSave(kv, request, body, env) {
   const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
@@ -313,30 +354,53 @@ async function progressSave(kv, request, body, env) {
   if (!incoming || typeof incoming !== "object" || Array.isArray(incoming))
     return err("bad_progress");
   const keys = Object.keys(incoming);
-  if (keys.length > 200) return err("bad_progress");
-  const progress = await accountProgress(kv, auth.key, auth.acct);
-  const mergedKeys = new Set(Object.keys(progress).concat(keys));
-  if (mergedKeys.size > 200) return err("bad_progress");
-  for (const k of keys) {
-    if (!k || k.length > 120 || /[<>]/.test(k) ||
-        k === "__proto__" || k === "constructor" || k === "prototype" ||
-        !validProgressEntry(incoming[k]))
-      return err("bad_progress");
+  if (keys.length > 1000) return err("bad_progress");
+  const accepted = keys.filter(
+    (k) => isLearningPath(k) && validProgressEntry(incoming[k]));
+  const dropped = keys.length - accepted.length;
+  let unverifiedDropped = 0;
+  for (const k of accepted) {
+    const claimed = new Set();
+    for (const list of [incoming[k].done, incoming[k].verified])
+      if (Array.isArray(list))
+        for (const n of list)
+          if (Number.isInteger(n) && n >= 0 && n <= 5) claimed.add(n);
+    unverifiedDropped += claimed.size;
   }
-  for (const k of keys) {
-    const cur = (progress[k] && typeof progress[k] === "object")
-      ? progress[k] : {};
-    const done = new Set(
-      (Array.isArray(cur.done) ? cur.done : []).filter(
-        (n) => Number.isInteger(n) && n >= 0 && n <= 99));
-    for (const n of incoming[k].done) done.add(n);
-    const entry = { done: Array.from(done).sort((a, b) => a - b).slice(0, 50) };
+  const stored = await accountProgress(kv, auth.key, auth.acct);
+  const progress = sanitizeProgress(stored);
+  let purged = 0;
+  for (const name of await listKeys(kv, "acctprog:" + auth.key + ":")) {
+    try {
+      const raw = await kv.get(name);
+      const rec = raw ? JSON.parse(raw) : null;
+      if (!rec || !isLearningPath(rec.path)) {
+        await kv.delete(name);
+        purged++;
+      }
+    } catch (e) { /* a bad record must not block saving progress */ }
+  }
+  for (const k of accepted) {
+    const cur = progress[k] || sanitizeEntry(null);
+    const entry = { done: cur.done.slice(), verified: cur.verified.slice() };
     for (const f of PROGRESS_FLAGS)
       entry[f] = cur[f] === true || incoming[k][f] === true;
     progress[k] = entry;
   }
-  for (const k of keys) await saveProgressEntry(kv, auth.key, k, progress[k]);
-  return json({ ok: true, progress });
+  // Persist accepted entries plus every sanitized stored entry, so
+  // legacy self-declared done lists are rewritten, not just hidden.
+  for (const k of Object.keys(progress))
+    await saveProgressEntry(kv, auth.key, k, progress[k]);
+  return json({ ok: true, progress, dropped, purged,
+    unverified_dropped: unverifiedDropped });
+}
+
+async function moduleCheck(kv, request, body, env, answer) {
+  const auth = await getAccountInternal(kv, request, env);
+  if (!auth) return err("not_logged_in", 401);
+  const who = { key: auth.key, acct: auth.acct };
+  return answer ? moduleCheckAnswer(kv, who, body, env)
+    : moduleCheckStart(kv, who, body, env);
 }
 
 async function claimCert(kv, request, body, env) {
@@ -405,6 +469,8 @@ export async function onRequestPost(context) {
       case "forgot": return await forgot(kv, request, body, env);
       case "reset": return await reset(kv, request, body, env);
       case "progress_save": return await progressSave(kv, request, body, env);
+      case "module_check_start": return await moduleCheck(kv, request, body, env, false);
+      case "module_check_answer": return await moduleCheck(kv, request, body, env, true);
       case "claim_cert": return await claimCert(kv, request, body, env);
       default: return err("unknown_action");
     }

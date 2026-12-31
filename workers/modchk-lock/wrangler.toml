@@ -1,0 +1,11 @@
+name = "modchk-lock"
+main = "src/index.js"
+compatibility_date = "2026-12-31"
+
+[[durable_objects.bindings]]
+name = "MODCHK_LOCK"
+class_name = "ModchkLock"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ModchkLock"]
