@@ -4,19 +4,26 @@
 // graded on the server, and certificates are issued into the same
 // registry as Foundation certificates. Attempt rule (Regulations):
 // maximum 3 official attempts per programme in 30 days, at least 7 days
-// apart, enforced per candidate name + IP.
+// apart, enforced per learner ACCOUNT (31/12/2026; previously per
+// candidate name + IP, which a name spelling or a new IP evaded).
 import { BANKS } from "./exam-bank.js";
 import { PATHWAY_BANK, TRACK_BANK } from "./scenario-bank.js";
-import { json, shuffle, randomToken, randomCodePart, sha256Hex } from "./exam-common.js";
+import { json, shuffle, randomToken, randomCodePart } from "./exam-common.js";
 import { notifyCertificateIssued } from "./cert-notify.js";
-import { requireAccount, linkCertificate, recordAttempt } from "./account.js";
+import { requireAccount, linkCertificate, recordAttempt,
+  accountCertCodes, accountProgress } from "./account.js";
 import { PATHWAYS, TRACKS, pathwayCertTitle, trackCertTitle,
-  normalizeName, sameName, recordUsable } from "./programmes.js";
+  sameName, recordUsable, foundationFacultyRequired,
+  isUsableFoundationRecord, learningPathFor, progressComplete,
+  trackLearningPaths } from "./programmes.js";
 
-export async function attemptGate(kv, request, programmeKey, name) {
-  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  const h = (await sha256Hex(ip + "|" + normalizeName(name))).slice(0, 32);
-  const key = "att:" + programmeKey + ":" + h;
+// Attempt gate keyed by the learner account id, never by name or IP:
+// changing the certificate-name spelling or the network must not reset
+// the limit. Callers must pass the authenticated account id; without one
+// the gate fails closed.
+export async function attemptGate(kv, programmeKey, accountId) {
+  if (!accountId) return { ok: false, error: "login_required" };
+  const key = "att:" + programmeKey + ":acct:" + accountId;
   const now = Date.now();
   let rec = { n: 0, first: now, last: 0 };
   try { const raw = await kv.get(key); if (raw) rec = JSON.parse(raw); } catch (e) {}
@@ -27,6 +34,88 @@ export async function attemptGate(kv, request, programmeKey, name) {
   rec.n += 1; rec.last = now;
   await kv.put(key, JSON.stringify(rec), { expirationTtl: 31 * 86400 });
   return { ok: true };
+}
+
+// ---------- server-side eligibility gates (31/12/2026) ----------
+// Certification is adults-only (18+). The honour declaration alone no
+// longer opens an examination: the client must send an explicit
+// adult:true confirmation, which is recorded against the account in KV
+// (timestamp only; no date of birth is collected, per the Regulations)
+// and re-checked when the certificate is issued. A confirmation already
+// on record for the account satisfies later sittings; an explicit
+// adult:false is always refused.
+export async function confirmAdult(kv, who, body) {
+  // JSON clients send adult:true; a no-JS form post sends "true"/"on".
+  const adult = body ? body.adult : null;
+  if (adult === false || adult === "false")
+    return { ok: false, error: "adult_required" };
+  const key = "acctadult:" + who.key;
+  const raw = await kv.get(key);
+  if (raw) {
+    try { return { ok: true, confirmed_at: JSON.parse(raw).confirmed_at || null }; }
+    catch (e) { return { ok: true, confirmed_at: null }; }
+  }
+  if (!(adult === true || adult === "true" || adult === "on" || adult === 1))
+    return { ok: false, error: "adult_confirmation_required" };
+  const rec = { confirmed_at: new Date().toISOString(), version: 1 };
+  await kv.put(key, JSON.stringify(rec));
+  return { ok: true, confirmed_at: rec.confirmed_at };
+}
+export async function adultConfirmed(kv, acctKey) {
+  if (!acctKey) return false;
+  return !!(await kv.get("acctadult:" + acctKey));
+}
+
+// Named Practitioner/Coordinator gate: a valid Foundation certificate in
+// the same faculty, held by THIS account (linked in the account's
+// certificate list, not claimed by another account, same name).
+export async function foundationPrerequisite(kv, who, programme) {
+  const faculty = foundationFacultyRequired(programme);
+  if (!faculty) return { ok: true, faculty: null, code: null };
+  const today = new Date().toISOString().slice(0, 10);
+  const codes = await accountCertCodes(kv, who.key, who.acct);
+  for (const code of codes) {
+    let rec = null;
+    try { const raw = await kv.get("cert:" + code); if (raw) rec = JSON.parse(raw); }
+    catch (e) { rec = null; }
+    if (rec && isUsableFoundationRecord(rec, faculty, today) &&
+        sameName(rec.name, who.acct.name) &&
+        (!rec.acct || !who.acct.id || rec.acct === who.acct.id))
+      return { ok: true, faculty, code };
+  }
+  return { ok: false, error: "foundation_required", faculty, code: null };
+}
+
+// Learning-completion gate: all six module lessons of the programme (or
+// faculty) page must be recorded complete in the account's server-side
+// progress before the official examination opens. "Complete" means
+// server-verified: each module tick was recorded only after the
+// learner answered that module's two end-of-module lesson-check
+// questions both correctly (module-check.js). Neither the honour declaration nor a
+// self-declared progress_save tick is evidence of learning.
+export async function learningComplete(kv, who, programme, faculty) {
+  const path = learningPathFor(programme, faculty);
+  const progress = await accountProgress(kv, who.key, who.acct);
+  const r = progressComplete(progress, path, 6);
+  return { ok: r.complete,
+    error: r.complete ? null : "learning_incomplete",
+    path, done: r.done, missing: r.missing };
+}
+
+// Open-course track learning gate (31/12/2026): tracks previously had
+// no learning gate at all -- honour + adult confirmation opened the
+// assessment. A track now requires all six server-verified modules
+// of each constituent faculty page (TRACKS[code].faculties: PAR->CHD,
+// TEA->EDU, JOU->RES+CHD) before its assessment opens.
+export async function trackLearningComplete(kv, who, code) {
+  const progress = await accountProgress(kv, who.key, who.acct);
+  const missing = [];
+  for (const path of trackLearningPaths(code)) {
+    const r = progressComplete(progress, path, 6);
+    if (!r.complete) missing.push({ path, missing: r.missing });
+  }
+  return { ok: missing.length === 0,
+    error: missing.length === 0 ? null : "learning_incomplete", missing };
 }
 
 function pickFacultyQuestions(faculties, count) {
@@ -86,7 +175,19 @@ export async function startAssessment(kv, request, kind, code, body, extra, env)
   if (name.length < 2 || name.length > 80 || /[<>]/.test(name))
     return json({ error: "bad_name" }, 400);
   if (!body || body.honour !== true) return json({ error: "honour_required" }, 400);
-  const gate = await attemptGate(kv, request, kind + ":" + code, name);
+  const adult = await confirmAdult(kv, who, body);
+  if (!adult.ok) return json({ error: adult.error }, 403);
+  // Learning gate: a pathway sitting is already gated on the constituent
+  // Foundation certificates (checked in pathway/start and re-checked at
+  // issue below). An open-course track requires the server-verified
+  // modules of its constituent faculty pages (trackLearningComplete),
+  // checked before any attempt is counted.
+  if (kind === "track") {
+    const learning = await trackLearningComplete(kv, who, code);
+    if (!learning.ok)
+      return json({ error: learning.error, missing: learning.missing }, 403);
+  }
+  const gate = await attemptGate(kv, kind + ":" + code, who.acct.id || who.key);
   if (!gate.ok) return json({ error: gate.error }, 429);
   const paper = buildPaper(kind, code);
   const questions = [], items = [];
@@ -101,7 +202,7 @@ export async function startAssessment(kv, request, kind, code, body, extra, env)
   const token = randomToken();
   const deadline = Date.now() + minutes * 60000;
   await kv.put("sess:" + token, JSON.stringify(Object.assign(
-    { name, qlang, kind, code, items, deadline, acctKey: who.key, acctId: who.acct.id, email: who.acct.email }, extra || {})),
+    { name, qlang, kind, code, items, deadline, adultConfirmedAt: adult.confirmed_at, acctKey: who.key, acctId: who.acct.id, email: who.acct.email }, extra || {})),
     { expirationTtl: (minutes + 15) * 60 });
   return json({ token, deadline, kind, code, questions });
 }
@@ -130,6 +231,8 @@ export async function submitAssessment(kv, body, env) {
   const score = Math.round((correct / total) * 100);
   const passed = score >= 80 && safetyOk === safetyTotal;
   const result = { passed, score, correct, total, safetyOk, safetyTotal };
+  if (passed && !(await adultConfirmed(kv, sess.acctKey)))
+    return json({ error: "adult_confirmation_required" }, 403);
   if (!passed) {
     if (sess.acctKey) await recordAttempt(kv, sess.acctKey, {
       date: new Date().toISOString().slice(0, 10), kind: sess.kind,
@@ -170,6 +273,12 @@ export async function submitAssessment(kv, body, env) {
     codePrefix = "LFG-" + sess.code + "-" + ymd + "-PWY-";
   } else {
     const prog = TRACKS[sess.code];
+    // Re-check the track learning gate at issue time, as pathway
+    // constituents are re-checked above.
+    const learning = await trackLearningComplete(kv,
+      { key: sess.acctKey, acct: {} }, sess.code);
+    if (!learning.ok)
+      return json({ error: learning.error, missing: learning.missing }, 403);
     record = {
       name: sess.name, kind: "track", level: "Open Course Completion",
       score, track: sess.code, programme: prog.name,

@@ -5,6 +5,10 @@
 // issued online (Foundation); Educator/Coordinator need an evidence process
 // that is not open yet, so they are not self-selected. A sitting can be
 // submitted once only; explanations are not returned for the official exam.
+// Eligibility is re-checked here before anything is issued (adult 18+
+// confirmation on record, Foundation prerequisite still valid for named
+// Practitioner/Coordinator, learning still recorded complete), so a
+// sitting opened before a revocation cannot mint a certificate.
 import { BANKS } from "../../_lib/exam-bank.js";
 import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
 import { ENV_PROG_BANKS } from "../../_lib/env-wave23-bank.js";
@@ -14,6 +18,8 @@ import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-commo
 import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle, certFaceFieldsForProgramme } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
 import { linkCertificate, recordAttempt } from "../../_lib/account.js";
+import { adultConfirmed, foundationPrerequisite,
+  learningComplete } from "../../_lib/assessment.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -32,6 +38,18 @@ export async function onRequestPost(context) {
   const programme = NAMED_PROGRAMMES[sess.programme] ? sess.programme : null;
   const faculty = programme ? NAMED_PROGRAMMES[programme].faculty
     : (FACULTIES[sess.faculty] ? sess.faculty : "CHD");
+
+  if (!(await adultConfirmed(kv, sess.acctKey)))
+    return json({ error: "adult_confirmation_required" }, 403);
+  const who = { key: sess.acctKey,
+    acct: { id: sess.acctId, name: sess.name, certs: [], progress: {} } };
+  const foundation = await foundationPrerequisite(kv, who, programme);
+  if (!foundation.ok)
+    return json({ error: foundation.error, faculty: foundation.faculty }, 403);
+  const learning = await learningComplete(kv, who, programme, faculty);
+  if (!learning.ok)
+    return json({ error: learning.error, path: learning.path,
+      done: learning.done, missing: learning.missing }, 403);
   const BANK = programme ? ALL_PROG_BANKS[programme] : BANKS[faculty];
   const answers = (body && body.answers) || {};
   const byId = {};
@@ -49,6 +67,11 @@ export async function onRequestPost(context) {
     if (q.safety) { safetyTotal++; if (ok) safetyOk++; }
   }
   const total = sess.ids.length;
+  // A paper that does not match the blueprint it was drawn under (total
+  // and exactly 6 safety questions) is never graded into a certificate.
+  if (sess.blueprint && (total !== sess.blueprint.total ||
+      safetyTotal !== sess.blueprint.safety))
+    return json({ error: "paper_invalid" }, 500);
   const score = Math.round((correct / total) * 100);
   const passed = score >= 80 && safetyOk === safetyTotal;
   const result = {

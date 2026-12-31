@@ -1,17 +1,29 @@
 // POST /api/exam/start — start an official examination sitting.
-// Picks 30 questions (5 per module, exactly 1 safety question per module)
-// from the server-only bank, shuffles question and option order, stores the
-// sitting in KV, and returns questions WITHOUT answers. Free; adults only;
-// the only personal data stored is the certificate name, kept in the
-// registry only if the candidate passes (shown when the code is verified).
+// Server-side gates, in order, before any attempt is counted:
+//   1. signed-in learner account (certificate name comes from it);
+//   2. honour declaration AND an explicit adult (18+) confirmation,
+//      recorded against the account (see confirmAdult in assessment.js);
+//   3. named Practitioner/Coordinator: a valid Foundation certificate in
+//      the same faculty held by this account;
+//   4. learning complete: all six module lessons recorded complete in
+//      the account's server-side progress for this programme/faculty.
+// The paper is then drawn exactly to the canonical blueprint in
+// programmes.js (EXAM_BLUEPRINT): Foundation 30 questions, 5 per module;
+// Practitioner/Coordinator 40, 7/7/7/7/6/6 per module; exactly 6
+// safety/ethics questions, one per module, in both cases. Banks carry no
+// learning-outcome tag, so no outcome distribution is claimed or drawn.
+// Attempt rule: max 3 official attempts per programme in 30 days, at
+// least 7 days apart, per learner account. Questions are returned
+// WITHOUT answers; the sitting is stored in KV.
 import { BANKS } from "../../_lib/exam-bank.js";
 import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
 import { ENV_PROG_BANKS } from "../../_lib/env-wave23-bank.js";
 import { VN_PROG_BANKS } from "../../_lib/vn-programme-bank.js"; // vn-programme-20261227
 const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS, ...VN_PROG_BANKS };
-import { NAMED_PROGRAMMES } from "../../_lib/programmes.js";
+import { NAMED_PROGRAMMES, programmeLevel, pickExamPaper } from "../../_lib/programmes.js";
 import { json, shuffle, randomToken, registry, FACULTIES } from "../../_lib/exam-common.js";
-import { attemptGate } from "../../_lib/assessment.js";
+import { attemptGate, confirmAdult, foundationPrerequisite,
+  learningComplete } from "../../_lib/assessment.js";
 import { requireAccount } from "../../_lib/account.js";
 
 export async function onRequestPost(context) {
@@ -36,26 +48,32 @@ export async function onRequestPost(context) {
   if (programme && NAMED_PROGRAMMES[programme].lang === "vi") qlang = "vi";
   const BANK = programme ? ALL_PROG_BANKS[programme] : BANKS[faculty];
   if (!BANK) return json({ error: "bad_faculty" }, 400);
+  const level = programme ? programmeLevel(programme) : "foundation";
 
-  // Regulations attempt rule: max 3 official attempts per faculty in
-  // 30 days, at least 7 days apart (per candidate name + IP).
-  const gate = await attemptGate(kv, request, "foundation:" + (programme || faculty), name);
+  const adult = await confirmAdult(kv, who, body);
+  if (!adult.ok) return json({ error: adult.error }, 403);
+
+  const foundation = await foundationPrerequisite(kv, who, programme);
+  if (!foundation.ok)
+    return json({ error: foundation.error, faculty: foundation.faculty }, 403);
+
+  const learning = await learningComplete(kv, who, programme, faculty);
+  if (!learning.ok)
+    return json({ error: learning.error, path: learning.path,
+      done: learning.done, missing: learning.missing }, 403);
+
+  // Draw before counting the attempt, so a bank that cannot meet the
+  // blueprint fails closed without burning one of the candidate's attempts.
+  const paper = pickExamPaper(BANK, level);
+  if (!paper) return json({ error: "bank_incomplete" }, 503);
+
+  const gate = await attemptGate(kv, "exam:" + (programme || faculty),
+    who.acct.id || who.key);
   if (!gate.ok) return json({ error: gate.error }, 429);
 
-  // env-wave23 paper size: Foundation 30 (5/module), Practitioner/Coordinator 40 (7,7,7,7,6,6; all 6 safety).
-  const adv = programme && NAMED_PROGRAMMES[programme].level && NAMED_PROGRAMMES[programme].level !== "foundation";
-  const perModule = adv ? [7, 7, 7, 7, 6, 6] : [5, 5, 5, 5, 5, 5];
-  const picked = [];
-  for (let m = 1; m <= 6; m++) {
-    const inMod = BANK.filter((q) => q.module === m);
-    const safety = shuffle(inMod.filter((q) => q.safety));
-    const rest = shuffle(inMod.filter((q) => !q.safety));
-    picked.push(safety[0], ...rest.slice(0, perModule[m - 1] - 1),
-      ...safety.slice(1, Math.max(1, perModule[m - 1] - rest.length))); // vn-programme-20261227 fill
-  }
   const questions = [];
   const perms = {};
-  for (const q of shuffle(picked)) {
+  for (const q of paper.questions) {
     const perm = shuffle([0, 1, 2, 3]); // perm[displayIndex] = originalIndex
     perms[q.id] = perm;
     const src = q[qlang] || q.en;
@@ -65,10 +83,18 @@ export async function onRequestPost(context) {
     });
   }
   const token = randomToken();
-  const deadline = Date.now() + (adv ? 45 : 30) * 60000;
+  const deadline = Date.now() + paper.blueprint.minutes * 60000;
   await kv.put("sess:" + token, JSON.stringify({
-    name, qlang, faculty, programme, perms, deadline, ids: questions.map((q) => q.id),
+    name, qlang, faculty, programme, level, perms, deadline,
+    ids: questions.map((q) => q.id),
+    blueprint: { total: paper.blueprint.total, safety: paper.blueprint.safety,
+      perModule: paper.blueprint.perModule, perModuleCounts: paper.perModuleCounts },
+    adultConfirmedAt: adult.confirmed_at,
+    foundationCert: foundation.code,
     acctKey: who.key, acctId: who.acct.id, email: who.acct.email,
-  }), { expirationTtl: adv ? 3600 : 2700 });
-  return json({ token, deadline, faculty, programme, questions });
+  }), { expirationTtl: (paper.blueprint.minutes + 15) * 60 });
+  return json({ token, deadline, faculty, programme, level,
+    blueprint: { total: paper.blueprint.total, safety: paper.blueprint.safety,
+      perModule: paper.blueprint.perModule },
+    questions });
 }
