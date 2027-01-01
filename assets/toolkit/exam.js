@@ -321,8 +321,13 @@
     return true;
   }
 
-  function startMock() {
+  function startMock() { // vnld-check-20261231
     syncQlang();
+    var nameEl = document.getElementById("lfg-exam-name");
+    var honourEl = document.getElementById("lfg-exam-honour");
+    if (!nameEl || !nameEl.value.trim()) { showFormError(nameEl, X.name_required); return; }
+    if (!honourEl || !honourEl.checked) { showFormError(honourEl, X.honour_required); return; }
+    clearFormError(nameEl); clearFormError(honourEl);
     var qlangEl = document.getElementById("lfg-exam-qlang");
     loadBank().then(function () {
       session = {
