@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/assets/*",
+    "/*.css", "/*.js", "/*.mjs", "/*.json", "/*.xml", "/*.txt",
+    "/*.png", "/*.jpg", "/*.jpeg", "/*.webp", "/*.avif", "/*.gif",
+    "/*.svg", "/*.ico", "/*.woff", "/*.woff2", "/*.ttf", "/*.otf",
+    "/*.pdf", "/*.mp4", "/*.webm", "/*.mp3", "/*.wav",
+    "/favicon.ico", "/robots.txt", "/sitemap.xml", "/site.webmanifest",
+    "/speculation-rules.json", "/.well-known/*"
+  ]
+}
