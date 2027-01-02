@@ -29,7 +29,7 @@
           }
         ]
       },
-      "eagerness": "conservative",
+      "eagerness": "moderate",
       "referrer_policy": "strict-origin-when-cross-origin"
     }
   ]
