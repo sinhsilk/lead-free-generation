@@ -37,7 +37,7 @@ export async function serveBundledArticle(context, lang) {
       console.error("bundle chunk parse failed", key, String(e));
       return context.next();
     }
-    if (chunkCache.size >= 16) chunkCache.delete(chunkCache.keys().next().value);
+    if (chunkCache.size >= 64) chunkCache.delete(chunkCache.keys().next().value);
     chunkCache.set(key, map);
   }
   const html = map[slug];
